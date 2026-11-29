@@ -1,23 +1,13 @@
 "use server";
 import type {ThemeSettingsObject} from "@mainlanddev/hbx-bigcommerce";
+import HeaderNavigation from "../layout/header/HeaderNavigation.tsx";
 import QuickSearch from "./quick-search.tsx";
-import NavigationList from "./navigation-list.tsx";
-import NavigationListAlternate from "./navigation-list-alternate.tsx";
 import LanguageSelectorMobile from "../selectors/language-selector-mobile.tsx";
 import ChannelSelectorMobile from "../selectors/channel-selector-mobile.tsx";
 import SocialLinks from "../social-links.tsx";
 import {moreIcon, navLink} from "../../../../server/navParts.tsx";
 import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
-import {$Each, $If, $Lang, $lang, $number, $pointer, $raw, $string, $Unless, $And, $unescaped} from "@mainlanddev/hbx-bigcommerce";
-
-interface Category {
-    id: string;
-}
-
-interface ContentPage {
-    url: string;
-    name: string;
-}
+import {$Each, $If, $Lang, $lang, $number, $pointer, $raw, $string, $And, $unescaped} from "@mainlanddev/hbx-bigcommerce";
 
 interface Currency {
     code: string;
@@ -38,54 +28,7 @@ export default (_props: PartialProps) => {
     // The list is rendered twice (depth-max design or not) only because its `navPages-list-depth-max` hook class is a render-time condition.
     const listItems = (
         <>
-            <li className="navPages-item navPages-item--categories medium:relative medium:float-left medium:m-0 medium:p-0">
-                <details className="group/categories m-0 rounded-none bg-transparent p-0 [box-shadow:none]">
-                    <summary className="navPages-categoriesToggle before:[display:none] m-0 min-h-0 h-[41px] flex flex-row cursor-pointer list-none flex-nowrap items-center justify-between gap-half rounded-card bg-border px-double py-[6px] text-small leading-6 font-bold text-text uppercase medium:min-w-[206px] [&::-webkit-details-marker]:[display:none]">
-                        <$Lang keyName={$string("category.label")} />
-                        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
-                    </summary>
-                    <ul className="navPages-list navPages-list--categories m-0 bg-surface p-single text-text [--sv-setting-navPages-color:var(--color-text)] medium:[&>li]:float-none medium:[&>li]:w-full medium:absolute medium:top-full medium:left-0 medium:z-(--sv-zIndex-high) medium:w-[260px] medium:rounded-card medium:[box-shadow:var(--sv-container-drop-shadow-base)]">
-            <$Each
-                list={$pointer<Category[]>("categories")}
-                $then={() => (
-                    <li className="navPages-item medium:[display:block] medium:float-left medium:m-0 medium:p-0 [[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:none] medium:[[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:inline-block]">
-                        <$If
-                            test={$pointer("../theme_settings.navigation_design")}
-                            operator={$string("===")}
-                            rvalue={$string("simple")}
-                            $then={() => <NavigationList />}
-                        />
-                        <$If
-                            test={$pointer("../theme_settings.navigation_design")}
-                            operator={$string("===")}
-                            rvalue={$string("alternate")}
-                            $then={() => <NavigationListAlternate />}
-                        />
-                    </li>
-                )}
-            />
-                    </ul>
-                </details>
-            </li>
-            <$Unless
-                test={theme.hide_content_navigation}
-                $then={() => (
-                    <$Each
-                        list={$pointer<ContentPage[]>("pages")}
-                        $then={(page) => (
-                            <li className="navPages-item navPages-item-page medium:[display:block] medium:float-left medium:m-0 medium:p-0 [[class~=navPages-list-depth-max][class~=subMenu-is-open]_&]:[display:none] medium:[[class~=navPages-list-depth-max][class~=subMenu-is-open]_&]:[display:inline-block] [[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:none] medium:[[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:inline-block]">
-                                <$If
-                                    test={$pointer("name")}
-                                    operator={$string("==")}
-                                    rvalue={$pointer("../page.title")}
-                                    $then={() => navLink("plain", true, {href: page.url, "aria-label": page.name}, page.name)}
-                                    $else={() => navLink("plain", false, {href: page.url, "aria-label": page.name}, page.name)}
-                                />
-                            </li>
-                        )}
-                    />
-                )}
-            />
+            <HeaderNavigation />
             <li className="navPages-item [display:none] medium:float-left medium:m-0 medium:p-0 medium:[display:block]">
                 <a className="navPages-action [display:block] py-half-quarter px-half-quarter text-(--sv-setting-navPages-color)" href="/contact-support/" aria-label="Contact support">
                     <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>

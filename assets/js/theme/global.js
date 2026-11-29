@@ -8,6 +8,7 @@ import currencySelector from './global/currency-selector';
 import languageSelector from './global/language-selector';
 import mobileMenuToggle from './global/mobile-menu-toggle';
 import menu from './global/menu';
+import megaMenu from './global/mega-menu';
 import foundation from './global/foundation';
 import quickView from './global/quick-view';
 import cartPreview from './global/cart-preview';
@@ -26,6 +27,7 @@ export default class Global extends PageManager {
         carousel(this.context);
         menu();
         mobileMenuToggle();
+        megaMenu();
         svgInjector();
     }
 }

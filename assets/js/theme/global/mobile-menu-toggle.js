@@ -191,6 +191,8 @@ export class MobileMenuToggle {
     resetSubMenus() {
         this.$navList.find('.is-hidden').removeClass('is-hidden');
         this.$navList.removeClass('subMenu-is-open');
+        // Collapse any drilled-in HeaderNavigation panel (checkbox-driven, see HeaderNavigation.tsx)
+        this.$menu.find('input[id^="mnav-"]').prop('checked', false);
     }
 }
 
