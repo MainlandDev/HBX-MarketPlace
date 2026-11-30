@@ -32,10 +32,10 @@ export default (_props: PartialProps) => {
                     <>
                         <$Inject keyName={$string("productQuantityErrorMessage")} value={$lang($string("products.quantity_error_message"))} />
                         <FormField className="form-field--increments">
-                            <FormLabel className="form-label--alternate mb-half text-smallest font-(family-name:--sv-fontFamily-headings) [&_small]:float-right [&_small]:mt-quarter" htmlFor="qty[]">
+                            <FormLabel className="form-label--alternate mb-(--sass-spacing-half) text-(length:--config-fontSize-smallest) font-(family-name:--sass-fontFamily-headings) [&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="qty[]">
                                 <$Lang keyName={$string("products.quantity")} />
                             </FormLabel>
-                            <div className="form-increment [&_.button]:m-0 [&_.button]:px-quarter [&_.button]:py-[0.21429rem]" data-quantity-change={""}>
+                            <div className="form-increment [&_.button]:m-0 [&_.button]:px-(--sass-spacing-quarter) [&_.button]:py-[0.21429rem]" data-quantity-change={""}>
                                 <Button size="icon" data-action="dec">
                                     <span className="absolute h-px w-px overflow-hidden [border:0] p-0 [clip:rect(1px,1px,1px,1px)]">
                                         <$Lang keyName={$string("products.quantity_decrease")} name={product.title} />
@@ -47,7 +47,7 @@ export default (_props: PartialProps) => {
                                     </Icon>
                                 </Button>
                                 <FormInput
-                                    className="form-input--incrementTotal inline-block h-auto w-[2.5rem] border-0 p-0 text-center align-middle text-smaller font-bold [[class~=form-field--success]_&]:float-none"
+                                    className="form-input--incrementTotal inline-block h-auto w-[2.5rem] border-0 p-0 text-center align-middle text-(length:--config-fontSize-smaller) font-bold [[class~=form-field--success]_&]:float-none"
                                     id="qty[]"
                                     name="qty[]"
                                     type="tel"
@@ -96,8 +96,8 @@ export default (_props: PartialProps) => {
                 )}
             />
 
-            <AlertBox className="productAttributes-message rounded-[4px] text-(--sv-setting-alert-color)" variant="error" style={{display: "none"}}>
-                <AlertColumn className="[&_.icon]:size-[25px] [&_svg]:fill-(--sv-alert-error-iconColor)" part="icon">
+            <AlertBox className="productAttributes-message rounded-[4px] text-(--config-setting-alert-color)" variant="error" style={{display: "none"}}>
+                <AlertColumn className="[&_.icon]:size-[25px] [&_svg]:fill-(--sass-alert-error-iconColor)" part="icon">
                     <Icon glyph="ic-error" tag="icon" aria-hidden="true">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                             <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"></path>
@@ -126,7 +126,7 @@ export default (_props: PartialProps) => {
                 <$If
                     test={$pointer("with_wallet_buttons")}
                     $then={() => (
-                        <div className="add-to-cart-wallet-buttons mt-half [&_div[data-smart-button-container-id]]:mt-[6px] [&_div[data-smart-button-container-id]]:leading-[0] [&_div[data-smart-button-container-id]_button]:w-full [&_div[data-smart-button-container-id]_div]:w-full [&_button.show-more-button]:mt-quarter [&_button.show-more-button]:w-full [&_button.show-more-button]:py-quarter [&_button.show-more-button]:px-0 [&_button.show-more-button]:text-center [&_button.show-more-button]:align-middle [&_button.show-more-button]:text-text-secondary [&_button.show-more-button]:underline [&_button.show-more-button]:[display:block] [&_button.show-more-button]:hover:text-(--sv-setting-color-textSecondary--hover)" data-add-to-cart-wallet-buttons={""}>
+                        <div className="add-to-cart-wallet-buttons mt-(--sass-spacing-half) [&_div[data-smart-button-container-id]]:mt-[6px] [&_div[data-smart-button-container-id]]:leading-[0] [&_div[data-smart-button-container-id]_button]:w-full [&_div[data-smart-button-container-id]_div]:w-full [&_button.show-more-button]:mt-(--sass-spacing-quarter) [&_button.show-more-button]:w-full [&_button.show-more-button]:py-(--sass-spacing-quarter) [&_button.show-more-button]:px-0 [&_button.show-more-button]:text-center [&_button.show-more-button]:align-middle [&_button.show-more-button]:text-(--config-color-textSecondary) [&_button.show-more-button]:underline [&_button.show-more-button]:[display:block] [&_button.show-more-button]:hover:text-(--config-setting-color-textSecondary--hover)" data-add-to-cart-wallet-buttons={""}>
                             <WalletButtons />
                         </div>
                     )}

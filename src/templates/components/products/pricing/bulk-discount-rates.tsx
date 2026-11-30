@@ -23,12 +23,12 @@ export default (_props: PartialProps) => {
                     <$If
                         test={$pointer("product")}
                         $then={() => (
-                            <dt className="productView-info-name clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal">
+                            <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                                 <$Lang keyName={$string("products.bulk_pricing.title")} />
                             </dt>
                         )}
                     />
-                    <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base">
+                    <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)">
                         <a
                             href={`${product.url}#bulk_pricing`}
                             dangerouslyInlineAttributes={{
@@ -42,13 +42,13 @@ export default (_props: PartialProps) => {
                         </a>
                     </dd>
                     <Modal id={`modal-bulk-pricing${$If({test: id, $then: () => `-${id}`})}`} className="modal--small left-1/2 top-1/2 m-0 max-h-[90%] min-h-[240px] max-w-[95%] overflow-hidden p-0 outline-none [transform:translate(-50%,-50%)] [&_.form-field]:relative" data-reveal={""}>
-                        <ModalHeader className="pl-(--sv-reveal-modal-paddingHorizontal) pr-[calc(32px+var(--sv-reveal-close-side))]">
-                            <ModalTitle className="text-center text-large medium:text-larger">
+                        <ModalHeader className="pl-(--sass-reveal-modal-paddingHorizontal) pr-[calc(32px+var(--sass-reveal-close-side))]">
+                            <ModalTitle className="text-center text-(length:--config-fontSize-large) medium:text-(length:--config-fontSize-larger)">
                                 <$Lang keyName={$string("products.bulk_pricing.modal_title")} />
                             </ModalTitle>
                             <ModalModalCloseBtn />
                         </ModalHeader>
-                        <ModalBody className="overflow-auto p-(--sv-reveal-modal-padding) [-webkit-overflow-scrolling:touch]">
+                        <ModalBody className="overflow-auto p-(--sass-reveal-modal-padding) [-webkit-overflow-scrolling:touch]">
                             <p>
                                 <$Lang keyName={$string("products.bulk_pricing.instructions")} />
                             </p>

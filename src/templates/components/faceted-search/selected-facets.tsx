@@ -9,20 +9,20 @@ interface SelectedFacet {
 }
 
 export default (_props: PartialProps) => (
-    <div className="facetedSearch-refineFilters sidebarBlock [display:none] medium:[display:block] [[class~=sidebarBlock]+&]:mt-single-third [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--sv-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-single-third" role="region" aria-label={$lang($string("search.faceted.selected.facet-label"))}>
-        <h2 className="sidebarBlock-heading -mx-single -mt-single mb-single rounded-t-card bg-ink-border px-single py-half text-[13px] font-bold uppercase text-ink">
+    <div className="facetedSearch-refineFilters sidebarBlock [display:none] medium:[display:block] [[class~=sidebarBlock]+&]:mt-(--sass-spacing-single-third) [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--config-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-(--sass-spacing-single-third)" role="region" aria-label={$lang($string("search.faceted.selected.facet-label"))}>
+        <h2 className="sidebarBlock-heading -mx-(--sass-spacing-single) -mt-(--sass-spacing-single) mb-(--sass-spacing-single) rounded-t-(--sass-radius-card) bg-(--config-token-ink-border) px-(--sass-spacing-single) py-(--sass-spacing-half) text-[13px] font-bold uppercase text-(--config-token-ink)">
             <$Lang keyName={$string("search.faceted.selected.title")} />
         </h2>
 
         <$If
             test={$pointer("items")}
             $then={() => (
-                <ul className="inlineList inlineList--labels [:where(&)]:list-none [:where(&)]:mt-0 [:where(&)]:mr-0 [:where(&)]:p-0 [:where(&>li)]:float-left [:where(&>li)]:[display:block] [:where(&>li)]:list-none [:where(&>li>*)]:[display:block] flow-root overflow-visible mb-0 -ml-half [&>li]:mb-half [&>li]:ml-half">
+                <ul className="inlineList inlineList--labels [:where(&)]:list-none [:where(&)]:mt-0 [:where(&)]:mr-0 [:where(&)]:p-0 [:where(&>li)]:float-left [:where(&>li)]:[display:block] [:where(&>li)]:list-none [:where(&>li>*)]:[display:block] flow-root overflow-visible mb-0 -ml-(--sass-spacing-half) [&>li]:mb-(--sass-spacing-half) [&>li]:ml-(--sass-spacing-half)">
                     <$Each
                         list={$pointer<SelectedFacet[]>("items")}
                         $then={(item) => (
                             <li>
-                                <a href={item.url} className="facetLabel rounded-(--sv-facetLabel-borderRadius) bg-(--sv-facetLabel-backgroundColor) py-eighth pr-third pl-[calc(var(--sv-spacing-third)+var(--sv-spacing-eighth))] no-underline" rel="nofollow" data-faceted-search-facet={""}>
+                                <a href={item.url} className="facetLabel rounded-(--sass-facetLabel-borderRadius) bg-(--sass-facetLabel-backgroundColor) py-(--sass-spacing-eighth) pr-(--sass-spacing-third) pl-[calc(var(--sass-spacing-third)+var(--sass-spacing-eighth))] no-underline" rel="nofollow" data-faceted-search-facet={""}>
                                     <$If
                                         test={$pointer("facet")}
                                         operator={$string("===")}
@@ -38,7 +38,7 @@ export default (_props: PartialProps) => (
                                             </>
                                         )}
                                     />{" "}
-                                    <Icon tag="svg" className="relative -top-px inline-block size-[12px] fill-(--sv-facetLabel-removeIcon-color)">
+                                    <Icon tag="svg" className="relative -top-px inline-block size-[12px] fill-(--sass-facetLabel-removeIcon-color)">
                                         <use href="#icon-close" />
                                     </Icon>
                                 </a>

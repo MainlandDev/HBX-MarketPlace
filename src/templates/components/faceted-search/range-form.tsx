@@ -4,13 +4,13 @@ import {$If, $lang, $Lang, $pointer, $string} from "@mainlanddev/hbx-bigcommerce
 import {Button, FormField, FormInput} from "../../../server/formParts.tsx";
 
 export default (_props: PartialProps) => (
-    <form id="facet-range-form" className="form [:where(&)]:[margin:var(--sv-form-margin)]" method="get" data-faceted-search-range={""} noValidate={true}>
+    <form id="facet-range-form" className="form [:where(&)]:[margin:var(--sass-form-margin)]" method="get" data-faceted-search-range={""} noValidate={true}>
         <input type="hidden" name="search_query" value={$pointer("search_query")} />
         <$If
             test={$pointer("this.sort")}
             $then={() => <input type="hidden" name="sort" value={$pointer("this.sort")} />}
         />
-        <fieldset className="form-fieldset [:where(&)]:[border-width:var(--sv-fieldset-border-width)] [:where(&)]:[margin:var(--sv-fieldset-margin)]">
+        <fieldset className="form-fieldset [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
             <div className="form-minMaxRow flow-root -mx-[0.375rem] [&_.form-field]:float-left [&_.form-field]:mb-0 [&_.form-field]:w-4/12 [&_.form-field]:px-[0.375rem] [&_.button]:mb-0 [&_.button]:w-full [&_.button]:px-0">
                 <FormField>
                     <FormInput

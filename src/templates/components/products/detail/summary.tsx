@@ -21,12 +21,12 @@ export default (_props: PartialProps) => {
     const isAjax = $pointer<boolean>("is_ajax");
     return (
         <>
-            <h1 className="productView-title mt-0 mr-0 mb-half ml-0 text-[1.75rem] leading-tight font-bold text-ink medium:text-[2.5rem]">{product.title}</h1>
+            <h1 className="productView-title mt-0 mr-0 mb-(--sass-spacing-half) ml-0 text-[1.75rem] leading-tight font-bold text-(--config-token-ink) medium:text-[2.5rem]">{product.title}</h1>
             <ProductsFeaturePills />
             <$If
                 test={product.brand}
                 $then={() => (
-                    <h2 className="productView-brand order-first m-0 mb-quarter text-[16px] font-bold uppercase [&_a]:text-ink-muted [&_a]:no-underline [&_a]:hover:text-ink">
+                    <h2 className="productView-brand order-first m-0 mb-(--sass-spacing-quarter) text-[16px] font-bold uppercase [&_a]:text-(--config-token-ink-muted) [&_a]:no-underline [&_a]:hover:text-(--config-token-ink)">
                         <a href={product.brand.url}>
                             <span>{product.brand.name}</span>
                         </a>
@@ -36,12 +36,12 @@ export default (_props: PartialProps) => {
             <$If
                 test={product.call_for_price}
                 $then={() => (
-                    <p className="productView-price mb-third text-smaller medium:mb-base medium:text-larger [&_.price-section--saving]:text-smaller [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit]">
+                    <p className="productView-price mb-(--sass-spacing-third) text-(length:--config-fontSize-smaller) medium:mb-(--sass-spacing-base) medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit]">
                         <span>{product.call_for_price}</span>
                     </p>
                 )}
             />
-            <div className="productView-price mb-third text-smaller medium:mb-base medium:text-larger [&_.price-section--saving]:text-smaller [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:1rem] [&_.price--withTax_.price]:text-[2.5rem] [&_.price--withTax_.price]:text-ink [&_.price--rrp]:text-[1.4rem] [&_.price--rrp]:text-ink-muted [&_.price-section--saving]:font-bold [&_.price-section--saving]:text-ink">
+            <div className="productView-price mb-(--sass-spacing-third) text-(length:--config-fontSize-smaller) medium:mb-(--sass-spacing-base) medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:1rem] [&_.price--withTax_.price]:text-[2.5rem] [&_.price--withTax_.price]:text-(--config-token-ink) [&_.price--rrp]:text-[1.4rem] [&_.price--rrp]:text-(--config-token-ink-muted) [&_.price-section--saving]:font-bold [&_.price-section--saving]:text-(--config-token-ink)">
                 <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<><ProductsPrice price={$pointer("product.price")} /></>)} $else={() => (<><LoginForPricing /></>)} />
             </div>
             {region("product_below_price--global")}
@@ -82,7 +82,7 @@ export default (_props: PartialProps) => {
                         <>
                             <a
                                 href={`${product.url}${$If({test: isAjax, $then: () => "#write_review"})}`}
-                                className="productView-reviewLink productView-reviewLink--new ml-quarter inline-block p-0 align-middle text-brand-dark underline hover:text-ink"
+                                className="productView-reviewLink productView-reviewLink--new ml-(--sass-spacing-quarter) inline-block p-0 align-middle text-(--config-token-brand-dark) underline hover:text-(--config-token-ink)"
                                 dangerouslyInlineAttributes={{
                                     attributes: `${$Unless({test: isAjax, $then: () => $raw('data-reveal-id="modal-review-form"')})}`,
                                 }}

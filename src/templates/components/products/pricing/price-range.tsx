@@ -99,7 +99,7 @@ export default (_props: PartialProps) => {
                 b={price.retail_price_range.max.without_tax}
                 $then={() => (
                     <div
-                        className={`price-section price-section--withoutTax rrp-price--withoutTax${$If({test: price.with_tax, $then: () => " price-section--minor text-grey-light"})}`}
+                        className={`price-section price-section--withoutTax rrp-price--withoutTax${$If({test: price.with_tax, $then: () => " price-section--minor text-(--config-color-greyLight)"})}`}
                     >
                         <span>{label("pdp-retail-price-label", "page_builder.pdp-retail-price-label")}</span>
                         <span data-product-rrp-price-without-tax={""} className="price price--rrp line-through">
@@ -112,7 +112,7 @@ export default (_props: PartialProps) => {
                         test={price.without_tax}
                         $then={() => (
                             <div
-                                className={`price-section price-section--withoutTax rrp-price--withoutTax${$If({test: price.with_tax, $then: () => " price-section--minor text-grey-light"})}`}
+                                className={`price-section price-section--withoutTax rrp-price--withoutTax${$If({test: price.with_tax, $then: () => " price-section--minor text-(--config-color-greyLight)"})}`}
                                 dangerouslyInlineAttributes={{attributes: hidden}}
                             >
                                 <span>{label("pdp-retail-price-label", "page_builder.pdp-retail-price-label")}</span>
@@ -131,7 +131,7 @@ export default (_props: PartialProps) => {
                     <>
                         {/* Never display the "non-sales price" if there is a price range to be shown, but we do want the element on the page */}
                         <div
-                            className={`price-section price-section--withoutTax non-sale-price--withoutTax${$If({test: price.with_tax, $then: () => " price-section--minor text-grey-light"})}`}
+                            className={`price-section price-section--withoutTax non-sale-price--withoutTax${$If({test: price.with_tax, $then: () => " price-section--minor text-(--config-color-greyLight)"})}`}
                             dangerouslyInlineAttributes={{attributes: hidden}}
                         >
                             <span>{label("pdp-non-sale-price-label", "page_builder.pdp-non-sale-price-label")}</span>
@@ -140,7 +140,7 @@ export default (_props: PartialProps) => {
                             </span>
                         </div>
                         <div
-                            className={`price-section price-section--withoutTax price--withoutTax${$And({a: ambientRange.min.with_tax, b: ambientRange.max.with_tax, $then: () => " price-section--minor text-grey-light"})}`}
+                            className={`price-section price-section--withoutTax price--withoutTax${$And({a: ambientRange.min.with_tax, b: ambientRange.max.with_tax, $then: () => " price-section--minor text-(--config-color-greyLight)"})}`}
                         >
                             <span className="price-label">{settings["pdp-price-label"]}</span>
                             <span className="price-now-label" dangerouslyInlineAttributes={{attributes: hidden}}>

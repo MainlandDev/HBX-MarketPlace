@@ -18,7 +18,7 @@ Leave in SCSS (and say why in a one-line comment and the commit): structure-depe
 | `npm run tw-inventory -- --classes <partial substring>` | Every class of that partial with the files using it, or `UNUSED`. `&-suffix` selectors cannot be resolved: read the file |
 | `npm run tw-helper -- "<root selector>"` | Prints the in-page parity helper (`__tw`, `__twFrame`, `__twFocus`) |
 | `npm run tw-diff -- a.json b.json` | Compares two snapshot files (the in-page helper normally does this for you) |
-| `npm run generate-bridge` / `check-bridge` | SCSS settings variables as `--sv-*` |
+| `npm run generate-bridge` / `check-bridge` | SCSS settings variables as `--config-*` (set directly from config.json) and `--sass-*` (derived) |
 
 ## 3. Testing happens in Edge
 
@@ -50,16 +50,18 @@ Expected harmless differences: `999px` radius becomes `calc(infinity * 1px)` wit
 - `important` is only safe with automatic source detection off. With detection on, Tailwind saw legacy class names that are also utility names (`container`, `table`, `hidden`, `block`) in any file and emitted them site-wide. `_tailwind.scss` therefore uses `source(none)` and lists each converted folder with `@source`. **When you convert a folder, add it to `@source`.** Words in attributes and comments of a listed folder (`type="hidden"`) can still be picked up: `scripts/tailwind/theme.test.mjs` fails when a utility is emitted that no `className` uses; add the stray name to `@source not inline("...")`.
 - Citadel and Foundation SCSS lives in `node_modules` and cannot be edited. Converting their classes means putting utilities in your markup; the old rules only disappear when the import is dropped (programme Tasks 32-33).
 - The dev server only serves the transformed Tailwind file if `theme.scss` imports it from the file named `_tailwind.scss` (the plugin matches on that name; `theme.scss` imports it as `@import "tailwind/_tailwind";`; keep the underscore, without it the importer falls back to the raw file on disk and skips the Tailwind transform).
-- **Theme scales have utilities.** `spacing("half")` is `p-half`/`mt-half`/`gap-half`; `fontSize("small")` is `text-small` (font-size only); `breakpoint("medium")` is the `medium:` variant (min-width 801px). Names: spacing base/single/double/half/third/quarter/fifth/sixth/eighth, text hero/largest/larger/large/small/smaller/smallest/tiny, breakpoints xxsmall/xsmall/small/medium/large/xlarge/xxlarge/xxxlarge. Tailwind's `sm/md/lg/xl/2xl` do not exist. `max-width` queries: use `max-[800px]:` (medium - 1px) or restructure mobile-first. Breakpoint literals must match `$screen-*`; `scripts/tailwind/scales.test.mjs` fails on drift.
-- `rem` is 14px on this theme, so `rounded-xl` is 10.5px. Use `rounded-[12px]` or a named theme entry when the original was in px.
+- **Bound values use the literal syntax, never a named utility.** `p-(--sass-spacing-half)`, `bg-(--config-color-primary)`, `text-(length:--config-fontSize-small)` (the `length:` hint picks size over colour), `rounded-(--sass-radius-card)`. `p-half`, `bg-primary`, `text-small` and `rounded-card` do not exist; `theme.test.mjs` fails if one appears in a className. The only theme entries are the breakpoints, written as the `medium:` variant (min-width 801px): xxsmall/xsmall/small/medium/large/xlarge/xxlarge/xxxlarge. Tailwind's `sm/md/lg/xl/2xl` do not exist. `max-width` queries: use `max-[800px]:` (medium - 1px) or restructure mobile-first. Breakpoint literals must match `$screen-*`; `scripts/tailwind/scales.test.mjs` fails on drift.
+- `rem` is 14px on this theme, so `rounded-xl` is 10.5px. Use `rounded-[12px]`, or a `--sass-*` value added to `_derived-vars.scss` and called as `rounded-(--sass-radius-card)`, when the original was in px.
 
 ## 6. SCSS variables in Tailwind (the bridge)
 
-- `npm run generate-bridge` emits every top-level `$variable` in `assets/scss/settings/_settings-global.scss` and `_settings.scss` and Citadel's `settings/global/**` that has a value (not `null`, boolean, map, empty) as `--sv-<name>` on `:root`. `npm run check-bridge` fails when the file is stale: run it after adding or renaming a settings variable.
-- Raw access: `bg-(--sv-color-primary)`, `p-(--sv-gutter)`.
-- Readable names live in the `@theme inline reference` block in `assets/scss/tailwind/_tailwind.scss`. **Promotion rule:** an arbitrary `x-(--sv-foo)` used at 2 or more sites gets a named entry there (kebab-case name, value `var(--sv-foo)`).
+**Naming rule.** `--config-*` is a value assigned directly from the theme config (a `config.json` setting, or a `tokens.json` token as `--config-token-*`). `--sass-*` is a value derived or calculated in Sass or CSS. Every bound value is called with the literal variable, in parentheses. The design bible ("Variable naming and utility syntax", in the tokens section) is the reference.
+
+- `npm run generate-bridge` emits every top-level `$variable` in `assets/scss/settings/_settings-global.scss`, `_settings.scss` and Citadel's `settings/global/**` that has a value (not `null`, boolean, map, empty) and that a source file reads, on `:root`. A variable declared as a bare `stencilColor("key")` (or `stencilNumber`, `stencilString`, `stencilFontFamily`, `stencilFontWeight`) is `--config-<name>`; any other is `--sass-<name>`. Settings read straight from the SCSS or the markup are `--config-setting-<key>`. `npm run check-bridge` fails when the file is stale: run it after adding or renaming a settings variable.
+- Call: `bg-(--config-color-primary)`, `p-(--sass-spacing-half)`, `text-(length:--config-fontSize-small)`, `text-(--config-token-ink)`.
+- Calculated values with no `$variable` behind them (`--sass-spacing-single-third`, `--sass-radius-card`) live in `assets/scss/settings/global/_derived-vars.scss`. **Promotion rule:** a calc or literal used at 2 or more sites gets a `--sass-*` entry there. Do not add `@theme` entries for colours, spacing, sizes or radii.
 - Variables declared in component partials (not settings) are not bridged. Convert such a value to a literal utility or a local custom property.
-- Design tokens (`docs/design/tokens.json`) are `--color-*` properties with utilities (`bg-brand`, `text-text-muted`).
+- Design tokens (`docs/design/tokens.json`) are `--config-token-*` properties (`bg-(--config-token-brand)`, `text-(--config-token-text-muted)`).
 
 ## 7. Verbosity
 
@@ -70,5 +72,5 @@ About 10 utilities per element. Past that, or when the same structure repeats, e
 | SCSS rule / declaration | Decision | Utility, token or reason |
 | --- | --- | --- |
 | `.x { padding: 1rem }` | utility | `p-4` |
-| `.x { background: $color-primary }` | bridged token | `bg-primary` |
+| `.x { background: $color-primary }` | bridged token | `bg-(--config-color-primary)` |
 | `.x:has(:checked) { ... }` | stays in SCSS | structural selector |

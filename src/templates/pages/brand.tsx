@@ -47,23 +47,23 @@ export default () => {
                     ),
                     page: () => (
                         <>
-                            <div className="page -mx-gutter-half w-auto max-w-none flow-root">
-                                <aside className="page-sidebar relative float-left w-full px-gutter-half medium:w-1/5" id="faceted-search-container">
+                            <div className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
+                                <aside className="page-sidebar relative float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/5" id="faceted-search-container">
                                     <BrandSidebar />
                                 </aside>
-                                <main className="page-content float-left w-full px-gutter-half medium:[.page-sidebar+&]:w-4/5">
-                                    <div className="[&_.breadcrumbs]:text-left [&_.breadcrumbs]:mb-half">
+                                <main className="page-content float-left w-full px-(--sass-spacing-gutter-half) medium:[.page-sidebar+&]:w-4/5">
+                                    <div className="[&_.breadcrumbs]:text-left [&_.breadcrumbs]:mb-(--sass-spacing-half)">
                                         <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
                                     </div>
                                     <$If
                                         test={$pointer("brand.image")}
                                         $then={() => (
-                                            <div className="brand-image-container mb-single max-w-[200px] [&_img]:block [&_img]:h-auto [&_img]:w-full">
+                                            <div className="brand-image-container mb-(--sass-spacing-single) max-w-[200px] [&_img]:block [&_img]:h-auto [&_img]:w-full">
                                                 <ResponsiveImg image={$pointer("brand.image")} fallback_size={settings.thumb_size} lazyload={$string("disabled")} />
                                             </div>
                                         )}
                                     />
-                                    <h1 className="page-heading mx-0 mt-0 mb-single text-left text-[25px] font-normal">{$pointer("brand.name")}</h1>
+                                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-single) text-left text-[25px] font-normal">{$pointer("brand.name")}</h1>
                                     {region("brand_below_header")}
                                     <div id="product-listing-container">
                                     <$If

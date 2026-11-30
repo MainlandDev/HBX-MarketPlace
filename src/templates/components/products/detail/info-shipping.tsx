@@ -14,10 +14,10 @@ export default (_props: PartialProps) => {
                         test={product.shipping.calculated}
                         $then={() => (
                             <>
-                                <dt className="productView-info-name clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal">
+                                <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                                     <$Lang keyName={$string("products.shipping")} />
                                 </dt>
-                                <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base">
+                                <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)">
                                     <$Lang keyName={$string("products.shipping_calculated")} />
                                 </dd>
                             </>
@@ -30,20 +30,20 @@ export default (_props: PartialProps) => {
                                     rvalue={$number(0)}
                                     $then={() => (
                                         <>
-                                            <dt className="productView-info-name clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal">
+                                            <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                                                 <$Lang keyName={$string("products.shipping")} />
                                             </dt>
-                                            <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base">
+                                            <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)">
                                                 <$Lang keyName={$string("products.shipping_free")} />
                                             </dd>
                                         </>
                                     )}
                                     $else={() => (
                                         <>
-                                            <dt className="productView-info-name clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal">
+                                            <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                                                 <$Lang keyName={$string("products.shipping")} />
                                             </dt>
-                                            <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base">
+                                            <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)">
                                                 <$Lang keyName={$string("products.shipping_fixed")} amount={product.shipping.price.formatted} />
                                             </dd>
                                         </>

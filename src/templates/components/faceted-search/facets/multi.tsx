@@ -17,7 +17,7 @@ export default (_props: PartialProps) => (
     <$If
         test={$pointer("items")}
         $then={() => (
-            <div className="accordion-block [[class~=facetedSearch-navList][class~=is-open]_&:first-child_[class~=accordion-navigation]]:rounded-t-none medium:mt-(--sv-accordion-navList-spacing) first:mt-0 first:[&_.accordion-navigation]:[border-radius:4px_4px_0_0] last:[&_.accordion-navigation]:[border-radius:0_0_4px_4px] last:[&_.accordion-content]:[border-radius:0_0_4px_4px] last:[&_.accordion-navigation]:border-b-0 last:[&_.accordion-navigation.is-open]:border-b-[1px] medium:last:[&_.accordion-navigation.is-open]:border-b-0 last:[&_.accordion-navigation.is-open]:rounded-none">
+            <div className="accordion-block [[class~=facetedSearch-navList][class~=is-open]_&:first-child_[class~=accordion-navigation]]:rounded-t-none medium:mt-(--sass-accordion-navList-spacing) first:mt-0 first:[&_.accordion-navigation]:[border-radius:4px_4px_0_0] last:[&_.accordion-navigation]:[border-radius:0_0_4px_4px] last:[&_.accordion-content]:[border-radius:0_0_4px_4px] last:[&_.accordion-navigation]:border-b-0 last:[&_.accordion-navigation.is-open]:border-b-[1px] medium:last:[&_.accordion-navigation.is-open]:border-b-0 last:[&_.accordion-navigation.is-open]:rounded-none">
                 <FacetedSearchFacetedSearchNavigation />
 
                 <div
@@ -45,7 +45,7 @@ export default (_props: PartialProps) => (
                                             test={$pointer("../show_product_counts")}
                                             $then={() => <span>({item.count})</span>}
                                         />{" "}
-                                        <span className="navList-action-close float-right inline-block rounded-[100%] bg-(--sv-navList-action-close-background) p-(--sv-navList-action-close-padding) leading-[0] opacity-0 [visibility:hidden] [transition:var(--sv-navList-action-close-transition)] [&_.icon]:size-(--sv-navList-action-close-iconSize) [&_.icon]:fill-(--sv-setting-color-textLink) [[class~=navList-action][class~=is-selected]:hover_&]:opacity-100 [[class~=navList-action][class~=is-selected]:hover_&]:[visibility:visible]" aria-hidden="true">
+                                        <span className="navList-action-close float-right inline-block rounded-[100%] bg-(--sass-navList-action-close-background) p-(--sass-navList-action-close-padding) leading-[0] opacity-0 [visibility:hidden] [transition:var(--sass-navList-action-close-transition)] [&_.icon]:size-(--sass-navList-action-close-iconSize) [&_.icon]:fill-(--config-setting-color-textLink) [[class~=navList-action][class~=is-selected]:hover_&]:opacity-100 [[class~=navList-action][class~=is-selected]:hover_&]:[visibility:visible]" aria-hidden="true">
                                             <Icon tag="svg">
                                                 <use href="#icon-close" />
                                             </Icon>
@@ -59,8 +59,8 @@ export default (_props: PartialProps) => (
                     <$If
                         test={$pointer("show_more_toggle")}
                         $then={() => (
-                            <a href={`#facetedSearch-navList--${$dashcase($pointer("facet"))}`} role="button" className="toggleLink text-(--sv-setting-color-textSecondary) hover:text-(--sv-setting-color-textSecondary--hover)">
-                                <span className="toggleLink-text toggleLink-text--off text-smallest font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
+                            <a href={`#facetedSearch-navList--${$dashcase($pointer("facet"))}`} role="button" className="toggleLink text-(--config-setting-color-textSecondary) hover:text-(--config-setting-color-textSecondary--hover)">
+                                <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
                                     <$Lang keyName={$string("search.faceted.show-more")} />
                                 </span>
                             </a>

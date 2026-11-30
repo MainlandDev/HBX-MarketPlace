@@ -8,9 +8,9 @@ export default () => (
     <$Page
         blocks={{
             page: () => (
-                <div className="account mb-single">
+                <div className="account mb-(--sass-spacing-single)">
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-double text-center">
+                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
                         <$Lang keyName={$string("account.recent_items.heading")} />
                     </h1>
                     <AccountNavigation account_page={$string("recent_items")} />
@@ -20,7 +20,7 @@ export default () => (
                         $then={() => <AlertAlertInfo $positionalHash={$lang($string("account.recent_items.no_items"))} />}
                     />
 
-                    <div className="rounded-card border-[0.8px] border-solid border-ink-border bg-white p-[12px] text-ink shadow-[0_3px_5px_var(--color-ink-border)]">
+                    <div className="rounded-(--sass-radius-card) border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)]">
                         <ProductsGrid products={$pointer("customer.recently_viewed_products.items")} show_compare={$pointer("customer.recently_viewed_products.show_compare")} />
                     </div>
                 </div>

@@ -26,14 +26,14 @@ export default () => (
                     </h1>
                     <GiftCertificateNavigation gift_page={$string("purchase")} />
 
-                    <main className="account account--fixed mb-single medium:mx-auto medium:mb-0 medium:w-2/3">
+                    <main className="account account--fixed mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-2/3">
                         <$Each
                             list={$pointer<string[]>("forms.gift_certificate.errors")}
                             $then={(error) => <AlertAlertError $positionalHash={error} />}
                         />
 
                         <form
-                            className="form gift-certificate-form [:where(&)]:[margin:var(--sv-form-margin)]"
+                            className="form gift-certificate-form [:where(&)]:[margin:var(--sass-form-margin)]"
                             method="post"
                             id="gift-certificate-form"
                             action={$pointer("forms.gift_certificate.action")}
@@ -46,7 +46,7 @@ export default () => (
                             />
                             <div className="form-row form-row--half small:[&>.form-field:nth-child(odd)]:clear-left [:where(&)]:-mx-[0.75rem] [:where(&)]:max-w-none [:where(&)]:w-auto [:where(&)]:[display:flow-root] [:where(&_.form-field)]:float-left [:where(&_.form-field)]:w-full [:where(&_.form-field)]:max-w-none [:where(&_.form-field)]:px-[0.75rem] small:[:where(&_.form-field)]:w-1/2">
                                 <FormField>
-                                    <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="from_name">
+                                    <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="from_name">
                                         <$Lang keyName={$string("forms.gift_certificate.purchase.from_name")} />{" "}
                                         <small>
                                             <$Lang keyName={$string("common.required")} />
@@ -60,7 +60,7 @@ export default () => (
                                     />
                                 </FormField>
                                 <FormField>
-                                    <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="from_email">
+                                    <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="from_email">
                                         <$Lang keyName={$string("forms.gift_certificate.purchase.from_email")} />{" "}
                                         <small>
                                             <$Lang keyName={$string("common.required")} />
@@ -76,7 +76,7 @@ export default () => (
                             </div>
                             <div className="form-row form-row--half small:[&>.form-field:nth-child(odd)]:clear-left [:where(&)]:-mx-[0.75rem] [:where(&)]:max-w-none [:where(&)]:w-auto [:where(&)]:[display:flow-root] [:where(&_.form-field)]:float-left [:where(&_.form-field)]:w-full [:where(&_.form-field)]:max-w-none [:where(&_.form-field)]:px-[0.75rem] small:[:where(&_.form-field)]:w-1/2">
                                 <FormField>
-                                    <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="to_name">
+                                    <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="to_name">
                                         <$Lang keyName={$string("forms.gift_certificate.purchase.to_name")} />{" "}
                                         <small>
                                             <$Lang keyName={$string("common.required")} />
@@ -90,7 +90,7 @@ export default () => (
                                     />
                                 </FormField>
                                 <FormField>
-                                    <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="to_email">
+                                    <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="to_email">
                                         <$Lang keyName={$string("forms.gift_certificate.purchase.to_email")} />{" "}
                                         <small>
                                             <$Lang keyName={$string("common.required")} />
@@ -105,12 +105,12 @@ export default () => (
                                 </FormField>
                             </div>
                             <div className="form-row [:where(&)]:-mx-[0.75rem] [:where(&)]:max-w-none [:where(&)]:w-auto [:where(&)]:[display:flow-root] [:where(&_.form-field)]:float-left [:where(&_.form-field)]:w-full [:where(&_.form-field)]:max-w-none [:where(&_.form-field)]:px-[0.75rem]">
-                                <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:var(--sv-fieldset-border-width)] [:where(&)]:[margin:var(--sv-fieldset-margin)]">
+                                <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
                                     <$If
                                         test={$pointer("forms.gift_certificate.can_use_custom_amount")}
                                         $then={() => (
                                             <FormField>
-                                                <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="certificate_amount">
+                                                <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="certificate_amount">
                                                     <$Lang keyName={$string("forms.gift_certificate.purchase.amount")} />{" "}
                                                     <small>
                                                         <$Lang keyName={$string("common.required")} />
@@ -130,7 +130,7 @@ export default () => (
                                         )}
                                         $else={() => (
                                             <FormField>
-                                                <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="selected_amount">
+                                                <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="selected_amount">
                                                     <$Lang keyName={$string("forms.gift_certificate.purchase.amount")} />{" "}
                                                     <small>
                                                         <$Lang keyName={$string("common.required")} />
@@ -152,7 +152,7 @@ export default () => (
                                         $then={() => (
                                             <FormField>
                                                 <FormCheck type="checkbox" kind="checkbox" className="[&+.form-label]:before:top-[0.21429rem] [&+.form-label]:after:top-[0.28571rem] [&+.form-label:last-child]:-mb-[0.28571rem] [&+.form-label:last-child]:[display:block]" name="agree" id="agree" />{" "}
-                                                <FormLabel check="checkbox" className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="agree">
+                                                <FormLabel check="checkbox" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="agree">
                                                     {$lang($string("forms.gift_certificate.purchase.agree"), {
                                                         days: $pointer<number>("forms.gift_certificate.expires_in_days"),
                                                     })}
@@ -169,14 +169,14 @@ export default () => (
                                                 })}`,
                                             }}
                                         />{" "}
-                                        <FormLabel check="checkbox" className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="agree2">
+                                        <FormLabel check="checkbox" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="agree2">
                                             <$Lang keyName={$string("forms.gift_certificate.purchase.agree2")} />
                                         </FormLabel>
                                     </FormField>
                                 </fieldset>
-                                <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:var(--sv-fieldset-border-width)] [:where(&)]:[margin:var(--sv-fieldset-margin)]">
+                                <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
                                     <FormField>
-                                        <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="message">
+                                        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="message">
                                             <$Lang keyName={$string("forms.gift_certificate.purchase.message")} />
                                         </FormLabel>
                                         <FormInput
@@ -187,13 +187,13 @@ export default () => (
                                             value={$pointer("forms.gift_certificate.values.message")}
                                         />
                                     </FormField>
-                                    <FormLabel className="[&_small]:float-right [&_small]:mt-quarter">
+                                    <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)">
                                         <$Lang keyName={$string("forms.gift_certificate.purchase.theme")} />{" "}
                                         <small>
                                             <$Lang keyName={$string("common.required")} />
                                         </small>
                                     </FormLabel>
-                                    <FormField className="form-field-group rounded-[4px] border border-(--sv-setting-input-border-color) p-single">
+                                    <FormField className="form-field-group rounded-[4px] border border-(--config-setting-input-border-color) p-(--sass-spacing-single)">
                                         <$Each
                                             list={$pointer<Theme[]>("forms.gift_certificate.themes")}
                                             $then={(theme) => (
@@ -203,7 +203,7 @@ export default () => (
                                                             attributes: `type="radio" name="certificate_theme" id="theme_${theme.value}" value="${theme.value}"${$If({test: $pointer("this.value"), operator: $string("=="), rvalue: $pointer("../forms.gift_certificate.values.theme"), $then: () => " checked"})}`,
                                                         }}
                                                     />{" "}
-                                                    <FormLabel check="radio" className="[&_small]:float-right [&_small]:mt-quarter" htmlFor={`theme_${theme.value}`}>
+                                                    <FormLabel check="radio" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor={`theme_${theme.value}`}>
                                                         {theme.display}
                                                     </FormLabel>
                                                 </>
@@ -212,7 +212,7 @@ export default () => (
                                     </FormField>
                                 </fieldset>
                             </div>
-                            <div className="form-actions mx-auto w-full max-w-(--sv-layout-widthMax) flow-root text-center [display:block] small:mt-single [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-half small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-half [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+                            <div className="form-actions mx-auto w-full max-w-(--sass-layout-widthMax) flow-root text-center [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                                 <$Inject keyName={$string("previewError")} value={$lang($string("forms.gift_certificate.purchase.preview_error"))} />{" "}
                                 {/* Key absent from lang/en.json (see LangContentIssues.md); `as string` skips the strict key check, output stays as in the original. */}
                                 <$Inject keyName={$string("enterAmount")} value={$lang($string("forms.validate.gift.amount" as string))} />{" "}

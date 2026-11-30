@@ -7,8 +7,8 @@ export default () => (
         blocks={{
             page: () => (
                 <>
-                    <section className="page -mx-gutter-half w-auto max-w-none flow-root">
-                        <div className="page-content page-content--centered float-left w-full px-gutter-half medium:float-none medium:mx-auto medium:w-8/12">
+                    <section className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
+                        <div className="page-content page-content--centered float-left w-full px-(--sass-spacing-gutter-half) medium:float-none medium:mx-auto medium:w-8/12">
                             <h1 className="page-heading mx-0 mt-0 mb-[12px] text-center text-[25px] font-normal text-black" tabIndex={0} role="status" aria-live="assertive">
                                 <$If
                                     test={$pointer("subscription.error")}

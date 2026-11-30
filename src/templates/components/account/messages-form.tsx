@@ -18,12 +18,12 @@ export default (_props: PartialProps) => (
                 <h2>
                     <$Lang keyName={$string("forms.inbox.send_message")} />
                 </h2>
-                <form className="form [:where(&)]:[margin:var(--sv-form-margin)]" data-inbox-form={""} action={$pointer("urls.account.send_message")} method="post">
+                <form className="form [:where(&)]:[margin:var(--sass-form-margin)]" data-inbox-form={""} action={$pointer("urls.account.send_message")} method="post">
                     <$Inject keyName={$string("enterOrderNum")} value={$lang($string("forms.validate.account.inbox.order"))} />{" "}
                     <$Inject keyName={$string("enterSubject")} value={$lang($string("forms.validate.account.inbox.subject"))} />{" "}
                     <$Inject keyName={$string("enterMessage")} value={$lang($string("forms.validate.account.inbox.message"))} />
                     <FormField>
-                        <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="message_order_id">
+                        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="message_order_id">
                             <$Lang keyName={$string("forms.inbox.order")} />{" "}
                             <small>
                                 <$Lang keyName={$string("common.required")} />
@@ -46,7 +46,7 @@ export default (_props: PartialProps) => (
                         </FormSelect>
                     </FormField>
                     <FormField id="message_subject_field_id">
-                        <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="message_subject">
+                        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="message_subject">
                             <$Lang keyName={$string("forms.inbox.subject")} />{" "}
                             <small>
                                 <$Lang keyName={$string("common.required")} />
@@ -61,7 +61,7 @@ export default (_props: PartialProps) => (
                         />
                     </FormField>
                     <FormField id="message_content_field_id">
-                        <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="message_content">
+                        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="message_content">
                             <$Lang keyName={$string("forms.inbox.message")} />{" "}
                             <small>
                                 <$Lang keyName={$string("common.required")} />
@@ -77,7 +77,7 @@ export default (_props: PartialProps) => (
                             rows={7}
                         />
                     </FormField>
-                    <div className="form-actions mx-auto w-full max-w-(--sv-layout-widthMax) flow-root text-center [display:block] small:mt-single [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-half small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-half [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+                    <div className="form-actions mx-auto w-full max-w-(--sass-layout-widthMax) flow-root text-center [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                         <Button tag="input" variant="primary" type="submit" value={$lang($string("forms.inbox.submit_value"))} />{" "}
                         <Button tag="input" type="reset" value={$lang($string("forms.inbox.clear_value"))} />
                     </div>

@@ -182,43 +182,43 @@
     }
 
     /*
-     * Foundation's and Citadel's element rules, re-expressed on --sv-* variables, after Preflight and the normalize remainder above. Preflight already sets
+     * Foundation's and Citadel's element rules, re-expressed on --config-* and --sass-* variables, after Preflight and the normalize remainder above. Preflight already sets
      * `*, *:before, *:after { box-sizing }`, the `div, dl, ... td { margin: 0; padding: 0 }` reset and `html, body { height }`, so those are dropped.
      * Rules with a pseudo-class are in the components layer below (they beat class rules by specificity).
      */
     html {
-        font-size: var(--sv-html-fontSize);
+        font-size: var(--sass-html-fontSize);
     }
 
     @media (min-width: 551px) {
         html {
-            font-size: var(--sv-html-fontSize--smallUp);
+            font-size: var(--sass-html-fontSize--smallUp);
         }
     }
 
     @media (min-width: 801px) {
         html {
-            font-size: var(--sv-html-fontSize--mediumUp);
+            font-size: var(--sass-html-fontSize--mediumUp);
         }
     }
 
     @media (min-width: 1261px) {
         html {
-            font-size: var(--sv-html-fontSize--largeUp);
+            font-size: var(--sass-html-fontSize--largeUp);
         }
     }
 
     body {
-        background: var(--sv-body-bg);
-        color: var(--sv-body-font-color);
-        cursor: var(--sv-cursor-auto-value);
-        font-family: var(--sv-body-font-family);
-        font-size: var(--sv-body-fontSize);
-        font-weight: var(--sv-body-font-weight);
-        line-height: var(--sv-base-line-height);
+        background: var(--config-body-bg);
+        color: var(--config-body-font-color);
+        cursor: var(--sass-cursor-auto-value);
+        font-family: var(--sass-body-font-family);
+        font-size: var(--sass-body-fontSize);
+        font-weight: var(--config-body-font-weight);
+        line-height: var(--sass-base-line-height);
         margin: 0;
         padding: 0;
-        padding-top: var(--sv-header-height); /* room for the fixed header on small screens */
+        padding-top: var(--sass-header-height); /* room for the fixed header on small screens */
         position: relative;
         -moz-osx-font-smoothing: grayscale;
         -webkit-font-smoothing: antialiased;
@@ -231,23 +231,23 @@
     }
 
     a {
-        color: var(--sv-anchor-font-color);
+        color: var(--sass-anchor-font-color);
         line-height: inherit;
-        text-decoration: var(--sv-anchor-text-decoration);
-        transition: var(--sv-anchor-transition);
+        text-decoration: var(--sass-anchor-text-decoration);
+        transition: var(--sass-anchor-transition);
     }
 
     figure {
-        margin: var(--sv-figure-marginTop) 0 var(--sv-figure-marginBottom);
+        margin: var(--sass-figure-marginTop) 0 var(--sass-figure-marginBottom);
     }
 
     figure > figcaption {
-        margin-bottom: var(--sv-figure-figcaption-marginBottom);
+        margin-bottom: var(--sass-figure-figcaption-marginBottom);
     }
 
     figcaption {
-        color: var(--sv-figcaption-color);
-        margin-top: var(--sv-figcaption-marginTop);
+        color: var(--sass-figcaption-color);
+        margin-top: var(--sass-figcaption-marginTop);
     }
 
     img {
@@ -272,59 +272,59 @@
     }
 
     p {
-        margin-bottom: var(--sv-paragraph-margin-bottom);
+        margin-bottom: var(--sass-paragraph-margin-bottom);
     }
 
     h1, h2, h3, h4, h5, h6 {
-        color: var(--sv-header-font-color);
+        color: var(--config-header-font-color);
         line-height: 1.25;
-        font-family: var(--sv-header-font-family);
-        font-weight: var(--sv-header-font-weight);
-        letter-spacing: var(--sv-header-letter-spacing);
-        margin-bottom: var(--sv-header-bottom-margin);
-        margin-top: var(--sv-heading-marginTop);
+        font-family: var(--sass-header-font-family);
+        font-weight: var(--config-header-font-weight);
+        letter-spacing: var(--sass-header-letter-spacing);
+        margin-bottom: var(--sass-header-bottom-margin);
+        margin-top: var(--sass-heading-marginTop);
     }
 
     h1 small, h2 small, h3 small, h4 small, h5 small, h6 small {
-        color: var(--sv-small-font-color);
-        font-size: var(--sv-small-font-size);
+        color: var(--config-small-font-color);
+        font-size: var(--sass-small-font-size);
         line-height: 0;
     }
 
     h1 {
-        font-size: var(--sv-h1-font-size);
+        font-size: var(--sass-h1-font-size);
     }
 
     h2 {
-        font-size: var(--sv-h2-font-size);
+        font-size: var(--sass-h2-font-size);
     }
 
     h3 {
-        font-size: var(--sv-h3-font-size);
+        font-size: var(--sass-h3-font-size);
     }
 
     h4 {
-        font-size: var(--sv-h4-font-size);
+        font-size: var(--sass-h4-font-size);
     }
 
     h5 {
-        font-size: var(--sv-h5-font-size);
+        font-size: var(--sass-h5-font-size);
     }
 
     h6 {
-        font-size: var(--sv-h6-font-size);
+        font-size: var(--sass-h6-font-size);
     }
 
     h5, h6 {
-        text-transform: var(--sv-heading-textTransform);
+        text-transform: var(--sass-heading-textTransform);
     }
 
     hr {
-        border: var(--sv-hr-border-style) var(--sv-hr-border-color);
-        border-width: var(--sv-hr-border-width) 0 0;
+        border: var(--sass-hr-border-style) var(--sass-hr-border-color);
+        border-width: var(--sass-hr-border-width) 0 0;
         clear: both;
         height: 0;
-        margin: var(--sv-hr-margin) 0 calc(var(--sv-hr-margin) - 0.07143rem);
+        margin: var(--sass-hr-margin) 0 calc(var(--sass-hr-margin) - 0.07143rem);
     }
 
     em, i {
@@ -333,46 +333,46 @@
     }
 
     strong, b {
-        font-weight: var(--sv-font-weight-bold);
+        font-weight: var(--sass-font-weight-bold);
         line-height: inherit;
     }
 
     small {
-        font-size: var(--sv-small-font-size);
+        font-size: var(--sass-small-font-size);
         line-height: inherit;
     }
 
     ul, ol, dl {
-        list-style-position: var(--sv-list-style-position);
-        margin-bottom: var(--sv-list-margin-bottom);
+        list-style-position: var(--sass-list-style-position);
+        margin-bottom: var(--sass-list-margin-bottom);
     }
 
     ul ul, ul ol, ol ul, ol ol {
         margin-bottom: 0;
-        margin-left: var(--sv-list-nested-margin);
+        margin-left: var(--sass-list-nested-margin);
     }
 
     ul {
-        margin-left: var(--sv-list-side-margin);
+        margin-left: var(--sass-list-side-margin);
     }
 
     ol {
-        margin-left: var(--sv-list-ordered-side-margin);
+        margin-left: var(--sass-list-ordered-side-margin);
     }
 
     dl dt {
-        font-weight: var(--sv-definition-list-header-weight);
-        margin-bottom: var(--sv-definition-list-header-margin-bottom);
+        font-weight: var(--sass-definition-list-header-weight);
+        margin-bottom: var(--sass-definition-list-header-margin-bottom);
     }
 
     dl dd {
-        margin-bottom: var(--sv-definition-list-margin-bottom);
+        margin-bottom: var(--sass-definition-list-margin-bottom);
     }
 
     abbr, abbr[title], acronym {
-        border-bottom: var(--sv-acronym-underline);
-        color: var(--sv-body-font-color);
-        cursor: var(--sv-cursor-help-value);
+        border-bottom: var(--sass-acronym-underline);
+        color: var(--config-body-font-color);
+        cursor: var(--sass-cursor-help-value);
         font-size: 90%;
         text-transform: uppercase;
     }
@@ -382,16 +382,16 @@
     }
 
     blockquote, blockquote p {
-        font-size: var(--sv-blockquote-fontSize);
-        line-height: var(--sv-blockquote-lineHeight);
+        font-size: var(--sass-blockquote-fontSize);
+        line-height: var(--sass-blockquote-lineHeight);
     }
 
     cite {
-        color: var(--sv-blockquote-cite-font-color);
+        color: var(--config-blockquote-cite-font-color);
         display: block;
-        font-size: var(--sv-blockquote-cite-font-size);
-        line-height: var(--sv-blockquote-cite-lineHeight);
-        margin: var(--sv-blockquote-cite-margin);
+        font-size: var(--sass-blockquote-cite-font-size);
+        line-height: var(--sass-blockquote-cite-lineHeight);
+        margin: var(--sass-blockquote-cite-margin);
     }
 
     /*
@@ -480,78 +480,16 @@
 
 
 /*
- * Theme layer. `inline` makes utilities emit the var() directly; `reference` stops Tailwind writing these entries to
- * :root. That matters because an entry may share its name with the property it points at, and
- * `--color-brand: var(--color-brand)` would be a cycle.
+ * Theme layer: breakpoints only. Colours, spacing, font sizes and radii are not theme entries. Every value bound to a variable is called
+ * with the literal syntax, so the variable is visible at the call site: `bg-(--config-color-primary)`, `p-(--sass-spacing-half)`,
+ * `text-(length:--config-fontSize-small)`. Naming rule (docs/design bible, "Variable naming and utility syntax"):
+ *   --config-*  a value assigned directly from the theme config (config.json settings, docs/design/tokens.json)
+ *   --sass-*   a value derived or calculated in Sass or CSS
+ * Both families are written by scripts/generate-bridge.mjs and scripts/generate-design-tokens.mjs, plus the hand-written
+ * assets/scss/settings/global/_derived-vars.scss.
  *
- * 1. Merchant colours: --sv-* is the SCSS bridge (scripts/generate-bridge.mjs), resolved from config.json by stencilColor().
- * 2. Design tokens: --color-* from docs/design/tokens.json (light/dark aware), generated into _design-tokens.scss.
- * Spacing, type and radius entries are added when a conversion needs them (see docs/design/tailwind-playbook.md).
- */
-@theme inline reference {
-    /* 1. merchant colours */
-    --color-primary: var(--sv-color-primary);
-    --color-primary-dark: var(--sv-color-primaryDark);
-    --color-primary-darker: var(--sv-color-primaryDarker);
-    --color-primary-light: var(--sv-color-primaryLight);
-    --color-secondary: var(--sv-color-secondary);
-    --color-secondary-dark: var(--sv-color-secondaryDark);
-    --color-secondary-darker: var(--sv-color-secondaryDarker);
-    --color-highlight: var(--sv-color-highlight);
-    --color-highlight-dark: var(--sv-color-highlightDark);
-    --color-highlight-darker: var(--sv-color-highlightDarker);
-    --color-grey: var(--sv-color-grey);
-    --color-grey-darkest: var(--sv-color-greyDarkest);
-    --color-grey-darker: var(--sv-color-greyDarker);
-    --color-grey-dark: var(--sv-color-greyDark);
-    --color-grey-medium: var(--sv-color-greyMedium);
-    --color-grey-light: var(--sv-color-greyLight);
-    --color-grey-lighter: var(--sv-color-greyLighter);
-    --color-grey-lightest: var(--sv-color-greyLightest);
-
-    /* text and container colours the legacy SCSS reads with stencilColor("color-textBase"), container("fill", "dark") and so on */
-    --color-text-base: var(--sv-color-textBase);
-    --color-text-secondary: var(--sv-color-textSecondary);
-    --color-fill-dark: var(--sv-container-fill-dark);
-    --color-icon: var(--sv-icon-color);
-
-    /* promoted from rounded-[12px], used at 3 sites (the variant selector cards) */
-    --radius-card: 12px;
-
-    /* promoted from border-(--sv-container-border-global-color-base), used at 2 sites (account order list shipping row, order totals) */
-    --color-container-border: var(--sv-container-border-global-color-base);
-
-    /* 2. design tokens */
-    --color-brand: var(--color-brand);
-    --color-white: var(--color-white);
-    --color-on-brand: var(--color-on-brand);
-    --color-brand-dark: var(--color-brand-dark);
-    --color-ink: var(--color-ink);
-    --color-ink-muted: var(--color-ink-muted);
-    --color-ink-border: var(--color-ink-border);
-    --color-ink-brand: var(--color-ink-brand);
-    --color-brand-text: var(--color-brand-text);
-    --color-bg: var(--color-bg);
-    --color-surface: var(--color-surface);
-    --color-text: var(--color-text);
-    --color-text-muted: var(--color-text-muted);
-    --color-border: var(--color-border);
-    --color-link: var(--color-link);
-    --color-focus: var(--color-focus);
-    --color-accent-amber: var(--color-accent-amber);
-    --color-accent-blue: var(--color-accent-blue);
-    --color-accent-navy: var(--color-accent-navy);
-    --color-tint: var(--color-tint);
-    --color-on-amber: var(--color-on-amber);
-    --color-success: var(--color-success);
-    --color-error: var(--color-error);
-}
-
-/*
- * Theme scales, so a conversion can use the same names as spacing("half") and fontSize("small").
  * Breakpoints must be literals (a media query cannot read a custom property): scripts/tailwind/scales.test.mjs fails when they
  * drift from $screen-* in the SCSS settings. Tailwind's own sm/md/lg/xl/2xl are removed so there is one set of names.
- * Spacing and font sizes read the bridge (--sv-*), so they follow config.json.
  */
 @theme inline reference {
     --breakpoint-*: initial;
@@ -563,52 +501,6 @@
     --breakpoint-xlarge: 1441px;
     --breakpoint-xxlarge: 1681px;
     --breakpoint-xxxlarge: 1920px;
-
-    --spacing-base: var(--sv-spacing-base);
-    --spacing-single: var(--sv-spacing-single);
-    --spacing-double: var(--sv-spacing-double);
-    --spacing-half: var(--sv-spacing-half);
-    --spacing-third: var(--sv-spacing-third);
-    --spacing-quarter: var(--sv-spacing-quarter);
-    --spacing-fifth: var(--sv-spacing-fifth);
-    --spacing-sixth: var(--sv-spacing-sixth);
-    --spacing-eighth: var(--sv-spacing-eighth);
-
-    /* promoted from calc(single + third), used at 5 sites (search suggestions and the sidebar block divider) */
-    --spacing-single-third: calc(var(--sv-spacing-single) + var(--sv-spacing-third));
-
-    /* promoted from calc(base + sixth), used at 5 sites (compare table padding and offsets) */
-    --spacing-base-sixth: calc(var(--sv-spacing-base) + var(--sv-spacing-sixth));
-
-    /* promoted from calc(double + third), account product body padding (3 sites) */
-    --spacing-double-third: calc(var(--sv-spacing-double) + var(--sv-spacing-third));
-
-    /* single + double: address panel bottom padding (2 sites) */
-    --spacing-single-double: calc(var(--sv-spacing-single) + var(--sv-spacing-double));
-
-    /* half of the Foundation grid gutter (the gutter is spacing("single")): grid-column padding and nested grid-row margin (account layout, login) */
-    --spacing-gutter-half: calc(var(--sv-spacing-single) / 2);
-
-    /* single + half: the toggle section spacing (product reviews and video gallery, 4 sites) */
-    --spacing-single-half: calc(var(--sv-spacing-single) + var(--sv-spacing-half));
-
-    /* single + quarter: video gallery spacing (3 sites) */
-    --spacing-single-quarter: calc(var(--sv-spacing-single) + var(--sv-spacing-quarter));
-
-    /* half + quarter: the main navigation link padding (navParts.tsx, 14 sites) */
-    --spacing-half-quarter: calc(var(--sv-spacing-half) + var(--sv-spacing-quarter));
-
-    /* backorder copy colour (BACK-699), the design-specified hex of the former $account-backorder-textColor */
-    --color-backorder: #757575;
-
-    --text-hero: var(--sv-fontSize-hero);
-    --text-largest: var(--sv-fontSize-largest);
-    --text-larger: var(--sv-fontSize-larger);
-    --text-large: var(--sv-fontSize-large);
-    --text-small: var(--sv-fontSize-small);
-    --text-smaller: var(--sv-fontSize-smaller);
-    --text-smallest: var(--sv-fontSize-smallest);
-    --text-tiny: var(--sv-fontSize-tiny);
 }
 
 /* Rules that stay as plain CSS (merchant/store markup, cascade order): see _difficult-for-now.scss and docs/design/difficult-for-now.md */

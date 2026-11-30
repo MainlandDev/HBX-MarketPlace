@@ -39,7 +39,7 @@ describe("assembleBible", () => {
     it("inlines the css and the generated token properties", () => {
         expect(html).toContain("@media print");
         expect(html).toContain("prefers-reduced-motion");
-        expect(html).toContain("--color-brand: #EE0700;");
+        expect(html).toContain("--config-token-brand: #EE0700;");
     });
 
     it("has no SCSS line comments in the inline CSS (they break the :root selector)", () => {
@@ -90,6 +90,6 @@ describe("assembleBible theme handling", () => {
     it("inlines color-scheme and a light print override", () => {
         const html = assembleBible({manifest: ["00-cover"], readSection: () => "<h1>x</h1>", tokens, report, css: ""});
         expect(html).toContain("color-scheme: light dark;");
-        expect(html).toMatch(/@media print[\s\S]*--color-bg: #F2F2F2;/);
+        expect(html).toMatch(/@media print[\s\S]*--config-token-bg: #F2F2F2;/);
     });
 });

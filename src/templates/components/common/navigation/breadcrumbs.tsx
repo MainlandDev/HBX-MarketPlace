@@ -23,9 +23,9 @@ export default (_props: PartialProps) => {
                                     <$If
                                         test={loop["@last"]}
                                         $then={() => (
-                                            <li className="breadcrumb [:where(&)]:text-(--sv-crumb-font-color) [:where(&)]:text-(length:--sv-crumb-font-size) [:where(&)]:[line-height:var(--sv-crumb-lineHeight)] [:where(&)]:m-0 [:where(&)]:before:text-(--sv-crumb-slash-color) [:where(&)]:before:relative [:where(&)]:before:top-px first:before:content-['_'] first:before:m-0 float-none mr-[0.25rem] inline-block not-first:before:mx-[0.25rem] not-first:before:inline-block not-first:before:h-[0.8em] not-first:before:border-r-[0.1em] not-first:before:border-r-(--sv-primary-color) not-first:before:[transform:rotate(15deg)] not-first:before:content-[''] is-active">
+                                            <li className="breadcrumb [:where(&)]:text-(--config-crumb-font-color) [:where(&)]:text-(length:--sass-crumb-font-size) [:where(&)]:[line-height:var(--sass-crumb-lineHeight)] [:where(&)]:m-0 [:where(&)]:before:text-(--config-crumb-slash-color) [:where(&)]:before:relative [:where(&)]:before:top-px first:before:content-['_'] first:before:m-0 float-none mr-[0.25rem] inline-block not-first:before:mx-[0.25rem] not-first:before:inline-block not-first:before:h-[0.8em] not-first:before:border-r-[0.1em] not-first:before:border-r-(--sass-primary-color) not-first:before:[transform:rotate(15deg)] not-first:before:content-[''] is-active">
                                                 <a
-                                                className="breadcrumb-label cursor-pointer font-bold [:where(&)]:text-(--sv-crumb-font-color-current) [:where(&:hover)]:text-(--sv-crumb-font-color-current) [:where(&:hover)]:no-underline"
+                                                className="breadcrumb-label cursor-pointer font-bold [:where(&)]:text-(--config-crumb-font-color-current) [:where(&:hover)]:text-(--config-crumb-font-color-current) [:where(&:hover)]:no-underline"
                                                 href={crumb.url}
                                                 dangerouslyInlineAttributes={{attributes: `${$raw('{{#if @last}}aria-current="page"{{/if}}')}`}}
                                             >
@@ -34,9 +34,9 @@ export default (_props: PartialProps) => {
                                             </li>
                                         )}
                                         $else={() => (
-                                            <li className="breadcrumb [:where(&)]:text-(--sv-crumb-font-color) [:where(&)]:text-(length:--sv-crumb-font-size) [:where(&)]:[line-height:var(--sv-crumb-lineHeight)] [:where(&)]:m-0 [:where(&)]:before:text-(--sv-crumb-slash-color) [:where(&)]:before:relative [:where(&)]:before:top-px first:before:content-['_'] first:before:m-0 float-none mr-[0.25rem] inline-block not-first:before:mx-[0.25rem] not-first:before:inline-block not-first:before:h-[0.8em] not-first:before:border-r-[0.1em] not-first:before:border-r-(--sv-primary-color) not-first:before:[transform:rotate(15deg)] not-first:before:content-['']">
+                                            <li className="breadcrumb [:where(&)]:text-(--config-crumb-font-color) [:where(&)]:text-(length:--sass-crumb-font-size) [:where(&)]:[line-height:var(--sass-crumb-lineHeight)] [:where(&)]:m-0 [:where(&)]:before:text-(--config-crumb-slash-color) [:where(&)]:before:relative [:where(&)]:before:top-px first:before:content-['_'] first:before:m-0 float-none mr-[0.25rem] inline-block not-first:before:mx-[0.25rem] not-first:before:inline-block not-first:before:h-[0.8em] not-first:before:border-r-[0.1em] not-first:before:border-r-(--sass-primary-color) not-first:before:[transform:rotate(15deg)] not-first:before:content-['']">
                                                 <a
-                                                className="breadcrumb-label [:where(&)]:text-(--sv-crumb-font-color) [:where(&)]:cursor-pointer [:where(&:hover)]:text-(--sv-crumb-hover-color) [:where(&:hover)]:no-underline"
+                                                className="breadcrumb-label [:where(&)]:text-(--config-crumb-font-color) [:where(&)]:cursor-pointer [:where(&:hover)]:text-(--config-crumb-hover-color) [:where(&:hover)]:no-underline"
                                                 href={crumb.url}
                                                 dangerouslyInlineAttributes={{attributes: `${$raw('{{#if @last}}aria-current="page"{{/if}}')}`}}
                                             >

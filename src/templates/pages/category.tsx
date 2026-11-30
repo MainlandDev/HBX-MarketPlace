@@ -29,7 +29,7 @@ const region = (name: string) => $unescaped($region({name: $string(name)}));
 export default () => {
     const settings = $pointer<ThemeSettingsObject>("theme_settings");
     const sidebar = () => (
-        <aside className="page-sidebar relative float-left w-full px-gutter-half medium:w-1/5" id="faceted-search-container">
+        <aside className="page-sidebar relative float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/5" id="faceted-search-container">
             <CategorySidebar />
         </aside>
     );
@@ -62,7 +62,7 @@ export default () => {
                                     <ResponsiveImg image={$pointer("category.image")} fallback_size={settings.zoom_size} lazyload={settings.lazyload_mode} class={$string("category-header-image w-full")} />
                                 }
                             />
-                            <div className="page -mx-gutter-half w-auto max-w-none flow-root">
+                            <div className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
                                 <$If
                                     test={$pointer("category.faceted_search_enabled")}
                                     $then={sidebar}
@@ -70,15 +70,15 @@ export default () => {
                                         {test: settings.shop_by_price_visibility, $then: sidebar},
                                     ]}
                                 />
-                                <main className="page-content float-left w-full px-gutter-half medium:[.page-sidebar+&]:w-4/5">
-                                    <div className="[&_.breadcrumbs]:text-left [&_.breadcrumbs]:mb-half">
+                                <main className="page-content float-left w-full px-(--sass-spacing-gutter-half) medium:[.page-sidebar+&]:w-4/5">
+                                    <div className="[&_.breadcrumbs]:text-left [&_.breadcrumbs]:mb-(--sass-spacing-half)">
                                         <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
                                     </div>
                                     <$Unless
                                         test={settings.hide_category_page_heading}
                                         $then={() => (
                                             <>
-                                                <h1 className="page-heading mx-0 mt-0 mb-single text-left text-[25px] font-normal">{$pointer("category.name")}</h1>
+                                                <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-single) text-left text-[25px] font-normal">{$pointer("category.name")}</h1>
                                                 {region("category_below_header")}
                                             </>
                                         )}
@@ -87,13 +87,13 @@ export default () => {
                                     <$If
                                         test={$pointer("category.subcategories")}
                                         $then={() => (
-                                            <nav aria-label="Subcategories" className="mb-single">
-                                                <ul className="m-0 flex list-none gap-half overflow-x-auto px-0 pb-half pt-half">
+                                            <nav aria-label="Subcategories" className="mb-(--sass-spacing-single)">
+                                                <ul className="m-0 flex list-none gap-(--sass-spacing-half) overflow-x-auto px-0 pb-(--sass-spacing-half) pt-(--sass-spacing-half)">
                                                     <$Each
                                                         list={$pointer<{url: string; name: string}[]>("category.subcategories")}
                                                         $then={(subcategory) => (
                                                             <li className="m-0 shrink-0">
-                                                                <a className="[display:block] rounded-card bg-white px-double py-single text-center text-[13px] font-bold text-ink no-underline shadow-[0_3px_5px_var(--color-ink-border)] hover:text-brand" href={subcategory.url}>
+                                                                <a className="[display:block] rounded-(--sass-radius-card) bg-(--config-token-white) px-(--sass-spacing-double) py-(--sass-spacing-single) text-center text-[13px] font-bold text-(--config-token-ink) no-underline shadow-[0_3px_5px_var(--config-token-ink-border)] hover:text-(--config-token-brand)" href={subcategory.url}>
                                                                     {subcategory.name}
                                                                 </a>
                                                             </li>
@@ -103,7 +103,7 @@ export default () => {
                                             </nav>
                                         )}
                                     />
-                                    <form className="categoryPage-searchInCategory-form mb-single [&_input]:rounded-[4px]" method="get" role="search" action={$pointer("urls.search")}>
+                                    <form className="categoryPage-searchInCategory-form mb-(--sass-spacing-single) [&_input]:rounded-[4px]" method="get" role="search" action={$pointer("urls.search")}>
                                         <fieldset className="form-fieldset m-0 border-0 p-0">
                                             <input type="hidden" name="category[]" value={$pointer("category.id")} />
                                             <input type="hidden" name="searchsubs" value="ON" />
@@ -127,7 +127,7 @@ export default () => {
                                         <CategoryProductListing />
                                     </div>
                                 </main>
-                                <div className="page-region float-right w-full px-gutter-half medium:w-4/5">{region("category_below_content")}</div>
+                                <div className="page-region float-right w-full px-(--sass-spacing-gutter-half) medium:w-4/5">{region("category_below_content")}</div>
                             </div>
                         </>
                     ),

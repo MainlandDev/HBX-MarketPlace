@@ -15,7 +15,7 @@ The single design reference for the marketplace-hbx theme (replacement for onlin
 | `node scripts/generate-design-tokens.mjs --check` | Fail if the SCSS is stale; prints `config.json` colour drift |
 | `npm run check-design-tokens` | Fail if any token pair misses WCAG AA (AAA is reported) |
 | `npm run build-bible` / `npm run check-bible` | Build / lint the document |
-| `npm run generate-bridge` / `npm run check-bridge` | Write / check `assets/scss/settings/global/_css-vars.scss` (SCSS variables as `--sv-*`) |
+| `npm run generate-bridge` / `npm run check-bridge` | Write / check `assets/scss/settings/global/_css-vars.scss` (SCSS variables as `--config-*` when set directly from `config.json`, otherwise `--sass-*`) |
 | `npm run tw-diff -- before.json after.json` | Compare two computed-style snapshots (see `tailwind-playbook.md`) |
 | `npm run tw-inventory` / `-- --classes <partial>` | SCSS partials by size, classes defined and files still using them |
 | `npm run tw-helper -- "<root>"` | Print the in-page parity helper to run in Edge |
@@ -24,6 +24,7 @@ The single design reference for the marketplace-hbx theme (replacement for onlin
 ## Editing
 
 - Colours, type, space, radius, motion: edit `tokens.json`, then `npm run design`. Every colour needs `light` and `dark`; list new text/background combinations in `pairs` so they are contrast-checked.
+- Variable names and utility syntax: `--config-*` is a value assigned directly from the theme config, `--sass-*` is derived or calculated, and every bound value is called with the literal variable (`p-(--sass-spacing-half)`, `bg-(--config-color-primary)`). There are no named shortcuts (`p-half`, `bg-primary`). See the bible, "Variable naming and utility syntax".
 - Content: edit `docs/design/bible/sections/*.html` and list new sections in `docs/design/bible/manifest.json` (order is document order). A section starts with `<h2 id="...">` to appear in the contents.
 - Component entries are `<article class="component" data-kind="static|island">` and must contain `.no-js`, `.states`, `.a11y` and `.tokens-used` blocks (the lint enforces this).
 - Examples of external URLs in prose must be escaped (`&lt;script src="https://..."&gt;`); real tags may not load anything external.

@@ -39,8 +39,8 @@ export default (_props: PartialProps) => (
                         test={$pointer("../this.rating")}
                         operator={$string(">=")}
                         rvalue={$pointer("$index")}
-                        $then={() => <Icon tag="span" className="icon--ratingFull [&_svg]:fill-(--sv-setting-icon-ratingFull)">{star()}</Icon>}
-                        $else={() => <Icon tag="span" className="icon--ratingEmpty [&_svg]:fill-(--sv-setting-icon-ratingEmpty)">{star()}</Icon>}
+                        $then={() => <Icon tag="span" className="icon--ratingFull [&_svg]:fill-(--config-setting-icon-ratingFull)">{star()}</Icon>}
+                        $else={() => <Icon tag="span" className="icon--ratingEmpty [&_svg]:fill-(--config-setting-icon-ratingEmpty)">{star()}</Icon>}
                     />
                 </>
             )}
