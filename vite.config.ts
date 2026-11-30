@@ -1,15 +1,21 @@
 import {defineConfig, type PluginOption} from 'vite';
 import react from '@vitejs/plugin-react';
 import path from "node:path";
+import {readFileSync} from "node:fs";
 import {BigcommerceStencil} from "@mainlanddev/bigcommerce-stencil";
 import {HBXBigCommerce} from "@mainlanddev/hbx-bigcommerce/plugin";
 import {islands} from "@vitejs/plugin-islands";
 import {VirtualTailwind} from "./vite/tailwind-override-scss.ts";
 
 
+// shadcn components installed as `island-client-only` (src/shadcn/manifest.json): they touch window or portals while rendering, so the browser renders them from scratch.
+const shadcn: Record<string, {kind: string}> = JSON.parse(readFileSync(path.resolve(import.meta.dirname, "src/shadcn/manifest.json"), "utf8")).components;
+const clientOnlyFiles = new Set(Object.entries(shadcn).filter(([, {kind}]) => kind === "island-client-only").map(([name]) => `/src/shadcn/ui/client/${name}.tsx`));
+
 // Only "use client" modules matched here can hydrate.
 const islandsOptions = {
-    include: ["src/client/**/*.{js,jsx,ts,tsx}"],
+    include: ["src/client/**/*.{js,jsx,ts,tsx}", "src/shadcn/ui/client/**/*.{js,jsx,ts,tsx}"],
+    clientOnly: (file: string) => clientOnlyFiles.has(file.replaceAll("\\", "/").replace(/^.*?(\/src\/)/, "/src/")),
     // Lets a template pass HBX values (pointers, …) as island props.
     tokenEncoder: "@mainlanddev/hbx-bigcommerce/islands",
 };

@@ -19,6 +19,7 @@ The single design reference for the marketplace-hbx theme (replacement for onlin
 | `npm run tw-diff -- before.json after.json` | Compare two computed-style snapshots (see `tailwind-playbook.md`) |
 | `npm run tw-inventory` / `-- --classes <partial>` | SCSS partials by size, classes defined and files still using them |
 | `npm run tw-helper -- "<root>"` | Print the in-page parity helper to run in Edge |
+| `npm run ui:add -- <name> --<kind>` / `npm run ui:check` | Install a shadcn component (kind: server, island or island-client-only) into `src/shadcn` as a server component or a client island, and check the tags (see `shadcn.md`) |
 | `npx vitest run scripts` | Unit tests for the tooling |
 
 ## Editing
