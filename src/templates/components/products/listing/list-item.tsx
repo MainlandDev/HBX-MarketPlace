@@ -1,5 +1,6 @@
 "use server";
 import type {ThemeSettingsObject} from "@mainlanddev/hbx-bigcommerce";
+import ProductInfo from "./product-info.tsx";
 import ProductsProductBadge from "./product-badge.tsx";
 import ProductsRatings from "../shared/ratings.tsx";
 import ProductsPrice from "../pricing/price.tsx";
@@ -8,7 +9,6 @@ import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
 import ResponsiveImg from "../../common/responsive-img.tsx";
 import LoginForPricing from "../../common/commerce/login-for-pricing.tsx";
 import {
-    $partial,
     $Each,
     $If,
     $Lang,
@@ -58,7 +58,7 @@ export default (_props: PartialProps) => {
                 <a
                     href={url}
                     className="listItem-figure__link m-[3px] [display:block] [&_.listItem-image]:w-full"
-                    aria-label={$partial("components/products/listing/product-info")}
+                    aria-label={ProductInfo({})}
                     data-event-type="product-click"
                 >
                     <$If
@@ -123,7 +123,7 @@ export default (_props: PartialProps) => {
                             $then={() => <p className="listItem-brand m-0 mb-(--sass-spacing-eighth) text-(length:--sass-fontSize-base) text-(--config-color-greyLight) medium:mb-0 medium:text-(length:--config-fontSize-smaller)">{brand.name}</p>}
                         />
                         <h4 className="listItem-title m-0 mb-(--sass-spacing-eighth) text-(length:--config-fontSize-smaller) medium:text-(length:--config-fontSize-small) [&>a]:no-underline">
-                            <a href={url} aria-label={$partial("components/products/listing/product-info")} data-event-type="product-click">
+                            <a href={url} aria-label={ProductInfo({})} data-event-type="product-click">
                                 {name}
                             </a>
                         </h4>

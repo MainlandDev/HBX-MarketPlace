@@ -1,5 +1,6 @@
 "use server";
 import type {ThemeSettingsObject} from "@mainlanddev/hbx-bigcommerce";
+import ProductInfo from "./product-info.tsx";
 import ProductsProductBadge from "./product-badge.tsx";
 import ProductsRatings from "../shared/ratings.tsx";
 import ProductsPrice from "../pricing/price.tsx";
@@ -9,7 +10,6 @@ import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
 import ResponsiveImg from "../../common/responsive-img.tsx";
 import LoginForPricing from "../../common/commerce/login-for-pricing.tsx";
 import {
-    $partial,
     $And,
     $Each,
     $If,
@@ -95,7 +95,7 @@ export default (_props: PartialProps) => {
                         <a
                             href={url}
                             className="card-figure__link relative [display:block]"
-                            aria-label={$partial("components/products/listing/product-info")}
+                            aria-label={ProductInfo({})}
                             data-event-type="product-click"
                         >
                             <div className="card-img-container max-w-[500px] after:block after:h-0 after:w-full after:pb-[131.8%] after:content-[''] [&_.card-image]:absolute [&_.card-image]:inset-0 [&_.card-image]:m-auto [&_.card-image]:max-h-full [&_.card-image]:w-full [&_.card-image]:border-0 [&_.card-image]:object-contain [&_.card-image]:[font-family:'object-fit:_contain;']">
@@ -199,7 +199,7 @@ export default (_props: PartialProps) => {
                             )}
                         />
                         <h3 className="card-title [&>a]:text-(--config-setting-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-setting-card-title-color-hover) mb-(--sass-spacing-sixth) text-(length:--config-fontSize-smaller) mt-0">
-                            <a aria-label={$partial("components/products/listing/product-info")} href={url} data-event-type="product-click">
+                            <a aria-label={ProductInfo({})} href={url} data-event-type="product-click">
                                 {name}
                             </a>
                         </h3>
@@ -265,7 +265,7 @@ export default (_props: PartialProps) => {
                         <a
                             href={url}
                             className="card-figure__link relative [display:block]"
-                            aria-label={$partial("components/products/listing/product-info")}
+                            aria-label={ProductInfo({})}
                             data-event-type="product-click"
                         >
                             <div className="card-img-container max-w-[500px] after:block after:h-0 after:w-full after:pb-[131.8%] after:content-[''] [&_.card-image]:absolute [&_.card-image]:inset-0 [&_.card-image]:m-auto [&_.card-image]:max-h-full [&_.card-image]:w-full [&_.card-image]:border-0 [&_.card-image]:object-contain [&_.card-image]:[font-family:'object-fit:_contain;']">
@@ -369,7 +369,7 @@ export default (_props: PartialProps) => {
                             )}
                         />
                         <h3 className="card-title [&>a]:text-(--config-setting-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-setting-card-title-color-hover) mb-(--sass-spacing-sixth) text-(length:--config-fontSize-smaller) mt-0">
-                            <a aria-label={$partial("components/products/listing/product-info")} href={url} data-event-type="product-click">
+                            <a aria-label={ProductInfo({})} href={url} data-event-type="product-click">
                                 {name}
                             </a>
                         </h3>
