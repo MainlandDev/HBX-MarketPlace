@@ -3,20 +3,30 @@ import mediaQueryListFactory from '../common/media-query-list';
 const OPEN_CLASS = 'is-touch-open';
 const TRIGGER = '[data-nav-mega] > button';
 
-// Panels scroll within the viewport space under the header (--sv-nav-header-h, see HeaderNavigation.tsx)
-function syncHeaderHeight() {
-    const header = document.querySelector('.header');
+// Panels are fixed to the viewport edges, starting under the nav row and ending at the viewport bottom.
+// --sv-nav-panel-top is that nav row's bottom edge (see HeaderNavigation.tsx); it moves while a banner above the header scrolls away.
+function syncPanelTop() {
+    const nav = document.querySelector('.navPages-container');
 
-    if (!header) {
+    if (!nav) {
         return;
     }
 
-    const update = () => document.documentElement.style.setProperty('--sv-nav-header-h', `${header.offsetHeight}px`);
+    let frame = 0;
+    const update = () => {
+        frame = 0;
+        document.documentElement.style.setProperty('--sv-nav-panel-top', `${Math.round(nav.getBoundingClientRect().bottom)}px`);
+    };
+    const schedule = () => {
+        if (!frame) frame = window.requestAnimationFrame(update);
+    };
 
     update();
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
 
     if (window.ResizeObserver) {
-        new ResizeObserver(update).observe(header);
+        new ResizeObserver(schedule).observe(document.querySelector('.header') || nav);
     }
 }
 
@@ -26,7 +36,7 @@ function syncHeaderHeight() {
  * inside the panel ("All <section>").
  */
 export default function megaMenu() {
-    syncHeaderHeight();
+    syncPanelTop();
 
     const medium = mediaQueryListFactory('medium');
 
