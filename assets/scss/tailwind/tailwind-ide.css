@@ -3,7 +3,7 @@
  * WebStorm's Tailwind language server only recognises a .css file that imports tailwindcss, so this mirrors the import and @source lines.
  * Keep them in sync with _tailwind.scss. Theme tokens (--color-*, --spacing-*, --breakpoint-*) are not mirrored, so completion shows Tailwind defaults for those.
  */
-@import "tailwindcss" important source(none);
+@import "tailwindcss" important;
 
 @source "../../../src/templates";
 @source "../../../src/server";

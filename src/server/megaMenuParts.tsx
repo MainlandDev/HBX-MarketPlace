@@ -31,8 +31,8 @@ const mobileTrigger =
     "[display:flex] cursor-pointer items-center justify-between border-b border-(--config-container-border-global-color-base) bg-(--config-token-surface) px-(--sass-spacing-single) py-(--sass-spacing-single) text-base font-bold text-(--config-token-text) peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-(--config-token-brand) medium:[display:none]";
 const backRow =
     "[display:flex] cursor-pointer items-center gap-(--sass-spacing-half) border-b border-(--config-container-border-global-color-base) bg-(--config-token-surface) px-(--sass-spacing-single) py-(--sass-spacing-half) text-(--config-token-text) medium:[display:none]";
-const viewAll =
-    "[display:inline-flex] items-center gap-(--sass-spacing-half) py-(--sass-spacing-half) font-bold text-(--config-token-brand) no-underline hover:underline";
+// const viewAll =
+//     "[display:inline-flex] items-center gap-(--sass-spacing-half) py-(--sass-spacing-half) font-bold text-(--config-token-brand) no-underline hover:underline";
 const gridCols = "[display:grid] gap-x-(--sass-spacing-double) small:grid-cols-[1fr_16rem] medium:grid-cols-1 large:grid-cols-4";
 const railAside =
     "small:border-l small:border-(--config-container-border-global-color-base) small:pl-(--sass-spacing-double) medium:border-l-0 medium:border-t medium:pl-0 medium:pt-(--sass-spacing-single) large:border-l large:border-t-0 large:pl-(--sass-spacing-double) large:pt-0";
@@ -60,7 +60,7 @@ const NavGroup = ({group}: {group: Group}) => (
 );
 
 /** Trigger, mobile row, Back row and "All <label>" link around a panel body. */
-const MenuShell = ({id, label, href, icon, children}: MenuProps & {children: unknown}) => (
+const MenuShell = ({id, label, icon, children}: MenuProps & {children: unknown}) => (
     <li className={`${li} group/nav`} data-nav-mega={id}>
         <input id={`mnav-${id}`} type="checkbox" className="peer sr-only medium:[display:none]" />
         <label htmlFor={`mnav-${id}`} className={mobileTrigger}>
