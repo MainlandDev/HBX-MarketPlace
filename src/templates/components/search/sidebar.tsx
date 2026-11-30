@@ -4,7 +4,7 @@ import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
 import {$If, $pointer} from "@mainlanddev/hbx-bigcommerce";
 
 export default (_props: PartialProps) => (
-    <nav aria-label="Filters" className="rounded-card bg-white p-single text-ink">
+    <nav aria-label="Filters" className="rounded-(--sass-radius-card) bg-(--config-token-white) p-(--sass-spacing-single) text-(--config-token-ink)">
         <$If
             test={$pointer("product_results.faceted_search_enabled")}
             $then={() => <FacetedSearchIndex $positionalHash={$pointer("product_results")} />}

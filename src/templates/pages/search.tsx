@@ -77,7 +77,7 @@ export default () => {
                     page: () => (
                         <>
                             {$unescaped($stylesheet($string("/assets/scss/vendor/jstree/style.css")))}
-                            <section className="page -mx-gutter-half w-auto max-w-none flow-root">
+                            <section className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
                                 <$If
                                     test={$pointer("product_results.faceted_search_enabled")}
                                     $then={() => (
@@ -86,19 +86,19 @@ export default () => {
                                             operator={$string("!=")}
                                             rvalue={$string("product")}
                                             $then={() => (
-                                        <aside className="page-sidebar sr-only relative float-left w-full px-gutter-half medium:w-1/5" id="faceted-search-container">
-                                            <div className="rounded-card bg-white p-single text-ink"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
+                                        <aside className="page-sidebar sr-only relative float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/5" id="faceted-search-container">
+                                            <div className="rounded-(--sass-radius-card) bg-(--config-token-white) p-(--sass-spacing-single) text-(--config-token-ink)"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
                                         </aside>
                                             )}
                                             $else={() => (
-                                        <aside className="page-sidebar relative float-left w-full px-gutter-half medium:w-1/5" id="faceted-search-container">
-                                            <div className="rounded-card bg-white p-single text-ink"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
+                                        <aside className="page-sidebar relative float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/5" id="faceted-search-container">
+                                            <div className="rounded-(--sass-radius-card) bg-(--config-token-white) p-(--sass-spacing-single) text-(--config-token-ink)"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
                                         </aside>
                                             )}
                                         />
                                     )}
                                 />
-                                <main className="page-content float-left w-full px-gutter-half medium:[.page-sidebar+&]:w-4/5">
+                                <main className="page-content float-left w-full px-(--sass-spacing-gutter-half) medium:[.page-sidebar+&]:w-4/5">
                             <div className="[&_.breadcrumbs]:text-left"><Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} /></div>
                             <div className="nav text-left [&_.navBar-section]:text-left [&_.navBar-item]:float-left">
                                 <$If
@@ -107,18 +107,18 @@ export default () => {
                                         <div id="search-results-heading"><SearchHeading /></div>
                                     )}
                                 />
-                                <nav className="navBar navBar--sub [:where(&)]:[display:flow-root] search-nav relative mb-[calc(var(--sv-spacing-single)*3)] text-center">
+                                <nav className="navBar navBar--sub [:where(&)]:[display:flow-root] search-nav relative mb-[calc(var(--sass-spacing-single)*3)] text-center">
                                     <span id="search-tabs-widget-description" className="aria-description--hidden absolute top-0 left-0 -ml-[10000px] size-px overflow-hidden">
                                         <$Lang keyName={$string("search.tabs_accesibility_hint")} />
                                     </span>
-                                    <ul role="tablist" className="navBar-section [&_[aria-selected=true]]:font-bold [&_[aria-selected=true]]:text-ink-brand [&_[aria-selected=true]]:underline [:where(&)]:list-none [:where(&)]:m-0 [:where(&)]:p-0 [:where(&)]:[display:flow-root] [:where(&>li)]:m-0 [:where(&>li)]:p-0 [:where(&_.navBar-item)]:[display:block] [:where(&_.navBar-action)]:[display:block] [:where([class~=navBar-section]+&)]:ml-(--sv-navBar-section-margin) account-navigation float-none [&_.navBar-item]:float-none [&_.navBar-item]:mx-half [&_.navBar-item]:my-0 medium:[&_.navBar-item]:[display:inline-block] medium:[&_.navBar-item.is-active]:border-b medium:[&_.navBar-item.is-active]:border-b-(--sv-setting-color-textBase) medium:[&_.navBar-item.navBar-item--separate]:m-0 medium:[&_.navBar-item.navBar-item--separate]:border-l medium:[&_.navBar-item.navBar-item--separate]:border-l-(--sv-setting-color-textSecondary) medium:[&_.navBar-item.navBar-item--separate]:pl-half [&_.navBar-item.is-active>.navBar-action]:text-grey-dark" data-search-page-tabs={""}>
+                                    <ul role="tablist" className="navBar-section [&_[aria-selected=true]]:font-bold [&_[aria-selected=true]]:text-(--config-token-ink-brand) [&_[aria-selected=true]]:underline [:where(&)]:list-none [:where(&)]:m-0 [:where(&)]:p-0 [:where(&)]:[display:flow-root] [:where(&>li)]:m-0 [:where(&>li)]:p-0 [:where(&_.navBar-item)]:[display:block] [:where(&_.navBar-action)]:[display:block] [:where([class~=navBar-section]+&)]:ml-(--sass-navBar-section-margin) account-navigation float-none [&_.navBar-item]:float-none [&_.navBar-item]:mx-(--sass-spacing-half) [&_.navBar-item]:my-0 medium:[&_.navBar-item]:[display:inline-block] medium:[&_.navBar-item.is-active]:border-b medium:[&_.navBar-item.is-active]:border-b-(--config-setting-color-textBase) medium:[&_.navBar-item.navBar-item--separate]:m-0 medium:[&_.navBar-item.navBar-item--separate]:border-l medium:[&_.navBar-item.navBar-item--separate]:border-l-(--config-setting-color-textSecondary) medium:[&_.navBar-item.navBar-item--separate]:pl-(--sass-spacing-half) [&_.navBar-item.is-active>.navBar-action]:text-(--config-color-greyDark)" data-search-page-tabs={""}>
                                         <li role="presentation" className="navBar-item">
                                             <a
                                                 aria-describedby="search-tabs-widget-description"
                                                 role="tab"
                                                 aria-controls="product-listing-container"
                                                 id="search-results-product-count"
-                                                className="navBar-action p-0 text-text-secondary text-(length:--sv-fontSize-base) no-underline hover:text-(--sv-setting-color-textSecondary--hover)"
+                                                className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-setting-color-textSecondary--hover)"
                                                 href={$pointer("forms.search.product_url")}
                                                 data-product-results-toggle={""}
                                             >
@@ -131,7 +131,7 @@ export default () => {
                                                 role="tab"
                                                 aria-controls="search-results-content"
                                                 id="search-results-content-count"
-                                                className="navBar-action p-0 text-text-secondary text-(length:--sv-fontSize-base) no-underline hover:text-(--sv-setting-color-textSecondary--hover)"
+                                                className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-setting-color-textSecondary--hover)"
                                                 href={$pointer("forms.search.content_url")}
                                                 data-content-results-toggle={""}
                                             >
@@ -143,16 +143,16 @@ export default () => {
                                             $then={() => (
                                                 <li className="navBar-item navBar-item--separate">
                                                     <a
-                                                        className="navBar-action toggleLink p-0 text-(length:--sv-fontSize-base) no-underline text-(--sv-setting-color-textSecondary) hover:text-(--sv-setting-color-textSecondary--hover)"
+                                                        className="navBar-action toggleLink p-0 text-(length:--sass-fontSize-base) no-underline text-(--config-setting-color-textSecondary) hover:text-(--config-setting-color-textSecondary--hover)"
                                                         data-collapsible="advanced-search-content"
                                                         href="#"
                                                         aria-controls="advanced-search-content"
                                                         aria-expanded="false"
                                                     >
-                                                        <span className="toggleLink-text toggleLink-text--on text-smallest font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
+                                                        <span className="toggleLink-text toggleLink-text--on text-(length:--config-fontSize-smallest) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
                                                             <$Lang keyName={$string("forms.search.hide")} />
                                                         </span>
-                                                        <span className="toggleLink-text toggleLink-text--off text-smallest font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
+                                                        <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
                                                             <$Lang keyName={$string("forms.search.show")} />
                                                         </span>
                                                     </a>
@@ -170,15 +170,15 @@ export default () => {
                                         test={$pointer("forms.search.has_suggestions")}
                                         $then={() => (
                                             <Panel className="panel--large">
-                                                <PanelBody className="mb-single-third bg-transparent p-0 [&_a]:text-ink-brand">
+                                                <PanelBody className="mb-(--sass-spacing-single-third) bg-transparent p-0 [&_a]:text-(--config-token-ink-brand)">
                                                     <$If
                                                         test={$pointer("forms.search.suggested_query")}
                                                         $then={() => (
                                                             <>
-                                                                <div className="search-suggestion mb-single-third last:mb-0 [&>:last-child]:mb-0">
+                                                                <div className="search-suggestion mb-(--sass-spacing-single-third) last:mb-0 [&>:last-child]:mb-0">
                                                                     <$Lang keyName={$string("forms.search.did_you_mean")} />{" "}
                                                                     <strong>{$pointer("forms.search.suggested_query.query")}</strong>{" "}
-                                                                    <a href={$pointer("forms.search.suggested_query.url")} className="search-refine ml-single">
+                                                                    <a href={$pointer("forms.search.suggested_query.url")} className="search-refine ml-(--sass-spacing-single)">
                                                                         <$Lang keyName={$string("forms.search.refine")} />
                                                                     </a>
                                                                 </div>
@@ -187,7 +187,7 @@ export default () => {
                                                                     operator={$string("===")}
                                                                     rvalue={$number(0)}
                                                                     $then={() => (
-                                                                        <div className="search-suggestion mb-single-third last:mb-0 [&>:last-child]:mb-0">
+                                                                        <div className="search-suggestion mb-(--sass-spacing-single-third) last:mb-0 [&>:last-child]:mb-0">
                                                                             <p>
                                                                                 <$Lang keyName={$string("forms.search.your_search_for")} />{" "}
                                                                                 {$raw('"')}
@@ -204,15 +204,15 @@ export default () => {
                                                     <$If
                                                         test={$pointer("category_results.length")}
                                                         $then={() => (
-                                                            <div className="search-suggestion [display:none] mb-single-third last:mb-0 [&>:last-child]:mb-0">
+                                                            <div className="search-suggestion [display:none] mb-(--sass-spacing-single-third) last:mb-0 [&>:last-child]:mb-0">
                                                                 <h5 className="suggestion-title mt-0 [text-transform:inherit]">
                                                                     <$Lang keyName={$string("forms.search.categories")} />
                                                                 </h5>
-                                                                <ul className="category-suggestion-list -mx-gutter-half w-auto max-w-none flow-root list-none">
+                                                                <ul className="category-suggestion-list -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root list-none">
                                                                     <$Each
                                                                         list={$pointer<Crumb[][]>("category_results")}
                                                                         $then={() => (
-                                                                            <li className="category-suggestion float-left w-1/3 px-gutter-half text-smaller">
+                                                                            <li className="category-suggestion float-left w-1/3 px-(--sass-spacing-gutter-half) text-(length:--config-fontSize-smaller)">
                                                                                 <$Each
                                                                                     list={$this<Crumb[]>()}
                                                                                     $then={(crumb, loop) => (
@@ -235,7 +235,7 @@ export default () => {
                                                     <$If
                                                         test={$pointer("brand_results.length")}
                                                         $then={() => (
-                                                            <div className="search-suggestion mb-single-third last:mb-0 [&>:last-child]:mb-0">
+                                                            <div className="search-suggestion mb-(--sass-spacing-single-third) last:mb-0 [&>:last-child]:mb-0">
                                                                 <h5 className="suggestion-title mt-0 [text-transform:inherit]">
                                                                     <$Lang keyName={$string("forms.search.brand")} />
                                                                 </h5>
@@ -257,7 +257,7 @@ export default () => {
                                                         operator={$string("===")}
                                                         rvalue={$number(0)}
                                                         $then={() => (
-                                                            <div className="search-suggestion mb-single-third last:mb-0 [&>:last-child]:mb-0">
+                                                            <div className="search-suggestion mb-(--sass-spacing-single-third) last:mb-0 [&>:last-child]:mb-0">
                                                                 <h5 className="suggestion-title mt-0 [text-transform:inherit]">
                                                                     <$Lang keyName={$string("forms.search.suggestions.title")} />
                                                                 </h5>

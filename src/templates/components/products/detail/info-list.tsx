@@ -14,33 +14,33 @@ export default (_props: PartialProps) => {
     const settings = $pointer<Settings>("settings");
     return (
         <>
-            <dl className="productView-info mt-half flow-root [&_.cf-hidden]:[display:none] small:mt-0 small:[&>:first-child]:mt-single [&>:last-child]:mb-0">
+            <dl className="productView-info mt-(--sass-spacing-half) flow-root [&_.cf-hidden]:[display:none] small:mt-0 small:[&>:first-child]:mt-(--sass-spacing-single) [&>:last-child]:mb-0">
                 <dt
-                    className="productView-info-name sku-label clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal"
+                    className="productView-info-name sku-label clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal"
                     dangerouslyInlineAttributes={{attributes: `${$Unless({test: product.sku, $then: () => $raw(' style="display: none;"')})}`}}
                 >
                     <$Lang keyName={$string("products.sku")} />
                 </dt>
-                <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base" data-product-sku={""}>
+                <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)" data-product-sku={""}>
                     {product.sku}
                 </dd>
                 <dt
-                    className="productView-info-name upc-label clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal"
+                    className="productView-info-name upc-label clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal"
                     dangerouslyInlineAttributes={{attributes: `${$Unless({test: product.upc, $then: () => $raw(' style="display: none;"')})}`}}
                 >
                     <$Lang keyName={$string("products.upc")} />
                 </dt>
-                <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base" data-product-upc={""}>
+                <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)" data-product-upc={""}>
                     {product.upc}
                 </dd>
                 <$If
                     test={product.condition}
                     $then={() => (
                         <>
-                            <dt className="productView-info-name clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal">
+                            <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                                 <$Lang keyName={$string("products.condition")} />
                             </dt>
-                            <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base">{product.condition}</dd>
+                            <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)">{product.condition}</dd>
                         </>
                     )}
                 />
@@ -48,10 +48,10 @@ export default (_props: PartialProps) => {
                     test={product.availability}
                     $then={() => (
                         <>
-                            <dt className="productView-info-name clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal">
+                            <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                                 <$Lang keyName={$string("products.availability")} />
                             </dt>
-                            <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base">{product.availability}</dd>
+                            <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)">{product.availability}</dd>
                         </>
                     )}
                 />
@@ -59,10 +59,10 @@ export default (_props: PartialProps) => {
                     values={[product.weight, theme.show_product_weight]}
                     $then={() => (
                         <>
-                            <dt className="productView-info-name clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal">
+                            <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                                 <$Lang keyName={$string("products.weight")} />
                             </dt>
-                            <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base" data-product-weight={""}>
+                            <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)" data-product-weight={""}>
                                 {product.weight}
                             </dd>
                         </>
@@ -73,10 +73,10 @@ export default (_props: PartialProps) => {
                     test={product.min_purchase_quantity}
                     $then={() => (
                         <>
-                            <dt className="productView-info-name clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal">
+                            <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                                 <$Lang keyName={$string("products.min_purchase_quantity")} />
                             </dt>
-                            <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base">
+                            <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)">
                                 <$Lang keyName={$string("products.purchase_units")} quantity={product.min_purchase_quantity} />
                             </dd>
                         </>
@@ -86,10 +86,10 @@ export default (_props: PartialProps) => {
                     test={product.max_purchase_quantity}
                     $then={() => (
                         <>
-                            <dt className="productView-info-name clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal">
+                            <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                                 <$Lang keyName={$string("products.max_purchase_quantity")} />
                             </dt>
-                            <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base">
+                            <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)">
                                 <$Lang keyName={$string("products.purchase_units")} quantity={product.max_purchase_quantity} />
                             </dd>
                         </>
@@ -99,10 +99,10 @@ export default (_props: PartialProps) => {
                     test={product.gift_wrapping_available}
                     $then={() => (
                         <>
-                            <dt className="productView-info-name clear-both float-left mr-quarter mb-eighth small:float-none small:font-(family-name:--sv-fontFamily-headings) small:text-smallest small:font-normal">
+                            <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                                 <$Lang keyName={$string("products.gift_wrapping")} />
                             </dt>
-                            <dd className="productView-info-value float-left mb-quarter small:float-none small:mb-base">
+                            <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)">
                                 <$Lang keyName={$string("products.gift_wrapping_available")} />
                             </dd>
                         </>

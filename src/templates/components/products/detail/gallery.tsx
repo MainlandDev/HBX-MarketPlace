@@ -13,7 +13,7 @@ export default (_props: PartialProps) => {
     const zoomSizes = {"1x": $pointer<SrcsetSize>("theme_settings.zoom_size")};
     return (
         <>
-            <section className="productView-images float-left mb-double w-full px-base medium:w-6/12" data-image-gallery={""}>
+            <section className="productView-images float-left mb-(--sass-spacing-double) w-full px-(--sass-spacing-base) medium:w-6/12" data-image-gallery={""}>
                 {/*
         Note that these image sizes are coupled to image sizes used in /assets/js/theme/common/product-details.js
         for variant/rule image replacement
@@ -44,7 +44,7 @@ export default (_props: PartialProps) => {
                     </div>
                 </figure>
                 <ul
-                    className={"productView-thumbnails -mx-quarter my-0 w-auto max-w-none flow-root [list-style-type:none] [.productView-image+&]:mt-half [&[data-slick]]:opacity-0 [&[data-slick].slick-initialized]:opacity-100 [&_.slick-list]:mx-[40px] [&_.slick-next]:right-0 [&_.slick-prev]:left-0 [&_img]:relative [&_img]:inset-0 [&_img]:m-0 [&_img]:w-[50px] [&_img]:object-contain [&_img]:[font-family:'object-fit:_contain;'] " + SLICK_HOST}
+                    className={"productView-thumbnails -mx-(--sass-spacing-quarter) my-0 w-auto max-w-none flow-root [list-style-type:none] [.productView-image+&]:mt-(--sass-spacing-half) [&[data-slick]]:opacity-0 [&[data-slick].slick-initialized]:opacity-100 [&_.slick-list]:mx-[40px] [&_.slick-next]:right-0 [&_.slick-prev]:left-0 [&_img]:relative [&_img]:inset-0 [&_img]:m-0 [&_img]:w-[50px] [&_img]:object-contain [&_img]:[font-family:'object-fit:_contain;'] " + SLICK_HOST}
                     dangerouslyInlineAttributes={{
                         attributes: `${$Gt({
                             a: $pointer<number>("product.images.length"),
@@ -60,9 +60,9 @@ export default (_props: PartialProps) => {
                             const zoom = {"1x": $pointer<SrcsetSize>("../theme_settings.zoom_size")};
                             const size = {"1x": $pointer<SrcsetSize>("../theme_settings.product_size")};
                             return (
-                                <li className="productView-thumbnail float-left p-quarter text-center [&:not([style*=width])]:w-3/12 large:[&:not([style*=width])]:w-[20%]">
+                                <li className="productView-thumbnail float-left p-(--sass-spacing-quarter) text-center [&:not([style*=width])]:w-3/12 large:[&:not([style*=width])]:w-[20%]">
                                     <a
-                                        className="productView-thumbnail-link relative box-content flex h-[67px] w-full max-w-[75px] justify-center border border-container-border p-[2px] hover:border-grey-darker is-active:border-grey-darker"
+                                        className="productView-thumbnail-link relative box-content flex h-[67px] w-full max-w-[75px] justify-center border border-(--config-container-border-global-color-base) p-[2px] hover:border-(--config-color-greyDarker) is-active:border-(--config-color-greyDarker)"
                                         href={`${$getImageSrcset(image, zoom, defaultImage)}`}
                                         data-image-gallery-item={""}
                                         data-image-gallery-new-image-url={`${$getImageSrcset(image, size, defaultImage)}`}

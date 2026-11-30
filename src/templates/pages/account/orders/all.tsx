@@ -14,20 +14,20 @@ export default () => (
             page: () => (
                 <>
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-double text-center">
+                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
                         <$Lang keyName={$string("account.orders.heading")} />
                     </h1>
                     <AccountNavigation account_page={$string("orders")} />
 
-                    <main className="account account--fixed mb-single medium:mx-auto medium:mb-0 medium:w-2/3 rounded-card border-[0.8px] border-solid border-ink-border bg-white p-[12px] text-ink shadow-[0_3px_5px_var(--color-ink-border)] [&_.pagination]:mt-double [&_.pagination]:text-center [&_.pagination]:text-grey-light">
-                        <div className="account-head mb-double text-center empty:hidden [&_.alertBox]:px-double [&_.alertBox]:text-left">
+                    <main className="account account--fixed mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)] [&_.pagination]:mt-(--sass-spacing-double) [&_.pagination]:text-center [&_.pagination]:text-(--config-color-greyLight)">
+                        <div className="account-head mb-(--sass-spacing-double) text-center empty:hidden [&_.alertBox]:px-(--sass-spacing-double) [&_.alertBox]:text-left">
                             <$If
                                 test={$pointer("customer.store_credit.value")}
                                 operator={$string(">")}
                                 rvalue={$number(0)}
                                 $then={() => (
                                     <>
-                                        <AlertBox className="alertBox--storeCredit rounded-[4px] text-(--sv-setting-alert-color)">
+                                        <AlertBox className="alertBox--storeCredit rounded-[4px] text-(--config-setting-alert-color)">
                                             {$unescaped(
                                                 $lang($string("common.store_credit"), {store_credit: $pointer("customer.store_credit.formatted")}),
                                             )}
@@ -36,8 +36,8 @@ export default () => (
                                 )}
                             />
                         </div>
-                        <div className="account-body -mx-gutter-half flow-root w-auto max-w-none">
-                            <section className="account-content float-left w-full px-gutter-half">
+                        <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
+                            <section className="account-content float-left w-full px-(--sass-spacing-gutter-half)">
                                 <$If
                                     test={$pointer("customer.orders.length")}
                                     $then={() => (

@@ -10,7 +10,7 @@ interface ShopByBrand {
 }
 
 export default (_props: PartialProps) => (
-    <nav aria-label="Filters" className="rounded-card bg-white p-single text-ink">
+    <nav aria-label="Filters" className="rounded-(--sass-radius-card) bg-(--config-token-white) p-(--sass-spacing-single) text-(--config-token-ink)">
         <$If
             test={$pointer("brand.faceted_search_enabled")}
             $then={() => <FacetedSearchIndex $positionalHash={$pointer("brand")} />}
@@ -18,7 +18,7 @@ export default (_props: PartialProps) => (
                 <$If
                     test={$pointer("shop_by_brand")}
                     $then={() => (
-                        <div className="sidebarBlock [[class~=sidebarBlock]+&]:mt-single-third [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--sv-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-single-third">
+                        <div className="sidebarBlock [[class~=sidebarBlock]+&]:mt-(--sass-spacing-single-third) [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--config-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-(--sass-spacing-single-third)">
                             <h5 className="sidebarBlock-heading mt-0 text-[15px] [text-transform:inherit]">
                                 <$Lang keyName={$string("brand.label")} />
                             </h5>

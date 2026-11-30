@@ -24,20 +24,20 @@ type MenuProps = {
 
 const li = "navPages-item medium:float-left medium:m-0 medium:p-0 medium:[display:block]";
 const trigger =
-    "navPages-action [display:none] medium:[display:flex] cursor-pointer appearance-none border-0 bg-transparent text-2xl items-center gap-[4px] py-half-quarter px-half-quarter text-(--sv-setting-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
+    "navPages-action [display:none] medium:[display:flex] cursor-pointer appearance-none border-0 bg-transparent text-2xl items-center gap-[4px] py-(--sass-spacing-half-quarter) px-(--sass-spacing-half-quarter) text-(--config-setting-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
 const panel =
-    "navPage-mega z-(--sv-zIndex-high) bg-surface text-small text-text [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-(--sv-header-height) overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sv-nav-panel-top,113px))] medium:overflow-y-auto medium:overscroll-contain medium:[display:none] medium:fixed medium:inset-x-0 medium:bottom-auto medium:top-(--sv-nav-panel-top,113px) medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:var(--sv-container-drop-shadow-base)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
+    "navPage-mega z-(--sass-zIndex-high) bg-(--config-token-surface) text-(length:--config-fontSize-small) text-(--config-token-text) [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-(--sass-header-height) overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sass-nav-panel-top,113px))] medium:overflow-y-auto medium:overscroll-contain medium:[display:none] medium:fixed medium:inset-x-0 medium:bottom-auto medium:top-(--sass-nav-panel-top,113px) medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:var(--sass-container-drop-shadow-base)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
 const mobileTrigger =
-    "[display:flex] cursor-pointer items-center justify-between border-b border-container-border bg-surface px-single py-single text-base font-bold text-text peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-brand medium:[display:none]";
+    "[display:flex] cursor-pointer items-center justify-between border-b border-(--config-container-border-global-color-base) bg-(--config-token-surface) px-(--sass-spacing-single) py-(--sass-spacing-single) text-base font-bold text-(--config-token-text) peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-(--config-token-brand) medium:[display:none]";
 const backRow =
-    "[display:flex] cursor-pointer items-center gap-half border-b border-container-border bg-surface px-single py-half text-text medium:[display:none]";
+    "[display:flex] cursor-pointer items-center gap-(--sass-spacing-half) border-b border-(--config-container-border-global-color-base) bg-(--config-token-surface) px-(--sass-spacing-single) py-(--sass-spacing-half) text-(--config-token-text) medium:[display:none]";
 const viewAll =
-    "[display:inline-flex] items-center gap-half py-half font-bold text-brand no-underline hover:underline";
-const gridCols = "[display:grid] gap-x-double small:grid-cols-[1fr_16rem] medium:grid-cols-1 large:grid-cols-4";
+    "[display:inline-flex] items-center gap-(--sass-spacing-half) py-(--sass-spacing-half) font-bold text-(--config-token-brand) no-underline hover:underline";
+const gridCols = "[display:grid] gap-x-(--sass-spacing-double) small:grid-cols-[1fr_16rem] medium:grid-cols-1 large:grid-cols-4";
 const railAside =
-    "small:border-l small:border-container-border small:pl-double medium:border-l-0 medium:border-t medium:pl-0 medium:pt-single large:border-l large:border-t-0 large:pl-double large:pt-0";
-const heading = "mb-half text-small font-bold tracking-wider text-brand uppercase";
-const linkCls = "[display:block] py-[6px] text-text no-underline hover:text-brand hover:underline";
+    "small:border-l small:border-(--config-container-border-global-color-base) small:pl-(--sass-spacing-double) medium:border-l-0 medium:border-t medium:pl-0 medium:pt-(--sass-spacing-single) large:border-l large:border-t-0 large:pl-(--sass-spacing-double) large:pt-0";
+const heading = "mb-(--sass-spacing-half) text-(length:--config-fontSize-small) font-bold tracking-wider text-(--config-token-brand) uppercase";
+const linkCls = "[display:block] py-[6px] text-(--config-token-text) no-underline hover:text-(--config-token-brand) hover:underline";
 
 const NavIcon = ({children}: {children: unknown}) => (
     <span aria-hidden="true"
@@ -47,7 +47,7 @@ const NavIcon = ({children}: {children: unknown}) => (
 );
 
 const NavGroup = ({group}: {group: Group}) => (
-    <div className="mb-double">
+    <div className="mb-(--sass-spacing-double)">
         <h3 className={heading}>{group.title}</h3>
         <ul className="m-0 p-0">
             {group.links.map((link) => (
@@ -64,7 +64,7 @@ const MenuShell = ({id, label, href, icon, children}: MenuProps & {children: unk
     <li className={`${li} group/nav`} data-nav-mega={id}>
         <input id={`mnav-${id}`} type="checkbox" className="peer sr-only medium:[display:none]" />
         <label htmlFor={`mnav-${id}`} className={mobileTrigger}>
-            <span className="[display:inline-flex] items-center gap-half">
+            <span className="[display:inline-flex] items-center gap-(--sass-spacing-half)">
                 {icon ? <NavIcon>{icon}</NavIcon> : null}
                 {label}
             </span>
@@ -72,7 +72,7 @@ const MenuShell = ({id, label, href, icon, children}: MenuProps & {children: unk
         </label>
         <button type="button" className={trigger} aria-haspopup="true" aria-expanded="false">
             {icon ? <NavIcon>{icon}</NavIcon> : null}
-            <span className="text-white">{label}</span>
+            <span className="text-(--config-token-white)">{label}</span>
             <ChevronDown aria-hidden="true"
                          className="transition-transform medium:group-hover/nav:rotate-180 medium:group-has-[:focus-visible]/nav:rotate-180" />
         </button>
@@ -81,7 +81,7 @@ const MenuShell = ({id, label, href, icon, children}: MenuProps & {children: unk
                 <ArrowLeft aria-hidden="true" size={16} />
                 Back
             </label>
-            {/*<div className="mx-auto w-full max-w-(--sv-layout-widthMax) px-double pt-single medium:pt-double">*/}
+            {/*<div className="mx-auto w-full max-w-(--sass-layout-widthMax) px-(--sass-spacing-double) pt-(--sass-spacing-single) medium:pt-(--sass-spacing-double)">*/}
             {/*    <a className={viewAll} href={href}>*/}
             {/*        All {label}*/}
             {/*        <ArrowRight aria-hidden="true" size={16} />*/}
@@ -96,9 +96,9 @@ const isFooterRecord = (item: FooterItem): item is Footer => !isValidElement(ite
 
 const FooterCard = ({item}: {item: FooterItem}) =>
     isFooterRecord(item) ? (
-        <a className="[display:block] text-text no-underline hover:text-brand" href={item.href}>
+        <a className="[display:block] text-(--config-token-text) no-underline hover:text-(--config-token-brand)" href={item.href}>
             <strong className="[display:block]">{item.title}</strong>
-            <span className="[display:none] text-(--sv-setting-color-textSecondary) medium:[display:inline]">{item.text}</span>
+            <span className="[display:none] text-(--config-setting-color-textSecondary) medium:[display:inline]">{item.text}</span>
         </a>
     ) : (
         (item as ReactNode)
@@ -108,9 +108,9 @@ const footerKey = (item: FooterItem, index: number) => (isFooterRecord(item) ? i
 
 /** Rounded "bubble" card for a footer cell. Pass it as a footer item (JSX override); `title`/`text` may be strings or HBX elements. */
 export const BubbleCard = ({title, text, href}: {title: unknown; text: unknown; href: string}) => (
-    <a className="[display:block] rounded-[1.25rem] bg-border px-single py-half text-text no-underline hover:text-brand" href={href}>
+    <a className="[display:block] rounded-[1.25rem] bg-(--config-token-border) px-(--sass-spacing-single) py-(--sass-spacing-half) text-(--config-token-text) no-underline hover:text-(--config-token-brand)" href={href}>
         <strong className="[display:block]">{title as ReactNode}</strong>
-        <span className="text-(--sv-setting-color-textSecondary)">{text as ReactNode}</span>
+        <span className="text-(--config-setting-color-textSecondary)">{text as ReactNode}</span>
     </a>
 );
 
@@ -123,10 +123,10 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
     footerPromo?: FooterItem;
 }) => (
     <MenuShell {...menu}>
-        <div className="mx-auto w-full max-w-(--sv-layout-widthMax) px-double pt-double">
+        <div className="mx-auto w-full max-w-(--sass-layout-widthMax) px-(--sass-spacing-double) pt-(--sass-spacing-double)">
             <div className={gridCols}>
                 <div
-                    className={`[display:grid] gap-x-double medium:grid-cols-3 ${promo ? "large:col-span-3" : "large:col-span-4"}`}>
+                    className={`[display:grid] gap-x-(--sass-spacing-double) medium:grid-cols-3 ${promo ? "large:col-span-3" : "large:col-span-4"}`}>
                     {columns.map((groups) => (
                         <div key={groups.map((group) => group.title).join()}>
                             {groups.map((group) => (
@@ -138,13 +138,13 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
                 {promo ? (
                     <aside className={railAside}>
                         <h3 className={heading}>Featured</h3>
-                        <a className="mb-half [display:block] rounded-card bg-border p-single text-text no-underline hover:text-brand"
+                        <a className="mb-(--sass-spacing-half) [display:block] rounded-(--sass-radius-card) bg-(--config-token-border) p-(--sass-spacing-single) text-(--config-token-text) no-underline hover:text-(--config-token-brand)"
                            href={promo.href}>
                             <strong className="[display:block]">{promo.title}</strong>
-                            <span className="text-(--sv-setting-color-textSecondary)">{promo.text}</span>
+                            <span className="text-(--config-setting-color-textSecondary)">{promo.text}</span>
                         </a>
-                        <h3 className={`${heading} mt-double`}>Latest</h3>
-                        <ul className="m-0 border-l border-container-border p-0 pl-half">
+                        <h3 className={`${heading} mt-(--sass-spacing-double)`}>Latest</h3>
+                        <ul className="m-0 border-l border-(--config-container-border-global-color-base) p-0 pl-(--sass-spacing-half)">
                             {promo.latest.map((link) => (
                                 <li key={link.href} className="m-0 p-0">
                                     <a className={linkCls} href={link.href}>{link.label}</a>
@@ -156,10 +156,10 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
             </div>
         </div>
         {footer ? (
-            <div className="sticky bottom-0 border-t border-container-border bg-surface">
-                <div className="mx-auto w-full max-w-(--sv-layout-widthMax) px-double py-single">
+            <div className="sticky bottom-0 border-t border-(--config-container-border-global-color-base) bg-(--config-token-surface)">
+                <div className="mx-auto w-full max-w-(--sass-layout-widthMax) px-(--sass-spacing-double) py-(--sass-spacing-single)">
                     <div className={gridCols}>
-                        <div className={`[display:grid] grid-cols-2 gap-x-double medium:grid-flow-col medium:auto-cols-fr ${footerPromo ? "large:col-span-3" : "large:col-span-4"}`}>
+                        <div className={`[display:grid] grid-cols-2 gap-x-(--sass-spacing-double) medium:grid-flow-col medium:auto-cols-fr ${footerPromo ? "large:col-span-3" : "large:col-span-4"}`}>
                             {footer.map((item, index) => (
                                 <FooterCard key={footerKey(item, index)} item={item} />
                             ))}
@@ -173,7 +173,7 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
                 </div>
             </div>
         ) : (
-            <div className="pb-double" />
+            <div className="pb-(--sass-spacing-double)" />
         )}
     </MenuShell>
 );
@@ -184,7 +184,7 @@ const placeholder = (w: number, h: number, text: string) =>
 
 const CardImage = ({card, w, h, from = "medium"}: {card: Card; w: number; h: number; from?: "small" | "medium"}) => (
     <img
-        className={`[display:none] w-full rounded-card object-cover ${from === "small" ? "small:[display:block]" : "medium:[display:block]"}`}
+        className={`[display:none] w-full rounded-(--sass-radius-card) object-cover ${from === "small" ? "small:[display:block]" : "medium:[display:block]"}`}
         style={{aspectRatio: `${w} / ${h}`}}
         src={card.image ?? placeholder(w, h, card.title)}
         width={w}
@@ -195,18 +195,18 @@ const CardImage = ({card, w, h, from = "medium"}: {card: Card; w: number; h: num
 );
 
 const BigCard = ({card}: {card: Card}) => (
-    <a className="group/card [display:block] text-text no-underline" href={card.href}>
+    <a className="group/card [display:block] text-(--config-token-text) no-underline" href={card.href}>
         <CardImage card={card} w={640} h={480} />
-        <strong className="mt-half [display:block] group-hover/card:text-brand">{card.title}</strong>
-        <span className="text-(--sv-setting-color-textSecondary)">{card.text}</span>
+        <strong className="mt-(--sass-spacing-half) [display:block] group-hover/card:text-(--config-token-brand)">{card.title}</strong>
+        <span className="text-(--config-setting-color-textSecondary)">{card.text}</span>
     </a>
 );
 
 const RailCard = ({card}: {card: Card}) => (
-    <a className="group/card mb-single [display:block] text-text no-underline" href={card.href}>
+    <a className="group/card mb-(--sass-spacing-single) [display:block] text-(--config-token-text) no-underline" href={card.href}>
         <CardImage card={card} w={440} h={200} from="small" />
-        <strong className="mt-half [display:block] group-hover/card:text-brand">{card.title}</strong>
-        <span className="text-(--sv-setting-color-textSecondary)">{card.text}</span>
+        <strong className="mt-(--sass-spacing-half) [display:block] group-hover/card:text-(--config-token-brand)">{card.title}</strong>
+        <span className="text-(--config-setting-color-textSecondary)">{card.text}</span>
     </a>
 );
 
@@ -217,16 +217,16 @@ export const CardMenu = ({cards, railTitle, rail, ...menu}: MenuProps & {
     rail: Array<Card>
 }) => (
     <MenuShell {...menu}>
-        <div className="mx-auto w-full max-w-(--sv-layout-widthMax) px-double py-double">
-            <div className={`${gridCols} gap-y-single`}>
+        <div className="mx-auto w-full max-w-(--sass-layout-widthMax) px-(--sass-spacing-double) py-(--sass-spacing-double)">
+            <div className={`${gridCols} gap-y-(--sass-spacing-single)`}>
                 <div
-                    className="[display:grid] content-start gap-x-double gap-y-single medium:grid-cols-3 large:col-span-3">
+                    className="[display:grid] content-start gap-x-(--sass-spacing-double) gap-y-(--sass-spacing-single) medium:grid-cols-3 large:col-span-3">
                     {cards.map((card) => (
                         <BigCard key={card.href} card={card} />
                     ))}
                 </div>
                 <aside className={railAside}>
-                    <div className="medium:[display:grid] medium:grid-cols-2 medium:gap-x-double large:[display:block]">
+                    <div className="medium:[display:grid] medium:grid-cols-2 medium:gap-x-(--sass-spacing-double) large:[display:block]">
                         <h3 className={`${heading} medium:col-span-2`}>{railTitle}</h3>
                         {rail.map((card) => (
                             <RailCard key={card.href} card={card} />

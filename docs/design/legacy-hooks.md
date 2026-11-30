@@ -29,7 +29,7 @@ Tokens examined: 672 class names (plus 9 dynamic prefixes and 7 extractor-noise 
 - `templates/**` (compiled HTML) and `dist/` are generated from the TSX and were not treated as consumers. Fixture strings in `scripts/**` tests were ignored.
 - REQUIRED rows whose only consumer is a Tailwind arbitrary variant (`TSX-variant`) are required only as long as that variant stays; if the variant is rewritten to target another element, the class becomes DEAD.
 - Extractor noise removed (variant strings compared in code, not classes): `group`, `generic`, `default`, `class`, `checkbox`, `radio`, `primary`.
-- Names from the task brief that are not literal class tokens in the TSX any more: `row`, `form-radio` (built as `form-${kind}` in `src/server/formParts.tsx:73`), `form-margin` (a CSS variable, `--sv-form-margin`). `_tailwind.scss` and `assets/scss/settings/_settings-global.scss` were being edited by another session while this audit ran, so SCSS line numbers can drift.
+- Names from the task brief that are not literal class tokens in the TSX any more: `row`, `form-radio` (built as `form-${kind}` in `src/server/formParts.tsx:73`), `form-margin` (a CSS variable, `--sass-form-margin`). `_tailwind.scss` and `assets/scss/settings/_settings-global.scss` were being edited by another session while this audit ran, so SCSS line numbers can drift.
 
 ## Dynamic class prefixes (built at render time)
 

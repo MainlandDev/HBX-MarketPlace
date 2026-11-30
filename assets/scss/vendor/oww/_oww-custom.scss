@@ -2,66 +2,66 @@
 // Ported from the pulled theme's assets/scss/_theme-custom.scss ("OWW CUSTOMISATION"). The store's region HTML depends on these class hooks.
 // Bible rule: store-owned markup is styled by class hook here; theme-owned markup uses Tailwind in the TSX.
 
-// Legacy custom-property names the merchant widgets read, mapped to the new theme's --sv-* bridge (assets/scss/settings/global/_css-vars.scss).
+// Legacy custom-property names the merchant widgets read, mapped to the new theme's --config-* and --sass-* bridge (assets/scss/settings/global/_css-vars.scss).
 // Radius and shadow were SCSS variables in the old theme and are not bridged: values below are the rendered ones.
 :root {
     --globalRadius: 12px;
     --globalRadiusSmall: 6px;
-    --globalMaxWidth: var(--sv-layout-widthMax);
-    --globalPadding: var(--sv-spacing-half);
-    --globalContainerPadding: var(--sv-container-padding);
-    --globalGap: var(--sv-spacing-half);
+    --globalMaxWidth: var(--sass-layout-widthMax);
+    --globalPadding: var(--sass-spacing-half);
+    --globalContainerPadding: var(--sass-container-padding);
+    --globalGap: var(--sass-spacing-half);
     --global-shadow: 0 1px 3px rgb(0 0 0 / 0.15);
 
-    --spacing-single: var(--sv-spacing-single);
-    --spacing-double: var(--sv-spacing-double);
-    --spacing-half: var(--sv-spacing-half);
-    --spacing-third: var(--sv-spacing-third);
-    --spacing-quarter: var(--sv-spacing-quarter);
-    --spacing-fifth: var(--sv-spacing-fifth);
-    --spacing-sixth: var(--sv-spacing-sixth);
-    --spacing-eighth: var(--sv-spacing-eighth);
+    --spacing-single: var(--sass-spacing-single);
+    --spacing-double: var(--sass-spacing-double);
+    --spacing-half: var(--sass-spacing-half);
+    --spacing-third: var(--sass-spacing-third);
+    --spacing-quarter: var(--sass-spacing-quarter);
+    --spacing-fifth: var(--sass-spacing-fifth);
+    --spacing-sixth: var(--sass-spacing-sixth);
+    --spacing-eighth: var(--sass-spacing-eighth);
 
-    --color-black: var(--sv-color-black);
-    --color-whitesBase: var(--sv-color-whitesBase);
-    --color-grey: var(--sv-color-grey);
-    --color-greyDarkest: var(--sv-color-greyDarkest);
-    --color-greyDarker: var(--sv-color-greyDarker);
-    --color-greyDark: var(--sv-color-greyDark);
-    --color-greyMedium: var(--sv-color-greyMedium);
-    --color-greyLight: var(--sv-color-greyLight);
-    --color-greyLighter: var(--sv-color-greyLighter);
-    --color-greyLightest: var(--sv-color-greyLightest);
-    --color-primary: var(--sv-color-primary);
-    --color-primaryDarker: var(--sv-color-primaryDarker);
-    --color-primaryDark: var(--sv-color-primaryDark);
-    --color-primaryLight: var(--sv-color-primaryLight);
-    --color-secondary: var(--sv-color-secondary);
-    --color-secondaryDarker: var(--sv-color-secondaryDarker);
-    --color-secondaryDark: var(--sv-color-secondaryDark);
-    --color-highlight: var(--sv-color-highlight);
-    --color-highlightDarker: var(--sv-color-highlightDarker);
-    --color-highlightDark: var(--sv-color-highlightDark);
-    --color-errorLight: var(--sv-color-errorLight);
-    --color-info: var(--sv-color-info);
-    --color-infoLight: var(--sv-color-infoLight);
-    --color-successLight: var(--sv-color-successLight);
-    --color-warning: var(--sv-color-warning);
-    --color-warningLight: var(--sv-color-warningLight);
-    --color-textBase: var(--sv-color-textBase);
-    --color-textBase-hover: var(--sv-color-textBase-hover);
-    --color-textBase-active: var(--sv-color-textBase-active);
-    --color-textSecondary: var(--sv-color-textSecondary);
-    --color-textSecondary-hover: var(--sv-color-textSecondary-hover);
-    --color-textSecondary-active: var(--sv-color-textSecondary-active);
-    --color-textLink: var(--sv-color-textLink);
-    --color-textLink-hover: var(--sv-color-textLink-hover);
+    // No --color-black alias: Tailwind's own `text-black` / `bg-black` read --color-black, and the config's color-black is #ffffff (it would turn them white).
+    --color-whitesBase: var(--config-color-whitesBase);
+    --color-grey: var(--config-color-grey);
+    --color-greyDarkest: var(--config-color-greyDarkest);
+    --color-greyDarker: var(--config-color-greyDarker);
+    --color-greyDark: var(--config-color-greyDark);
+    --color-greyMedium: var(--config-color-greyMedium);
+    --color-greyLight: var(--config-color-greyLight);
+    --color-greyLighter: var(--config-color-greyLighter);
+    --color-greyLightest: var(--config-color-greyLightest);
+    --color-primary: var(--config-color-primary);
+    --color-primaryDarker: var(--config-color-primaryDarker);
+    --color-primaryDark: var(--config-color-primaryDark);
+    --color-primaryLight: var(--config-color-primaryLight);
+    --color-secondary: var(--config-color-secondary);
+    --color-secondaryDarker: var(--config-color-secondaryDarker);
+    --color-secondaryDark: var(--config-color-secondaryDark);
+    --color-highlight: var(--config-color-highlight);
+    --color-highlightDarker: var(--config-color-highlightDarker);
+    --color-highlightDark: var(--config-color-highlightDark);
+    --color-errorLight: var(--config-color-errorLight);
+    --color-info: var(--config-color-info);
+    --color-infoLight: var(--config-color-infoLight);
+    --color-successLight: var(--config-color-successLight);
+    --color-warning: var(--config-color-warning);
+    --color-warningLight: var(--config-color-warningLight);
+    --color-textBase: var(--config-color-textBase);
+    --color-textBase-hover: var(--config-color-textBase-hover);
+    --color-textBase-active: var(--config-color-textBase-active);
+    --color-textSecondary: var(--config-color-textSecondary);
+    --color-textSecondary-hover: var(--config-color-textSecondary-hover);
+    --color-textSecondary-active: var(--sass-color-textSecondary-active);
+    --color-textLink: var(--config-color-textLink);
+    --color-textLink-hover: var(--config-color-textLink-hover);
 }
 
 // =============================================================================
 // OWW CUSTOMISATION  - JDS - Sale Price - Color Primary (CSS)
     .price--sale:not(#pseudoID) {
-        color: var(--sv-color-primary);
+        color: var(--config-color-primary);
     }
 
 
@@ -526,10 +526,10 @@
 // OWW CUSTOMISATION  - JDS - ckswiper custom carousels (CSS)
 
     :root {
-        --cks-bgColor: var(--color-white);
+        --cks-bgColor: var(--config-token-white);
         --cks-textColor: var(--color-primary);
-        --cks-btnColor: var(--color-white);
-        --cks-btnHover: var(--color-white);
+        --cks-btnColor: var(--config-token-white);
+        --cks-btnHover: var(--config-token-white);
         --cks-globalProductTileMinWidth: 150px;
     }
     /* SWIPERCSS - START */

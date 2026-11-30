@@ -10,7 +10,7 @@ export default (_props: PartialProps) => {
         <$If
             test={settings.shop_by_price_visibility}
             $then={() => (
-                <div className="sidebarBlock [[class~=sidebarBlock]+&]:mt-single-third [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--sv-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-single-third">
+                <div className="sidebarBlock [[class~=sidebarBlock]+&]:mt-(--sass-spacing-single-third) [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--config-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-(--sass-spacing-single-third)">
                     <h2 className="sidebarBlock-heading heading-price mt-0 text-[15px] [text-transform:inherit] medium:-mt-[12px]" data-shop-by-price={""}>
                         <$Lang keyName={$string("category.shop_by_price")} />
                     </h2>
@@ -18,7 +18,7 @@ export default (_props: PartialProps) => {
                     <FacetedSearchRangeForm shop_by_price={settings.shop_by_price_visibility} />
 
                     <div className="reset-filters [&:not([style*=block])]:[display:none]">
-                        <a href={$pointer("category.url")} className="navList-action reset-btn no-underline [:where(&)]:text-(--sv-navList-action-color) [:where(&)]:text-(length:--sv-navList-action-fontSize) [:where(&)]:py-eighth [:where(&)]:px-0 [:where(&)]:[display:block] [:where(&:is(:hover,:focus))]:text-(--sv-anchor-font-color-hover)">
+                        <a href={$pointer("category.url")} className="navList-action reset-btn no-underline [:where(&)]:text-(--config-navList-action-color) [:where(&)]:text-(length:--sass-navList-action-fontSize) [:where(&)]:py-(--sass-spacing-eighth) [:where(&)]:px-0 [:where(&)]:[display:block] [:where(&:is(:hover,:focus))]:text-(--sass-anchor-font-color-hover)">
                             <$Lang keyName={$string("category.reset")} />
                         </a>{" "}
                         <span className="reset-message aria-description--hidden absolute top-0 left-0 -ml-[10000px] size-px overflow-hidden">

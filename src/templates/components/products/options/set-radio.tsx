@@ -15,8 +15,8 @@ export default (_props: PartialProps) => {
     const id = $pointer("id");
     const required = $pointer("required");
     return (
-        <FormField className="[&_.unavailable]:opacity-[calc(var(--sv-productOptions-disable-opacity)*2)] [&_.unavailable]:line-through" data-product-attribute="set-radio" role="radiogroup" aria-labelledby={`radio-group-label-${id}`}>
-            <FormLabel className="form-label--alternate form-label--inlineSmall mb-half text-smallest font-(family-name:--sv-fontFamily-headings) [&_small]:float-none [&_small]:mt-quarter [&_small]:ml-quarter [&_small]:text-text-secondary [&_small]:font-normal [&_small]:normal-case [&_small]:[font-size:inherit]" id={`radio-group-label-${id}`}>
+        <FormField className="[&_.unavailable]:opacity-[calc(var(--sass-productOptions-disable-opacity)*2)] [&_.unavailable]:line-through" data-product-attribute="set-radio" role="radiogroup" aria-labelledby={`radio-group-label-${id}`}>
+            <FormLabel className="form-label--alternate form-label--inlineSmall mb-(--sass-spacing-half) text-(length:--config-fontSize-smallest) font-(family-name:--sass-fontFamily-headings) [&_small]:float-none [&_small]:mt-(--sass-spacing-quarter) [&_small]:ml-(--sass-spacing-quarter) [&_small]:text-(--config-color-textSecondary) [&_small]:font-normal [&_small]:normal-case [&_small]:[font-size:inherit]" id={`radio-group-label-${id}`}>
                 {$pointer("display_name")}:{" "}
                 <RequirenessMsg />
             </FormLabel>
@@ -32,7 +32,7 @@ export default (_props: PartialProps) => {
                                 attributes: `name="attribute[${id}]" value="" checked="${$If({test: $pointer("defaultValue"), operator: $string("=="), rvalue: $string(""), $then: () => "checked"})}"`,
                             }}
                         />{" "}
-                        <FormLabel check="radio" className="[&_small]:float-right [&_small]:mt-quarter" htmlFor={`attribute_radio_${id}_none`}>
+                        <FormLabel check="radio" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor={`attribute_radio_${id}_none`}>
                             <$Lang keyName={$string("products.none")} />
                         </FormLabel>{" "}
                     </>
@@ -50,7 +50,7 @@ export default (_props: PartialProps) => {
                                 attributes: `name="attribute[${id}]" value="${item.id}"${$If({test: item.selected, $then: () => " checked data-default"})}${$If({test: required, $then: () => " required"})}`,
                             }}
                         />{" "}
-                        <FormLabel check="radio" data-product-attribute-value={item.id} className="[&_small]:float-right [&_small]:mt-quarter" htmlFor={`attribute_radio_${id}_${item.id}`}>
+                        <FormLabel check="radio" data-product-attribute-value={item.id} className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor={`attribute_radio_${id}_${item.id}`}>
                             {item.label}
                         </FormLabel>{" "}
                     </>

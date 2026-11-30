@@ -4,7 +4,7 @@ import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
 import {$add, $Each, $number, $pointer} from "@mainlanddev/hbx-bigcommerce";
 
 export default (_props: PartialProps) => (
-    <ul className="productList m-half [list-style-type:none] [&_.product+.product]:mt-[calc(var(--sv-spacing-base)*4)]">
+    <ul className="productList m-(--sass-spacing-half) [list-style-type:none] [&_.product+.product]:mt-[calc(var(--sass-spacing-base)*4)]">
         <$Each
             list={$pointer<unknown[]>("products")}
             $then={() => (

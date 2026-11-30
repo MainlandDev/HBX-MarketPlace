@@ -7,7 +7,7 @@ import {FormField, FormLabel, FormSelect} from "../../../../server/formParts.tsx
 
 export default (_props: PartialProps) => (
     <FormField id={$pointer("id")} data-validation={$pointer("validation")} dangerouslyInlineAttributes={{attributes: `${$ifAttribute("data-type", "private_id")}`}}>
-        <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor={$pointer("id")}>
+        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor={$pointer("id")}>
             {$pointer("label")}
             <$If test={$pointer("required")} $then={() => <small><$Lang keyName={$string("common.required")} /></small>} />
         </FormLabel>

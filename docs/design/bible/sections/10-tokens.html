@@ -6,16 +6,16 @@
 <div class="callout">
 <p><strong>Brand red <code>#EE0700</code> is kept exactly</strong> (header colour on the live site). Measured contrast: black on red is 4.67:1; white on red is 4.50:1, an AA pass by 0.0008 and not AAA for either. Because the white margin is that thin, anti-aliasing or any opacity can tip it under.</p>
 <ul>
-<li>Default to black text (<code>--color-on-brand</code>) on red.</li>
+<li>Default to black text (<code>--config-token-on-brand</code>) on red.</li>
 <li>White on red only for large or bold text, never for small body text or thin icons.</li>
-<li>Red text or links on light surfaces use <code>--color-brand-text</code>, a darker red. Plain <code>#EE0700</code> on white is also only 4.50:1.</li>
+<li>Red text or links on light surfaces use <code>--config-token-brand-text</code>, a darker red. Plain <code>#EE0700</code> on white is also only 4.50:1.</li>
 <li>Never place red text on the red surface, or pale text on amber.</li>
 </ul>
 </div>
 
 <div class="grid-2">
 <div class="sample"><p><span class="btn">Black on red</span> Default button</p></div>
-<div class="sample"><p><span class="btn" style="color:var(--color-white);border-color:var(--color-white)"><strong>White on red, bold only</strong></span></p></div>
+<div class="sample"><p><span class="btn" style="color:var(--config-token-white);border-color:var(--config-token-white)"><strong>White on red, bold only</strong></span></p></div>
 </div>
 
 <h3 id="contrast">Contrast</h3>
@@ -24,13 +24,13 @@
 <h3 id="type">Type</h3>
 <p>Interim stack: <code>Poppins</code> then the system UI stack. The final font is decided later from Google fonts and default system fonts; whichever is chosen is self-hosted as a subset woff2 with <code>font-display: swap</code>. Base is 16px/24px; sizes are <code>rem</code> so user font settings and 400% zoom work.</p>
 <div class="sample">
-<p style="font-size:var(--font-size-3xl);margin:0">3xl 2.25rem, page title</p>
-<p style="font-size:var(--font-size-2xl);margin:0">2xl 1.75rem, section heading</p>
-<p style="font-size:var(--font-size-xl);margin:0">xl 1.375rem, card heading</p>
-<p style="font-size:var(--font-size-lg);margin:0">lg 1.125rem, lede</p>
+<p style="font-size:var(--config-token-font-size-3xl);margin:0">3xl 2.25rem, page title</p>
+<p style="font-size:var(--config-token-font-size-2xl);margin:0">2xl 1.75rem, section heading</p>
+<p style="font-size:var(--config-token-font-size-xl);margin:0">xl 1.375rem, card heading</p>
+<p style="font-size:var(--config-token-font-size-lg);margin:0">lg 1.125rem, lede</p>
 <p style="margin:0">base 1rem, body text on a 1.5 line height</p>
-<p style="font-size:var(--font-size-sm);margin:0">sm 0.875rem, secondary and captions</p>
-<p style="font-size:var(--font-size-xs);margin:0">xs 0.75rem, legal only; never for essential information</p>
+<p style="font-size:var(--config-token-font-size-sm);margin:0">sm 0.875rem, secondary and captions</p>
+<p style="font-size:var(--config-token-font-size-xs);margin:0">xs 0.75rem, legal only; never for essential information</p>
 </div>
 
 <h3 id="space-radius-motion">Space, radius and motion</h3>
@@ -42,12 +42,36 @@
 <tr><th scope="row">Motion</th><td>fast 120ms, base 200ms, slow 400ms</td><td>All durations become 0ms under <code>prefers-reduced-motion</code>. Motion never carries meaning alone.</td></tr>
 </tbody>
 </table>
-<div class="sample" style="display:flex;gap:var(--space-4);flex-wrap:wrap">
-<span class="btn" style="border-radius:var(--radius-sm)">sm</span>
-<span class="btn" style="border-radius:var(--radius-md)">md</span>
-<span class="btn" style="border-radius:var(--radius-lg)">lg</span>
-<span class="btn" style="border-radius:var(--radius-pill)">pill</span>
+<div class="sample" style="display:flex;gap:var(--config-token-space-4);flex-wrap:wrap">
+<span class="btn" style="border-radius:var(--config-token-radius-sm)">sm</span>
+<span class="btn" style="border-radius:var(--config-token-radius-md)">md</span>
+<span class="btn" style="border-radius:var(--config-token-radius-lg)">lg</span>
+<span class="btn" style="border-radius:var(--config-token-radius-pill)">pill</span>
 </div>
 
 <h3 id="config-mapping">Theme config mapping</h3>
 <p>Core colours are exposed in <code>config.json</code> so the store admin can adjust them; <code>node scripts/generate-design-tokens.mjs</code> reports where config defaults differ from these tokens. Contrast is re-checked at build, so a bad admin choice must also be caught by the in-theme guard (to be specified in the implementation brief).</p>
+
+<h3 id="variable-naming">Variable naming and utility syntax</h3>
+<p>Every value that comes from a variable is named by where it comes from, and is called in the markup with the literal variable. The name tells you whether the value can be edited in the theme config or is calculated, and the call site shows which variable a utility reads. Named shortcuts such as <code>p-half</code>, <code>bg-primary</code> or <code>text-small</code> do not exist, so there is one way to write each value.</p>
+<table class="plain">
+<thead><tr><th scope="col">Prefix</th><th scope="col">Meaning</th><th scope="col">Where it is written</th><th scope="col">Example</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>--config-*</code></th><td>A value assigned directly from the theme config, with no calculation: a setting in <code>config.json</code> or a token in <code>tokens.json</code>.</td><td>Generated by <code>npm run generate-bridge</code> (settings) and <code>npm run generate-design-tokens</code> (tokens, as <code>--config-token-*</code>).</td><td><code>--config-color-primary</code>, <code>--config-token-brand</code></td></tr>
+<tr><th scope="row"><code>--sass-*</code></th><td>A value derived or calculated in Sass or CSS: a spacing scale step, a sum of two of them, a default with a fallback, a size parsed from a string.</td><td>Generated by <code>npm run generate-bridge</code>, plus the hand-written <code>_derived-vars.scss</code>.</td><td><code>--sass-spacing-half</code>, <code>--sass-spacing-single-third</code></td></tr>
+</tbody>
+</table>
+<p>A <code>$variable</code> is <code>config</code> only when its declaration is a bare <code>stencilColor("key")</code> (or <code>stencilNumber</code>, <code>stencilString</code>, <code>stencilFontFamily</code>, <code>stencilFontWeight</code>); anything else is <code>sass</code>. Never hand-write a <code>--config-*</code> or <code>--sass-*</code> property in a template: add the value to the settings or to <code>_derived-vars.scss</code> so it has one source.</p>
+<h4>Calling a utility</h4>
+<p>Use the literal form, the variable in parentheses. Where a utility prefix could mean more than one property, add the type hint that Tailwind reads.</p>
+<table class="plain">
+<thead><tr><th scope="col">Write</th><th scope="col">Not</th><th scope="col">Why</th></tr></thead>
+<tbody>
+<tr><td><code>p-(--sass-spacing-half)</code></td><td><code>p-half</code></td><td>The variable is visible where it is used.</td></tr>
+<tr><td><code>bg-(--config-color-primary)</code></td><td><code>bg-primary</code></td><td>The reader can see it is a merchant colour.</td></tr>
+<tr><td><code>text-(length:--config-fontSize-small)</code></td><td><code>text-small</code></td><td><code>text-</code> is colour or size; <code>length:</code> picks size.</td></tr>
+<tr><td><code>rounded-(--sass-radius-card)</code></td><td><code>rounded-card</code></td><td>One spelling for every bound value.</td></tr>
+<tr><td><code>medium:-mx-(--sass-spacing-gutter-half)</code></td><td><code>-mx-gutter-half</code></td><td>Variants and a leading minus sit outside the parentheses.</td></tr>
+</tbody>
+</table>
+<p>Breakpoints stay named (<code>medium:</code>, <code>large:</code>) because a media query cannot read a custom property; they are the only theme entries. <code>scripts/tailwind/theme.test.mjs</code> fails when a named utility for a bound value, or the old <code>--sv-*</code> prefix, appears in the source.</p>

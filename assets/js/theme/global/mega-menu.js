@@ -4,7 +4,7 @@ const OPEN_CLASS = 'is-touch-open';
 const TRIGGER = '[data-nav-mega] > button';
 
 // Panels are fixed to the viewport edges, starting under the nav row and ending at the viewport bottom.
-// --sv-nav-panel-top is that nav row's bottom edge (see HeaderNavigation.tsx); it moves while a banner above the header scrolls away.
+// --sass-nav-panel-top is that nav row's bottom edge (see HeaderNavigation.tsx); it moves while a banner above the header scrolls away.
 function syncPanelTop() {
     const nav = document.querySelector('.navPages-container');
 
@@ -15,7 +15,7 @@ function syncPanelTop() {
     let frame = 0;
     const update = () => {
         frame = 0;
-        document.documentElement.style.setProperty('--sv-nav-panel-top', `${Math.round(nav.getBoundingClientRect().bottom)}px`);
+        document.documentElement.style.setProperty('--sass-nav-panel-top', `${Math.round(nav.getBoundingClientRect().bottom)}px`);
     };
     const schedule = () => {
         if (!frame) frame = window.requestAnimationFrame(update);

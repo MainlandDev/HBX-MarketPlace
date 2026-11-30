@@ -2,7 +2,7 @@
 // COMPONENT SETTINGS
 // =============================================================================
 // Colour map, carousel, Foundation and Stencil component variables. Loaded after the defaults block at the end of _settings-global.scss so these values win.
-// The bridge (npm run generate-bridge) re-emits the variables the markup reads as --sv-* custom properties; the rest feed those values.
+// The bridge (npm run generate-bridge) re-emits the variables the markup reads as --config-* and --sass-* custom properties; the rest feed those values.
 
 // Colour map
 // Named colour lookups (`colorMap`, link colours) built from the palette.

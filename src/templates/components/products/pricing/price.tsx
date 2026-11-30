@@ -45,10 +45,10 @@ If you are making a change here or in price-range.html, you probably want to mak
                     attributes: `${$Unless({test: price.rrp_with_tax, $then: () => $raw('style="display: none;"')})}`,
                 }}
             >
-                <span className="mr-[4px] text-[14px] text-ink-muted">
+                <span className="mr-[4px] text-[14px] text-(--config-token-ink-muted)">
                     <ProductsPriceLabel label_value={settings["pdp-retail-price-label"]} fallback={$lang($string("page_builder.pdp-retail-price-label"))} />
                 </span>
-                <span data-product-rrp-with-tax={""} className="price price--rrp text-[20px] text-ink-muted line-through">
+                <span data-product-rrp-with-tax={""} className="price price--rrp text-[20px] text-(--config-token-ink-muted) line-through">
                     {price.rrp_with_tax.formatted}
                 </span>
             </div>
@@ -85,7 +85,7 @@ If you are making a change here or in price-range.html, you probably want to mak
                 />
             </div>
             <div
-                className={`price-section price-section--withoutTax rrp-price--withoutTax${$If({test: price.with_tax, $then: () => " price-section--minor text-grey-light"})}`}
+                className={`price-section price-section--withoutTax rrp-price--withoutTax${$If({test: price.with_tax, $then: () => " price-section--minor text-(--config-color-greyLight)"})}`}
                 dangerouslyInlineAttributes={{
                     attributes: `${$Unless({test: price.rrp_without_tax, $then: () => $raw('style="display: none;"')})}`,
                 }}
@@ -98,7 +98,7 @@ If you are making a change here or in price-range.html, you probably want to mak
                 </span>
             </div>
             <div
-                className={`price-section price-section--withoutTax non-sale-price--withoutTax${$If({test: price.with_tax, $then: () => " price-section--minor text-grey-light"})}`}
+                className={`price-section price-section--withoutTax non-sale-price--withoutTax${$If({test: price.with_tax, $then: () => " price-section--minor text-(--config-color-greyLight)"})}`}
                 dangerouslyInlineAttributes={{
                     attributes: `${$Unless({test: price.non_sale_price_without_tax, $then: () => $raw('style="display: none;"')})}`,
                 }}
@@ -117,7 +117,7 @@ If you are making a change here or in price-range.html, you probably want to mak
                 <span className="price-now-label" dangerouslyInlineAttributes={{attributes: `${$Unless({test: price.non_sale_price_without_tax, $then: () => $raw('style="display: none;"')})}`}}>
                     <ProductsPriceLabel label_value={settings["pdp-sale-price-label"]} fallback={$lang($string("page_builder.pdp-sale-price-label"))} />
                 </span>
-                <span data-product-price-without-tax={""} className={`price${$If({test: price.with_tax, $then: () => " price-section--minor text-grey-light"})}`}>
+                <span data-product-price-without-tax={""} className={`price${$If({test: price.with_tax, $then: () => " price-section--minor text-(--config-color-greyLight)"})}`}>
                     {price.without_tax.formatted}
                 </span>
                 <$If

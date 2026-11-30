@@ -7,13 +7,13 @@ export default () => (
     <$Page
         blocks={{
             page: () => (
-                <div className="account mb-single">
+                <div className="account mb-(--sass-spacing-single)">
                     <$If
                         test={$pointer("settings.show_wishlist")}
                         $then={() => (
                             <>
                                 <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                                <h1 className="page-heading mx-0 mt-0 mb-double text-center">
+                                <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
                                     <$If
                                         test={$pointer("forms.wishlist.id")}
                                         $then={() => <$Lang keyName={$string("account.wishlists.edit")} />}
@@ -27,7 +27,7 @@ export default () => (
                                     />
                                 </h1>
                                 <AccountNavigation account_page={$string("wishlists")} />
-                                <div className="rounded-card border-[0.8px] border-solid border-ink-border bg-white p-[12px] text-ink shadow-[0_3px_5px_var(--color-ink-border)]"><AccountAddWishlist /></div>
+                                <div className="rounded-(--sass-radius-card) border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)]"><AccountAddWishlist /></div>
                             </>
                         )}
                     />

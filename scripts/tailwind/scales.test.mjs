@@ -37,31 +37,31 @@ describe("breakpoints", () => {
 
 describe("spacing and type scales", () => {
     it("maps the theme's spacing keys to the bridged variables", async () => {
-        const css = await compile(["p-single", "mt-half", "gap-quarter"]);
-        expect(css).toContain("padding: var(--sv-spacing-single)");
-        expect(css).toContain("margin-top: var(--sv-spacing-half)");
-        expect(css).toContain("gap: var(--sv-spacing-quarter)");
+        const css = await compile(["p-(--sass-spacing-single)", "mt-(--sass-spacing-half)", "gap-(--sass-spacing-quarter)"]);
+        expect(css).toContain("padding: var(--sass-spacing-single)");
+        expect(css).toContain("margin-top: var(--sass-spacing-half)");
+        expect(css).toContain("gap: var(--sass-spacing-quarter)");
     });
 
-    it("maps the theme's font sizes without touching line-height", async () => {
-        const css = await compile(["text-small", "text-tiny"]);
-        expect(css).toContain("font-size: var(--sv-fontSize-small)");
-        expect(css).toContain("font-size: var(--sv-fontSize-tiny)");
-        expect(css).not.toMatch(/\.text-small\s*\{[^}]*line-height/);
+    it("calls the theme's font sizes as a typed length, without touching line-height", async () => {
+        const css = await compile(["text-(length:--config-fontSize-small)", "text-(length:--sass-fontSize-tiny)"]);
+        expect(css).toContain("font-size: var(--config-fontSize-small)");
+        expect(css).toContain("font-size: var(--sass-fontSize-tiny)");
+        expect(css).not.toMatch(/fontSize-small\\\)\s*\{[^}]*line-height/);
     });
 });
 
 describe("JS state class variants", () => {
     it("styles an element that Foundation/theme JS marks with .is-open or .is-active, without changing the JS", async () => {
-        const css = await compile(["is-open:p-half", "is-active:text-small"]);
-        expect(css).toMatch(/is-open\\:p-half[^{]*\.is-open[^{]*\{[^}]*padding: var\(--sv-spacing-half\)/);
-        expect(css).toMatch(/is-active\\:text-small[^{]*\.is-active[^{]*\{[^}]*font-size: var\(--sv-fontSize-small\)/);
+        const css = await compile(["is-open:p-(--sass-spacing-half)", "is-active:text-(length:--config-fontSize-small)"]);
+        expect(css).toMatch(/is-open\\:p-\\\(--sass-spacing-half\\\)[^{]*\.is-open[^{]*\{[^}]*padding: var\(--sass-spacing-half\)/);
+        expect(css).toMatch(/is-active\\:text-\\\(length\\:--config-fontSize-small\\\)[^{]*\.is-active[^{]*\{[^}]*font-size: var\(--config-fontSize-small\)/);
     });
 });
 
 describe("merchant settings bridge", () => {
     it("exposes a stencil setting read directly in the SCSS as a custom property utilities can use", async () => {
-        const css = await compile(["text-(--sv-setting-optimizedCheckout-link-color)"]);
-        expect(css).toContain("color: var(--sv-setting-optimizedCheckout-link-color)");
+        const css = await compile(["text-(--config-setting-optimizedCheckout-link-color)"]);
+        expect(css).toContain("color: var(--config-setting-optimizedCheckout-link-color)");
     });
 });

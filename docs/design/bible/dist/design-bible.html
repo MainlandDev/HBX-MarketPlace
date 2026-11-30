@@ -8,106 +8,109 @@
 <style>
 :root {
     color-scheme: light dark;
-    --color-brand: #EE0700;
-    --color-brand-dark: #B30000;
-    --color-ink: #000000;
-    --color-ink-muted: #454545;
-    --color-ink-border: #DDDDDD;
-    --color-white: #FFFFFF;
-    --color-on-brand: #000000;
-    --color-brand-text: #BE0600;
-    --color-bg: #F2F2F2;
-    --color-surface: #FFFFFF;
-    --color-text: #000000;
-    --color-text-muted: #454545;
-    --color-border: #DDDDDD;
-    --color-link: #0023A3;
-    --color-focus: #1F4FFF;
-    --color-accent-amber: #FBBE24;
-    --color-accent-blue: #1F4FFF;
-    --color-accent-navy: #0023A3;
-    --color-tint: #E5EBFF;
-    --color-on-amber: #000000;
-    --color-success: #006B05;
-    --color-error: #B3202A;
-    --font-stack: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    --font-size-base: 1rem;
-    --line-height-base: 1.5;
-    --font-size-xs: 0.75rem;
-    --font-size-sm: 0.875rem;
-    --font-size-base: 1rem;
-    --font-size-lg: 1.125rem;
-    --font-size-xl: 1.375rem;
-    --font-size-2xl: 1.75rem;
-    --font-size-3xl: 2.25rem;
-    --space-1: 0.25rem;
-    --space-2: 0.5rem;
-    --space-3: 0.75rem;
-    --space-4: 1rem;
-    --space-5: 1.5rem;
-    --space-6: 2rem;
-    --space-7: 3rem;
-    --space-8: 4rem;
-    --radius-sm: 0.25rem;
-    --radius-md: 0.5rem;
-    --radius-lg: 1rem;
-    --radius-pill: 999px;
-    --motion-fast: 120ms;
-    --motion-base: 200ms;
-    --motion-slow: 400ms;
+    --config-token-brand: #EE0700;
+    --config-token-brand-dark: #B30000;
+    --config-token-ink: #000000;
+    --config-token-ink-muted: #454545;
+    --config-token-ink-border: #DDDDDD;
+    --config-token-ink-brand: #BE0600;
+    --config-token-white: #FFFFFF;
+    --config-token-on-brand: #000000;
+    --config-token-brand-text: #BE0600;
+    --config-token-bg: #F2F2F2;
+    --config-token-surface: #FFFFFF;
+    --config-token-text: #000000;
+    --config-token-text-muted: #454545;
+    --config-token-border: #DDDDDD;
+    --config-token-link: #0023A3;
+    --config-token-focus: #1F4FFF;
+    --config-token-accent-amber: #FBBE24;
+    --config-token-accent-blue: #1F4FFF;
+    --config-token-accent-navy: #0023A3;
+    --config-token-tint: #E5EBFF;
+    --config-token-on-amber: #000000;
+    --config-token-success: #006B05;
+    --config-token-error: #B3202A;
+    --config-token-font-stack: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --config-token-font-size-base: 1rem;
+    --config-token-line-height-base: 1.5;
+    --config-token-font-size-xs: 0.75rem;
+    --config-token-font-size-sm: 0.875rem;
+    --config-token-font-size-base: 1rem;
+    --config-token-font-size-lg: 1.125rem;
+    --config-token-font-size-xl: 1.375rem;
+    --config-token-font-size-2xl: 1.75rem;
+    --config-token-font-size-3xl: 2.25rem;
+    --config-token-space-1: 0.25rem;
+    --config-token-space-2: 0.5rem;
+    --config-token-space-3: 0.75rem;
+    --config-token-space-4: 1rem;
+    --config-token-space-5: 1.5rem;
+    --config-token-space-6: 2rem;
+    --config-token-space-7: 3rem;
+    --config-token-space-8: 4rem;
+    --config-token-radius-sm: 0.25rem;
+    --config-token-radius-md: 0.5rem;
+    --config-token-radius-lg: 1rem;
+    --config-token-radius-pill: 999px;
+    --config-token-motion-fast: 120ms;
+    --config-token-motion-base: 200ms;
+    --config-token-motion-slow: 400ms;
 }
 
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-        --color-brand: #EE0700;
-        --color-brand-dark: #B30000;
-        --color-ink: #000000;
-        --color-ink-muted: #454545;
-        --color-ink-border: #DDDDDD;
-        --color-white: #FFFFFF;
-        --color-on-brand: #000000;
-        --color-brand-text: #FF7A73;
-        --color-bg: #121212;
-        --color-surface: #1E1E1E;
-        --color-text: #F2F2F2;
-        --color-text-muted: #C4C4C4;
-        --color-border: #3A3A3A;
-        --color-link: #9DB2FF;
-        --color-focus: #FBBE24;
-        --color-accent-amber: #FBBE24;
-        --color-accent-blue: #9DB2FF;
-        --color-accent-navy: #C2CEFF;
-        --color-tint: #1B2340;
-        --color-on-amber: #000000;
-        --color-success: #7BD87F;
-        --color-error: #FF8A91;
+        --config-token-brand: #EE0700;
+        --config-token-brand-dark: #B30000;
+        --config-token-ink: #000000;
+        --config-token-ink-muted: #454545;
+        --config-token-ink-border: #DDDDDD;
+        --config-token-ink-brand: #BE0600;
+        --config-token-white: #FFFFFF;
+        --config-token-on-brand: #000000;
+        --config-token-brand-text: #FF7A73;
+        --config-token-bg: #121212;
+        --config-token-surface: #1E1E1E;
+        --config-token-text: #F2F2F2;
+        --config-token-text-muted: #C4C4C4;
+        --config-token-border: #3A3A3A;
+        --config-token-link: #9DB2FF;
+        --config-token-focus: #FBBE24;
+        --config-token-accent-amber: #FBBE24;
+        --config-token-accent-blue: #9DB2FF;
+        --config-token-accent-navy: #C2CEFF;
+        --config-token-tint: #1B2340;
+        --config-token-on-amber: #000000;
+        --config-token-success: #7BD87F;
+        --config-token-error: #FF8A91;
     }
 }
 
 :root[data-theme="dark"] {
     color-scheme: dark;
-    --color-brand: #EE0700;
-    --color-brand-dark: #B30000;
-    --color-ink: #000000;
-    --color-ink-muted: #454545;
-    --color-ink-border: #DDDDDD;
-    --color-white: #FFFFFF;
-    --color-on-brand: #000000;
-    --color-brand-text: #FF7A73;
-    --color-bg: #121212;
-    --color-surface: #1E1E1E;
-    --color-text: #F2F2F2;
-    --color-text-muted: #C4C4C4;
-    --color-border: #3A3A3A;
-    --color-link: #9DB2FF;
-    --color-focus: #FBBE24;
-    --color-accent-amber: #FBBE24;
-    --color-accent-blue: #9DB2FF;
-    --color-accent-navy: #C2CEFF;
-    --color-tint: #1B2340;
-    --color-on-amber: #000000;
-    --color-success: #7BD87F;
-    --color-error: #FF8A91;
+    --config-token-brand: #EE0700;
+    --config-token-brand-dark: #B30000;
+    --config-token-ink: #000000;
+    --config-token-ink-muted: #454545;
+    --config-token-ink-border: #DDDDDD;
+    --config-token-ink-brand: #BE0600;
+    --config-token-white: #FFFFFF;
+    --config-token-on-brand: #000000;
+    --config-token-brand-text: #FF7A73;
+    --config-token-bg: #121212;
+    --config-token-surface: #1E1E1E;
+    --config-token-text: #F2F2F2;
+    --config-token-text-muted: #C4C4C4;
+    --config-token-border: #3A3A3A;
+    --config-token-link: #9DB2FF;
+    --config-token-focus: #FBBE24;
+    --config-token-accent-amber: #FBBE24;
+    --config-token-accent-blue: #9DB2FF;
+    --config-token-accent-navy: #C2CEFF;
+    --config-token-tint: #1B2340;
+    --config-token-on-amber: #000000;
+    --config-token-success: #7BD87F;
+    --config-token-error: #FF8A91;
 }
 
 :root[data-theme="light"] {
@@ -116,118 +119,119 @@
 
 @media (prefers-reduced-motion: reduce) {
     :root {
-        --motion-fast: 0ms;
-        --motion-base: 0ms;
-        --motion-slow: 0ms;
+        --config-token-motion-fast: 0ms;
+        --config-token-motion-base: 0ms;
+        --config-token-motion-slow: 0ms;
     }
 }
 
 @media print {
     :root, :root:not([data-theme="light"]), :root[data-theme="dark"], :root[data-theme="light"] {
         color-scheme: light;
-        --color-brand: #EE0700;
-        --color-brand-dark: #B30000;
-        --color-ink: #000000;
-        --color-ink-muted: #454545;
-        --color-ink-border: #DDDDDD;
-        --color-white: #FFFFFF;
-        --color-on-brand: #000000;
-        --color-brand-text: #BE0600;
-        --color-bg: #F2F2F2;
-        --color-surface: #FFFFFF;
-        --color-text: #000000;
-        --color-text-muted: #454545;
-        --color-border: #DDDDDD;
-        --color-link: #0023A3;
-        --color-focus: #1F4FFF;
-        --color-accent-amber: #FBBE24;
-        --color-accent-blue: #1F4FFF;
-        --color-accent-navy: #0023A3;
-        --color-tint: #E5EBFF;
-        --color-on-amber: #000000;
-        --color-success: #006B05;
-        --color-error: #B3202A;
+        --config-token-brand: #EE0700;
+        --config-token-brand-dark: #B30000;
+        --config-token-ink: #000000;
+        --config-token-ink-muted: #454545;
+        --config-token-ink-border: #DDDDDD;
+        --config-token-ink-brand: #BE0600;
+        --config-token-white: #FFFFFF;
+        --config-token-on-brand: #000000;
+        --config-token-brand-text: #BE0600;
+        --config-token-bg: #F2F2F2;
+        --config-token-surface: #FFFFFF;
+        --config-token-text: #000000;
+        --config-token-text-muted: #454545;
+        --config-token-border: #DDDDDD;
+        --config-token-link: #0023A3;
+        --config-token-focus: #1F4FFF;
+        --config-token-accent-amber: #FBBE24;
+        --config-token-accent-blue: #1F4FFF;
+        --config-token-accent-navy: #0023A3;
+        --config-token-tint: #E5EBFF;
+        --config-token-on-amber: #000000;
+        --config-token-success: #006B05;
+        --config-token-error: #B3202A;
     }
 }
 
 /* Design bible styles. Colours, type, space and motion come from the generated token custom properties. */
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: 4.5rem; }
-body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: var(--font-stack); font-size: var(--font-size-base); line-height: var(--line-height-base); }
+body { margin: 0; background: var(--config-token-bg); color: var(--config-token-text); font-family: var(--config-token-font-stack); font-size: var(--config-token-font-size-base); line-height: var(--config-token-line-height-base); }
 img, svg { max-width: 100%; }
-a { color: var(--color-link); text-underline-offset: 0.15em; }
+a { color: var(--config-token-link); text-underline-offset: 0.15em; }
 a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, [tabindex]:focus-visible {
-    outline: 3px solid var(--color-focus); outline-offset: 2px; border-radius: var(--radius-sm);
+    outline: 3px solid var(--config-token-focus); outline-offset: 2px; border-radius: var(--config-token-radius-sm);
 }
 code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
 h1, h2, h3, h4 { line-height: 1.2; }
-h1 { font-size: var(--font-size-3xl); margin: 0 0 var(--space-3); }
-h2 { font-size: var(--font-size-2xl); margin: var(--space-7) 0 var(--space-4); padding-bottom: var(--space-2); border-bottom: 4px solid var(--color-brand); }
-h3 { font-size: var(--font-size-xl); margin: var(--space-5) 0 var(--space-2); }
+h1 { font-size: var(--config-token-font-size-3xl); margin: 0 0 var(--config-token-space-3); }
+h2 { font-size: var(--config-token-font-size-2xl); margin: var(--config-token-space-7) 0 var(--config-token-space-4); padding-bottom: var(--config-token-space-2); border-bottom: 4px solid var(--config-token-brand); }
+h3 { font-size: var(--config-token-font-size-xl); margin: var(--config-token-space-5) 0 var(--config-token-space-2); }
 p, li { max-width: 70ch; }
 
 .sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-.skip { position: absolute; left: var(--space-3); top: -4rem; background: var(--color-surface); color: var(--color-text); padding: var(--space-2) var(--space-4); border-radius: var(--radius-md); z-index: 20; }
-.skip:focus { top: var(--space-3); }
+.skip { position: absolute; left: var(--config-token-space-3); top: -4rem; background: var(--config-token-surface); color: var(--config-token-text); padding: var(--config-token-space-2) var(--config-token-space-4); border-radius: var(--config-token-radius-md); z-index: 20; }
+.skip:focus { top: var(--config-token-space-3); }
 
-.bar { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); padding: var(--space-3) var(--space-5); background: var(--color-brand); color: var(--color-on-brand); font-weight: 600; }
-.theme-toggle { font: inherit; min-height: 2.75rem; padding: 0 var(--space-4); border: 2px solid var(--color-on-brand); border-radius: var(--radius-pill); background: transparent; color: var(--color-on-brand); cursor: pointer; }
-.theme-toggle:focus-visible { outline-color: var(--color-on-brand); }
+.bar { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; gap: var(--config-token-space-4); padding: var(--config-token-space-3) var(--config-token-space-5); background: var(--config-token-brand); color: var(--config-token-on-brand); font-weight: 600; }
+.theme-toggle { font: inherit; min-height: 2.75rem; padding: 0 var(--config-token-space-4); border: 2px solid var(--config-token-on-brand); border-radius: var(--config-token-radius-pill); background: transparent; color: var(--config-token-on-brand); cursor: pointer; }
+.theme-toggle:focus-visible { outline-color: var(--config-token-on-brand); }
 
-.toc { padding: var(--space-4) var(--space-5); background: var(--color-surface); border-bottom: 1px solid var(--color-border); }
-.toc ol { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
-.toc a { display: inline-block; padding: var(--space-1) 0; min-height: 1.5rem; }
+.toc { padding: var(--config-token-space-4) var(--config-token-space-5); background: var(--config-token-surface); border-bottom: 1px solid var(--config-token-border); }
+.toc ol { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--config-token-space-2) var(--config-token-space-4); }
+.toc a { display: inline-block; padding: var(--config-token-space-1) 0; min-height: 1.5rem; }
 
-main { max-width: 72rem; margin: 0 auto; padding: var(--space-6) var(--space-5) var(--space-8); }
+main { max-width: 72rem; margin: 0 auto; padding: var(--config-token-space-6) var(--config-token-space-5) var(--config-token-space-8); }
 main:focus { outline: none; }
-.foot { padding: var(--space-5); text-align: center; color: var(--color-text-muted); }
+.foot { padding: var(--config-token-space-5); text-align: center; color: var(--config-token-text-muted); }
 
-.cover { padding: var(--space-7) 0 var(--space-5); }
-.cover .lede { font-size: var(--font-size-lg); color: var(--color-text-muted); }
-.cover dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--space-1) var(--space-4); }
+.cover { padding: var(--config-token-space-7) 0 var(--config-token-space-5); }
+.cover .lede { font-size: var(--config-token-font-size-lg); color: var(--config-token-text-muted); }
+.cover dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--config-token-space-1) var(--config-token-space-4); }
 .cover dt { font-weight: 600; }
 .cover dd { margin: 0; }
 
-.swatches { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: var(--space-4); }
-.swatch { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); break-inside: avoid; }
-.swatch h3 { margin: 0 0 var(--space-2); font-size: var(--font-size-base); }
-.swatch-pair { display: flex; gap: var(--space-4); }
-.swatch-pair > div { display: grid; gap: var(--space-1); }
-.chip { display: block; width: 5rem; height: 2.5rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border); }
-.swatch-note { font-size: var(--font-size-sm); color: var(--color-text-muted); margin: var(--space-2) 0 0; }
+.swatches { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: var(--config-token-space-4); }
+.swatch { background: var(--config-token-surface); border: 1px solid var(--config-token-border); border-radius: var(--config-token-radius-md); padding: var(--config-token-space-3) var(--config-token-space-4); break-inside: avoid; }
+.swatch h3 { margin: 0 0 var(--config-token-space-2); font-size: var(--config-token-font-size-base); }
+.swatch-pair { display: flex; gap: var(--config-token-space-4); }
+.swatch-pair > div { display: grid; gap: var(--config-token-space-1); }
+.chip { display: block; width: 5rem; height: 2.5rem; border-radius: var(--config-token-radius-sm); border: 1px solid var(--config-token-border); }
+.swatch-note { font-size: var(--config-token-font-size-sm); color: var(--config-token-text-muted); margin: var(--config-token-space-2) 0 0; }
 
-.contrast { width: 100%; border-collapse: collapse; font-size: var(--font-size-sm); background: var(--color-surface); }
-.contrast caption { text-align: left; padding: var(--space-2) 0; color: var(--color-text-muted); }
-.contrast th, .contrast td { text-align: left; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--color-border); }
+.contrast { width: 100%; border-collapse: collapse; font-size: var(--config-token-font-size-sm); background: var(--config-token-surface); }
+.contrast caption { text-align: left; padding: var(--config-token-space-2) 0; color: var(--config-token-text-muted); }
+.contrast th, .contrast td { text-align: left; padding: var(--config-token-space-2) var(--config-token-space-3); border-bottom: 1px solid var(--config-token-border); }
 .contrast-wrap { overflow-x: auto; }
 
 /* Samples used by component and page sections */
-.sample { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: var(--space-4); margin: var(--space-3) 0; break-inside: avoid; }
+.sample { background: var(--config-token-surface); border: 1px solid var(--config-token-border); border-radius: var(--config-token-radius-md); padding: var(--config-token-space-4); margin: var(--config-token-space-3) 0; break-inside: avoid; }
 .sample[data-theme-sample="dark"] { background: #121212; color: #F2F2F2; border-color: #3A3A3A; }
-.component { border-top: 1px solid var(--color-border); padding: var(--space-4) 0; break-inside: avoid-page; }
+.component { border-top: 1px solid var(--config-token-border); padding: var(--config-token-space-4) 0; break-inside: avoid-page; }
 .component > h3 { margin-top: 0; }
-.component dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--space-1) var(--space-4); font-size: var(--font-size-sm); }
+.component dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--config-token-space-1) var(--config-token-space-4); font-size: var(--config-token-font-size-sm); }
 .component dt { font-weight: 600; }
 .component dd { margin: 0; }
-.placeholder { border: 2px dashed var(--color-border); padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); color: var(--color-text-muted); font-size: var(--font-size-sm); }
-.callout { border-left: 6px solid var(--color-brand); background: var(--color-surface); padding: var(--space-3) var(--space-4); margin: var(--space-4) 0; }
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: 2.75rem; padding: 0 var(--space-5); border: 2px solid var(--color-on-brand); border-radius: var(--radius-pill); background: var(--color-brand); color: var(--color-on-brand); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; transition: transform var(--motion-fast); }
+.placeholder { border: 2px dashed var(--config-token-border); padding: var(--config-token-space-2) var(--config-token-space-3); border-radius: var(--config-token-radius-sm); color: var(--config-token-text-muted); font-size: var(--config-token-font-size-sm); }
+.callout { border-left: 6px solid var(--config-token-brand); background: var(--config-token-surface); padding: var(--config-token-space-3) var(--config-token-space-4); margin: var(--config-token-space-4) 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--config-token-space-2); min-height: 2.75rem; padding: 0 var(--config-token-space-5); border: 2px solid var(--config-token-on-brand); border-radius: var(--config-token-radius-pill); background: var(--config-token-brand); color: var(--config-token-on-brand); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; transition: transform var(--config-token-motion-fast); }
 .btn:hover { transform: translateY(-1px); }
 .btn[disabled] { opacity: 0.6; cursor: not-allowed; }
-.btn-secondary { background: var(--color-surface); color: var(--color-text); border-color: var(--color-text); }
-.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: var(--space-4); }
-.wire { border: 2px dashed var(--color-border); border-radius: var(--radius-md); padding: var(--space-3); display: grid; gap: var(--space-2); }
-.wire > * { background: var(--color-tint); border-radius: var(--radius-sm); padding: var(--space-2) var(--space-3); }
+.btn-secondary { background: var(--config-token-surface); color: var(--config-token-text); border-color: var(--config-token-text); }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: var(--config-token-space-4); }
+.wire { border: 2px dashed var(--config-token-border); border-radius: var(--config-token-radius-md); padding: var(--config-token-space-3); display: grid; gap: var(--config-token-space-2); }
+.wire > * { background: var(--config-token-tint); border-radius: var(--config-token-radius-sm); padding: var(--config-token-space-2) var(--config-token-space-3); }
 .icon { width: 1.25em; height: 1.25em; vertical-align: -0.2em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-table.plain { border-collapse: collapse; width: 100%; font-size: var(--font-size-sm); }
-table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--color-border); vertical-align: top; }
+table.plain { border-collapse: collapse; width: 100%; font-size: var(--config-token-font-size-sm); }
+table.plain th, table.plain td { text-align: left; padding: var(--config-token-space-2) var(--config-token-space-3); border-bottom: 1px solid var(--config-token-border); vertical-align: top; }
 
 @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; scroll-behavior: auto !important; transition: none !important; }
 }
 
 @media (max-width: 40rem) {
-    .bar, main, .toc { padding-left: var(--space-4); padding-right: var(--space-4); }
+    .bar, main, .toc { padding-left: var(--config-token-space-4); padding-right: var(--config-token-space-4); }
     .cover dl { grid-template-columns: 1fr; }
 }
 
@@ -297,6 +301,11 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <div><span class="chip" style="background:#DDDDDD" role="img" aria-label="inkBorder light #DDDDDD"></span><code>#DDDDDD</code><small>light</small></div>
 <div><span class="chip" style="background:#DDDDDD" role="img" aria-label="inkBorder dark #DDDDDD"></span><code>#DDDDDD</code><small>dark</small></div>
 </div><p class="swatch-note">Fixed border and shadow on light-only surfaces.</p></li>
+<li class="swatch"><h3>inkBrand</h3>
+<div class="swatch-pair">
+<div><span class="chip" style="background:#BE0600" role="img" aria-label="inkBrand light #BE0600"></span><code>#BE0600</code><small>light</small></div>
+<div><span class="chip" style="background:#BE0600" role="img" aria-label="inkBrand dark #BE0600"></span><code>#BE0600</code><small>dark</small></div>
+</div><p class="swatch-note">Fixed brand-red text and links on light-only surfaces.</p></li>
 <li class="swatch"><h3>white</h3>
 <div class="swatch-pair">
 <div><span class="chip" style="background:#FFFFFF" role="img" aria-label="white light #FFFFFF"></span><code>#FFFFFF</code><small>light</small></div>
@@ -387,16 +396,16 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <div class="callout">
 <p><strong>Brand red <code>#EE0700</code> is kept exactly</strong> (header colour on the live site). Measured contrast: black on red is 4.67:1; white on red is 4.50:1, an AA pass by 0.0008 and not AAA for either. Because the white margin is that thin, anti-aliasing or any opacity can tip it under.</p>
 <ul>
-<li>Default to black text (<code>--color-on-brand</code>) on red.</li>
+<li>Default to black text (<code>--config-token-on-brand</code>) on red.</li>
 <li>White on red only for large or bold text, never for small body text or thin icons.</li>
-<li>Red text or links on light surfaces use <code>--color-brand-text</code>, a darker red. Plain <code>#EE0700</code> on white is also only 4.50:1.</li>
+<li>Red text or links on light surfaces use <code>--config-token-brand-text</code>, a darker red. Plain <code>#EE0700</code> on white is also only 4.50:1.</li>
 <li>Never place red text on the red surface, or pale text on amber.</li>
 </ul>
 </div>
 
 <div class="grid-2">
 <div class="sample"><p><span class="btn">Black on red</span> Default button</p></div>
-<div class="sample"><p><span class="btn" style="color:var(--color-white);border-color:var(--color-white)"><strong>White on red, bold only</strong></span></p></div>
+<div class="sample"><p><span class="btn" style="color:var(--config-token-white);border-color:var(--config-token-white)"><strong>White on red, bold only</strong></span></p></div>
 </div>
 
 <h3 id="contrast">Contrast</h3>
@@ -411,6 +420,7 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <tr><td>White text on dark brand red</td><td>light</td><td>7.20:1</td><td>pass</td><td>pass</td><td>AAA</td></tr>
 <tr><td>Text on light-only card</td><td>light</td><td>21.00:1</td><td>pass</td><td>pass</td><td>AAA</td></tr>
 <tr><td>Secondary text on light-only card</td><td>light</td><td>9.59:1</td><td>pass</td><td>pass</td><td>AAA</td></tr>
+<tr><td>Brand red link on light-only surface</td><td>light</td><td>6.53:1</td><td>pass</td><td>no</td><td></td></tr>
 <tr><td>Red text on card</td><td>light</td><td>6.53:1</td><td>pass</td><td>no</td><td></td></tr>
 <tr><td>Red text on page</td><td>light</td><td>5.83:1</td><td>pass</td><td>no</td><td></td></tr>
 <tr><td>Link on page</td><td>light</td><td>10.60:1</td><td>pass</td><td>pass</td><td>AAA</td></tr>
@@ -430,6 +440,7 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <tr><td>White text on dark brand red</td><td>dark</td><td>7.20:1</td><td>pass</td><td>pass</td><td>AAA</td></tr>
 <tr><td>Text on light-only card</td><td>dark</td><td>21.00:1</td><td>pass</td><td>pass</td><td>AAA</td></tr>
 <tr><td>Secondary text on light-only card</td><td>dark</td><td>9.59:1</td><td>pass</td><td>pass</td><td>AAA</td></tr>
+<tr><td>Brand red link on light-only surface</td><td>dark</td><td>6.53:1</td><td>pass</td><td>no</td><td></td></tr>
 <tr><td>Red text on card</td><td>dark</td><td>6.58:1</td><td>pass</td><td>no</td><td></td></tr>
 <tr><td>Red text on page</td><td>dark</td><td>7.39:1</td><td>pass</td><td>pass</td><td>AAA</td></tr>
 <tr><td>Link on page</td><td>dark</td><td>9.14:1</td><td>pass</td><td>pass</td><td>AAA</td></tr>
@@ -444,13 +455,13 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <h3 id="type">Type</h3>
 <p>Interim stack: <code>Poppins</code> then the system UI stack. The final font is decided later from Google fonts and default system fonts; whichever is chosen is self-hosted as a subset woff2 with <code>font-display: swap</code>. Base is 16px/24px; sizes are <code>rem</code> so user font settings and 400% zoom work.</p>
 <div class="sample">
-<p style="font-size:var(--font-size-3xl);margin:0">3xl 2.25rem, page title</p>
-<p style="font-size:var(--font-size-2xl);margin:0">2xl 1.75rem, section heading</p>
-<p style="font-size:var(--font-size-xl);margin:0">xl 1.375rem, card heading</p>
-<p style="font-size:var(--font-size-lg);margin:0">lg 1.125rem, lede</p>
+<p style="font-size:var(--config-token-font-size-3xl);margin:0">3xl 2.25rem, page title</p>
+<p style="font-size:var(--config-token-font-size-2xl);margin:0">2xl 1.75rem, section heading</p>
+<p style="font-size:var(--config-token-font-size-xl);margin:0">xl 1.375rem, card heading</p>
+<p style="font-size:var(--config-token-font-size-lg);margin:0">lg 1.125rem, lede</p>
 <p style="margin:0">base 1rem, body text on a 1.5 line height</p>
-<p style="font-size:var(--font-size-sm);margin:0">sm 0.875rem, secondary and captions</p>
-<p style="font-size:var(--font-size-xs);margin:0">xs 0.75rem, legal only; never for essential information</p>
+<p style="font-size:var(--config-token-font-size-sm);margin:0">sm 0.875rem, secondary and captions</p>
+<p style="font-size:var(--config-token-font-size-xs);margin:0">xs 0.75rem, legal only; never for essential information</p>
 </div>
 
 <h3 id="space-radius-motion">Space, radius and motion</h3>
@@ -462,15 +473,39 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <tr><th scope="row">Motion</th><td>fast 120ms, base 200ms, slow 400ms</td><td>All durations become 0ms under <code>prefers-reduced-motion</code>. Motion never carries meaning alone.</td></tr>
 </tbody>
 </table>
-<div class="sample" style="display:flex;gap:var(--space-4);flex-wrap:wrap">
-<span class="btn" style="border-radius:var(--radius-sm)">sm</span>
-<span class="btn" style="border-radius:var(--radius-md)">md</span>
-<span class="btn" style="border-radius:var(--radius-lg)">lg</span>
-<span class="btn" style="border-radius:var(--radius-pill)">pill</span>
+<div class="sample" style="display:flex;gap:var(--config-token-space-4);flex-wrap:wrap">
+<span class="btn" style="border-radius:var(--config-token-radius-sm)">sm</span>
+<span class="btn" style="border-radius:var(--config-token-radius-md)">md</span>
+<span class="btn" style="border-radius:var(--config-token-radius-lg)">lg</span>
+<span class="btn" style="border-radius:var(--config-token-radius-pill)">pill</span>
 </div>
 
 <h3 id="config-mapping">Theme config mapping</h3>
 <p>Core colours are exposed in <code>config.json</code> so the store admin can adjust them; <code>node scripts/generate-design-tokens.mjs</code> reports where config defaults differ from these tokens. Contrast is re-checked at build, so a bad admin choice must also be caught by the in-theme guard (to be specified in the implementation brief).</p>
+
+<h3 id="variable-naming">Variable naming and utility syntax</h3>
+<p>Every value that comes from a variable is named by where it comes from, and is called in the markup with the literal variable. The name tells you whether the value can be edited in the theme config or is calculated, and the call site shows which variable a utility reads. Named shortcuts such as <code>p-half</code>, <code>bg-primary</code> or <code>text-small</code> do not exist, so there is one way to write each value.</p>
+<table class="plain">
+<thead><tr><th scope="col">Prefix</th><th scope="col">Meaning</th><th scope="col">Where it is written</th><th scope="col">Example</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>--config-*</code></th><td>A value assigned directly from the theme config, with no calculation: a setting in <code>config.json</code> or a token in <code>tokens.json</code>.</td><td>Generated by <code>npm run generate-bridge</code> (settings) and <code>npm run generate-design-tokens</code> (tokens, as <code>--config-token-*</code>).</td><td><code>--config-color-primary</code>, <code>--config-token-brand</code></td></tr>
+<tr><th scope="row"><code>--sass-*</code></th><td>A value derived or calculated in Sass or CSS: a spacing scale step, a sum of two of them, a default with a fallback, a size parsed from a string.</td><td>Generated by <code>npm run generate-bridge</code>, plus the hand-written <code>_derived-vars.scss</code>.</td><td><code>--sass-spacing-half</code>, <code>--sass-spacing-single-third</code></td></tr>
+</tbody>
+</table>
+<p>A <code>$variable</code> is <code>config</code> only when its declaration is a bare <code>stencilColor("key")</code> (or <code>stencilNumber</code>, <code>stencilString</code>, <code>stencilFontFamily</code>, <code>stencilFontWeight</code>); anything else is <code>sass</code>. Never hand-write a <code>--config-*</code> or <code>--sass-*</code> property in a template: add the value to the settings or to <code>_derived-vars.scss</code> so it has one source.</p>
+<h4>Calling a utility</h4>
+<p>Use the literal form, the variable in parentheses. Where a utility prefix could mean more than one property, add the type hint that Tailwind reads.</p>
+<table class="plain">
+<thead><tr><th scope="col">Write</th><th scope="col">Not</th><th scope="col">Why</th></tr></thead>
+<tbody>
+<tr><td><code>p-(--sass-spacing-half)</code></td><td><code>p-half</code></td><td>The variable is visible where it is used.</td></tr>
+<tr><td><code>bg-(--config-color-primary)</code></td><td><code>bg-primary</code></td><td>The reader can see it is a merchant colour.</td></tr>
+<tr><td><code>text-(length:--config-fontSize-small)</code></td><td><code>text-small</code></td><td><code>text-</code> is colour or size; <code>length:</code> picks size.</td></tr>
+<tr><td><code>rounded-(--sass-radius-card)</code></td><td><code>rounded-card</code></td><td>One spelling for every bound value.</td></tr>
+<tr><td><code>medium:-mx-(--sass-spacing-gutter-half)</code></td><td><code>-mx-gutter-half</code></td><td>Variants and a leading minus sit outside the parentheses.</td></tr>
+</tbody>
+</table>
+<p>Breakpoints stay named (<code>medium:</code>, <code>large:</code>) because a media query cannot read a custom property; they are the only theme entries. <code>scripts/tailwind/theme.test.mjs</code> fails when a named utility for a bound value, or the old <code>--sv-*</code> prefix, appears in the source.</p>
 
 <h2 id="a11y">Accessibility playbook</h2>
 <p>Baseline <strong>WCAG 2.2 AA</strong>, with AAA adopted where it costs little (the contrast table marks AAA per pair). Accessibility is a build rule, not a review step: artistic intent is preserved by tuning tokens, not by relaxing the rule.</p>
@@ -496,7 +531,7 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 
 <h3 id="a11y-interaction">Interaction</h3>
 <ul>
-<li>Focus is always visible: 3px ring using <code>--color-focus</code>, offset 2px, 3:1 against both themes (checked).</li>
+<li>Focus is always visible: 3px ring using <code>--config-token-focus</code>, offset 2px, 3:1 against both themes (checked).</li>
 <li>Focus is never hidden under sticky headers: sticky elements set <code>scroll-padding-top</code> and the page offsets anchors (WCAG 2.2 focus not obscured).</li>
 <li>Target size at least 24x24 CSS px (AA); aim for 44px on touch controls. Buttons in this bible are 44px tall.</li>
 <li>Everything works by keyboard; no keyboard traps; menus and dialogs return focus to their trigger.</li>
@@ -672,9 +707,9 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="static">
 <h3>Header, skip link and landmarks</h3>
 <div class="sample">
-<div style="display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap;background:var(--color-brand);color:var(--color-on-brand);padding:var(--space-3) var(--space-4);border-radius:var(--radius-sm)">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:var(--config-token-space-4);flex-wrap:wrap;background:var(--config-token-brand);color:var(--config-token-on-brand);padding:var(--config-token-space-3) var(--config-token-space-4);border-radius:var(--config-token-radius-sm)">
 <strong>Online Workwear</strong>
-<form role="search" style="display:flex;gap:var(--space-2)"><label for="s-hdr" style="position:absolute;left:-9999px">Search products</label><input id="s-hdr" type="search" placeholder="Search workwear" style="min-height:2.75rem;padding:0 var(--space-3);border-radius:var(--radius-pill);border:2px solid var(--color-on-brand);background:var(--color-surface);color:var(--color-text)"><button class="btn btn-secondary" type="submit">Search</button></form>
+<form role="search" style="display:flex;gap:var(--config-token-space-2)"><label for="s-hdr" style="position:absolute;left:-9999px">Search products</label><input id="s-hdr" type="search" placeholder="Search workwear" style="min-height:2.75rem;padding:0 var(--config-token-space-3);border-radius:var(--config-token-radius-pill);border:2px solid var(--config-token-on-brand);background:var(--config-token-surface);color:var(--config-token-text)"><button class="btn btn-secondary" type="submit">Search</button></form>
 </div>
 </div>
 <div class="no-js"><strong>No JS:</strong> fully functional. The search is a GET form; navigation is links and <code>&lt;details&gt;</code>.</div>
@@ -686,7 +721,7 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="static">
 <h3>Primary navigation</h3>
 <div class="sample">
-<nav aria-label="Main"><ul style="display:flex;gap:var(--space-4);flex-wrap:wrap;list-style:none;margin:0;padding:0"><li><a href="#components">Hi Vis</a></li><li><a href="#components">Work pants and shorts</a></li><li><a href="#components">Polos</a></li><li><a href="#components">Footwear</a></li><li><a href="#components">Brands</a></li></ul></nav>
+<nav aria-label="Main"><ul style="display:flex;gap:var(--config-token-space-4);flex-wrap:wrap;list-style:none;margin:0;padding:0"><li><a href="#components">Hi Vis</a></li><li><a href="#components">Work pants and shorts</a></li><li><a href="#components">Polos</a></li><li><a href="#components">Footwear</a></li><li><a href="#components">Brands</a></li></ul></nav>
 </div>
 <div class="no-js"><strong>No JS:</strong> top-level links go to category pages; submenus open with CSS (<code>:focus-within</code>) or <code>&lt;details&gt;</code> on mobile. No hover-only content.</div>
 <div class="states"><strong>States:</strong> default, hover, focus-visible, current page (<code>aria-current="page"</code> plus underline), open submenu.</div>
@@ -696,7 +731,7 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 
 <article class="component" data-kind="static">
 <h3>Buttons</h3>
-<div class="sample" style="display:flex;gap:var(--space-3);flex-wrap:wrap;align-items:center">
+<div class="sample" style="display:flex;gap:var(--config-token-space-3);flex-wrap:wrap;align-items:center">
 <button class="btn" type="button">Primary</button>
 <button class="btn btn-secondary" type="button">Secondary</button>
 <button class="btn" type="button" disabled>Disabled</button>
@@ -711,9 +746,9 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="static">
 <h3>Form controls</h3>
 <div class="sample">
-<form onsubmit="return false" style="display:grid;gap:var(--space-3);max-width:24rem">
-<div><label for="f-email">Email address</label><br><input id="f-email" type="email" autocomplete="email" aria-describedby="f-email-hint" style="width:100%;min-height:2.75rem;padding:0 var(--space-3);border:2px solid var(--color-text-muted);border-radius:var(--radius-md);background:var(--color-surface);color:var(--color-text)"><br><small id="f-email-hint">We only use this for your order.</small></div>
-<div><label for="f-qty">Quantity</label><br><input id="f-qty" type="number" min="1" value="1" inputmode="numeric" style="min-height:2.75rem;width:6rem;padding:0 var(--space-3);border:2px solid var(--color-text-muted);border-radius:var(--radius-md);background:var(--color-surface);color:var(--color-text)"></div>
+<form onsubmit="return false" style="display:grid;gap:var(--config-token-space-3);max-width:24rem">
+<div><label for="f-email">Email address</label><br><input id="f-email" type="email" autocomplete="email" aria-describedby="f-email-hint" style="width:100%;min-height:2.75rem;padding:0 var(--config-token-space-3);border:2px solid var(--config-token-text-muted);border-radius:var(--config-token-radius-md);background:var(--config-token-surface);color:var(--config-token-text)"><br><small id="f-email-hint">We only use this for your order.</small></div>
+<div><label for="f-qty">Quantity</label><br><input id="f-qty" type="number" min="1" value="1" inputmode="numeric" style="min-height:2.75rem;width:6rem;padding:0 var(--config-token-space-3);border:2px solid var(--config-token-text-muted);border-radius:var(--config-token-radius-md);background:var(--config-token-surface);color:var(--config-token-text)"></div>
 </form>
 </div>
 <div class="no-js"><strong>No JS:</strong> native validation and server-side validation; errors rendered by the server next to the field.</div>
@@ -725,8 +760,8 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="static">
 <h3>Product card</h3>
 <div class="grid-2">
-<div class="sample"><div style="display:grid;gap:var(--space-2)"><div class="wire" aria-hidden="true"><span>Image 4:5</span></div><h4 style="margin:0"><a href="#components">Hi-vis day/night long sleeve polo</a></h4><p style="margin:0;color:var(--color-text-muted)">Hard Yakka</p><p style="margin:0"><strong>$49.95</strong></p></div></div>
-<div class="sample" data-theme-sample="dark"><div style="display:grid;gap:var(--space-2)"><div class="wire" aria-hidden="true"><span>Image 4:5</span></div><h4 style="margin:0"><a href="#components" style="color:#9DB2FF">Hi-vis day/night long sleeve polo</a></h4><p style="margin:0;color:#C4C4C4">Hard Yakka</p><p style="margin:0"><strong>$49.95</strong></p></div></div>
+<div class="sample"><div style="display:grid;gap:var(--config-token-space-2)"><div class="wire" aria-hidden="true"><span>Image 4:5</span></div><h4 style="margin:0"><a href="#components">Hi-vis day/night long sleeve polo</a></h4><p style="margin:0;color:var(--config-token-text-muted)">Hard Yakka</p><p style="margin:0"><strong>$49.95</strong></p></div></div>
+<div class="sample" data-theme-sample="dark"><div style="display:grid;gap:var(--config-token-space-2)"><div class="wire" aria-hidden="true"><span>Image 4:5</span></div><h4 style="margin:0"><a href="#components" style="color:#9DB2FF">Hi-vis day/night long sleeve polo</a></h4><p style="margin:0;color:#C4C4C4">Hard Yakka</p><p style="margin:0"><strong>$49.95</strong></p></div></div>
 </div>
 <div class="no-js"><strong>No JS:</strong> the whole card is one link (title link stretched over the card); "Quick add" is hidden without JS, the product page handles adding.</div>
 <div class="states"><strong>States:</strong> default, hover, focus-visible (ring on the card), sale (badge), out of stock (text badge), loading skeleton for island-fed grids.</div>
@@ -736,10 +771,10 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 
 <article class="component" data-kind="static">
 <h3>Price and badges</h3>
-<div class="sample" style="display:flex;gap:var(--space-4);align-items:center;flex-wrap:wrap">
-<span><s style="color:var(--color-text-muted)"><span class="sr">Was </span>$59.95</s> <strong style="color:var(--color-brand-text)"><span class="sr">Now </span>$49.95</strong></span>
-<span style="background:var(--color-accent-amber);color:var(--color-on-amber);padding:var(--space-1) var(--space-3);border-radius:var(--radius-pill);font-weight:600">Sale</span>
-<span style="border:2px solid var(--color-success);color:var(--color-success);padding:var(--space-1) var(--space-3);border-radius:var(--radius-pill);font-weight:600">In stock</span>
+<div class="sample" style="display:flex;gap:var(--config-token-space-4);align-items:center;flex-wrap:wrap">
+<span><s style="color:var(--config-token-text-muted)"><span class="sr">Was </span>$59.95</s> <strong style="color:var(--config-token-brand-text)"><span class="sr">Now </span>$49.95</strong></span>
+<span style="background:var(--config-token-accent-amber);color:var(--config-token-on-amber);padding:var(--config-token-space-1) var(--config-token-space-3);border-radius:var(--config-token-radius-pill);font-weight:600">Sale</span>
+<span style="border:2px solid var(--config-token-success);color:var(--config-token-success);padding:var(--config-token-space-1) var(--config-token-space-3);border-radius:var(--config-token-radius-pill);font-weight:600">In stock</span>
 </div>
 <div class="no-js"><strong>No JS:</strong> all server-rendered.</div>
 <div class="states"><strong>States:</strong> regular, sale (was/now), price range, out of stock, price on request.</div>
@@ -750,8 +785,8 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="static">
 <h3>Breadcrumbs and pagination</h3>
 <div class="sample">
-<nav aria-label="Breadcrumb"><ol style="display:flex;gap:var(--space-2);flex-wrap:wrap;list-style:none;margin:0 0 var(--space-4);padding:0"><li><a href="#components">Home</a> /</li><li><a href="#components">Hi Vis</a> /</li><li aria-current="page">Polos</li></ol></nav>
-<nav aria-label="Pagination"><ul style="display:flex;gap:var(--space-2);list-style:none;margin:0;padding:0;flex-wrap:wrap"><li><a class="btn btn-secondary" href="#components">Previous</a></li><li><a class="btn btn-secondary" href="#components" aria-label="Page 1">1</a></li><li><a class="btn" href="#components" aria-current="page" aria-label="Page 2, current page">2</a></li><li><a class="btn btn-secondary" href="#components">Next</a></li></ul></nav>
+<nav aria-label="Breadcrumb"><ol style="display:flex;gap:var(--config-token-space-2);flex-wrap:wrap;list-style:none;margin:0 0 var(--config-token-space-4);padding:0"><li><a href="#components">Home</a> /</li><li><a href="#components">Hi Vis</a> /</li><li aria-current="page">Polos</li></ol></nav>
+<nav aria-label="Pagination"><ul style="display:flex;gap:var(--config-token-space-2);list-style:none;margin:0;padding:0;flex-wrap:wrap"><li><a class="btn btn-secondary" href="#components">Previous</a></li><li><a class="btn btn-secondary" href="#components" aria-label="Page 1">1</a></li><li><a class="btn" href="#components" aria-current="page" aria-label="Page 2, current page">2</a></li><li><a class="btn btn-secondary" href="#components">Next</a></li></ul></nav>
 </div>
 <div class="no-js"><strong>No JS:</strong> plain links with real URLs; works with the back button.</div>
 <div class="states"><strong>States:</strong> current, first/last (Previous/Next omitted or disabled with text), many pages (ellipsis as non-interactive text).</div>
@@ -762,7 +797,7 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="island">
 <h3>Facet filters and sort</h3>
 <div class="sample">
-<form onsubmit="return false" style="display:grid;gap:var(--space-3)">
+<form onsubmit="return false" style="display:grid;gap:var(--config-token-space-3)">
 <details open><summary>Colour</summary><label><input type="checkbox"> Navy</label><br><label><input type="checkbox"> Black</label><br><label><input type="checkbox"> Hi-vis orange</label></details>
 <label for="sort">Sort by</label><select id="sort" style="min-height:2.75rem;max-width:16rem"><option>Featured</option><option>Price low to high</option></select>
 <button class="btn" type="submit">Apply filters</button>
@@ -777,14 +812,14 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="island">
 <h3>Variant selector (colour and size)</h3>
 <div class="sample">
-<fieldset style="border:0;padding:0;margin:0 0 var(--space-3)"><legend>Colour: <strong>Navy</strong></legend>
-<div style="display:flex;gap:var(--space-2);flex-wrap:wrap">
-<label style="display:inline-flex;align-items:center;gap:var(--space-1)"><input type="radio" name="vc" checked><span class="chip" style="width:2rem;height:2rem;background:#1b2a4a" aria-hidden="true"></span> Navy</label>
-<label style="display:inline-flex;align-items:center;gap:var(--space-1)"><input type="radio" name="vc"><span class="chip" style="width:2rem;height:2rem;background:#111" aria-hidden="true"></span> Black</label>
-<label style="display:inline-flex;align-items:center;gap:var(--space-1)"><input type="radio" name="vc"><span class="chip" style="width:2rem;height:2rem;background:#f08a00" aria-hidden="true"></span> Orange</label>
+<fieldset style="border:0;padding:0;margin:0 0 var(--config-token-space-3)"><legend>Colour: <strong>Navy</strong></legend>
+<div style="display:flex;gap:var(--config-token-space-2);flex-wrap:wrap">
+<label style="display:inline-flex;align-items:center;gap:var(--config-token-space-1)"><input type="radio" name="vc" checked><span class="chip" style="width:2rem;height:2rem;background:#1b2a4a" aria-hidden="true"></span> Navy</label>
+<label style="display:inline-flex;align-items:center;gap:var(--config-token-space-1)"><input type="radio" name="vc"><span class="chip" style="width:2rem;height:2rem;background:#111" aria-hidden="true"></span> Black</label>
+<label style="display:inline-flex;align-items:center;gap:var(--config-token-space-1)"><input type="radio" name="vc"><span class="chip" style="width:2rem;height:2rem;background:#f08a00" aria-hidden="true"></span> Orange</label>
 </div></fieldset>
 <fieldset style="border:0;padding:0;margin:0"><legend>Size</legend>
-<div style="display:flex;gap:var(--space-2);flex-wrap:wrap"><label><input type="radio" name="vs"> S</label><label><input type="radio" name="vs" checked> M</label><label><input type="radio" name="vs"> L</label><label><input type="radio" name="vs" disabled> XL (sold out)</label></div></fieldset>
+<div style="display:flex;gap:var(--config-token-space-2);flex-wrap:wrap"><label><input type="radio" name="vs"> S</label><label><input type="radio" name="vs" checked> M</label><label><input type="radio" name="vs"> L</label><label><input type="radio" name="vs" disabled> XL (sold out)</label></div></fieldset>
 </div>
 <div class="no-js"><strong>No JS:</strong> the theme renders native radio inputs for every option; picking them and submitting the form works (existing <code>src/templates/components/products/options/colour-size.tsx</code>).</div>
 <div class="states"><strong>States:</strong> selected, unavailable (text "sold out", not colour-only), search box for long colour lists appears only with JS (<code>src/client/variantSelector/VariantEnhancer.tsx</code>), loading availability, error (selection still works).</div>
@@ -795,7 +830,7 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="island">
 <h3>Product gallery</h3>
 <div class="sample">
-<div class="wire" aria-hidden="true"><span>Main image 1:1</span><span style="display:flex;gap:var(--space-2)">thumb thumb thumb thumb</span></div>
+<div class="wire" aria-hidden="true"><span>Main image 1:1</span><span style="display:flex;gap:var(--config-token-space-2)">thumb thumb thumb thumb</span></div>
 </div>
 <div class="no-js"><strong>No JS:</strong> images in a scroll-snap strip or a stacked list; thumbnails are anchor links to each image.</div>
 <div class="states"><strong>States:</strong> default; with JS thumbnails swap the main image, optional zoom dialog; loading blur-up; one image only (no thumbnails).</div>
@@ -806,8 +841,8 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="static">
 <h3>Quantity and add to cart</h3>
 <div class="sample">
-<form method="post" action="#components" onsubmit="return false" style="display:flex;gap:var(--space-3);align-items:end;flex-wrap:wrap">
-<div><label for="aq">Quantity</label><br><input id="aq" type="number" min="1" value="1" style="min-height:2.75rem;width:6rem;padding:0 var(--space-3);border:2px solid var(--color-text-muted);border-radius:var(--radius-md);background:var(--color-surface);color:var(--color-text)"></div>
+<form method="post" action="#components" onsubmit="return false" style="display:flex;gap:var(--config-token-space-3);align-items:end;flex-wrap:wrap">
+<div><label for="aq">Quantity</label><br><input id="aq" type="number" min="1" value="1" style="min-height:2.75rem;width:6rem;padding:0 var(--config-token-space-3);border:2px solid var(--config-token-text-muted);border-radius:var(--config-token-radius-md);background:var(--config-token-surface);color:var(--config-token-text)"></div>
 <button class="btn" type="submit">Add to cart</button>
 </form>
 </div>
@@ -841,8 +876,8 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="static">
 <h3>Promo and spend-and-save banner</h3>
 <div class="sample">
-<div style="background:var(--color-brand);color:var(--color-on-brand);padding:var(--space-3) var(--space-4);border-radius:var(--radius-sm)"><p style="margin:0"><strong>Spend and save:</strong> 10% off $299, 15% off $499, 20% off $2,399 or more. <a href="#components" style="color:var(--color-on-brand)">Shop now</a></p></div>
-<p style="margin-top:var(--space-3)"><span style="background:var(--color-accent-amber);color:var(--color-on-amber);padding:var(--space-1) var(--space-3);border-radius:var(--radius-pill);font-weight:600">Free embroidery set-up over $499</span></p>
+<div style="background:var(--config-token-brand);color:var(--config-token-on-brand);padding:var(--config-token-space-3) var(--config-token-space-4);border-radius:var(--config-token-radius-sm)"><p style="margin:0"><strong>Spend and save:</strong> 10% off $299, 15% off $499, 20% off $2,399 or more. <a href="#components" style="color:var(--config-token-on-brand)">Shop now</a></p></div>
+<p style="margin-top:var(--config-token-space-3)"><span style="background:var(--config-token-accent-amber);color:var(--config-token-on-amber);padding:var(--config-token-space-1) var(--config-token-space-3);border-radius:var(--config-token-radius-pill);font-weight:600">Free embroidery set-up over $499</span></p>
 </div>
 <div class="no-js"><strong>No JS:</strong> static. Thresholds and copy come from theme settings, so they change without a rebuild.</div>
 <div class="states"><strong>States:</strong> default, dismissed (only with JS and a stored choice; never the sole way to see an offer), expired (hidden by the server).</div>
@@ -853,7 +888,7 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="static">
 <h3>Reviews block</h3>
 <div class="sample">
-<figure style="margin:0"><blockquote style="margin:0 0 var(--space-2)">Great quality and quick delivery.</blockquote><figcaption>Verified customer, <span aria-label="5 out of 5 stars">★★★★★ 5/5</span></figcaption></figure>
+<figure style="margin:0"><blockquote style="margin:0 0 var(--config-token-space-2)">Great quality and quick delivery.</blockquote><figcaption>Verified customer, <span aria-label="5 out of 5 stars">★★★★★ 5/5</span></figcaption></figure>
 </div>
 <div class="no-js"><strong>No JS:</strong> quotes are static text from the theme or the catalogue. A live reviews fetch (if any) is an island with the static quotes as the fallback.</div>
 <div class="states"><strong>States:</strong> default, no reviews (hide the block), many reviews (link to the full list).</div>
@@ -873,7 +908,7 @@ table.plain th, table.plain td { text-align: left; padding: var(--space-2) var(-
 <article class="component" data-kind="static">
 <h3>Footer</h3>
 <div class="sample">
-<footer style="display:grid;gap:var(--space-3)"><nav aria-label="Customer service"><ul style="display:flex;gap:var(--space-4);flex-wrap:wrap;list-style:none;margin:0;padding:0"><li><a href="#components">Contact us</a></li><li><a href="#components">Delivery</a></li><li><a href="#components">Returns</a></li></ul></nav><p style="margin:0;color:var(--color-text-muted)">Australian owned and operated.</p></footer>
+<footer style="display:grid;gap:var(--config-token-space-3)"><nav aria-label="Customer service"><ul style="display:flex;gap:var(--config-token-space-4);flex-wrap:wrap;list-style:none;margin:0;padding:0"><li><a href="#components">Contact us</a></li><li><a href="#components">Delivery</a></li><li><a href="#components">Returns</a></li></ul></nav><p style="margin:0;color:var(--config-token-text-muted)">Australian owned and operated.</p></footer>
 </div>
 <div class="no-js"><strong>No JS:</strong> static links; the newsletter signup is a normal form POST.</div>
 <div class="states"><strong>States:</strong> default, focus-visible links; newsletter success and error messages from the server.</div>

@@ -33,7 +33,7 @@ export default (_props: PartialProps) => (
                 />
             </header>
             <form
-                className="form wishlist-form mx-auto flow-root w-full max-w-[550px] [&_.form-field]:float-left [&_.form-field]:w-full [&_.form-field]:px-gutter-half [:where(&)]:[margin:var(--sv-form-margin)]"
+                className="form wishlist-form mx-auto flow-root w-full max-w-[550px] [&_.form-field]:float-left [&_.form-field]:w-full [&_.form-field]:px-(--sass-spacing-gutter-half) [:where(&)]:[margin:var(--sass-form-margin)]"
                 method="post"
                 dangerouslyInlineAttributes={{
                     attributes: `action="${$If({
@@ -46,7 +46,7 @@ export default (_props: PartialProps) => (
                 <input type="hidden" name="submit" />
 
                 <FormField>
-                    <FormLabel className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="wishlistname">
+                    <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="wishlistname">
                         <$Lang keyName={$string("forms.wishlist.name")} />{" "}
                         <small>
                             <$Lang keyName={$string("common.required")} />
@@ -61,11 +61,11 @@ export default (_props: PartialProps) => (
                             attributes: `name="publicwishlist" id="publicwishlist" ${$If({test: $pointer("forms.wishlist.is_public"), $then: () => "checked"})}`,
                         }}
                     />{" "}
-                    <FormLabel check="checkbox" className="[&_small]:float-right [&_small]:mt-quarter" htmlFor="publicwishlist">
+                    <FormLabel check="checkbox" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="publicwishlist">
                         <$Lang keyName={$string("forms.wishlist.public")} />
                     </FormLabel>
                 </FormField>
-                <div className="form-actions mx-auto w-full max-w-(--sv-layout-widthMax) flow-root text-center [display:block] small:mt-single [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-half small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-half [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+                <div className="form-actions mx-auto w-full max-w-(--sass-layout-widthMax) flow-root text-center [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                     <$If
                         test={$pointer("forms.wishlist.id")}
                         $then={() => (

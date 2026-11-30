@@ -16,24 +16,46 @@ const compile = async (candidates) => {
 };
 
 describe("theme layer", () => {
-    it("maps merchant colours to the bridged --sv-* variables", async () => {
-        const css = await compile(["bg-primary", "bg-primary-darker", "text-grey-lightest"]);
-        expect(css).toContain("background-color: var(--sv-color-primary)");
-        expect(css).toContain("background-color: var(--sv-color-primaryDarker)");
-        expect(css).toContain("color: var(--sv-color-greyLightest)");
+    // Every bound value is called with the literal var syntax, so the theme layer holds no colour, spacing, size or radius entries.
+    it("has no named utilities for bound values: they are called as p-(--sass-x), bg-(--config-x)", async () => {
+        const css = await compile(["bg-primary", "p-half", "text-small", "rounded-card", "bg-brand"]);
+        for (const dead of [".bg-primary", ".p-half", ".text-small", ".rounded-card", ".bg-brand"]) expect(css, dead).not.toContain(dead);
     });
 
-    it("maps every design token colour to its --color-* property without a self-reference", async () => {
+    it("calls merchant config colours as bg-(--config-color-*)", async () => {
+        const css = await compile(["bg-(--config-color-primary)", "bg-(--config-color-primaryDarker)", "text-(--config-color-greyLightest)"]);
+        expect(css).toContain("background-color: var(--config-color-primary)");
+        expect(css).toContain("background-color: var(--config-color-primaryDarker)");
+        expect(css).toContain("color: var(--config-color-greyLightest)");
+    });
+
+    it("calls every design token colour as bg-(--config-token-*)", async () => {
         const names = Object.keys(loadTokens().colors).map(kebab);
-        const css = await compile(names.map((n) => `bg-${n}`));
-        for (const name of names) {
-            expect(css, name).toContain(`background-color: var(--color-${name})`);
-            expect(css, name).not.toContain(`--color-${name}: var(--color-${name})`);
-        }
+        const css = await compile(names.map((n) => `bg-(--config-token-${n})`));
+        for (const name of names) expect(css, name).toContain(`background-color: var(--config-token-${name})`);
     });
 
-    it("still allows the raw bridge through arbitrary values", async () => {
-        expect(await compile(["bg-(--sv-color-primary)"])).toContain("background-color: var(--sv-color-primary)");
+    it("calls derived values as p-(--sass-*), with a type hint where the prefix is ambiguous", async () => {
+        const css = await compile(["p-(--sass-spacing-single)", "text-(length:--config-fontSize-small)", "text-(--config-token-ink)"]);
+        expect(css).toContain("padding: var(--sass-spacing-single)");
+        expect(css).toContain("font-size: var(--config-fontSize-small)");
+        expect(css).toContain("color: var(--config-token-ink)");
+    });
+});
+
+describe("variable naming", () => {
+    const root = fileURLToPath(new URL("../../", import.meta.url));
+    const walk = (path) => (statSync(path).isDirectory() ? readdirSync(path).flatMap((item) => walk(join(path, item))) : /\.(tsx?|jsx?|scss)$/.test(path) ? [path] : []);
+
+    it("leaves no --sv-* variable in the markup or the styles (it was split into --config-* and --sass-*)", () => {
+        const stale = ["src", "assets/scss", "assets/js"].flatMap((dir) => walk(join(root, dir))).filter((file) => /--sv-/.test(readFileSync(file, "utf8")));
+        expect(stale.map((file) => file.slice(root.length))).toEqual([]);
+    });
+
+    it("calls bound values only in the literal form: no named p-half / text-small / rounded-card utility in a className", () => {
+        const named = /(?<![\w-])-?(?:p[xytblrse]?|m[xytblrse]?|gap(?:-[xy])?|top|left|right|bottom|w|h|size)-(?:base|single|double|half|third|quarter|fifth|sixth|eighth)(?![\w-])|(?<![\w-])text-(?:hero|largest|larger|large|small|smaller|smallest|tiny)(?![\w-])|(?<![\w-])rounded-card(?![\w-])/;
+        const found = walk(join(root, "src")).filter((file) => [...readFileSync(file, "utf8").matchAll(/className=\{?"([^"]+)"/g)].some((m) => named.test(m[1])));
+        expect(found.map((file) => file.slice(root.length))).toEqual([]);
     });
 });
 

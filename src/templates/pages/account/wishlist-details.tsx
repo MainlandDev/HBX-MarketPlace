@@ -10,12 +10,12 @@ export default () => (
     <$Page
         blocks={{
             page: () => (
-                <div className="account mb-single [&_.pagination]:mt-double [&_.pagination]:text-center [&_.pagination]:text-grey-light" data-pagination-wishlist={""}>
+                <div className="account mb-(--sass-spacing-single) [&_.pagination]:mt-(--sass-spacing-double) [&_.pagination]:text-center [&_.pagination]:text-(--config-color-greyLight)" data-pagination-wishlist={""}>
                     <$If
                         test={$pointer("wishlist.is_editable")}
                         $then={() => <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />}
                     />
-                    <h1 className="page-heading mx-0 mt-0 mb-double text-center">
+                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
                         <$Lang keyName={$string("account.wishlists.view_heading")} name={$pointer("wishlist.name")} />
                     </h1>
                     <$If
@@ -51,7 +51,7 @@ export default () => (
                     <$If
                         test={$pointer("wishlist.items")}
                         $then={() => (
-                            <div className="rounded-card border-[0.8px] border-solid border-ink-border bg-white p-[12px] text-ink shadow-[0_3px_5px_var(--color-ink-border)]">
+                            <div className="rounded-(--sass-radius-card) border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)]">
                                 <AccountWishlistItemList show_remove={$pointer("wishlist.is_editable")} />
                             </div>
                         )}

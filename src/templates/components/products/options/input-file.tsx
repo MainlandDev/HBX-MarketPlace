@@ -6,12 +6,12 @@ import {FormField, FormLabel} from "../../../../server/formParts.tsx";
 
 export default (_props: PartialProps) => (
     <FormField data-product-attribute="input-file">
-        <FormLabel className="form-label--alternate form-label--inlineSmall mb-half text-smallest font-(family-name:--sv-fontFamily-headings) [&_small]:float-none [&_small]:mt-quarter [&_small]:ml-quarter [&_small]:text-text-secondary [&_small]:font-normal [&_small]:normal-case [&_small]:[font-size:inherit]" htmlFor={`attribute_file_${$pointer("id")}`}>
+        <FormLabel className="form-label--alternate form-label--inlineSmall mb-(--sass-spacing-half) text-(length:--config-fontSize-smallest) font-(family-name:--sass-fontFamily-headings) [&_small]:float-none [&_small]:mt-(--sass-spacing-quarter) [&_small]:ml-(--sass-spacing-quarter) [&_small]:text-(--config-color-textSecondary) [&_small]:font-normal [&_small]:normal-case [&_small]:[font-size:inherit]" htmlFor={`attribute_file_${$pointer("id")}`}>
             {$pointer("display_name")}:{" "}
             <RequirenessMsg />
         </FormLabel>
         <input
-            className="form-file mb-third"
+            className="form-file mb-(--sass-spacing-third)"
             type="file"
             id={`attribute_file_${$pointer("id")}`}
             dangerouslyInlineAttributes={{
@@ -30,7 +30,7 @@ export default (_props: PartialProps) => (
                 </>
             )}
         />
-        <p className="form-fileDescription text-smallest text-grey-light">
+        <p className="form-fileDescription text-(length:--config-fontSize-smallest) text-(--config-color-greyLight)">
             <$If
                 test={$pointer("file_size")}
                 $then={() => (

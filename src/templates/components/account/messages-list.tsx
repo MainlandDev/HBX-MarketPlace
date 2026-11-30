@@ -12,7 +12,7 @@ interface Message {
 
 export default (_props: PartialProps) => (
     <>
-        <h3 className="account-heading m-0 border-b border-container-border pb-base">
+        <h3 className="account-heading m-0 border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
             <$Lang keyName={$string("account.messages.heading")} />
         </h3>
 
@@ -20,13 +20,13 @@ export default (_props: PartialProps) => (
             <$Each
                 list={$pointer<Message[]>("messages")}
                 $then={(message) => (
-                    <li className="account-listItem relative border-b border-container-border py-single">
-                        <div className="account-message [&_.is-read]:text-grey-light">
+                    <li className="account-listItem relative border-b border-(--config-container-border-global-color-base) py-(--sass-spacing-single)">
+                        <div className="account-message [&_.is-read]:text-(--config-color-greyLight)">
                             <div className="account-orderStatus absolute bottom-0 left-0 small:float-right small:text-right small:[position:inherit]">
                                 <span>{message.date}</span>
                             </div>
 
-                            <h5 className={`account-product-title m-0 mb-eighth [text-transform:inherit] [&>a]:no-underline [&+.definitionList]:mt-half ${$Unless({test: message.unread, $then: () => "is-read"})}`}>{message.subject}</h5>
+                            <h5 className={`account-product-title m-0 mb-(--sass-spacing-eighth) [text-transform:inherit] [&>a]:no-underline [&+.definitionList]:mt-(--sass-spacing-half) ${$Unless({test: message.unread, $then: () => "is-read"})}`}>{message.subject}</h5>
                             <p className={`${$Unless({test: message.unread, $then: () => "is-read"})}`}>
                                 <$If
                                     test={message.is_reply}
