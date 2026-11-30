@@ -1,5 +1,7 @@
 "use server";
 
+import {ChevronDown} from "lucide-react";
+
 /**
  * Mega-menu for the secondary (non-primary) header nav. Hover / focus-within
  * driven, no JS. Links are hardcoded placeholders for now.
@@ -13,13 +15,15 @@ type Promo = {title: string; text: string; href: string; latest: Array<Link>};
 
 const li = "navPages-item medium:float-left medium:m-0 medium:p-0 medium:[display:block]";
 const trigger =
-    "navPages-action [display:none] medium:[display:flex] items-center gap-[4px] py-half-quarter px-half-quarter text-(--sv-setting-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
+    "navPages-action [display:none] medium:[display:flex] cursor-pointer appearance-none border-0 bg-transparent items-center gap-[4px] py-half-quarter px-half-quarter text-(--sv-setting-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
 const panel =
-    "navPage-mega z-(--sv-zIndex-high) bg-surface text-text [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-(--sv-header-height) overflow-y-auto medium:inset-auto medium:overflow-visible medium:[display:none] medium:absolute medium:left-1/2 medium:w-screen medium:-translate-x-1/2 medium:top-full medium:text-left medium:[box-shadow:var(--sv-container-drop-shadow-base)] medium:group-hover/nav:[display:block] medium:group-focus-within/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
+    "navPage-mega z-(--sv-zIndex-high) bg-surface text-text [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-(--sv-header-height) overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sv-nav-header-h,122px))] medium:overflow-y-auto medium:overscroll-contain medium:[display:none] medium:absolute medium:left-1/2 medium:w-screen medium:-translate-x-1/2 medium:top-full medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:var(--sv-container-drop-shadow-base)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
 const mobileTrigger =
     "[display:flex] cursor-pointer items-center justify-between border-b border-container-border bg-surface px-single py-single text-base font-bold text-text peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-brand medium:[display:none]";
 const backRow =
     "[display:flex] cursor-pointer items-center gap-half border-b border-container-border bg-surface px-single py-half text-small text-text medium:[display:none]";
+const viewAll =
+    "[display:inline-flex] items-center gap-half py-half text-small font-bold text-brand no-underline hover:underline";
 const heading = "mb-half text-small font-bold tracking-wider text-brand uppercase";
 const linkCls = "[display:block] py-[6px] text-small text-text no-underline hover:text-brand hover:underline";
 
@@ -36,12 +40,6 @@ const navGroup = (group: Group) => (
     </div>
 );
 
-const chevron = () => (
-    <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="transition-transform medium:group-hover/nav:rotate-180 medium:group-focus-within/nav:rotate-180">
-        <path d="m6 9 6 6 6-6" />
-    </svg>
-);
-
 const menuShell = (id: string, label: string, href: string, body: unknown) => (
     <li className={`${li} group/nav`} data-nav-mega={id}>
         <input id={`mnav-${id}`} type="checkbox" className="peer sr-only medium:[display:none]" />
@@ -49,15 +47,21 @@ const menuShell = (id: string, label: string, href: string, body: unknown) => (
             {label}
             {arrow("right")}
         </label>
-        <a className={trigger} href={href} aria-haspopup="true">
+        <button type="button" className={trigger} aria-haspopup="true" aria-expanded="false">
             <span className={"text-2xl text-white"}>{label}</span>
-            {chevron()}
-        </a>
+            <ChevronDown className="transition-transform medium:group-hover/nav:rotate-180 medium:group-has-[:focus-visible]/nav:rotate-180"/>
+        </button>
         <div className={panel}>
             <label htmlFor={`mnav-${id}`} className={backRow}>
                 {arrow("left")}
                 Back
             </label>
+            <div className="mx-auto w-full max-w-(--sv-layout-widthMax) px-double pt-single medium:pt-double">
+                <a className={viewAll} href={href}>
+                    All {label}
+                    {arrow("right")}
+                </a>
+            </div>
             {body}
         </div>
     </li>
@@ -118,12 +122,12 @@ const megaMenu = ({
                 </div>
             </div>
             {footer ? (
-                <div className="border-t border-container-border">
-                    <div className="mx-auto [display:grid] w-full max-w-(--sv-layout-widthMax) gap-x-double px-double py-single medium:grid-cols-4">
+                <div className="sticky bottom-0 border-t border-container-border bg-surface">
+                    <div className="mx-auto [display:grid] w-full max-w-(--sv-layout-widthMax) grid-cols-2 gap-x-double px-double py-single medium:grid-cols-4">
                         {footer.map((item) => (
                             <a className="[display:block] text-small text-text no-underline hover:text-brand" href={item.href}>
                                 <strong className="[display:block]">{item.title}</strong>
-                                <span className="text-(--sv-setting-color-textSecondary)">{item.text}</span>
+                                <span className="[display:none] text-(--sv-setting-color-textSecondary) medium:[display:inline]">{item.text}</span>
                             </a>
                         ))}
                     </div>
@@ -137,7 +141,7 @@ const megaMenu = ({
 // Secondary layout: image cards (3 large) + a side rail of small cards.
 // holder.js-style placeholder: inline SVG data URI, no dependency or network request. Set `image` on a card for a real photo.
 const placeholder = (w: number, h: number, text: string) =>
-    `data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${w} ${h}'%3E%3Crect width='100%25' height='100%25' fill='%23444'/%3E%3Ctext x='50%25' y='50%25' fill='%23bbb' font-family='sans-serif' font-size='${Math.round(h / 18)}' text-anchor='middle' dominant-baseline='middle'%3E${text.replace(/&/g, "%26")} ${w}x${h}%3C/text%3E%3C/svg%3E`;
+    `data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${w} ${h}'%3E%3Crect width='100%25' height='100%25' fill='%23444'/%3E%3Ctext x='50%25' y='50%25' fill='%23bbb' font-family='sans-serif' font-size='${Math.round(h / 18)}' text-anchor='middle' dominant-baseline='middle'%3E${text.replace(/&/g, "%26amp%3B")} ${w}x${h}%3C/text%3E%3C/svg%3E`;
 
 const cardImage = (card: Card, w: number, h: number, from = "medium") => (
     <img className={`[display:none] w-full rounded-card object-cover ${from === "small" ? "small:[display:block]" : "medium:[display:block]"}`} style={{aspectRatio: `${w} / ${h}`}} src={card.image ?? placeholder(w, h, card.title)} width={w} height={h} alt="" loading="lazy" />
