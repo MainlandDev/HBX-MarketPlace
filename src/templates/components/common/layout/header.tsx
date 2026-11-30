@@ -17,6 +17,9 @@ interface Banner {
 const region = (name: string) => $unescaped($region({name: $string(name)}));
 
 export default (_props: PartialProps) => {
+    // Read here and drilled down as a prop (header -> NavigationMenu -> HeaderNavigation), not re-read by path in the leaf.
+    const customerGroupName = $pointer<string>("customer_group_name");
+
     return (
         <>
             <a href="#main-content" className="skip-to-main-link absolute left-1/2 z-(--sv-zIndex-highest) bg-(--sv-header-bg) p-[4px] font-bold text-(--sv-color-textBase) [transform:translate(-50%,calc(-100%-var(--sv-header-height)))] [transition:transform_0.3s] focus:[transform:translate(-50%,0%)]">
@@ -66,7 +69,7 @@ export default (_props: PartialProps) => {
                     )}
                 />
                 <div className="navPages-container absolute inset-x-0 bottom-0 z-(--sv-zIndex-lower) h-full [display:none] [-webkit-overflow-scrolling:touch] is-open:[display:block] is-open:pt-(--sv-header-height) medium:relative medium:col-span-3 medium:row-start-2 medium:[display:block] medium:h-auto medium:[&_.navPages]:mx-0 medium:[&_.navPages]:text-left medium:[&_.navPages]:max-w-none medium:[&_.navPages]:p-0 medium:[background:transparent] medium:p-0" id="menu" data-menu={""}>
-                    <NavigationMenu />
+                    <NavigationMenu customerGroupName={customerGroupName} />
                 </div>
                 {region("header_navigation_bottom--global")}
             </header>

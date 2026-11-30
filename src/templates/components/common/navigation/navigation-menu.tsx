@@ -6,7 +6,7 @@ import LanguageSelectorMobile from "../selectors/language-selector-mobile.tsx";
 import ChannelSelectorMobile from "../selectors/channel-selector-mobile.tsx";
 import SocialLinks from "../social-links.tsx";
 import {moreIcon, navLink} from "../../../../server/navParts.tsx";
-import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
+import type {$hb} from "@mainlanddev/hbx-bigcommerce/grammar";
 import {$Each, $If, $Lang, $lang, $number, $pointer, $raw, $string, $And, $unescaped} from "@mainlanddev/hbx-bigcommerce";
 
 interface Currency {
@@ -23,12 +23,12 @@ const accountLink = (url: string, key: string) => (
     </li>
 );
 
-export default (_props: PartialProps) => {
+export default (props: {readonly customerGroupName: $hb<string>}) => {
     const theme = $pointer<ThemeSettingsObject>("theme_settings");
     // The list is rendered twice (depth-max design or not) only because its `navPages-list-depth-max` hook class is a render-time condition.
     const listItems = (
         <>
-            <HeaderNavigation />
+            <HeaderNavigation customerGroupName={props.customerGroupName} />
             <li className="navPages-item [display:none] medium:float-left medium:m-0 medium:p-0 medium:[display:block]">
                 <a className="navPages-action [display:block] py-half-quarter px-half-quarter text-(--sv-setting-navPages-color)" href="/contact-support/" aria-label="Contact support">
                     <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
