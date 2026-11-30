@@ -4,6 +4,8 @@
  * 20 of 52 page states). Keep it until the store stops injecting CSS.
  */
 @import "tailwindcss" important source(none);
+/* Enter/exit animations the shadcn overlays use (animate-in, fade-in-0, zoom-in-95 ...). Utilities and keyframes are only emitted when a class uses them. */
+@import "tw-animate-css";
 
 /*
  * source(none) turns off automatic detection: scanning every file picked up legacy class names that are also utility names (container, table, hidden,
@@ -12,6 +14,7 @@
  */
 @source "../../../src/templates";
 @source "../../../src/server";
+@source "../../../src/shadcn";
 @source "../../../assets/js/theme/common/form-classes.js";
 @source "../../../assets/js/theme/common/runtime-classes.js";
 /*
