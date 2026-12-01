@@ -617,7 +617,6 @@
     @include bridge("config", "setting-dropdown--quickSearch-backgroundColor", stencilColor("dropdown--quickSearch-backgroundColor"));
     @include bridge("config", "setting-header-backgroundColor", stencilColor("header-backgroundColor"));
     @include bridge("config", "setting-storeName-color", stencilColor("storeName-color"));
-    @include bridge("config", "setting-footer-backgroundColor", stencilColor("footer-backgroundColor"));
     @include bridge("config", "setting-blog_size", stencilString("blog_size"));
     @include bridge("config", "setting-thumb_size", stencilString("thumb_size"));
     @include bridge("config", "setting-swatch_option_size", stencilString("swatch_option_size"));

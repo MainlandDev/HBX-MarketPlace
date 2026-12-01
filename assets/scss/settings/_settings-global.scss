@@ -174,34 +174,6 @@ $overlay-fill:                  rgba(stencilColor("overlay-backgroundColor"), 0.
 // Color
 // ---- settings/global/color/_color.scss
 
-// Order status
-
-$color-orderAwaitingFulfilment:     #6eccfc !default;
-
-$color-orderAwaitingPayment:        #f80 !default;
-
-$color-orderAwaitingPickup:         #b186cb !default;
-
-$color-orderAwaitingShipment:       #ca2f3a !default;
-
-$color-orderCancelled:              #3c4043 !default;
-
-$color-orderCompleted:              #95db89 !default;
-
-$color-orderDeclined:               #955831 !default;
-
-$color-orderDisputed:               #9960ff !default;
-
-$color-orderPartiallyShipped:       #3e62a1 !default;
-
-$color-orderPending:                #acb4be !default;
-
-$color-orderShipped:                #95db89 !default;
-
-$color-orderRefunded:               #ffb800 !default;
-
-$color-orderVerificationRequired:   #e89fae !default;
-
 // Color Map
 
 $colorMap: (
@@ -277,24 +249,6 @@ $colorMap: (
         base:                   $color-textBase,
         hover:                  $color-textBase-hover,
         active:                 $color-textBase-active
-    ),
-
-    // Order status'
-
-    orderStatus: (
-        awaitingFulfilment:     $color-orderAwaitingFulfilment,
-        awaitingPayment:        $color-orderAwaitingPayment,
-        awaitingPickup:         $color-orderAwaitingPickup,
-        awaitingShipment:       $color-orderAwaitingShipment,
-        cancelled:              $color-orderCancelled,
-        completed:              $color-orderCompleted,
-        declined:               $color-orderDeclined,
-        disputed:               $color-orderDisputed,
-        partiallyShipped:       $color-orderPartiallyShipped,
-        pending:                $color-orderPending,
-        shipped:                $color-orderShipped,
-        refunded:               $color-orderRefunded,
-        verificationRequired:   $color-orderVerificationRequired
     )
 );
 
