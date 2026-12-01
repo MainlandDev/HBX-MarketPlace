@@ -16,7 +16,7 @@ export default (_props: PartialProps) => (
         operator={$string(">")}
         rvalue={$number(1)}
         $then={() => (
-            <ul className="navUser-section float-left flow-root [.navUser-section+&]:ml-(--sass-navBar-section-margin) medium:relative">
+            <ul className="navUser-section float-left flow-root [.navUser-section+&]:ml-(--sass-spacing-single) medium:relative">
                 <li className="navUser-item [display:none] small:float-left medium:[display:block]">
                     <a
                         href="#"
@@ -35,11 +35,11 @@ export default (_props: PartialProps) => (
                             </svg>
                         </Icon>
                     </a>
-                    <ul className="dropdown-menu is-open:before:left-auto is-open:before:right-(--sass-spacing-half) is-open:after:left-auto is-open:after:right-[calc(var(--sass-spacing-half)+2px)] [&_[data-locale-code]]:capitalize [:where(&)]:[list-style:var(--sass-f-dropdown-list-style)] [:where(&)]:ml-0 [:where(&)]:absolute [:where(&)]:[background:var(--sass-f-dropdown-bg)] [:where(&)]:text-(length:--sass-base-font-size) [:where(&)]:h-(--sass-f-dropdown-height) [:where(&)]:w-full [:where(&)]:z-[89] [:where(&)]:max-w-(--sass-f-dropdown-max-width) [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=left]))]:-left-[9999px] [&.open]:[display:block] [:where(&>*:first-child)]:mt-0 [:where(&>*:last-child)]:mb-0" id="channelSelection" data-dropdown-content={""} aria-hidden="true" tabIndex={-1}>
+                    <ul className="dropdown-menu is-open:before:left-auto is-open:before:right-(--sass-spacing-half) is-open:after:left-auto is-open:after:right-[calc(var(--sass-spacing-half)+2px)] [&_[data-locale-code]]:capitalize [:where(&)]:[list-style:var(--sass-f-dropdown-list-style)] [:where(&)]:ml-0 [:where(&)]:absolute [:where(&)]:[background:var(--config-color-greyLightest)] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:h-(--sass-f-dropdown-height) [:where(&)]:w-full [:where(&)]:z-[89] [:where(&)]:max-w-(--sass-f-dropdown-max-width) [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=left]))]:-left-[9999px] [&.open]:[display:block] [:where(&>*:first-child)]:mt-0 [:where(&>*:last-child)]:mb-0" id="channelSelection" data-dropdown-content={""} aria-hidden="true" tabIndex={-1}>
                         <$Each
                             list={$pointer<Channel[]>("theme_settings.channels")}
                             $then={(channel) => (
-                                <li className="dropdown-menu-item text-left [&:first-child>a]:pt-(--sass-spacing-half) [&:last-child>a]:pb-(--sass-spacing-base) [&>a]:m-0 [&>a]:px-[calc(var(--sass-spacing-half)+var(--sass-spacing-quarter))] [&>a]:py-(--sass-spacing-sixth) [&>a]:no-underline [:where(&)]:cursor-pointer [:where(&)]:text-(length:--sass-base-font-size) [:where(&)]:leading-(--sass-base-line-height) [:where(&)]:m-0 [:where(&)]:px-[calc(var(--sass-f-dropdown-list-padding)*2)] [:where(&)]:py-(--sass-f-dropdown-list-padding) [:where(&_a)]:[display:block] [:where(&_a)]:p-(--sass-f-dropdown-list-padding) [:where(&_a)]:m-[calc(var(--sass-f-dropdown-list-padding)*-1)]">
+                                <li className="dropdown-menu-item text-left [&:first-child>a]:pt-(--sass-spacing-half) [&:last-child>a]:pb-(--sass-spacing-base) [&>a]:m-0 [&>a]:px-[calc(var(--sass-spacing-half)+var(--sass-spacing-quarter))] [&>a]:py-(--sass-spacing-sixth) [&>a]:no-underline [:where(&)]:cursor-pointer [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:leading-(--sass-lineHeight-base) [:where(&)]:m-0 [:where(&)]:px-[calc(var(--sass-spacing-quarter)*2)] [:where(&)]:py-(--sass-spacing-quarter) [:where(&_a)]:[display:block] [:where(&_a)]:p-(--sass-spacing-quarter) [:where(&_a)]:m-[calc(var(--sass-spacing-quarter)*-1)]">
                                     <a
                                         href={$unescaped(channel.switch_url)}
                                         data-channel-code={$unescaped(channel.code)}

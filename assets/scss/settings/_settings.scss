@@ -27,13 +27,8 @@ $figure-marginTop: spacing("single") + spacing("third");
 $figure-marginBottom: spacing("single") + spacing("third");
 $figure-figcaption-marginBottom: -(spacing("third"));
 
-$figcaption-marginTop: spacing("half");
-$figcaption-color: color("greys", "light");
 
-$base-font-size: fontSize("base");
-$base-line-height: lineHeight("base");
 
-$primary-color: color("primary");
 
 $text-direction: ltr;
 
@@ -58,14 +53,10 @@ $cursor-pointer-value: pointer;
 $cursor-help-value: help;
 
 
-$body-fontSize: fontSize("base");
 
 $anchor-transition: color 0.15s ease;
 
-$blockquote-fontSize: fontSize("large");
-$blockquote-lineHeight: lineHeight("large");
 $blockquote-cite-margin: spacing("third") 0 0;
-$blockquote-cite-lineHeight: lineHeight("base");
 
 $heading-marginTop: spacing("single") + spacing("half");
 $heading-textTransform: uppercase;
@@ -78,77 +69,44 @@ $body-font-weight: stencilFontWeight("body-font");
 
 $header-font-weight: stencilFontWeight("headings-font");
 $header-font-color: stencilColor("color-textHeading");
-$header-bottom-margin: spacing("half");
 $header-letter-spacing: letterSpacing("small");
 
 $h1-font-size: 25px;
 $h2-font-size: 28px;
-$h3-font-size: fontSize("large");
-$h4-font-size: fontSize("small");
-$h5-font-size: fontSize("smaller");
-$h6-font-size: fontSize("smallest");
 
 $small-font-size: 60%;
 
-$paragraph-margin-bottom: spacing("single");
 
 $anchor-text-decoration: underline;
-$anchor-font-color: color("link", "text");
-$anchor-font-color-hover: color("link", "text-hover");
 
-$hr-border-width: container("borderSize");
 $hr-border-style: solid;
-$hr-border-color: container("borderColor");
 $hr-margin: spacing("single") + spacing("third");
 
-$list-margin-bottom: spacing("single");
 $list-style-position: outside;
 $list-side-margin: 1.15rem;
 $list-ordered-side-margin: 1.15rem;
 $list-nested-margin: 1.2rem;
 
 $definition-list-header-weight: fontWeight("bold");
-$definition-list-header-margin-bottom: spacing("quarter");
-$definition-list-margin-bottom: spacing("single");
 
-$blockquote-cite-font-size: fontSize("base");
 $blockquote-cite-font-color: stencilColor("blockquote-cite-font-color");
 
 $acronym-underline: 1px dotted color("greys", "lighter");
 
-$panel-bg: container("fill", "dark");
-$panel-margin-bottom: container("margin");
-$panel-paddingHorizontal: container("padding", "large");
-$panel-paddingVertical: container("padding");
-$panel-padding: spacing("base") $panel-paddingHorizontal $panel-paddingVertical;
+$panel-padding: spacing("base") $container-padding-large $spacing-single;
 $panel-header-margin: 0;
-$panel-header-padding: $panel-paddingVertical $panel-paddingHorizontal 0;
-$panel-title-lineHeight: lineHeight("base");
+$panel-header-padding: $spacing-single $container-padding-large 0;
 $panel-title-margin: 0;
 
-$accordion-borderColor: container("borderColor", "base");
 $accordion-margin: 0 0 spacing("single");
-$accordion-title-lineHeight: lineHeight("small");
 $accordion-navList-borderWidth: 1px;
 $accordion-navList-spacing: spacing("single") + spacing("third");
-$accordion-navList-padding: spacing("base");
 
-$alert-generic-bgColor: color("greys", "lightest");
-$alert-info-bgColor: color("info");
-$alert-info-iconColor: color("info", "light");
-$alert-success-bgColor: color("success", "light");
-$alert-success-iconColor: color("success");
-$alert-warning-bgColor: color("warning", "light");
-$alert-error-bgColor: color("error", "light");
-$alert-error-iconColor: color("error");
 $alert-column-textAlign: center;
 $alert-message-textAlign: left;
 $alert-message-margin: 0;
-$alert-padding-top: spacing("half");
 $alert-padding-default-float: spacing("half") + spacing("quarter");
-$alert-font-size: fontSize("base");
 $alert-border-style: none;
-$alert-bottom-margin: spacing("half");
 $alert-transition-speed: 300ms;
 $alert-transition-ease: ease-out;
 
@@ -171,36 +129,23 @@ $buttonStyle-disabled-color: stencilColor("button--disabled-color");
 $buttonStyle-disabled-backgroundColor: stencilColor("button--disabled-backgroundColor");
 $buttonStyle-disabled-borderColor: stencilColor("button--disabled-borderColor");
 
-$buttonSize-default-fontSize: fontSize("base");
 $buttonSize-default-horizontalPadding: spacing("single") + spacing("half");
 $buttonSize-default-verticalPadding: 16px;
-$buttonSize-large-fontSize: fontSize("smaller");
-$buttonSize-small-fontSize: fontSize("smallest");
-$buttonSize-small-horizontalPadding: spacing("single");
 $buttonSize-small-verticalPadding: spacing("quarter") + spacing("eighth");
-$buttonSize-square-fontSize: fontSize("base");
-$buttonSize-square-horizontalPadding: spacing("half");
-$buttonSize-square-verticalPadding: spacing("half");
 
 $button-vAlign: middle;
 $button-display: inline-block;
-$button-margin-bottom: spacing("base");
-$button-font-family: fontFamily("headingSans");
 $button-font-weight: fontWeight("bold");
 $button-font-align: center;
 $button-border-width: 1px;
 $button-border-style: solid;
 
 $form-label-pointer: pointer;
-$form-label-font-size: fontSize("base");
-$form-label-line-height: lineHeight("base");
 $form-label-font-color: stencilColor("form-label-font-color");
 $form-label-small-transform: uppercase;
-$form-label-bottom-margin: spacing("third");
 
 $input-font-family: inherit;
 $input-font-color: stencilColor("input-font-color");
-$input-font-size: fontSize("base");
 $input-bg-color: stencilColor("input-bg-color");
 $input-border-color: stencilColor("input-border-color");
 $input-focus-border-color: stencilColor("input-border-color-active");
@@ -224,8 +169,6 @@ $formField-margin: 0 0 $form-verticalSpacing;
 
 $form-label-small-fontSize: remCalc(10px);
 
-$input-placeholder-color: color("greys", "light");
-$input-disabled-color: color("greys", "light");
 $input-height: 50px;
 $input-margin: 0;
 $input-horizontalPadding: 30px;
@@ -240,52 +183,38 @@ $select-arrow-color: rgba(stencilColor("select-arrow-color"), 0.999);
 $select-backgroundImage: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z' fill='#{$select-arrow-color}' /%3E%3C/svg%3E");
 $select-backgroundPosition: right (spacing("quarter") + spacing("eighth")) top spacing("third") + spacing("eighth");
 
-$crumb-lineHeight: lineHeight("base");
-$crumb-font-size: fontSize("smallest");
 
 $f-dropdown-max-width: 200px;
 $f-dropdown-height: auto;
-$f-dropdown-bg: color("greys", "lightest");
 $f-dropdown-list-style: none;
-$f-dropdown-list-padding: spacing("quarter");
 
 $modal-width--large: 1280px;
-$modal-horizontalSpacing: spacing("single");
-$modal-verticalSpacing: spacing("single");
-$reveal-overlay-bg: overlay("fill");
 $reveal-default-width: 900px;
 $reveal-modal-paddingHorizontal: spacing("single") * 1.5;
 $reveal-modal-paddingVertical: spacing("single") * 1.5;
 $reveal-modal-padding: $reveal-modal-paddingVertical $reveal-modal-paddingHorizontal;
 $reveal-box-shadow: none;
-$reveal-close-top: $modal-verticalSpacing * 0.7;
-$reveal-close-side: $modal-horizontalSpacing * 0.5;
+$reveal-close-top: $spacing-single * 0.7;
+$reveal-close-side: $spacing-single * 0.5;
 $reveal-close-weight: normal;
 $reveal-radius: 0;
 $reveal-border-style: solid;
 $reveal-border-width: 0;
-$reveal-border-color: container("borderColor");
 
 $alert-font-bodySize: remCalc(stencilNumber("fontSize-root", "px") + 2px);
 $alert-modal-bgColor: stencilColor("alert-backgroundColor") !important;
 $alert-modal-borderRadius: 4px;
 
 $table-width: 100%;
-$table-row-border: container("border");
 $table-numericData-textAlign: right;
-$table-head-font-size: fontSize("base");
 $table-head-font-weight: fontWeight("bold");
 $table-layout: auto;
 $table-display: table-cell;
 $table-margin-bottom: spacing("single") + spacing("third");
 
-$pagination-li-font-size: fontSize("base");
-$pagination-li-margin: spacing("quarter");
 $pagination-link-pad: spacing("fifth") spacing("third");
-$pagination-link-current-borderColor: container("borderColor");
 
-$tabs-border-color: container("borderColor");
-$tabs-bottom-border: 1px solid $tabs-border-color;
+$tabs-bottom-border: 1px solid $container-border-global-color-base;
 $tabs-margin: 0;
 
 $tab-display: block;
@@ -296,12 +225,9 @@ $tab-title-active-font-weight: fontWeight("bold");
 $tab-navigation-display: block;
 $tab-navigation-container-padding: 0;
 
-$tabs-navigation-padding: spacing("half");
-$tabs-navigation-font-size: fontSize("smaller");
-$tabs-content-margin-bottom: spacing("single");
 $tabs-content-padding: spacing("single") 0;
 
-$tab-active-border: 1px solid $tabs-border-color;
+$tab-active-border: 1px solid $container-border-global-color-base;
 $tab-title-text-decoration: none;
 
 // Icons
@@ -320,10 +246,8 @@ $checkRadio-outerSize: remCalc($checkRadio-baseDimension);
 $checkRadio-pip-size: remCalc($checkRadio-baseDimension - $checkRadio-pip-scale);
 $checkRadio-pip-zoomStart: scale(0);
 $checkRadio-pip-zoomEnd: scale(1);
-$checkRadio-label-fontSize: fontSize("base");
 $checkRadio-label-fontWeight: fontWeight("normal");
 $checkRadio-label-spacing: spacing("single") + spacing("quarter");
-$checkRadio-label-marginBottom: spacing("quarter");
 $checkRadio-bg: stencilColor("checkRadio-backgroundColor");
 
 $check-pip-color: rgba(stencilColor("checkRadio-color"), 0.999);
@@ -335,7 +259,6 @@ $form-inlineMessage-margin: spacing("quarter") 0 (-(spacing("third")));
 $form-success-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z' fill='#{rgba(color("success"), 0.999)}' /%3E%3C/svg%3E");
 $form-success-icon-right: spacing("third") + spacing("eighth");
 $form-success-icon-check-right: spacing("single") + spacing("half");
-$form-success-input-paddingRight: spacing("double");
 $form-error-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z' fill='#{rgba(color("error"), 0.999)}' /%3E%3C/svg%3E");
 $form-error-icon-height: remCalc(14px);
 $form-error-icon-left: remCalc(-2px);
@@ -347,16 +270,12 @@ $form-inlineMessage-backgroundSize: 100%;
 
 // Navigation lists
 // Nav bar and nav list link colours, font size and the close icon.
-$navBar-section-margin: spacing("single");
 
-$navList-action-close-background: container("fill", "dark");
-$navList-action-close-padding: spacing("sixth");
 $navList-action-close-transition: opacity 0.3s ease;
 $navList-action-close-iconSize: 13px;
 
 // Cards
 // Card margin, figcaption, quick-view button colours, text colour and body padding.
-$card-marginBottom: spacing("double");
 $card-figcaption-textAlign: center;
 $card-figcaption-button-background: rgba(stencilColor("card-figcaption-button-background"), 0.9);
 $card-figcaption-button-backgroundHover: stencilColor("card-figcaption-button-background");
@@ -388,19 +307,14 @@ $productOptions-strikethrough-color: #000;
 
 // Tags
 // Size, colours and padding of product tags.
-$tag-fontSize: fontSize("base");
-$tag-paddingVertical: spacing("quarter");
-$tag-paddingHorizontal: spacing("third");
-$tag-padding: $tag-paddingVertical $tag-paddingHorizontal;
+$tag-padding: $spacing-quarter $spacing-third;
 
 // Facet labels
 // Colours and font of faceted search labels.
-$facetLabel-backgroundColor: container("fill", "dark");
 $facetLabel-borderRadius: 4px;
 
 // Faceted search
 // Filter panel borders and spacing.
-$facetedSearch-toggle-padding: spacing("base");
 $facetedSearch-toggle-verticalSpacing: spacing("single") + spacing("third");
 
 // Main navigation
@@ -421,10 +335,8 @@ $dropdown--quickSearch-backgroundColor: stencilColor("dropdown--quickSearch-back
 // Background, height, logo margin and store name colour.
 $header-bg: stencilColor("header-backgroundColor");
 $header-height: 55px;
-$header-logo-marginVertical: spacing("half");
 
 $storeName-color: stencilColor("storeName-color");
 
 // Page container
 // Outer page container padding.
-$container-padding: spacing("single");

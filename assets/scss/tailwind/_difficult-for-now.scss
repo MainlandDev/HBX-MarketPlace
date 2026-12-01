@@ -17,10 +17,10 @@
      */
     /* stays: merchant page content (/contact-support/, account banner) has bare `<a class="button">` that cannot take utilities; the radius cannot be an important utility because the store's `:not(#pseudoID)` radius must keep winning */
     .button {
-        @apply relative cursor-pointer appearance-none no-underline transition-all duration-150 ease-[ease] leading-[16px] m-0 mb-(--sass-button-margin-bottom)
+        @apply relative cursor-pointer appearance-none no-underline transition-all duration-150 ease-[ease] leading-[16px] m-0 mb-(--sass-spacing-base)
             rounded-(--sass-global-radius) border-(length:--sass-button-border-width) border-(color:--config-buttonStyle-default-borderColor)
-            bg-(--sass-buttonStyle-default-backgroundColor) text-(color:--config-buttonStyle-default-color) text-(length:--sass-buttonSize-default-fontSize)
-            font-(family-name:--sass-button-font-family) font-(weight:--sass-button-font-weight) align-(--sass-button-vAlign)
+            bg-(--sass-buttonStyle-default-backgroundColor) text-(color:--config-buttonStyle-default-color) text-(length:--sass-fontSize-base)
+            font-(family-name:--sass-fontFamily-headings) font-(weight:--sass-button-font-weight) align-(--sass-button-vAlign)
             py-(--sass-buttonSize-default-verticalPadding) px-(--sass-buttonSize-default-horizontalPadding);
         /* no utility takes a variable for these */
         border-style: var(--sass-button-border-style);
@@ -59,15 +59,15 @@
     }
 
     .button--large {
-        @apply text-(length:--sass-buttonSize-large-fontSize);
+        @apply text-(length:--config-fontSize-smaller);
     }
 
     .button--small {
-        @apply text-(length:--sass-buttonSize-small-fontSize) py-(--sass-buttonSize-small-verticalPadding) px-(--sass-buttonSize-small-horizontalPadding);
+        @apply text-(length:--config-fontSize-smallest) py-(--sass-buttonSize-small-verticalPadding) px-(--sass-spacing-single);
     }
 
     .button--icon {
-        @apply text-(length:--sass-buttonSize-square-fontSize) py-(--sass-buttonSize-square-verticalPadding) px-(--sass-buttonSize-square-horizontalPadding);
+        @apply text-(length:--sass-fontSize-base) py-(--sass-spacing-half) px-(--sass-spacing-half);
     }
 
     .button + .button {
@@ -107,7 +107,7 @@
     }
 
     .tab-title {
-        @apply text-(color:--config-color-textSecondary) text-(length:--sass-tabs-navigation-font-size) py-(--sass-tabs-navigation-padding) px-[calc(var(--sass-tabs-navigation-padding)*2)];
+        @apply text-(color:--config-color-textSecondary) text-(length:--config-fontSize-smaller) py-(--sass-spacing-half) px-[calc(var(--sass-spacing-half)*2)];
         display: var(--sass-tab-navigation-display);
     }
 
@@ -120,7 +120,7 @@
     }
 
     .tabs-contents {
-        @apply mb-(--sass-tabs-content-margin-bottom);
+        @apply mb-(--sass-spacing-single);
     }
 
     .tabs-contents::before,
@@ -151,7 +151,7 @@
     }
 
     a:hover, a:focus {
-        color: var(--sass-anchor-font-color-hover);
+        color: var(--config-color-textLink-hover);
     }
 
     button:active, button:focus {
@@ -191,7 +191,7 @@
 
     /* stays: the merchant injects a div.container on the account page (a bare class that cannot take utilities); as utilities it measured 1284px wide, not 663px (round 5, reverted); the theme's own columns use the Container helper (componentParts.tsx) */
     .container {
-        @apply relative mx-auto w-(--sass-layout-widthFixed) max-w-[calc(var(--sass-layout-widthMax)+var(--sass-container-padding)*4)] py-0 px-(--sass-container-padding) large:px-[calc(var(--sass-container-padding)*4)];
+        @apply relative mx-auto w-(--sass-layout-widthFixed) max-w-[calc(var(--sass-layout-widthMax)+var(--sass-spacing-single)*4)] py-0 px-(--sass-spacing-single) large:px-[calc(var(--sass-spacing-single)*4)];
     }
 
     /* stays: brand image box. Its position and ::after ratio spacer are utilities in pages/brand.tsx; the width cap stays here because the store injects a non-important

@@ -129,7 +129,7 @@ export default () => {
                                                 $then={() => (
                                                     <>
                                                         <img
-                                                            className="header-logo-image-unknown-size max-h-[calc(var(--sass-header-height)-var(--sass-header-logo-marginVertical)*2)] medium:max-h-none"
+                                                            className="header-logo-image-unknown-size max-h-[calc(var(--sass-header-height)-var(--sass-spacing-half)*2)] medium:max-h-none"
                                                             src={$raw("{{getImage settings.store_logo.image 'logo_size'}}")}
                                                             alt={logoTitle}
                                                             title={logoTitle}
@@ -140,7 +140,7 @@ export default () => {
                                                     <>
                                                         <div className="header-logo-image-container relative w-full medium:min-h-[100px] after:content-[''] after:[display:block]">
                                                             <img
-                                                                className="header-logo-image mx-auto [display:block] max-h-[calc(var(--sass-header-height)-var(--sass-header-logo-marginVertical)*2)] medium:max-h-none"
+                                                                className="header-logo-image mx-auto [display:block] max-h-[calc(var(--sass-header-height)-var(--sass-spacing-half)*2)] medium:max-h-none"
                                                                 data-sizes="auto"
                                                                 src={$raw("{{getImage settings.store_logo.image 'logo_size'}}")}
                                                                 alt={logoTitle}

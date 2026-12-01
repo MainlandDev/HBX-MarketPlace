@@ -52,7 +52,7 @@ export default (_props: PartialProps) => (
                             test={$pointer("this.number")}
                             operator={$string("==")}
                             rvalue={$pointer("../current")}
-                            $then={() => <PaginationItem className="first:ml-0 inline-block border leading-none border-(--sass-pagination-link-current-borderColor) mr-[0.35714rem] ml-[0.78571rem] rounded-[4px]" current={true}>{anchor}</PaginationItem>}
+                            $then={() => <PaginationItem className="first:ml-0 inline-block border leading-none border-(--config-container-border-global-color-base) mr-[0.35714rem] ml-[0.78571rem] rounded-[4px]" current={true}>{anchor}</PaginationItem>}
                             $else={() => <PaginationItem className="inline-block border border-transparent leading-none">{anchor}</PaginationItem>}
                         />
                     );
