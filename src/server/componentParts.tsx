@@ -14,7 +14,7 @@ const cx = (...parts: Array<string | false>) => parts.filter(Boolean).join(" ");
 // The caller's className may be an HBX element: only a template literal (which HBX understands) may join it.
 const withClass = (base: string, extra: unknown) => (extra ? `${base} ${extra}` : base);
 
-const MODAL = "[:where(&)]:fixed small:[:where(&)]:right-0 [:where(&)]:z-[1005] [:where(&)]:rounded-(--sass-reveal-radius) [:where(&)]:bg-(--config-body-bg) [:where(&)]:[border-style:var(--sass-reveal-border-style)] [:where(&)]:[border-width:var(--sass-reveal-border-width)] [:where(&)]:border-(--sass-reveal-border-color) [:where(&)]:[box-shadow:var(--sass-reveal-box-shadow)] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=visibility]))]:[visibility:hidden] [:where(&:not(.modal--small):not(.modal--large))]:w-full small:[:where(&:not(.modal--small):not(.modal--large))]:w-(--sass-reveal-default-width) [:where(&.modal--small)]:w-[500px] [:where(&.modal--large)]:w-[1280px] [:where(&_.column,&_.columns)]:min-w-0 [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 print:[:where(&)]:bg-(--config-token-white)";
+const MODAL = "[:where(&)]:fixed small:[:where(&)]:right-0 [:where(&)]:z-[1005] [:where(&)]:rounded-(--sass-reveal-radius) [:where(&)]:bg-(--config-body-bg) [:where(&)]:[border-style:var(--sass-reveal-border-style)] [:where(&)]:[border-width:var(--sass-reveal-border-width)] [:where(&)]:border-(--config-container-border-global-color-base) [:where(&)]:[box-shadow:var(--sass-reveal-box-shadow)] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=visibility]))]:[visibility:hidden] [:where(&:not(.modal--small):not(.modal--large))]:w-full small:[:where(&:not(.modal--small):not(.modal--large))]:w-(--sass-reveal-default-width) [:where(&.modal--small)]:w-[500px] [:where(&.modal--large)]:w-[1280px] [:where(&_.column,&_.columns)]:min-w-0 [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 print:[:where(&)]:bg-(--config-token-white)";
 
 /** `modal` (a Foundation reveal: JS toggles `modal--small` / `modal--large`, the open state is set by style attribute). */
 export const Modal = ({className, children, ...rest}: Props) => (
@@ -23,7 +23,7 @@ export const Modal = ({className, children, ...rest}: Props) => (
     </div>
 );
 
-const MODAL_HEADER = "[:where(&)]:relative [:where(&)]:py-[1rem] [:where(&)]:border-b [:where(&)]:border-b-(color:--sass-reveal-border-color)";
+const MODAL_HEADER = "[:where(&)]:relative [:where(&)]:py-[1rem] [:where(&)]:border-b [:where(&)]:border-b-(color:--config-container-border-global-color-base)";
 export const ModalHeader = ({className, children, ...rest}: Props) => (
     <div className={withClass(cx("modal-header", MODAL_HEADER), className)} {...rest}>
         {children as ReactNode}
@@ -45,13 +45,13 @@ export const ModalBody = ({className, children, ...rest}: Props) => (
     </div>
 );
 
-const ALERT_BASE = "[:where(&)]:relative [:where(&:not([style*=display]))]:[display:block] [:where(&)]:[border-style:var(--sass-alert-border-style)] [:where(&)]:text-(length:--sass-alert-font-size) [:where(&)]:font-(weight:--sass-font-weight-normal) [:where(&)]:mb-(--sass-alert-bottom-margin) [:where(&)]:pt-(--sass-alert-padding-top) [:where(&)]:pr-(--sass-alert-padding-default-float) [:where(&)]:pb-(--sass-alert-padding-top) [:where(&)]:pl-(--sass-alert-padding-default-float) [:where(&)]:[transition:opacity_var(--sass-alert-transition-speed)_var(--sass-alert-transition-ease)]";
+const ALERT_BASE = "[:where(&)]:relative [:where(&:not([style*=display]))]:[display:block] [:where(&)]:[border-style:var(--sass-alert-border-style)] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:font-normal [:where(&)]:mb-(--sass-spacing-half) [:where(&)]:pt-(--sass-spacing-half) [:where(&)]:pr-(--sass-alert-padding-default-float) [:where(&)]:pb-(--sass-spacing-half) [:where(&)]:pl-(--sass-alert-padding-default-float) [:where(&)]:[transition:opacity_var(--sass-alert-transition-speed)_var(--sass-alert-transition-ease)]";
 const ALERT_COLORS = {
-    generic: "[:where(&)]:bg-(--sass-alert-generic-bgColor) [:where(&)]:border-(--sass-alert-generic-bgColor)",
-    info: "[:where(&)]:bg-(--sass-alert-info-bgColor) [:where(&)]:border-(--sass-alert-info-bgColor)",
-    success: "[:where(&)]:bg-(--sass-alert-success-bgColor) [:where(&)]:border-(--sass-alert-success-bgColor)",
-    warning: "[:where(&)]:bg-(--sass-alert-warning-bgColor) [:where(&)]:border-(--sass-alert-warning-bgColor)",
-    error: "[:where(&)]:bg-(--sass-alert-error-bgColor) [:where(&)]:border-(--sass-alert-error-bgColor)",
+    generic: "[:where(&)]:bg-(--config-color-greyLightest) [:where(&)]:border-(--config-color-greyLightest)",
+    info: "[:where(&)]:bg-(--config-color-info) [:where(&)]:border-(--config-color-info)",
+    success: "[:where(&)]:bg-(--config-color-successLight) [:where(&)]:border-(--config-color-successLight)",
+    warning: "[:where(&)]:bg-(--config-color-warningLight) [:where(&)]:border-(--config-color-warningLight)",
+    error: "[:where(&)]:bg-(--config-color-errorLight) [:where(&)]:border-(--config-color-errorLight)",
 };
 
 /** `alertBox`, `alertBox--info|success|warning|error`. */
@@ -80,7 +80,7 @@ export const Panel = ({className, children, ...rest}: Props) => (
 );
 
 export const PanelHeader = ({className, children, ...rest}: Props) => (
-    <div className={withClass(cx("panel-header", "[:where(&)]:bg-(--sass-panel-bg) [:where(&)]:[margin:var(--sass-panel-header-margin)] [:where(&)]:[padding:var(--sass-panel-header-padding)]"), className)} {...rest}>
+    <div className={withClass(cx("panel-header", "[:where(&)]:bg-(--config-container-fill-dark) [:where(&)]:[margin:var(--sass-panel-header-margin)] [:where(&)]:[padding:var(--sass-panel-header-padding)]"), className)} {...rest}>
         {children as ReactNode}
     </div>
 );
@@ -88,7 +88,7 @@ export const PanelHeader = ({className, children, ...rest}: Props) => (
 export const PanelTitle = ({tag = "h2", className, children, ...rest}: Props & {tag?: "h1" | "h2" | "h3" | "h4"}) => {
     const Tag = tag as "h2";
     return (
-        <Tag className={withClass(cx("panel-title", "[:where(&)]:[line-height:var(--sass-panel-title-lineHeight)] [:where(&)]:[margin:var(--sass-panel-title-margin)]"), className)} {...rest}>
+        <Tag className={withClass(cx("panel-title", "[:where(&)]:[line-height:var(--sass-lineHeight-base)] [:where(&)]:[margin:var(--sass-panel-title-margin)]"), className)} {...rest}>
             {children as ReactNode}
         </Tag>
     );
@@ -98,14 +98,14 @@ export const PanelTitle = ({tag = "h2", className, children, ...rest}: Props & {
 export const PanelBody = ({tag = "div", className, children, ...rest}: Props & {tag?: "div" | "span"}) => {
     const Tag = tag as "div";
     return (
-        <Tag className={withClass(cx("panel-body", "[:where(&)]:mb-(--sass-panel-margin-bottom) [:where(&)]:p-(--sass-panel-padding) [:where(&)]:bg-(--sass-panel-bg) [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0"), className)} {...rest}>
+        <Tag className={withClass(cx("panel-body", "[:where(&)]:mb-(--sass-spacing-single) [:where(&)]:p-(--sass-panel-padding) [:where(&)]:bg-(--config-container-fill-dark) [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0"), className)} {...rest}>
             {children as ReactNode}
         </Tag>
     );
 };
 
 export const Card = ({className, children, ...rest}: Props) => (
-    <article className={withClass(cx("card", "[:where(&)]:bg-transparent [:where(&)]:mb-(--sass-card-marginBottom) [:where(&)]:p-0"), className)} {...rest}>
+    <article className={withClass(cx("card", "[:where(&)]:bg-transparent [:where(&)]:mb-(--sass-spacing-double) [:where(&)]:p-0"), className)} {...rest}>
         {children as ReactNode}
     </article>
 );
@@ -123,13 +123,13 @@ export const CardFigcaption = ({className, children, ...rest}: Props) => (
 );
 
 export const CardFigcaptionBody = ({className, children, ...rest}: Props) => (
-    <div className={withClass(cx("card-figcaption-body", "[:where(&)]:relative [:where(&)]:top-1/2 [:where(&)]:[transform-style:preserve-3d] [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 [:where(&_.card-text)]:text-(--config-card-text-color)"), className)} {...rest}>
+    <div className={withClass(cx("card-figcaption-body", "[:where(&)]:relative [:where(&)]:top-1/2 [:where(&)]:[transform-style:preserve-3d] [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 [:where(&_.card-text)]:text-(--config-color-textSecondary)"), className)} {...rest}>
         {children as ReactNode}
     </div>
 );
 
 export const CardBody = ({className, children, ...rest}: Props) => (
-    <div className={withClass(cx("card-body", "[:where(&)]:p-(--sass-card-body-padding) [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 [:where(&_.card-text)]:text-(--config-card-body-textColor)"), className)} {...rest}>
+    <div className={withClass(cx("card-body", "[:where(&)]:p-(--sass-card-body-padding) [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 [:where(&_.card-text)]:text-(--config-color-textSecondary)"), className)} {...rest}>
         {children as ReactNode}
     </div>
 );
@@ -141,9 +141,9 @@ export const PaginationList = ({className, children, ...rest}: Props) => (
     </ul>
 );
 
-const PAGINATION_ITEM = "[:where(&:not(:first-child))]:ml-(--sass-pagination-li-margin) [:where(&:first-child)]:ml-0 [:where(&)]:text-(--config-pagination-li-font-color) [:where(&)]:text-(length:--sass-pagination-li-font-size) [:where(&)]:cursor-pointer [:where(&_a,&_button)]:rounded-[4px] [:where(&_a,&_button)]:[transition:background-color_300ms_ease-out] [:where(&_a,&_button)]:[background:none] [:where(&_a,&_button)]:[display:block] [:where(&_a,&_button)]:text-[1em] [:where(&_a,&_button)]:font-normal [:where(&_a,&_button)]:leading-[inherit] [:where(&_a,&_button)]:p-(--sass-pagination-link-pad)";
-const PAGINATION_LINK = "[:where(&_a,&_button)]:text-(--config-pagination-link-font-color)";
-const PAGINATION_LINK_CURRENT = "[:where(&_a,&_button)]:text-(--config-pagination-link-current-font-color) [:where(&_a,&_button)]:cursor-(--sass-cursor-default-value)";
+const PAGINATION_ITEM = "[:where(&:not(:first-child))]:ml-(--sass-spacing-quarter) [:where(&:first-child)]:ml-0 [:where(&)]:text-(--config-color-textSecondary) [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:cursor-pointer [:where(&_a,&_button)]:rounded-[4px] [:where(&_a,&_button)]:[transition:background-color_300ms_ease-out] [:where(&_a,&_button)]:[background:none] [:where(&_a,&_button)]:[display:block] [:where(&_a,&_button)]:text-[1em] [:where(&_a,&_button)]:font-normal [:where(&_a,&_button)]:leading-[inherit] [:where(&_a,&_button)]:p-(--sass-pagination-link-pad)";
+const PAGINATION_LINK = "[:where(&_a,&_button)]:text-(--config-color-textSecondary)";
+const PAGINATION_LINK_CURRENT = "[:where(&_a,&_button)]:text-(--config-color-textLink) [:where(&_a,&_button)]:cursor-(--sass-cursor-default-value)";
 
 /** `pagination-item`; `current` is the item of the page being shown. */
 export const PaginationItem = ({current, className, children, ...rest}: Props & {current?: boolean}) => (
@@ -152,7 +152,7 @@ export const PaginationItem = ({current, className, children, ...rest}: Props & 
     </li>
 );
 
-const NAV_LIST = "[:where(&)]:[display:flow-root] [:where(&_.navList-item)]:[display:block] [:where(&_.navList-action)]:text-(--config-navList-action-color) [:where(&_.navList-action:not(.navList-action--checkbox))]:text-(length:--sass-tabs-navigation-font-size) [:where(&_.navList-action)]:py-(--sass-spacing-eighth) [:where(&_.navList-action)]:pr-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:pl-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:[display:block] [:where(&_.navList-action:is(:hover,:focus))]:text-(--sass-anchor-font-color-hover)";
+const NAV_LIST = "[:where(&)]:[display:flow-root] [:where(&_.navList-item)]:[display:block] [:where(&_.navList-action)]:text-(--config-color-textLink) [:where(&_.navList-action:not(.navList-action--checkbox))]:text-(length:--config-fontSize-smaller) [:where(&_.navList-action)]:py-(--sass-spacing-eighth) [:where(&_.navList-action)]:pr-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:pl-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:[display:block] [:where(&_.navList-action:is(:hover,:focus))]:text-(--config-color-textLink-hover)";
 
 /** `navList`: the list of links of a sidebar block or facet. */
 export const NavList = ({className, children, ...rest}: Props) => (
@@ -161,7 +161,7 @@ export const NavList = ({className, children, ...rest}: Props) => (
     </ul>
 );
 
-const CONTAINER = "[:where(&)]:relative [:where(&)]:mx-auto [:where(&)]:w-(--sass-layout-widthFixed) [:where(&)]:max-w-[calc(var(--sass-layout-widthMax)+var(--sass-container-padding)*4)] [:where(&)]:px-(--sass-container-padding) large:[:where(&)]:px-[57px]";
+const CONTAINER = "[:where(&)]:relative [:where(&)]:mx-auto [:where(&)]:w-(--sass-layout-widthFixed) [:where(&)]:max-w-[calc(var(--sass-layout-widthMax)+var(--sass-spacing-single)*4)] [:where(&)]:px-(--sass-spacing-single) large:[:where(&)]:px-[57px]";
 
 /** `container`: the centred page column. The merchant's own `div.container` (account banner) cannot take utilities, so the class keeps a rule in _tailwind.scss. */
 export const Container = ({className, children, ...rest}: Props) => (
@@ -182,7 +182,7 @@ export const NavListCheckbox = ({className, children, ...rest}: Props) => (
 
 // The merchant tab widget on the home page is injected markup, so tabs/tab/tab-title/tabs-contents/tab-content keep a compat rule in
 // _tailwind.scss for it. Our own tabs get the same rules here, as utilities on the list and the wrapper of the panes (the items hold template literals).
-const TABS = "[:where(&)]:[border-bottom:var(--sass-tabs-bottom-border)] [:where(&)]:[margin:var(--sass-tabs-margin)] [:where(&)]:[display:flow-root] [:where(&>.tab)]:[display:var(--sass-tab-display)] [:where(&>.tab)]:list-none [:where(&>.tab)]:m-0 [:where(&>.tab)]:p-0 [:where(&>.tab)]:relative [:where(&>.tab)]:border-b-(color:--config-body-bg) [:where(&>.tab>.tab-title)]:[display:var(--sass-tab-navigation-display)] [:where(&>.tab>.tab-title)]:text-(length:--sass-tabs-navigation-font-size) [:where(&>.tab:not(.is-active)>.tab-title)]:text-(--config-tabs-navigation-font-color) [:where(&>.tab:not(.is-active)>.tab-title:hover)]:text-(--config-body-font-color) [:where(&>.tab.is-active>.tab-title)]:text-(--config-body-font-color) [:where(&>.tab.is-active>.tab-title)]:font-(weight:--sass-tab-title-active-font-weight)";
+const TABS = "[:where(&)]:[border-bottom:var(--sass-tabs-bottom-border)] [:where(&)]:[margin:var(--sass-tabs-margin)] [:where(&)]:[display:flow-root] [:where(&>.tab)]:[display:var(--sass-tab-display)] [:where(&>.tab)]:list-none [:where(&>.tab)]:m-0 [:where(&>.tab)]:p-0 [:where(&>.tab)]:relative [:where(&>.tab)]:border-b-(color:--config-body-bg) [:where(&>.tab>.tab-title)]:[display:var(--sass-tab-navigation-display)] [:where(&>.tab>.tab-title)]:text-(length:--config-fontSize-smaller) [:where(&>.tab:not(.is-active)>.tab-title)]:text-(--config-color-textSecondary) [:where(&>.tab:not(.is-active)>.tab-title:hover)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:font-bold";
 
 export const Tabs = ({className, children, ...rest}: Props) => (
     <ul className={withClass(cx("tabs", TABS), className)} {...rest}>
@@ -190,7 +190,7 @@ export const Tabs = ({className, children, ...rest}: Props) => (
     </ul>
 );
 
-const TABS_CONTENTS = "[:where(&)]:mb-(--sass-tabs-content-margin-bottom) [:where(&)]:[display:flow-root] [:where(&>.tab-content)]:[padding:var(--sass-tabs-content-padding)] [:where(html:not(.no-js)_&>.tab-content:not(.is-active))]:[display:none] [:where(&>.tab-content.is-active)]:[display:block] no-js:[:where(&>.tab-content)]:[display:block] no-js:[:where(&>.tab-content)]:float-none";
+const TABS_CONTENTS = "[:where(&)]:mb-(--sass-spacing-single) [:where(&)]:[display:flow-root] [:where(&>.tab-content)]:[padding:var(--sass-tabs-content-padding)] [:where(html:not(.no-js)_&>.tab-content:not(.is-active))]:[display:none] [:where(&>.tab-content.is-active)]:[display:block] no-js:[:where(&>.tab-content)]:[display:block] no-js:[:where(&>.tab-content)]:float-none";
 
 export const TabsContents = ({className, children, ...rest}: Props) => (
     <div className={withClass(cx("tabs-contents", TABS_CONTENTS), className)} {...rest}>

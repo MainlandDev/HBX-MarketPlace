@@ -50,7 +50,7 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
         </>
     );
     return (
-        <nav className="navPages h-full overflow-y-auto bg-(--config-navPages-backgroundColor) p-(--sass-spacing-single) [&_ul]:list-none medium:mx-auto medium:w-full medium:max-w-(--sass-layout-widthMax) medium:flow-root medium:overflow-y-visible medium:[background:none] medium:p-0 medium:text-center medium:text-[0px]">
+        <nav className="navPages h-full overflow-y-auto bg-(--config-navPage-subMenu-item--is-highlighted-background) p-(--sass-spacing-single) [&_ul]:list-none medium:mx-auto medium:w-full medium:max-w-(--sass-layout-widthMax) medium:flow-root medium:overflow-y-visible medium:[background:none] medium:p-0 medium:text-center medium:text-[0px]">
             <div className="navPages-quickSearch mb-(--sass-spacing-half) border-b border-(--config-container-border-global-color-base) medium:[display:none] [&>[class~=container]]:p-0 [&_[class~=form]]:m-0 [&_[class~=form-field]]:mb-0"><QuickSearch name={$string("nav-menu-quick-search")} /></div>
             <$If
                 test={$pointer("theme_settings.navigation_design")}

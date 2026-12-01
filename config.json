@@ -127,8 +127,8 @@
     "default_image_brand": "img/BrandDefault.gif",
     "default_image_product": "img/ProductDefault.gif",
     "default_image_gift_certificate": "img/GiftCertificate.png",
-    "body-font": "Google_Karla_400",
-    "headings-font": "Google_Montserrat_400",
+    "body-font": "Google_Poppins_400",
+    "headings-font": "Google_Poppins_400",
     "fontSize-root": 14,
     "fontSize-h1": 28,
     "fontSize-h2": 25,
@@ -469,8 +469,8 @@
       "settings": {
         "homepage_featured_products_count": 6,
         "homepage_featured_products_column_count": 3,
-        "body-font": "Google_Source+Sans+Pro_400",
-        "headings-font": "Google_Roboto_400",
+        "body-font": "Google_Poppins_400",
+        "headings-font": "Google_Poppins_400",
         "color-textBase": "#ffffff",
         "color-textBase--hover": "#bbbbbb",
         "color-textBase--active": "#999999",
@@ -682,8 +682,8 @@
         ]
       },
       "settings": {
-        "body-font": "Google_Roboto_400",
-        "headings-font": "Google_Volkhov_400",
+        "body-font": "Google_Poppins_400",
+        "headings-font": "Google_Poppins_400",
         "color-textBase": "#74685c",
         "color-textBase--hover": "#4f3f2f",
         "color-textBase--active": "#4f3f2f",

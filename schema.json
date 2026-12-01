@@ -51,6 +51,16 @@
         "id": "body-font",
         "options": [
           {
+            "group": "Poppins",
+            "label": "Poppins",
+            "value": "Google_Poppins_400"
+          },
+          {
+            "group": "Poppins",
+            "label": "Poppins Bold",
+            "value": "Google_Poppins_700"
+          },
+          {
             "group": "i18n.Karla",
             "label": "i18n.Karla",
             "value": "Google_Karla_400"
@@ -143,6 +153,16 @@
         "label": "i18n.HeadingFontFamily",
         "id": "headings-font",
         "options": [
+          {
+            "group": "Poppins",
+            "label": "Poppins",
+            "value": "Google_Poppins_400"
+          },
+          {
+            "group": "Poppins",
+            "label": "Poppins Bold",
+            "value": "Google_Poppins_700"
+          },
           {
             "group": "i18n.Montserrat",
             "label": "i18n.MontserratLight",

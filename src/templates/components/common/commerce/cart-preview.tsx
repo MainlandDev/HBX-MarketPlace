@@ -61,7 +61,7 @@ export default (_props: PartialProps) => (
                                             />
                                         </div>
                                         <div className="previewCartItem-content w-8/12 pr-(--sass-spacing-gutter-half) pl-0 align-middle [display:table-cell]">
-                                            <span className="previewCartItem-brand inline-block text-(length:--config-fontSize-smallest) text-(--config-small-font-color) mb-(--sass-spacing-eighth)">{item.brand.name}</span>
+                                            <span className="previewCartItem-brand inline-block text-(length:--config-fontSize-smallest) text-(--config-color-textSecondary) mb-(--sass-spacing-eighth)">{item.brand.name}</span>
 
                                             <h6 className="previewCartItem-name m-0 mb-(--sass-spacing-eighth) [text-transform:none] [&>a]:no-underline">
                                                 <a href={item.url} alt={item.name} title={item.name}>
@@ -69,7 +69,7 @@ export default (_props: PartialProps) => (
                                                 </a>
                                             </h6>
 
-                                            <span className="previewCartItem-price inline-block text-(length:--config-fontSize-smallest) text-(--config-small-font-color)">
+                                            <span className="previewCartItem-price inline-block text-(length:--config-fontSize-smallest) text-(--config-color-textSecondary)">
                                                 <$If
                                                     test={$pointer("quantity")}
                                                     operator={$string(">")}

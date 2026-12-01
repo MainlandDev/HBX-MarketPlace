@@ -79,10 +79,8 @@ $focusTooltip-backgroundColor:      stencilColor("focusTooltip-backgroundColor")
 
 // Typography
 // Font families, the size / line-height / weight / letter-spacing scales, and the root font size that rem values hang off.
-$fontFamily-sans:               "Poppins", Arial, Helvetica, sans-serif;
-$fontFamily-headings:           "Poppins", Arial, Helvetica, sans-serif;
-
-$fontFamily-hero:               "Poppins", Arial, Helvetica, sans-serif;
+$fontFamily-sans:               stencilFontFamily("body-font"), Arial, Helvetica, sans-serif;
+$fontFamily-headings:           stencilFontFamily("headings-font"), Arial, Helvetica, sans-serif;
 
 $fontSize-root:                 stencilNumber("fontSize-root");
 $fontSize-base:                 16px;
@@ -107,21 +105,6 @@ $lineHeight-small:              24px;
 $lineHeight-smaller:            19px;
 $lineHeight-smallest:           15px;
 $lineHeight-tiny:               18px;
-
-$fontWeight-thin:               300;
-$fontWeight-normal:             400;
-$fontWeight-medium:             500;
-$fontWeight-semibold:           600;
-$fontWeight-bold:               700;
-$fontWeight-black:              900;
-
-$letterSpacing-base:            0;
-$letterSpacing-largest:         0.25px;
-$letterSpacing-larger:          0.25px;
-$letterSpacing-large:           0.25px;
-$letterSpacing-small:           0.25px;
-$letterSpacing-smaller:         0.25px;
-$letterSpacing-smallest:        0.25px;
 
 // Layout and spacing
 // Page widths (max and fixed) and the spacing scale (half / single / double ...) that every margin and padding token resolves to.
@@ -157,7 +140,6 @@ $container-fill-base:                   stencilColor("container-fill-base");
 $container-fill-dark:                   stencilColor("container-fill-dark");
 
 $container-padding-large:               $spacing-single + $spacing-third;
-
 
 // Overlay
 // Fill colour of the backdrop behind modals.

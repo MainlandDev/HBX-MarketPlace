@@ -213,12 +213,12 @@
 
     body {
         background: var(--config-body-bg);
-        color: var(--config-body-font-color);
+        color: var(--config-color-textBase);
         cursor: var(--sass-cursor-auto-value);
-        font-family: var(--sass-body-font-family);
-        font-size: var(--sass-body-fontSize);
+        font-family: var(--sass-fontFamily-sans);
+        font-size: var(--sass-fontSize-base);
         font-weight: var(--config-body-font-weight);
-        line-height: var(--sass-base-line-height);
+        line-height: var(--sass-lineHeight-base);
         margin: 0;
         padding: 0;
         padding-top: var(--sass-header-height); /* room for the fixed header on small screens */
@@ -234,7 +234,7 @@
     }
 
     a {
-        color: var(--sass-anchor-font-color);
+        color: var(--config-color-textLink);
         line-height: inherit;
         text-decoration: var(--sass-anchor-text-decoration);
         transition: var(--sass-anchor-transition);
@@ -249,8 +249,8 @@
     }
 
     figcaption {
-        color: var(--sass-figcaption-color);
-        margin-top: var(--sass-figcaption-marginTop);
+        color: var(--config-color-greyLight);
+        margin-top: var(--sass-spacing-half);
     }
 
     img {
@@ -275,21 +275,21 @@
     }
 
     p {
-        margin-bottom: var(--sass-paragraph-margin-bottom);
+        margin-bottom: var(--sass-spacing-single);
     }
 
     h1, h2, h3, h4, h5, h6 {
         color: var(--config-header-font-color);
         line-height: 1.25;
-        font-family: var(--sass-header-font-family);
+        font-family: var(--sass-fontFamily-headings);
         font-weight: var(--config-header-font-weight);
-        letter-spacing: var(--sass-header-letter-spacing);
-        margin-bottom: var(--sass-header-bottom-margin);
+        letter-spacing: 0.25px;
+        margin-bottom: var(--sass-spacing-half);
         margin-top: var(--sass-heading-marginTop);
     }
 
     h1 small, h2 small, h3 small, h4 small, h5 small, h6 small {
-        color: var(--config-small-font-color);
+        color: var(--config-color-textSecondary);
         font-size: var(--sass-small-font-size);
         line-height: 0;
     }
@@ -303,19 +303,19 @@
     }
 
     h3 {
-        font-size: var(--sass-h3-font-size);
+        font-size: var(--config-fontSize-large);
     }
 
     h4 {
-        font-size: var(--sass-h4-font-size);
+        font-size: var(--config-fontSize-small);
     }
 
     h5 {
-        font-size: var(--sass-h5-font-size);
+        font-size: var(--config-fontSize-smaller);
     }
 
     h6 {
-        font-size: var(--sass-h6-font-size);
+        font-size: var(--config-fontSize-smallest);
     }
 
     h5, h6 {
@@ -323,8 +323,8 @@
     }
 
     hr {
-        border: var(--sass-hr-border-style) var(--sass-hr-border-color);
-        border-width: var(--sass-hr-border-width) 0 0;
+        border: var(--sass-hr-border-style) var(--config-container-border-global-color-base);
+        border-width: var(--sass-container-border-global-size) 0 0;
         clear: both;
         height: 0;
         margin: var(--sass-hr-margin) 0 calc(var(--sass-hr-margin) - 0.07143rem);
@@ -336,7 +336,7 @@
     }
 
     strong, b {
-        font-weight: var(--sass-font-weight-bold);
+        font-weight: 700;
         line-height: inherit;
     }
 
@@ -347,7 +347,7 @@
 
     ul, ol, dl {
         list-style-position: var(--sass-list-style-position);
-        margin-bottom: var(--sass-list-margin-bottom);
+        margin-bottom: var(--sass-spacing-single);
     }
 
     ul ul, ul ol, ol ul, ol ol {
@@ -364,17 +364,17 @@
     }
 
     dl dt {
-        font-weight: var(--sass-definition-list-header-weight);
-        margin-bottom: var(--sass-definition-list-header-margin-bottom);
+        font-weight: 700;
+        margin-bottom: var(--sass-spacing-quarter);
     }
 
     dl dd {
-        margin-bottom: var(--sass-definition-list-margin-bottom);
+        margin-bottom: var(--sass-spacing-single);
     }
 
     abbr, abbr[title], acronym {
         border-bottom: var(--sass-acronym-underline);
-        color: var(--config-body-font-color);
+        color: var(--config-color-textBase);
         cursor: var(--sass-cursor-help-value);
         font-size: 90%;
         text-transform: uppercase;
@@ -385,15 +385,15 @@
     }
 
     blockquote, blockquote p {
-        font-size: var(--sass-blockquote-fontSize);
-        line-height: var(--sass-blockquote-lineHeight);
+        font-size: var(--config-fontSize-large);
+        line-height: var(--sass-lineHeight-large);
     }
 
     cite {
         color: var(--config-blockquote-cite-font-color);
         display: block;
-        font-size: var(--sass-blockquote-cite-font-size);
-        line-height: var(--sass-blockquote-cite-lineHeight);
+        font-size: var(--sass-fontSize-base);
+        line-height: var(--sass-lineHeight-base);
         margin: var(--sass-blockquote-cite-margin);
     }
 

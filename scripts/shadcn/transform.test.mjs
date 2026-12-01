@@ -42,7 +42,7 @@ describe("literalise", () => {
         const classes = literalise('"bg-primary text-foreground border-border ring-ring outline-ring fill-muted-foreground"').slice(1, -1).split(" ");
         const css = (await postcss([tailwind()]).process(`${readFileSync(entry, "utf8")}\n@source inline("${classes.join(" ")}");`, {from: entry})).css;
         expect(css).toContain("background-color: var(--config-buttonStyle-primary-backgroundColor)");
-        expect(css).toContain("color: var(--config-body-font-color)");
+        expect(css).toContain("color: var(--config-color-textBase)");
         expect(css).toContain("border-color: var(--config-container-border-global-color-base)");
         expect(css).toMatch(/--tw-ring-color: var\(--config-input-focus-border-color\)/);
         expect(css).toMatch(/outline-color: var\(--config-input-focus-border-color\)/);

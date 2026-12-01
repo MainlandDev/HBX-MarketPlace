@@ -47,7 +47,7 @@ export default (_props: PartialProps) => (
                                             <$If
                                                 test={order.return_url}
                                                 $then={() => (
-                                                    <a className="account-orderStatus-action ml-(--sass-spacing-half) inline-block align-top text-right text-(length:--sass-fontSize-tiny) tracking-(--sass-letterSpacing-large) text-(--config-color-textSecondary) italic underline hover:text-(--config-setting-color-textSecondary--hover) small:ml-0 small:[display:block]" href={order.return_url}>
+                                                    <a className="account-orderStatus-action ml-(--sass-spacing-half) inline-block align-top text-right text-(length:--sass-fontSize-tiny) tracking-[0.25px] text-(--config-color-textSecondary) italic underline hover:text-(--config-setting-color-textSecondary--hover) small:ml-0 small:[display:block]" href={order.return_url}>
                                                         <$Lang keyName={$string("account.orders.return_items")} />
                                                     </a>
                                                 )}

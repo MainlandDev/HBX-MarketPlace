@@ -15,9 +15,9 @@ export default (_props: PartialProps) => (
             <$If
                 test={$pointer("previous")}
                 $then={() => (
-                    <PaginationItem className="pagination-item--previous float-left inline-block border border-transparent leading-none [&>a]:text-(--config-pagination-item-previousNext-color) [&>a:hover]:text-(--config-pagination-item-previousNext-color-hover) [&>a:hover_.icon>svg]:fill-(--config-pagination-item-previousNext-color-hover)">
+                    <PaginationItem className="pagination-item--previous float-left inline-block border border-transparent leading-none [&>a]:text-(--config-color-textLink) [&>a:hover]:text-(--config-color-textLink-hover) [&>a:hover_.icon>svg]:fill-(--config-color-textLink-hover)">
                         <a
-                            className="pagination-link no-underline [transition:all_0.2s_ease] hover:text-(--config-pagination-link-color-hover)"
+                            className="pagination-link no-underline [transition:all_0.2s_ease] hover:text-(--config-color-textSecondary-hover)"
                             href={$pointer("previous")}
                             dangerouslyInlineAttributes={{
                                 attributes: `${$Unless({test: $pointer("reload"), $then: () => "data-faceted-search-facet"})} aria-label="${$lang($string("common.previous"))}"`,
@@ -38,7 +38,7 @@ export default (_props: PartialProps) => (
                 $then={(link) => {
                     const anchor = (
                         <a
-                            className="pagination-link no-underline [transition:all_0.2s_ease] hover:text-(--config-pagination-link-color-hover)"
+                            className="pagination-link no-underline [transition:all_0.2s_ease] hover:text-(--config-color-textSecondary-hover)"
                             href={link.url}
                             dangerouslyInlineAttributes={{
                                 attributes: `${$Unless({test: $pointer("reload"), $then: () => "data-faceted-search-facet"})} ${$If({test: $pointer("this.number"), operator: $string("=="), rvalue: $pointer("../current"), $then: () => $raw('aria-current="page" data-pagination-current-page-link')})} aria-label="${$lang($string("common.paginator.page_of"), {current: $pointer("this.number"), total: $pointer("../links.length")})}"`,
@@ -52,7 +52,7 @@ export default (_props: PartialProps) => (
                             test={$pointer("this.number")}
                             operator={$string("==")}
                             rvalue={$pointer("../current")}
-                            $then={() => <PaginationItem className="first:ml-0 inline-block border leading-none border-(--sass-pagination-link-current-borderColor) mr-[0.35714rem] ml-[0.78571rem] rounded-[4px]" current={true}>{anchor}</PaginationItem>}
+                            $then={() => <PaginationItem className="first:ml-0 inline-block border leading-none border-(--config-container-border-global-color-base) mr-[0.35714rem] ml-[0.78571rem] rounded-[4px]" current={true}>{anchor}</PaginationItem>}
                             $else={() => <PaginationItem className="inline-block border border-transparent leading-none">{anchor}</PaginationItem>}
                         />
                     );
@@ -61,9 +61,9 @@ export default (_props: PartialProps) => (
             <$If
                 test={$pointer("next")}
                 $then={() => (
-                    <PaginationItem className="pagination-item--next float-right inline-block border border-transparent leading-none [&>a]:text-(--config-pagination-item-previousNext-color) [&>a:hover]:text-(--config-pagination-item-previousNext-color-hover) [&>a:hover_.icon>svg]:fill-(--config-pagination-item-previousNext-color-hover)">
+                    <PaginationItem className="pagination-item--next float-right inline-block border border-transparent leading-none [&>a]:text-(--config-color-textLink) [&>a:hover]:text-(--config-color-textLink-hover) [&>a:hover_.icon>svg]:fill-(--config-color-textLink-hover)">
                         <a
-                            className="pagination-link no-underline [transition:all_0.2s_ease] hover:text-(--config-pagination-link-color-hover)"
+                            className="pagination-link no-underline [transition:all_0.2s_ease] hover:text-(--config-color-textSecondary-hover)"
                             href={$pointer("next")}
                             dangerouslyInlineAttributes={{
                                 attributes: `${$Unless({test: $pointer("reload"), $then: () => "data-faceted-search-facet"})} aria-label="${$lang($string("common.next"))}"`,

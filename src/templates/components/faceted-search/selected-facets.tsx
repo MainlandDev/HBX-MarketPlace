@@ -22,7 +22,7 @@ export default (_props: PartialProps) => (
                         list={$pointer<SelectedFacet[]>("items")}
                         $then={(item) => (
                             <li>
-                                <a href={item.url} className="facetLabel rounded-(--sass-facetLabel-borderRadius) bg-(--sass-facetLabel-backgroundColor) py-(--sass-spacing-eighth) pr-(--sass-spacing-third) pl-[calc(var(--sass-spacing-third)+var(--sass-spacing-eighth))] no-underline" rel="nofollow" data-faceted-search-facet={""}>
+                                <a href={item.url} className="facetLabel rounded-(--sass-facetLabel-borderRadius) bg-(--config-container-fill-dark) py-(--sass-spacing-eighth) pr-(--sass-spacing-third) pl-[calc(var(--sass-spacing-third)+var(--sass-spacing-eighth))] no-underline" rel="nofollow" data-faceted-search-facet={""}>
                                     <$If
                                         test={$pointer("facet")}
                                         operator={$string("===")}
@@ -38,7 +38,7 @@ export default (_props: PartialProps) => (
                                             </>
                                         )}
                                     />{" "}
-                                    <Icon tag="svg" className="relative -top-px inline-block size-[12px] fill-(--config-small-font-color)">
+                                    <Icon tag="svg" className="relative -top-px inline-block size-[12px] fill-(--config-color-textSecondary)">
                                         <use href="#icon-close" />
                                     </Icon>
                                 </a>
