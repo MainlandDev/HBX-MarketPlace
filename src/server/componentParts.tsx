@@ -123,13 +123,13 @@ export const CardFigcaption = ({className, children, ...rest}: Props) => (
 );
 
 export const CardFigcaptionBody = ({className, children, ...rest}: Props) => (
-    <div className={withClass(cx("card-figcaption-body", "[:where(&)]:relative [:where(&)]:top-1/2 [:where(&)]:[transform-style:preserve-3d] [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 [:where(&_.card-text)]:text-(--config-card-text-color)"), className)} {...rest}>
+    <div className={withClass(cx("card-figcaption-body", "[:where(&)]:relative [:where(&)]:top-1/2 [:where(&)]:[transform-style:preserve-3d] [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 [:where(&_.card-text)]:text-(--config-color-textSecondary)"), className)} {...rest}>
         {children as ReactNode}
     </div>
 );
 
 export const CardBody = ({className, children, ...rest}: Props) => (
-    <div className={withClass(cx("card-body", "[:where(&)]:p-(--sass-card-body-padding) [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 [:where(&_.card-text)]:text-(--config-card-body-textColor)"), className)} {...rest}>
+    <div className={withClass(cx("card-body", "[:where(&)]:p-(--sass-card-body-padding) [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 [:where(&_.card-text)]:text-(--config-color-textSecondary)"), className)} {...rest}>
         {children as ReactNode}
     </div>
 );
@@ -141,9 +141,9 @@ export const PaginationList = ({className, children, ...rest}: Props) => (
     </ul>
 );
 
-const PAGINATION_ITEM = "[:where(&:not(:first-child))]:ml-(--sass-pagination-li-margin) [:where(&:first-child)]:ml-0 [:where(&)]:text-(--config-pagination-li-font-color) [:where(&)]:text-(length:--sass-pagination-li-font-size) [:where(&)]:cursor-pointer [:where(&_a,&_button)]:rounded-[4px] [:where(&_a,&_button)]:[transition:background-color_300ms_ease-out] [:where(&_a,&_button)]:[background:none] [:where(&_a,&_button)]:[display:block] [:where(&_a,&_button)]:text-[1em] [:where(&_a,&_button)]:font-normal [:where(&_a,&_button)]:leading-[inherit] [:where(&_a,&_button)]:p-(--sass-pagination-link-pad)";
-const PAGINATION_LINK = "[:where(&_a,&_button)]:text-(--config-pagination-link-font-color)";
-const PAGINATION_LINK_CURRENT = "[:where(&_a,&_button)]:text-(--config-pagination-link-current-font-color) [:where(&_a,&_button)]:cursor-(--sass-cursor-default-value)";
+const PAGINATION_ITEM = "[:where(&:not(:first-child))]:ml-(--sass-pagination-li-margin) [:where(&:first-child)]:ml-0 [:where(&)]:text-(--config-color-textSecondary) [:where(&)]:text-(length:--sass-pagination-li-font-size) [:where(&)]:cursor-pointer [:where(&_a,&_button)]:rounded-[4px] [:where(&_a,&_button)]:[transition:background-color_300ms_ease-out] [:where(&_a,&_button)]:[background:none] [:where(&_a,&_button)]:[display:block] [:where(&_a,&_button)]:text-[1em] [:where(&_a,&_button)]:font-normal [:where(&_a,&_button)]:leading-[inherit] [:where(&_a,&_button)]:p-(--sass-pagination-link-pad)";
+const PAGINATION_LINK = "[:where(&_a,&_button)]:text-(--config-color-textSecondary)";
+const PAGINATION_LINK_CURRENT = "[:where(&_a,&_button)]:text-(--config-color-textLink) [:where(&_a,&_button)]:cursor-(--sass-cursor-default-value)";
 
 /** `pagination-item`; `current` is the item of the page being shown. */
 export const PaginationItem = ({current, className, children, ...rest}: Props & {current?: boolean}) => (
@@ -152,7 +152,7 @@ export const PaginationItem = ({current, className, children, ...rest}: Props & 
     </li>
 );
 
-const NAV_LIST = "[:where(&)]:[display:flow-root] [:where(&_.navList-item)]:[display:block] [:where(&_.navList-action)]:text-(--config-navList-action-color) [:where(&_.navList-action:not(.navList-action--checkbox))]:text-(length:--sass-tabs-navigation-font-size) [:where(&_.navList-action)]:py-(--sass-spacing-eighth) [:where(&_.navList-action)]:pr-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:pl-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:[display:block] [:where(&_.navList-action:is(:hover,:focus))]:text-(--sass-anchor-font-color-hover)";
+const NAV_LIST = "[:where(&)]:[display:flow-root] [:where(&_.navList-item)]:[display:block] [:where(&_.navList-action)]:text-(--config-color-textLink) [:where(&_.navList-action:not(.navList-action--checkbox))]:text-(length:--sass-tabs-navigation-font-size) [:where(&_.navList-action)]:py-(--sass-spacing-eighth) [:where(&_.navList-action)]:pr-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:pl-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:[display:block] [:where(&_.navList-action:is(:hover,:focus))]:text-(--sass-anchor-font-color-hover)";
 
 /** `navList`: the list of links of a sidebar block or facet. */
 export const NavList = ({className, children, ...rest}: Props) => (
@@ -182,7 +182,7 @@ export const NavListCheckbox = ({className, children, ...rest}: Props) => (
 
 // The merchant tab widget on the home page is injected markup, so tabs/tab/tab-title/tabs-contents/tab-content keep a compat rule in
 // _tailwind.scss for it. Our own tabs get the same rules here, as utilities on the list and the wrapper of the panes (the items hold template literals).
-const TABS = "[:where(&)]:[border-bottom:var(--sass-tabs-bottom-border)] [:where(&)]:[margin:var(--sass-tabs-margin)] [:where(&)]:[display:flow-root] [:where(&>.tab)]:[display:var(--sass-tab-display)] [:where(&>.tab)]:list-none [:where(&>.tab)]:m-0 [:where(&>.tab)]:p-0 [:where(&>.tab)]:relative [:where(&>.tab)]:border-b-(color:--config-body-bg) [:where(&>.tab>.tab-title)]:[display:var(--sass-tab-navigation-display)] [:where(&>.tab>.tab-title)]:text-(length:--sass-tabs-navigation-font-size) [:where(&>.tab:not(.is-active)>.tab-title)]:text-(--config-tabs-navigation-font-color) [:where(&>.tab:not(.is-active)>.tab-title:hover)]:text-(--config-body-font-color) [:where(&>.tab.is-active>.tab-title)]:text-(--config-body-font-color) [:where(&>.tab.is-active>.tab-title)]:font-(weight:--sass-tab-title-active-font-weight)";
+const TABS = "[:where(&)]:[border-bottom:var(--sass-tabs-bottom-border)] [:where(&)]:[margin:var(--sass-tabs-margin)] [:where(&)]:[display:flow-root] [:where(&>.tab)]:[display:var(--sass-tab-display)] [:where(&>.tab)]:list-none [:where(&>.tab)]:m-0 [:where(&>.tab)]:p-0 [:where(&>.tab)]:relative [:where(&>.tab)]:border-b-(color:--config-body-bg) [:where(&>.tab>.tab-title)]:[display:var(--sass-tab-navigation-display)] [:where(&>.tab>.tab-title)]:text-(length:--sass-tabs-navigation-font-size) [:where(&>.tab:not(.is-active)>.tab-title)]:text-(--config-color-textSecondary) [:where(&>.tab:not(.is-active)>.tab-title:hover)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:font-(weight:--sass-tab-title-active-font-weight)";
 
 export const Tabs = ({className, children, ...rest}: Props) => (
     <ul className={withClass(cx("tabs", TABS), className)} {...rest}>

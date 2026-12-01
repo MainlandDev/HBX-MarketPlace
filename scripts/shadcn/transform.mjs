@@ -8,11 +8,11 @@
 // `bg-primary` becomes `bg-(--config-buttonStyle-primary-backgroundColor)`. Naming rule: docs/design bible, "Variable naming and utility syntax".
 export const SEMANTIC_COLOURS = {
     background: "--config-body-bg",
-    foreground: "--config-body-font-color",
+    foreground: "--config-color-textBase",
     card: "--config-container-fill-base",
-    "card-foreground": "--config-body-font-color",
+    "card-foreground": "--config-color-textBase",
     popover: "--config-container-fill-base",
-    "popover-foreground": "--config-body-font-color",
+    "popover-foreground": "--config-color-textBase",
     primary: "--config-buttonStyle-primary-backgroundColor",
     "primary-foreground": "--config-buttonStyle-primary-color",
     secondary: "--config-color-greyLightest",

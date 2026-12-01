@@ -21,7 +21,7 @@ export default (_props: PartialProps) => (
                     <FormLabel className="absolute h-px w-px overflow-hidden [border:0] p-0 [clip:rect(1px,1px,1px,1px)] [&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="nl_email">
                         <$Lang keyName={$string("common.email_address")} />
                     </FormLabel>
-                    <div className="form-prefixPostfix wrap flex-wrap rounded-full bg-(--config-token-surface) p-[6px] medium:w-[470px] [&_.form-input]:rounded-full [&_.form-input]:border-0 [&_.form-field]:mb-0 [&_.form-input]:block [&_.form-input]:w-full large:[&_.form-input]:w-auto [&_.form-input::placeholder]:text-(--config-formInput-placeholder-color) [&_.button]:w-full [&_.button]:[display:block] large:[&_.button]:w-auto [&_.form-inlineMessage]:mb-(--sass-spacing-quarter) large:[&_.form-inlineMessage]:mb-0 [:where(&)]:flex [:where(&)]:flex-row [:where(&)]:flex-nowrap [:where(&_.form-input)]:flex-1 [:where(&_.button)]:h-[3rem]">
+                    <div className="form-prefixPostfix wrap flex-wrap rounded-full bg-(--config-token-surface) p-[6px] medium:w-[470px] [&_.form-input]:rounded-full [&_.form-input]:border-0 [&_.form-field]:mb-0 [&_.form-input]:block [&_.form-input]:w-full large:[&_.form-input]:w-auto [&_.form-input::placeholder]:text-(--config-input-font-color) [&_.button]:w-full [&_.button]:[display:block] large:[&_.button]:w-auto [&_.form-inlineMessage]:mb-(--sass-spacing-quarter) large:[&_.form-inlineMessage]:mb-0 [:where(&)]:flex [:where(&)]:flex-row [:where(&)]:flex-nowrap [:where(&_.form-input)]:flex-1 [:where(&_.button)]:h-[3rem]">
                         <FormInput
                             id="nl_email"
                             name="nl_email"

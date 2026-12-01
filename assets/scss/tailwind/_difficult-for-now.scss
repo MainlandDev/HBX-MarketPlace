@@ -40,18 +40,18 @@
     }
 
     .button--primary {
-        @apply bg-(--config-buttonStyle-primary-backgroundColor) border-(color:--config-buttonStyle-primary-borderColor) text-(color:--config-buttonStyle-primary-color);
+        @apply bg-(--config-buttonStyle-primary-backgroundColor) border-(color:--config-buttonStyle-primary-backgroundColor) text-(color:--config-buttonStyle-primary-color);
     }
 
     .button--primary:hover,
     .button--primary:focus,
     .button--primary.is-active,
     .button--primary.active {
-        @apply bg-(--config-buttonStyle-primary-backgroundColorHover) border-(color:--config-buttonStyle-primary-borderColorHover) text-(color:--config-buttonStyle-primary-colorHover);
+        @apply bg-(--config-buttonStyle-primary-backgroundColorHover) border-(color:--config-buttonStyle-primary-backgroundColorHover) text-(color:--config-buttonStyle-primary-colorHover);
     }
 
     .button--primary:active {
-        @apply bg-(--config-buttonStyle-primary-backgroundColorActive) border-(color:--config-buttonStyle-primary-borderColorActive) text-(color:--config-buttonStyle-primary-colorActive);
+        @apply bg-(--config-buttonStyle-primary-backgroundColorActive) border-(color:--config-buttonStyle-primary-backgroundColorActive) text-(color:--config-buttonStyle-primary-colorActive);
     }
 
     .button[disabled] {
@@ -107,16 +107,16 @@
     }
 
     .tab-title {
-        @apply text-(color:--config-tabs-navigation-font-color) text-(length:--sass-tabs-navigation-font-size) py-(--sass-tabs-navigation-padding) px-[calc(var(--sass-tabs-navigation-padding)*2)];
+        @apply text-(color:--config-color-textSecondary) text-(length:--sass-tabs-navigation-font-size) py-(--sass-tabs-navigation-padding) px-[calc(var(--sass-tabs-navigation-padding)*2)];
         display: var(--sass-tab-navigation-display);
     }
 
     .tab-title:hover {
-        @apply text-(color:--config-body-font-color);
+        @apply text-(color:--config-color-textBase);
     }
 
     .tab.is-active .tab-title {
-        @apply text-(color:--config-body-font-color) font-(weight:--sass-tab-title-active-font-weight);
+        @apply text-(color:--config-color-textBase) font-(weight:--sass-tab-title-active-font-weight);
     }
 
     .tabs-contents {

@@ -74,7 +74,6 @@ $font-weight-normal: fontWeight("normal");
 $font-weight-bold: fontWeight("bold");
 
 $body-bg: stencilColor("body-bg");
-$body-font-color: stencilColor("color-textBase");
 $body-font-weight: stencilFontWeight("body-font");
 
 $header-font-weight: stencilFontWeight("headings-font");
@@ -90,7 +89,6 @@ $h5-font-size: fontSize("smaller");
 $h6-font-size: fontSize("smallest");
 
 $small-font-size: 60%;
-$small-font-color: stencilColor("color-textSecondary");
 
 $paragraph-margin-bottom: spacing("single");
 
@@ -169,9 +167,6 @@ $buttonStyle-primary-colorActive: stencilColor("button--primary-colorActive");
 $buttonStyle-primary-backgroundColor: stencilColor("button--primary-backgroundColor");
 $buttonStyle-primary-backgroundColorHover: stencilColor("button--primary-backgroundColorHover");
 $buttonStyle-primary-backgroundColorActive: stencilColor("button--primary-backgroundColorActive");
-$buttonStyle-primary-borderColor: stencilColor("button--primary-backgroundColor");
-$buttonStyle-primary-borderColorHover: stencilColor("button--primary-backgroundColorHover");
-$buttonStyle-primary-borderColorActive: stencilColor("button--primary-backgroundColorActive");
 $buttonStyle-disabled-color: stencilColor("button--disabled-color");
 $buttonStyle-disabled-backgroundColor: stencilColor("button--disabled-backgroundColor");
 $buttonStyle-disabled-borderColor: stencilColor("button--disabled-borderColor");
@@ -227,7 +222,6 @@ $form-margin: 0 0 spacing("single");
 $formField-maxWidth: none;
 $formField-margin: 0 0 $form-verticalSpacing;
 
-$form-label-small-color: stencilColor("color-textSecondary");
 $form-label-small-fontSize: remCalc(10px);
 
 $input-placeholder-color: color("greys", "light");
@@ -247,11 +241,7 @@ $select-backgroundImage: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http
 $select-backgroundPosition: right (spacing("quarter") + spacing("eighth")) top spacing("third") + spacing("eighth");
 
 $crumb-lineHeight: lineHeight("base");
-$crumb-hover-color: stencilColor("color-textSecondary--hover");
 $crumb-font-size: fontSize("smallest");
-$crumb-font-color: stencilColor("color-textSecondary");
-$crumb-font-color-current: stencilColor("color-textSecondary");
-$crumb-slash-color: stencilColor("color-textSecondary");
 
 $f-dropdown-max-width: 200px;
 $f-dropdown-height: auto;
@@ -277,15 +267,8 @@ $reveal-border-width: 0;
 $reveal-border-color: container("borderColor");
 
 $alert-font-bodySize: remCalc(stencilNumber("fontSize-root", "px") + 2px);
-$alert-font-bodyColor: stencilColor("color-textBase");
 $alert-modal-bgColor: stencilColor("alert-backgroundColor") !important;
 $alert-modal-borderRadius: 4px;
-$alert-button-bgColor: stencilColor("button--primary-backgroundColor");
-$alert-button-bgColorHover: stencilColor("button--primary-backgroundColorHover");
-$alert-button-bgColorActive: stencilColor("button--primary-backgroundColorActive");
-$alert-button-color: stencilColor("button--primary-color");
-$alert-button-colorHover: stencilColor("button--primary-colorHover");
-$alert-button-colorActive: stencilColor("button--primary-colorActive");
 
 $table-width: 100%;
 $table-row-border: container("border");
@@ -296,17 +279,10 @@ $table-layout: auto;
 $table-display: table-cell;
 $table-margin-bottom: spacing("single") + spacing("third");
 
-$pagination-li-font-color: stencilColor("color-textSecondary");
 $pagination-li-font-size: fontSize("base");
 $pagination-li-margin: spacing("quarter");
 $pagination-link-pad: spacing("fifth") spacing("third");
-$pagination-link-font-color: stencilColor("color-textSecondary");
-$pagination-link-current-font-color: stencilColor("color-textLink");
 $pagination-link-current-borderColor: container("borderColor");
-$pagination-item-previousNext-color: stencilColor("color-textLink");
-$pagination-item-previousNext-color-hover: stencilColor("color-textLink--hover");
-$pagination-link-color-hover: stencilColor("color-textSecondary--hover");
-$pagination-list--small-color: stencilColor("color-textSecondary");
 
 $tabs-border-color: container("borderColor");
 $tabs-bottom-border: 1px solid $tabs-border-color;
@@ -321,7 +297,6 @@ $tab-navigation-display: block;
 $tab-navigation-container-padding: 0;
 
 $tabs-navigation-padding: spacing("half");
-$tabs-navigation-font-color: stencilColor("color-textSecondary");
 $tabs-navigation-font-size: fontSize("smaller");
 $tabs-content-margin-bottom: spacing("single");
 $tabs-content-padding: spacing("single") 0;
@@ -369,13 +344,11 @@ $form-error-icon-top: remCalc(3px);
 $form-error-icon-width: remCalc(14px);
 $form-inlineMessage-backgroundSize: 100%;
 
-$formInput-placeholder-color: stencilColor("input-font-color");
 
 // Navigation lists
 // Nav bar and nav list link colours, font size and the close icon.
 $navBar-section-margin: spacing("single");
 
-$navList-action-color: stencilColor("color-textLink");
 $navList-action-close-background: container("fill", "dark");
 $navList-action-close-padding: spacing("sixth");
 $navList-action-close-transition: opacity 0.3s ease;
@@ -388,9 +361,7 @@ $card-figcaption-textAlign: center;
 $card-figcaption-button-background: rgba(stencilColor("card-figcaption-button-background"), 0.9);
 $card-figcaption-button-backgroundHover: stencilColor("card-figcaption-button-background");
 $card-figcaption-button-color: stencilColor("card-figcaption-button-color");
-$card-text-color: stencilColor("color-textSecondary");
 $card-body-padding: spacing("half") 0 0;
-$card-body-textColor: stencilColor("color-textSecondary");
 
 // Loading overlay
 // Overlay background, fade transition and the spinner size, border and animation.
@@ -406,7 +377,6 @@ $loadingOverlay-spinner-easing: cubic-bezier(0.69, 0.31, 0.56, 0.83);
 // Action bar
 // Spacing and alignment of the bar of sort/filter controls above listings.
 $actionBar-form-field-border: $input-border-width $input-border-style $input-border-color;
-$actionBar-form-label-color: stencilColor("color-textSecondary");
 
 // Product page
 // Brand link colours and the product option list borders, disabled and strike-through styling.
@@ -419,8 +389,6 @@ $productOptions-strikethrough-color: #000;
 // Tags
 // Size, colours and padding of product tags.
 $tag-fontSize: fontSize("base");
-$tag-color: stencilColor("color-textSecondary");
-$tag-color-hover: stencilColor("color-textSecondary--hover");
 $tag-paddingVertical: spacing("quarter");
 $tag-paddingHorizontal: spacing("third");
 $tag-padding: $tag-paddingVertical $tag-paddingHorizontal;
@@ -444,7 +412,6 @@ $navPage-subMenu-item--is-highlighted-background: stencilColor("navPages-subMenu
 $navPage-subMenu-item--is-highlighted-color: stencilColor("navPages-color-hover");
 
 $navPages-action-moreIcon-borderColor: #d6cdc0;
-$navPages-backgroundColor: stencilColor("navPages-subMenu-backgroundColor");
 
 // User navigation
 // Colours of the account / cart bar links.

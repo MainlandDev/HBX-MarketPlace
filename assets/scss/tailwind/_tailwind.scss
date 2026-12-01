@@ -213,7 +213,7 @@
 
     body {
         background: var(--config-body-bg);
-        color: var(--config-body-font-color);
+        color: var(--config-color-textBase);
         cursor: var(--sass-cursor-auto-value);
         font-family: var(--sass-fontFamily-sans);
         font-size: var(--sass-body-fontSize);
@@ -289,7 +289,7 @@
     }
 
     h1 small, h2 small, h3 small, h4 small, h5 small, h6 small {
-        color: var(--config-small-font-color);
+        color: var(--config-color-textSecondary);
         font-size: var(--sass-small-font-size);
         line-height: 0;
     }
@@ -374,7 +374,7 @@
 
     abbr, abbr[title], acronym {
         border-bottom: var(--sass-acronym-underline);
-        color: var(--config-body-font-color);
+        color: var(--config-color-textBase);
         cursor: var(--sass-cursor-help-value);
         font-size: 90%;
         text-transform: uppercase;

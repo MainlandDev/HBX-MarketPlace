@@ -17,9 +17,9 @@ export default (_props: PartialProps) => (
             <div className="icon-content flex items-center text-[3.75em] [animation:animate-icon-content_0.5s]">!</div>
         </div>
 
-        <div className="modal-content text-(--config-alert-font-bodyColor) text-[length:var(--sass-alert-font-bodySize)]"></div>
+        <div className="modal-content text-(--config-color-textBase) text-[length:var(--sass-alert-font-bodySize)]"></div>
 
-        <div className="button-container mt-[25px] [&_.confirm]:border-(--config-alert-button-bgColor) [&_.confirm]:bg-(--config-alert-button-bgColor) [&_.confirm]:text-(--config-alert-button-color) [&_.confirm:focus]:border-(--config-alert-button-bgColorHover) [&_.confirm:focus]:bg-(--config-alert-button-bgColorHover) [&_.confirm:focus]:text-(--config-alert-button-colorHover) [&_.confirm:hover]:border-(--config-alert-button-bgColorHover) [&_.confirm:hover]:bg-(--config-alert-button-bgColorHover) [&_.confirm:hover]:text-(--config-alert-button-colorHover) [&_.confirm:active]:border-(--config-alert-button-bgColorActive) [&_.confirm:active]:bg-(--config-alert-button-bgColorActive) [&_.confirm:active]:text-(--config-alert-button-colorActive)">
+        <div className="button-container mt-[25px] [&_.confirm]:border-(--config-buttonStyle-primary-backgroundColor) [&_.confirm]:bg-(--config-buttonStyle-primary-backgroundColor) [&_.confirm]:text-(--config-buttonStyle-primary-color) [&_.confirm:focus]:border-(--config-buttonStyle-primary-backgroundColorHover) [&_.confirm:focus]:bg-(--config-buttonStyle-primary-backgroundColorHover) [&_.confirm:focus]:text-(--config-buttonStyle-primary-colorHover) [&_.confirm:hover]:border-(--config-buttonStyle-primary-backgroundColorHover) [&_.confirm:hover]:bg-(--config-buttonStyle-primary-backgroundColorHover) [&_.confirm:hover]:text-(--config-buttonStyle-primary-colorHover) [&_.confirm:active]:border-(--config-buttonStyle-primary-backgroundColorActive) [&_.confirm:active]:bg-(--config-buttonStyle-primary-backgroundColorActive) [&_.confirm:active]:text-(--config-buttonStyle-primary-colorActive)">
             <Button type="button" className="confirm" data-reveal-close={""}>
                 <$Lang keyName={$string("common.ok")} />
             </Button>
