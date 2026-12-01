@@ -45,7 +45,7 @@ export const ModalBody = ({className, children, ...rest}: Props) => (
     </div>
 );
 
-const ALERT_BASE = "[:where(&)]:relative [:where(&:not([style*=display]))]:[display:block] [:where(&)]:[border-style:var(--sass-alert-border-style)] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:font-(weight:--sass-font-weight-normal) [:where(&)]:mb-(--sass-spacing-half) [:where(&)]:pt-(--sass-spacing-half) [:where(&)]:pr-(--sass-alert-padding-default-float) [:where(&)]:pb-(--sass-spacing-half) [:where(&)]:pl-(--sass-alert-padding-default-float) [:where(&)]:[transition:opacity_var(--sass-alert-transition-speed)_var(--sass-alert-transition-ease)]";
+const ALERT_BASE = "[:where(&)]:relative [:where(&:not([style*=display]))]:[display:block] [:where(&)]:[border-style:var(--sass-alert-border-style)] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:font-normal [:where(&)]:mb-(--sass-spacing-half) [:where(&)]:pt-(--sass-spacing-half) [:where(&)]:pr-(--sass-alert-padding-default-float) [:where(&)]:pb-(--sass-spacing-half) [:where(&)]:pl-(--sass-alert-padding-default-float) [:where(&)]:[transition:opacity_var(--sass-alert-transition-speed)_var(--sass-alert-transition-ease)]";
 const ALERT_COLORS = {
     generic: "[:where(&)]:bg-(--config-color-greyLightest) [:where(&)]:border-(--config-color-greyLightest)",
     info: "[:where(&)]:bg-(--config-color-info) [:where(&)]:border-(--config-color-info)",
@@ -182,7 +182,7 @@ export const NavListCheckbox = ({className, children, ...rest}: Props) => (
 
 // The merchant tab widget on the home page is injected markup, so tabs/tab/tab-title/tabs-contents/tab-content keep a compat rule in
 // _tailwind.scss for it. Our own tabs get the same rules here, as utilities on the list and the wrapper of the panes (the items hold template literals).
-const TABS = "[:where(&)]:[border-bottom:var(--sass-tabs-bottom-border)] [:where(&)]:[margin:var(--sass-tabs-margin)] [:where(&)]:[display:flow-root] [:where(&>.tab)]:[display:var(--sass-tab-display)] [:where(&>.tab)]:list-none [:where(&>.tab)]:m-0 [:where(&>.tab)]:p-0 [:where(&>.tab)]:relative [:where(&>.tab)]:border-b-(color:--config-body-bg) [:where(&>.tab>.tab-title)]:[display:var(--sass-tab-navigation-display)] [:where(&>.tab>.tab-title)]:text-(length:--config-fontSize-smaller) [:where(&>.tab:not(.is-active)>.tab-title)]:text-(--config-color-textSecondary) [:where(&>.tab:not(.is-active)>.tab-title:hover)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:font-(weight:--sass-tab-title-active-font-weight)";
+const TABS = "[:where(&)]:[border-bottom:var(--sass-tabs-bottom-border)] [:where(&)]:[margin:var(--sass-tabs-margin)] [:where(&)]:[display:flow-root] [:where(&>.tab)]:[display:var(--sass-tab-display)] [:where(&>.tab)]:list-none [:where(&>.tab)]:m-0 [:where(&>.tab)]:p-0 [:where(&>.tab)]:relative [:where(&>.tab)]:border-b-(color:--config-body-bg) [:where(&>.tab>.tab-title)]:[display:var(--sass-tab-navigation-display)] [:where(&>.tab>.tab-title)]:text-(length:--config-fontSize-smaller) [:where(&>.tab:not(.is-active)>.tab-title)]:text-(--config-color-textSecondary) [:where(&>.tab:not(.is-active)>.tab-title:hover)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:font-bold";
 
 export const Tabs = ({className, children, ...rest}: Props) => (
     <ul className={withClass(cx("tabs", TABS), className)} {...rest}>

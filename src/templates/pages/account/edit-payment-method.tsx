@@ -51,13 +51,13 @@ export default () => (
                                                         <dt className="paymentMethodForm-details-term mb-(--sass-spacing-half) font-normal">
                                                             <$Lang keyName={$string("account.payment_methods.credit_card_number")} />
                                                         </dt>
-                                                        <dd className="paymentMethodForm-details-description text-(length:--config-fontSize-smaller) font-semibold tracking-(--sass-letterSpacing-large)">**** **** **** {$pointer("last_4")}</dd>
+                                                        <dd className="paymentMethodForm-details-description text-(length:--config-fontSize-smaller) font-semibold tracking-[0.25px]">**** **** **** {$pointer("last_4")}</dd>
                                                     </dl>
                                                     <dl className="paymentMethodForm-details mb-0 small:m-0 small:mr-(--sass-spacing-double) small:inline-block">
                                                         <dt className="paymentMethodForm-details-term mb-(--sass-spacing-half) font-normal">
                                                             <$Lang keyName={$string("account.payment_methods.expiration")} />
                                                         </dt>
-                                                        <dd className="paymentMethodForm-details-description text-(length:--config-fontSize-smaller) font-semibold tracking-(--sass-letterSpacing-large)">
+                                                        <dd className="paymentMethodForm-details-description text-(length:--config-fontSize-smaller) font-semibold tracking-[0.25px]">
                                                             {$pointer("expiry_month")}/{$pointer("expiry_year")}
                                                         </dd>
                                                     </dl>

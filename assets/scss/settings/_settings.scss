@@ -61,16 +61,11 @@ $blockquote-cite-margin: spacing("third") 0 0;
 $heading-marginTop: spacing("single") + spacing("half");
 $heading-textTransform: uppercase;
 
-$font-weight-normal: fontWeight("normal");
-$font-weight-bold: fontWeight("bold");
-
 $body-bg: stencilColor("body-bg");
 $body-font-weight: stencilFontWeight("body-font");
 
 $header-font-weight: stencilFontWeight("headings-font");
 $header-font-color: stencilColor("color-textHeading");
-$header-letter-spacing: letterSpacing("small");
-
 $h1-font-size: 25px;
 $h2-font-size: 28px;
 
@@ -86,8 +81,6 @@ $list-style-position: outside;
 $list-side-margin: 1.15rem;
 $list-ordered-side-margin: 1.15rem;
 $list-nested-margin: 1.2rem;
-
-$definition-list-header-weight: fontWeight("bold");
 
 $blockquote-cite-font-color: stencilColor("blockquote-cite-font-color");
 
@@ -135,7 +128,6 @@ $buttonSize-small-verticalPadding: spacing("quarter") + spacing("eighth");
 
 $button-vAlign: middle;
 $button-display: inline-block;
-$button-font-weight: fontWeight("bold");
 $button-font-align: center;
 $button-border-width: 1px;
 $button-border-style: solid;
@@ -207,7 +199,6 @@ $alert-modal-borderRadius: 4px;
 
 $table-width: 100%;
 $table-numericData-textAlign: right;
-$table-head-font-weight: fontWeight("bold");
 $table-layout: auto;
 $table-display: table-cell;
 $table-margin-bottom: spacing("single") + spacing("third");
@@ -221,7 +212,6 @@ $tab-display: block;
 $tab-margin: 0;
 $tab-title-border: 1px solid $body-bg;
 $tab-title-border-bottom-offset: -1px;
-$tab-title-active-font-weight: fontWeight("bold");
 $tab-navigation-display: block;
 $tab-navigation-container-padding: 0;
 
@@ -246,7 +236,6 @@ $checkRadio-outerSize: remCalc($checkRadio-baseDimension);
 $checkRadio-pip-size: remCalc($checkRadio-baseDimension - $checkRadio-pip-scale);
 $checkRadio-pip-zoomStart: scale(0);
 $checkRadio-pip-zoomEnd: scale(1);
-$checkRadio-label-fontWeight: fontWeight("normal");
 $checkRadio-label-spacing: spacing("single") + spacing("quarter");
 $checkRadio-bg: stencilColor("checkRadio-backgroundColor");
 

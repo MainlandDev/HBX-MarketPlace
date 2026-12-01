@@ -20,7 +20,7 @@
         @apply relative cursor-pointer appearance-none no-underline transition-all duration-150 ease-[ease] leading-[16px] m-0 mb-(--sass-spacing-base)
             rounded-(--sass-global-radius) border-(length:--sass-button-border-width) border-(color:--config-buttonStyle-default-borderColor)
             bg-(--sass-buttonStyle-default-backgroundColor) text-(color:--config-buttonStyle-default-color) text-(length:--sass-fontSize-base)
-            font-(family-name:--sass-fontFamily-headings) font-(weight:--sass-button-font-weight) align-(--sass-button-vAlign)
+            font-(family-name:--sass-fontFamily-headings) font-bold align-(--sass-button-vAlign)
             py-(--sass-buttonSize-default-verticalPadding) px-(--sass-buttonSize-default-horizontalPadding);
         /* no utility takes a variable for these */
         border-style: var(--sass-button-border-style);
@@ -116,7 +116,7 @@
     }
 
     .tab.is-active .tab-title {
-        @apply text-(color:--config-color-textBase) font-(weight:--sass-tab-title-active-font-weight);
+        @apply text-(color:--config-color-textBase) font-bold;
     }
 
     .tabs-contents {

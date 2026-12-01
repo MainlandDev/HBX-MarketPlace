@@ -69,8 +69,6 @@
     @include bridge("sass", "lineHeight-small", $lineHeight-small);
     @include bridge("sass", "lineHeight-smaller", $lineHeight-smaller);
     @include bridge("sass", "lineHeight-smallest", $lineHeight-smallest);
-    @include bridge("sass", "fontWeight-bold", $fontWeight-bold);
-    @include bridge("sass", "letterSpacing-large", $letterSpacing-large);
     @include bridge("sass", "layout-widthMax", $layout-widthMax);
     @include bridge("sass", "layout-widthFixed", $layout-widthFixed);
     @include bridge("sass", "spacing-base", $spacing-base);
@@ -116,13 +114,10 @@
     @include bridge("sass", "blockquote-cite-margin", $blockquote-cite-margin);
     @include bridge("sass", "heading-marginTop", $heading-marginTop);
     @include bridge("sass", "heading-textTransform", $heading-textTransform);
-    @include bridge("sass", "font-weight-normal", $font-weight-normal);
-    @include bridge("sass", "font-weight-bold", $font-weight-bold);
     @include bridge("config", "body-bg", $body-bg);
     @include bridge("config", "body-font-weight", $body-font-weight);
     @include bridge("config", "header-font-weight", $header-font-weight);
     @include bridge("config", "header-font-color", $header-font-color);
-    @include bridge("sass", "header-letter-spacing", $header-letter-spacing);
     @include bridge("sass", "h1-font-size", $h1-font-size);
     @include bridge("sass", "h2-font-size", $h2-font-size);
     @include bridge("sass", "small-font-size", $small-font-size);
@@ -133,7 +128,6 @@
     @include bridge("sass", "list-side-margin", $list-side-margin);
     @include bridge("sass", "list-ordered-side-margin", $list-ordered-side-margin);
     @include bridge("sass", "list-nested-margin", $list-nested-margin);
-    @include bridge("sass", "definition-list-header-weight", $definition-list-header-weight);
     @include bridge("config", "blockquote-cite-font-color", $blockquote-cite-font-color);
     @include bridge("sass", "acronym-underline", $acronym-underline);
     @include bridge("sass", "panel-padding", $panel-padding);
@@ -173,7 +167,6 @@
     @include bridge("sass", "buttonSize-small-verticalPadding", $buttonSize-small-verticalPadding);
     @include bridge("sass", "button-vAlign", $button-vAlign);
     @include bridge("sass", "button-display", $button-display);
-    @include bridge("sass", "button-font-weight", $button-font-weight);
     @include bridge("sass", "button-font-align", $button-font-align);
     @include bridge("sass", "button-border-width", $button-border-width);
     @include bridge("sass", "button-border-style", $button-border-style);
@@ -226,7 +219,6 @@
     @include bridge("sass", "alert-modal-borderRadius", $alert-modal-borderRadius);
     @include bridge("sass", "table-width", $table-width);
     @include bridge("sass", "table-numericData-textAlign", $table-numericData-textAlign);
-    @include bridge("sass", "table-head-font-weight", $table-head-font-weight);
     @include bridge("sass", "table-layout", $table-layout);
     @include bridge("sass", "table-display", $table-display);
     @include bridge("sass", "table-margin-bottom", $table-margin-bottom);
@@ -237,7 +229,6 @@
     @include bridge("sass", "tab-margin", $tab-margin);
     @include bridge("sass", "tab-title-border", $tab-title-border);
     @include bridge("sass", "tab-title-border-bottom-offset", $tab-title-border-bottom-offset);
-    @include bridge("sass", "tab-title-active-font-weight", $tab-title-active-font-weight);
     @include bridge("sass", "tab-navigation-display", $tab-navigation-display);
     @include bridge("sass", "tab-navigation-container-padding", $tab-navigation-container-padding);
     @include bridge("sass", "tabs-content-padding", $tabs-content-padding);
@@ -252,7 +243,6 @@
     @include bridge("sass", "checkRadio-pip-size", $checkRadio-pip-size);
     @include bridge("sass", "checkRadio-pip-zoomStart", $checkRadio-pip-zoomStart);
     @include bridge("sass", "checkRadio-pip-zoomEnd", $checkRadio-pip-zoomEnd);
-    @include bridge("sass", "checkRadio-label-fontWeight", $checkRadio-label-fontWeight);
     @include bridge("sass", "checkRadio-label-spacing", $checkRadio-label-spacing);
     @include bridge("config", "checkRadio-bg", $checkRadio-bg);
     @include bridge("sass", "check-pip-color", $check-pip-color);

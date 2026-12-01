@@ -283,7 +283,7 @@
         line-height: 1.25;
         font-family: var(--sass-fontFamily-headings);
         font-weight: var(--config-header-font-weight);
-        letter-spacing: var(--sass-header-letter-spacing);
+        letter-spacing: 0.25px;
         margin-bottom: var(--sass-spacing-half);
         margin-top: var(--sass-heading-marginTop);
     }
@@ -336,7 +336,7 @@
     }
 
     strong, b {
-        font-weight: var(--sass-font-weight-bold);
+        font-weight: 700;
         line-height: inherit;
     }
 
@@ -364,7 +364,7 @@
     }
 
     dl dt {
-        font-weight: var(--sass-definition-list-header-weight);
+        font-weight: 700;
         margin-bottom: var(--sass-spacing-quarter);
     }
 

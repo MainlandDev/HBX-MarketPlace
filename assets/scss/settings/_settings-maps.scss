@@ -1,7 +1,7 @@
 // =============================================================================
 // SETTINGS MAPS
 // =============================================================================
-// Lookup maps and the functions that read them: color(), fontFamily(), fontSize(), fontWeight(), letterSpacing(), lineHeight(), spacing(), container(), overlay().
+// Lookup maps and the functions that read them: color(), fontFamily(), fontSize(), lineHeight(), spacing(), container(), overlay().
 // Loaded after _settings-global.scss (the values they are built from) and before _settings.scss (which calls them).
 
 // =============================================================================
@@ -115,7 +115,7 @@ $fontFamily-serif: (Georgia, "Times New Roman", serif);
 $fontFamily-mono: (Menlo, Monaco, Consolas, monospace);
 
 // Scales
-// Font sizes, line heights, font weights and letter spacing are set in the theme values above.
+// Font sizes and line heights are set in the theme values above. Font weights (Tailwind's scale) and letter spacing (0.25px) are written inline.
 // Font families
 $fontFamilyMap: (
     sans:                       $fontFamily-sans,
@@ -150,27 +150,6 @@ $lineHeightMap: (
     tiny:                       $lineHeight-tiny
 );
 
-// Font Weights
-$fontWeightMap: (
-    thin:                       $fontWeight-thin,
-    normal:                     $fontWeight-normal,
-    medium:                     $fontWeight-medium,
-    semibold:                   $fontWeight-semibold,
-    bold:                       $fontWeight-bold,
-    black:                      $fontWeight-black
-);
-
-// Letter spacing
-$letterSpacingMap: (
-    base:                       $letterSpacing-base,
-    largest:                    $letterSpacing-largest,
-    larger:                     $letterSpacing-larger,
-    large:                      $letterSpacing-large,
-    small:                      $letterSpacing-small,
-    smaller:                    $letterSpacing-smaller,
-    smallest:                   $letterSpacing-smallest
-);
-
 // Typography Functions
 @function fontFamily($key) {
 
@@ -189,26 +168,6 @@ $letterSpacingMap: (
     }
 
     @warn "Unknown `#{$key}` in $fontSizeMap.";
-    @return null;
-}
-
-@function fontWeight($key) {
-
-    @if map-has-key($fontWeightMap, $key) {
-        @return map-get($fontWeightMap, $key);
-    }
-
-    @warn "Unknown `#{$key}` in $fontWeightMap.";
-    @return null;
-}
-
-@function letterSpacing($key) {
-
-    @if map-has-key($letterSpacingMap, $key) {
-        @return map-get($letterSpacingMap, $key);
-    }
-
-    @warn "Unknown `#{$key}` in $letterSpacingMap.";
     @return null;
 }
 
