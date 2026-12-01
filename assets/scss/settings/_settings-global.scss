@@ -80,8 +80,6 @@ $focusTooltip-backgroundColor:      stencilColor("focusTooltip-backgroundColor")
 // Typography
 // Font families, the size / line-height / weight / letter-spacing scales, and the root font size that rem values hang off.
 $fontFamily-sans:               "Poppins", Arial, Helvetica, sans-serif;
-$fontFamily-serif:              null;
-$fontFamily-mono:               null;
 $fontFamily-headings:           "Poppins", Arial, Helvetica, sans-serif;
 
 $fontFamily-hero:               "Poppins", Arial, Helvetica, sans-serif;
@@ -175,78 +173,6 @@ $overlay-fill:                  rgba(stencilColor("overlay-backgroundColor"), 0.
 
 // Color
 // ---- settings/global/color/_color.scss
-
-// Basics
-
-$color-black:                       #000 !default;
-
-$color-white:                       #fff !default;
-
-$color-whitesBase:                  #fcfcfd !default;
-
-$color-grey:                        #798289 !default;
-
-$color-greyDarkest:                 #232831 !default;
-
-$color-greyDarker:                  #282c30 !default;
-
-$color-greyDark:                    #556273 !default;
-
-$color-greyMedium:                  #acb3be !default;
-
-$color-greyLight:                   #e1e6eb !default;
-
-$color-greyLighter:                 #f2f4f6 !default;
-
-$color-greyLightest:                #f7f8f9 !default;
-
-// Branding
-
-$color-primary:                     #00abc9 !default;
-
-$color-primaryDarker:               #008ba3 !default;
-
-$color-primaryDark:                 #009cb7 !default;
-
-$color-primaryLight:                #c7e8ee !default;
-
-$color-secondary:                   #fff !default;
-
-$color-secondaryDarker:             #e1e6eb !default;
-
-$color-secondaryDark:               #f8f9fb !default;
-
-$color-highlight:                   #00abc9 !default;
-
-$color-highlightDarker:             #008ba3 !default;
-
-$color-highlightDark:               #009cb7 !default;
-
-// States
-
-$color-error:                       #db636b !default;
-
-$color-errorLight:                  #f8e0e1 !default;
-
-$color-info:                        #00abc9 !default;
-
-$color-infoLight:                   #d8f0f4 !default;
-
-$color-success:                     #95db89 !default;
-
-$color-successLight:                #dfefdc !default;
-
-$color-warning:                     #ffb800 !default;
-
-$color-warningLight:                #fff9d9 !default;
-
-// Text
-
-$color-textBase:                    #313b47 !default;
-
-$color-textBase-hover:              #556273 !default;
-
-$color-textBase-active:             #3c4043 !default;
 
 // Order status
 
@@ -396,90 +322,14 @@ $colorMap: (
 // 3. Your <body> line-height. This value is used for spacing calculations,
 //    where spacing is = $fontSize-root * $lineHeight-base.
 
-// Font families
-
-$fontFamily-sans:               ("Helvetica", Arial, sans-serif) !default;
+// Font families (sans and headings come from the theme values above)
 
 $fontFamily-serif:              (Georgia, "Times New Roman", serif) !default;
 
 $fontFamily-mono:               (Menlo, Monaco, Consolas, monospace) !default;
 
-$fontFamily-headings:           ("Helvetica" Arial, sans-serif) !default;
-
-// Font sizes
-
-$fontSize-root:                 16px !default;
-
-// 1
-$fontSize-base:                 1rem !default;
-
-// 2
-$fontSize-hero:                 $fontSize-base * 3 !default;
-
-$fontSize-largest:              $fontSize-base * 2.5 !default;
-
-$fontSize-larger:               $fontSize-base * 2 !default;
-
-$fontSize-large:                $fontSize-base * 1.5 !default;
-
-$fontSize-small:                $fontSize-base * 1.25 !default;
-
-$fontSize-smaller:              $fontSize-base * 1.125 !default;
-
-$fontSize-smallest:             $fontSize-base * 0.875 !default;
-
-$fontSize-tiny:                 $fontSize-base * 0.75 !default;
-
-// Line heights
-
-$lineHeight-base:               1.5 !default;
-
-// 3
-$lineHeight-hero:               2.5 !default;
-
-$lineHeight-largest:            2.25 !default;
-
-$lineHeight-larger:             2 !default;
-
-$lineHeight-large:              1.75 !default;
-
-$lineHeight-small:              1.25 !default;
-
-$lineHeight-smaller:            1.1 !default;
-
-$lineHeight-smallest:           1 !default;
-
-$lineHeight-tiny:               0.9 !default;
-
-// Font weights
-
-$fontWeight-thin:               300 !default;
-
-$fontWeight-normal:             400 !default;
-
-$fontWeight-medium:             500 !default;
-
-$fontWeight-semibold:           600 !default;
-
-$fontWeight-bold:               700 !default;
-
-$fontWeight-black:              900 !default;
-
-// Letter spacing
-
-$letterSpacing-base:            0 !default;
-
-$letterSpacing-largest:         remCalc(3px) !default;
-
-$letterSpacing-larger:          remCalc(2px) !default;
-
-$letterSpacing-large:           remCalc(1px) !default;
-
-$letterSpacing-small:           remCalc(-1px) !default;
-
-$letterSpacing-smaller:         remCalc(-2px) !default;
-
-$letterSpacing-smallest:        remCalc(-3px) !default;
+// Scales
+// Font sizes, line heights, font weights and letter spacing are set in the theme values above.
 
 // Font families
 
@@ -596,39 +446,7 @@ $letterSpacingMap: (
 // Layout
 // ---- settings/global/layout/_layout.scss
 
-// Layout
-// Define the layout width's for your project.
-
-// Max Width
-$layout-widthMax:               remCalc(1200px) !default;
-
-// Fixed Width
-$layout-widthFixed:             90% !default;
-
-// Spacing Rhythm
-// Create consistent spacing patterns in your entire projects aesthetics.
-// Build your components margins, paddings, etc based off these spacing vars.
-
-// Base Spacing
-$spacingRhythm:                 $fontSize-base * $lineHeight-base !default;
-
-$spacing-base:                  1rem !default;
-
-$spacing-single:                $spacingRhythm !default;
-
-$spacing-double:                $spacingRhythm * 2 !default;
-
-$spacing-half:                  $spacingRhythm / 2 !default;
-
-$spacing-third:                 $spacingRhythm / 3 !default;
-
-$spacing-quarter:               $spacingRhythm / 4 !default;
-
-$spacing-fifth:                 $spacingRhythm / 5 !default;
-
-$spacing-sixth:                 $spacingRhythm / 6 !default;
-
-$spacing-eighth:                $spacingRhythm / 8 !default;
+// Page widths and the spacing scale are set in the theme values above.
 
 // Spacing Map
 
@@ -663,37 +481,9 @@ $spacingMap: (
 
 // Borders
 
-$container-border-global-size:          1px !default;
-
-$container-border-global-style:         solid !default;
-
-$container-border-global-color-base:    $color-greyLight !default;
-
 $container-border-global-color-dark:    $color-grey !default;
 
-$container-border-global-base:          $container-border-global-size $container-border-global-style $color-greyLight !default;
-
 $container-border-global-dark:          $container-border-global-size $container-border-global-style $color-grey !default;
-
-// Drop shadows
-
-$container-drop-shadow-base:             0 2px 0 rgba($color-greyLight, 0.6) !default;
-
-// Backgrounds
-
-$container-fill-base:                   $color-white !default;
-
-$container-fill-dark:                   $color-greyLight !default;
-
-// Padding
-
-$container-padding-base:                $spacing-single !default;
-
-$container-padding-large:               $spacing-double !default;
-
-// Margin
-
-$container-margin-base:                 $spacing-single !default;
 
 // Containers map
 
@@ -746,31 +536,10 @@ $containersMap: (
     @return null
 }
 
-// Z-index
-// ---- settings/global/z-index/_z-index.scss
-
-// z-index map
-
-$zIndex-lowest:                 5 !default;
-
-$zIndex-lower:                  10 !default;
-
-$zIndex-low:                    20 !default;
-
-$zIndex-high:                   50 !default;
-
-$zIndex-higher:                 100 !default;
-
-$zIndex-highest:                500 !default;
-
 // Overlays
 // ---- settings/global/overlay/_overlay.scss
 // Purpose: Centralised place to control overlay backgrounds, such as:
 // modal backdrops, card overlays, etc.
-
-// Overlay fill
-
-$overlay-fill:                  rgba(color("blacks"), 0.8) !default;
 
 // Overlay Map
 
