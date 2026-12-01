@@ -490,11 +490,6 @@ $card-text-color:                           stencilColor("color-textSecondary");
 $card-body-padding:                         spacing("half") 0 0;
 $card-body-textColor:                       stencilColor("color-textSecondary");
 
-// Icons
-// Icon size and alignment.
-$icon-color:                    stencilColor("icon-color");
-$icon-size:                     16px;
-
 // Loading overlay
 // Overlay background, fade transition and the spinner size, border and animation.
 $loadingOverlay-transitionProperty:           all;
