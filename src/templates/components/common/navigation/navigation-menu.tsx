@@ -59,7 +59,7 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
                 $then={() => <ul className="navPages-list navPages-list-depth-max m-0 medium:inline-block medium:float-none medium:p-0">{listItems}</ul>}
                 $else={() => <ul className="navPages-list m-0 medium:inline-block medium:float-none medium:p-0">{listItems}</ul>}
             />
-            <ul className="navPages-list navPages-list--user m-0 mt-(--sass-spacing-half) border-t border-(--sass-navPages-list--user-borderColor) pt-(--sass-spacing-half) medium:[display:none]">
+            <ul className="navPages-list navPages-list--user m-0 mt-(--sass-spacing-half) border-t border-(--config-navPage-borderColor) pt-(--sass-spacing-half) medium:[display:none]">
                 <$And a={$pointer("language_selector")} b={$pointer("language_selector.languages.length")} rest={[$string(">"), $number(1)]} $then={() => (<><li className="navPages-item medium:[display:block] medium:float-left medium:m-0 medium:p-0"><LanguageSelectorMobile /></li></>)} />
                 <$If
                     test={$pointer("currency_selector.currencies.length")}

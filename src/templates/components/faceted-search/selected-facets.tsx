@@ -38,7 +38,7 @@ export default (_props: PartialProps) => (
                                             </>
                                         )}
                                     />{" "}
-                                    <Icon tag="svg" className="relative -top-px inline-block size-[12px] fill-(--sass-facetLabel-removeIcon-color)">
+                                    <Icon tag="svg" className="relative -top-px inline-block size-[12px] fill-(--config-small-font-color)">
                                         <use href="#icon-close" />
                                     </Icon>
                                 </a>

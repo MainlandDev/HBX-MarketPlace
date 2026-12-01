@@ -190,24 +190,24 @@
      * Rules with a pseudo-class are in the components layer below (they beat class rules by specificity).
      */
     html {
-        font-size: var(--sass-html-fontSize);
+        font-size: var(--config-fontSize-root);
     }
 
     @media (min-width: 551px) {
         html {
-            font-size: var(--sass-html-fontSize--smallUp);
+            font-size: var(--config-fontSize-root);
         }
     }
 
     @media (min-width: 801px) {
         html {
-            font-size: var(--sass-html-fontSize--mediumUp);
+            font-size: var(--config-fontSize-root);
         }
     }
 
     @media (min-width: 1261px) {
         html {
-            font-size: var(--sass-html-fontSize--largeUp);
+            font-size: var(--config-fontSize-root);
         }
     }
 
