@@ -67,7 +67,15 @@ describe("emitted utilities", () => {
         const folders = [...source.matchAll(/^@source "([^"]+)";/gm)].map((m) => resolve(dirname(entry), m[1]));
         const used = new Set();
         const collect = (path) => {
-            for (const m of readFileSync(path, "utf8").matchAll(/className={?"([^"]+)"/g)) m[1].split(/\s+/).forEach((c) => used.add(c));
+            const text = readFileSync(path, "utf8");
+            for (const m of text.matchAll(/className={?"([^"]+)"/g)) m[1].split(/\s+/).forEach((c) => used.add(c));
+            // Class lists kept in a constant (the value may wrap onto the next line) and handed to className={name}.
+            for (const m of text.matchAll(/^const \w+ =\s*"((?:[^"\\]|\\.)*)"/gm)) m[1].split(/\s+/).forEach((c) => used.add(c));
+            // className={`a b ${cond ? "c d" : "e"}`}: the literal text plus the strings inside the placeholders.
+            for (const m of text.matchAll(/className=\{`([^`]*)`\}/g)) {
+                for (const s of m[1].matchAll(/"([^"]+)"/g)) s[1].split(/\s+/).forEach((c) => used.add(c));
+                m[1].replace(/\$\{[^}]*\}/g, " ").split(/\s+/).forEach((c) => used.add(c));
+            }
         };
         // An @source entry is a folder or a single file.
         const walk = (path) => {
