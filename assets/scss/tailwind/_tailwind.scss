@@ -215,7 +215,7 @@
         background: var(--config-body-bg);
         color: var(--config-body-font-color);
         cursor: var(--sass-cursor-auto-value);
-        font-family: var(--sass-body-font-family);
+        font-family: var(--sass-fontFamily-sans);
         font-size: var(--sass-body-fontSize);
         font-weight: var(--config-body-font-weight);
         line-height: var(--sass-base-line-height);
@@ -281,7 +281,7 @@
     h1, h2, h3, h4, h5, h6 {
         color: var(--config-header-font-color);
         line-height: 1.25;
-        font-family: var(--sass-header-font-family);
+        font-family: var(--sass-fontFamily-headings);
         font-weight: var(--config-header-font-weight);
         letter-spacing: var(--sass-header-letter-spacing);
         margin-bottom: var(--sass-header-bottom-margin);

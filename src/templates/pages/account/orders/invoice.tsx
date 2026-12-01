@@ -152,7 +152,7 @@ export default () => {
                                             />
                                         </>
                                     )}
-                                    $else={() => <span className="header-logo-text [display:block] mx-auto overflow-hidden text-ellipsis whitespace-nowrap uppercase tracking-[2px] [font-family:var(--sass-fontFamily-hero)] text-[length:var(--sass-fontSize-logo-small)] font-normal small:text-[length:var(--sass-fontSize-logo-medium)] medium:[display:inline] medium:max-w-none medium:overflow-auto medium:whitespace-normal medium:px-[10px] medium:text-[length:var(--config-fontSize-logo-large)]">{logoTitle}</span>}
+                                    $else={() => <span className="header-logo-text [display:block] mx-auto overflow-hidden text-ellipsis whitespace-nowrap uppercase tracking-[2px] [font-family:var(--sass-fontFamily-headings)] text-[length:var(--sass-fontSize-logo-small)] font-normal small:text-[length:var(--sass-fontSize-logo-medium)] medium:[display:inline] medium:max-w-none medium:overflow-auto medium:whitespace-normal medium:px-[10px] medium:text-[length:var(--config-fontSize-logo-large)]">{logoTitle}</span>}
                                 />
                             </h1>
                             <div className="InvoiceTitle">

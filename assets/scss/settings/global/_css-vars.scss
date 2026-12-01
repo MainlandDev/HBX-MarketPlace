@@ -51,7 +51,6 @@
     @include bridge("config", "focusTooltip-backgroundColor", $focusTooltip-backgroundColor);
     @include bridge("sass", "fontFamily-sans", $fontFamily-sans);
     @include bridge("sass", "fontFamily-headings", $fontFamily-headings);
-    @include bridge("sass", "fontFamily-hero", $fontFamily-hero);
     @include bridge("config", "fontSize-root", $fontSize-root);
     @include bridge("sass", "fontSize-base", $fontSize-base);
     @include bridge("sass", "fontSize-hero", $fontSize-hero);
@@ -124,9 +123,7 @@
     @include bridge("sass", "font-weight-bold", $font-weight-bold);
     @include bridge("config", "body-bg", $body-bg);
     @include bridge("config", "body-font-color", $body-font-color);
-    @include bridge("sass", "body-font-family", $body-font-family);
     @include bridge("config", "body-font-weight", $body-font-weight);
-    @include bridge("sass", "header-font-family", $header-font-family);
     @include bridge("config", "header-font-weight", $header-font-weight);
     @include bridge("config", "header-font-color", $header-font-color);
     @include bridge("sass", "header-bottom-margin", $header-bottom-margin);
@@ -289,7 +286,6 @@
     @include bridge("sass", "reveal-border-style", $reveal-border-style);
     @include bridge("sass", "reveal-border-width", $reveal-border-width);
     @include bridge("sass", "reveal-border-color", $reveal-border-color);
-    @include bridge("sass", "alert-font-body", $alert-font-body);
     @include bridge("sass", "alert-font-bodySize", $alert-font-bodySize);
     @include bridge("config", "alert-font-bodyColor", $alert-font-bodyColor);
     @include bridge("sass", "alert-modal-bgColor", $alert-modal-bgColor);
@@ -522,6 +518,8 @@
     @include bridge("config", "setting-color-textLink--active", stencilColor("color-textLink--active"));
     @include bridge("config", "setting-focusTooltip-textColor", stencilColor("focusTooltip-textColor"));
     @include bridge("config", "setting-focusTooltip-backgroundColor", stencilColor("focusTooltip-backgroundColor"));
+    @include bridge("config", "setting-family-body-font", stencilFontFamily("body-font"));
+    @include bridge("config", "setting-family-headings-font", stencilFontFamily("headings-font"));
     @include bridge("config", "setting-fontSize-root", stencilNumber("fontSize-root"));
     @include bridge("config", "setting-fontSize-h1", stencilNumber("fontSize-h1"));
     @include bridge("config", "setting-fontSize-h2", stencilNumber("fontSize-h2"));

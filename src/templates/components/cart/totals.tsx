@@ -450,7 +450,7 @@ export default (_props: PartialProps) => {
                                 <$If
                                     test={cart.total_discount.value}
                                     $then={() => (
-                                        <span className="cart-total-savings mt-(--sass-spacing-eighth) font-(family-name:--sass-body-font-family) text-(length:--config-fontSize-smaller) font-bold text-(--config-color-textSecondary) [display:block]">
+                                        <span className="cart-total-savings mt-(--sass-spacing-eighth) font-(family-name:--sass-fontFamily-sans) text-(length:--config-fontSize-smaller) font-bold text-(--config-color-textSecondary) [display:block]">
                                             <$Lang keyName={$string("cart.checkout.you_saved")} /> <span className="cart-savings-amount text-(--config-token-success)">{cart.total_discount.formatted}</span>{" "}
                                             <$Lang keyName={$string("cart.checkout.in_total")} />
                                         </span>
