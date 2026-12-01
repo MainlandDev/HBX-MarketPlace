@@ -30,7 +30,7 @@ export default (_props: PartialProps) => {
                         <$Unless
                             test={required}
                             $then={() => (
-                                <li className="productOptions-list-item p-(--sass-spacing-single) [.productOptions-list-item+&]:[border-top:var(--sass-productOptions-list-item-borderTop)] [&_.form-label]:-top-[2px] [&_.form-label]:text-left">
+                                <li className="productOptions-list-item p-(--sass-spacing-single) [.productOptions-list-item+&]:[border-top:var(--sass-productOptions-list-border)] [&_.form-label]:-top-[2px] [&_.form-label]:text-left">
                                     <FormCheck
                                         kind="radio" className="[&+.form-label]:before:top-[0.21429rem] [&+.form-label]:after:top-[0.28571rem] [&+.form-label:last-child]:-mb-[0.28571rem] [&+.form-label:last-child]:[display:block]"
                                         type="radio"
@@ -48,7 +48,7 @@ export default (_props: PartialProps) => {
                         <$Each
                             list={$pointer<Value[]>("values")}
                             $then={(item) => (
-                                <li className="productOptions-list-item p-(--sass-spacing-single) [.productOptions-list-item+&]:[border-top:var(--sass-productOptions-list-item-borderTop)] [&_.form-label]:-top-[2px] [&_.form-label]:text-left" data-product-attribute-value={item.id}>
+                                <li className="productOptions-list-item p-(--sass-spacing-single) [.productOptions-list-item+&]:[border-top:var(--sass-productOptions-list-border)] [&_.form-label]:-top-[2px] [&_.form-label]:text-left" data-product-attribute-value={item.id}>
                                     <$If
                                         test={item.image}
                                         $then={() => (

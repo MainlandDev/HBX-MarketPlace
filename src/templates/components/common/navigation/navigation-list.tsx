@@ -96,7 +96,7 @@ export default (_props: PartialProps) => (
                                                     }
                                                 />
                                                 <ul
-                                                    className="navPage-childList [display:none] is-open:[display:block] my-(--sass-spacing-quarter) ml-(--sass-spacing-double) mr-(--sass-spacing-half) border-l border-(--sass-navPage-childList-borderColor) pl-(--sass-spacing-half) medium:[display:block] medium:m-0 medium:border-0 medium:p-0"
+                                                    className="navPage-childList [display:none] is-open:[display:block] my-(--sass-spacing-quarter) ml-(--sass-spacing-double) mr-(--sass-spacing-half) border-l border-(--config-navPage-borderColor) pl-(--sass-spacing-half) medium:[display:block] medium:m-0 medium:border-0 medium:p-0"
                                                     id={`navPages-${child.id}`}
                                                 >
                                                     <$Each

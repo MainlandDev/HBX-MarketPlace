@@ -252,7 +252,6 @@ $spacingMap: (
 // Purpose:
 // The centralised place to control container settings like borders and fill.
 // Borders
-$container-border-global-color-dark: $color-grey;
 $container-border-global-dark: $container-border-global-size $container-border-global-style $color-grey;
 
 // Containers map
@@ -264,7 +263,7 @@ $containersMap: (
 
     borderColor: (
         base: $container-border-global-color-base,
-        dark: $container-border-global-color-dark
+        dark: $color-grey
     ),
 
     borderSize: (
@@ -285,11 +284,11 @@ $containersMap: (
     ),
 
     margin: (
-        base: $container-margin-base
+        base: $spacing-single
     ),
 
     padding: (
-        base: $container-padding-base,
+        base: $spacing-single,
         large: $container-padding-large
     )
 );

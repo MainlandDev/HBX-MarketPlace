@@ -18,7 +18,7 @@
     /* stays: merchant page content (/contact-support/, account banner) has bare `<a class="button">` that cannot take utilities; the radius cannot be an important utility because the store's `:not(#pseudoID)` radius must keep winning */
     .button {
         @apply relative cursor-pointer appearance-none no-underline transition-all duration-150 ease-[ease] leading-[16px] m-0 mb-(--sass-button-margin-bottom)
-            rounded-(--sass-button-radius) border-(length:--sass-button-border-width) border-(color:--config-buttonStyle-default-borderColor)
+            rounded-(--sass-global-radius) border-(length:--sass-button-border-width) border-(color:--config-buttonStyle-default-borderColor)
             bg-(--sass-buttonStyle-default-backgroundColor) text-(color:--config-buttonStyle-default-color) text-(length:--sass-buttonSize-default-fontSize)
             font-(family-name:--sass-button-font-family) font-(weight:--sass-button-font-weight) align-(--sass-button-vAlign)
             py-(--sass-buttonSize-default-verticalPadding) px-(--sass-buttonSize-default-horizontalPadding);
@@ -102,7 +102,7 @@
 
     .tab {
         @apply relative list-none m-(--sass-tab-margin) p-(--sass-tab-navigation-container-padding);
-        border-bottom: var(--sass-tab-title-border-color);
+        border-bottom: var(--config-body-bg);
         display: var(--sass-tab-display);
     }
 
@@ -112,11 +112,11 @@
     }
 
     .tab-title:hover {
-        @apply text-(color:--sass-tabs-navigation-active-font-color);
+        @apply text-(color:--config-body-font-color);
     }
 
     .tab.is-active .tab-title {
-        @apply text-(color:--sass-tabs-navigation-active-font-color) font-(weight:--sass-tab-title-active-font-weight);
+        @apply text-(color:--config-body-font-color) font-(weight:--sass-tab-title-active-font-weight);
     }
 
     .tabs-contents {
@@ -167,12 +167,12 @@
 
     @media (min-width: 801px) {
         .tab {
-            border-top-color: var(--sass-tab-title-border-color);
+            border-top-color: var(--config-body-bg);
         }
     }
 
     .tab.is-active {
-        @apply border-l-(color:--sass-tab-title-border-color) border-r-(color:--sass-tab-title-border-color) small:mb-(--sass-tab-title-border-bottom-offset);
+        @apply border-l-(color:--config-body-bg) border-r-(color:--config-body-bg) small:mb-(--sass-tab-title-border-bottom-offset);
     }
 
     @media (min-width: 801px) {
