@@ -26,7 +26,7 @@ const li = "navPages-item medium:float-left medium:m-0 medium:p-0 medium:[displa
 const trigger =
     "navPages-action [display:none] medium:[display:flex] cursor-pointer appearance-none border-0 bg-transparent text-2xl items-center gap-[4px] py-(--sass-spacing-half-quarter) px-(--sass-spacing-half-quarter) text-(--config-setting-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
 const panel =
-    "navPage-mega z-(--sass-zIndex-high) bg-(--config-token-surface) text-(length:--config-fontSize-small) text-(--config-token-text) [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-(--sass-header-height) overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sass-nav-panel-top,113px))] medium:overflow-y-auto medium:overscroll-contain medium:[display:none] medium:fixed medium:inset-x-0 medium:bottom-auto medium:top-(--sass-nav-panel-top,113px) medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:var(--sass-container-drop-shadow-base)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
+    "navPage-mega z-(--sass-zIndex-high) bg-(--config-token-surface) text-(length:--config-fontSize-small) text-(--config-token-text) [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-(--sass-header-height) overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sass-nav-panel-top,113px))] medium:overflow-y-auto medium:overscroll-contain scroll-pb-40 medium:[display:none] medium:fixed medium:inset-x-0 medium:bottom-auto medium:top-(--sass-nav-panel-top,113px) medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:var(--sass-container-drop-shadow-base)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
 const mobileTrigger =
     "[display:flex] cursor-pointer items-center justify-between border-b border-(--config-container-border-global-color-base) bg-(--config-token-surface) px-(--sass-spacing-single) py-(--sass-spacing-single) text-base font-bold text-(--config-token-text) peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-(--config-token-brand) medium:[display:none]";
 const backRow =
@@ -178,7 +178,7 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
     </MenuShell>
 );
 
-// holder.js-style placeholder: inline SVG data URI, no dependency or network request. Set `image` on a card for a real photo.
+// holder.js-style placeholder: SVG data URI built in place, no dependency or network request. Set `image` on a card for a real photo.
 const placeholder = (w: number, h: number, text: string) =>
     `data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${w} ${h}'%3E%3Crect width='100%25' height='100%25' fill='%23444'/%3E%3Ctext x='50%25' y='50%25' fill='%23bbb' font-family='sans-serif' font-size='${Math.round(h / 18)}' text-anchor='middle' dominant-baseline='middle'%3E${text.replace(/&/g, "%26amp%3B")} ${w}x${h}%3C/text%3E%3C/svg%3E`;
 
