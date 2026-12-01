@@ -10,6 +10,7 @@
 
 // Variables, in load order: the global values and the defaults that read them, then the component values that override them.
 @import "settings/settings-global";
+@import "settings/settings-maps";
 @import "settings/settings";
 
 // Custom properties for the markup: design tokens (docs/design/tokens.json), the generated --config-* and --sass-* bridge (npm run generate-bridge) and the hand-written

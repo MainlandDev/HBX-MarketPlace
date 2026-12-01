@@ -5,7 +5,7 @@ import {join} from "node:path";
 import {fileURLToPath} from "node:url";
 import {isCurrent, onlyReferenced, renderBridge, scanMarkupSettings, scanReferences, scanSettingCalls, scanVariables, settingName} from "./tailwind/bridge.mjs";
 
-// Every $variable declared in the settings files is a candidate: spacing(), fontSize() and container() read variables declared in the defaults block at the end of _settings-global.scss.
+// Every $variable declared in the settings files is a candidate: spacing(), fontSize() and container() read variables declared in _settings-global.scss and the maps in _settings-maps.scss.
 const roots = [fileURLToPath(new URL("../assets/scss/", import.meta.url))];
 const target = new URL("../assets/scss/settings/global/_css-vars.scss", import.meta.url);
 
