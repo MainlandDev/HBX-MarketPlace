@@ -74,7 +74,6 @@ $blockquote-cite-lineHeight: lineHeight("base");
 $heading-marginTop: spacing("single") + spacing("half");
 $heading-textTransform: uppercase;
 
-$font-family-sans-serif: fontFamily("sans");
 $font-weight-normal: fontWeight("normal");
 $font-weight-bold: fontWeight("bold");
 
@@ -99,8 +98,6 @@ $h6-font-size: fontSize("smallest");
 $small-font-size: 60%;
 $small-font-color: stencilColor("color-textSecondary");
 
-$paragraph-font-size: null;
-$paragraph-line-height: null;
 $paragraph-margin-bottom: spacing("single");
 
 $anchor-text-decoration: underline;
@@ -212,7 +209,6 @@ $button-border-width: 1px;
 $button-border-style: solid;
 $button-radius: $global-radius;
 
-$form-spacing: spacing("single");
 $form-label-pointer: pointer;
 $form-label-font-size: fontSize("base");
 $form-label-line-height: lineHeight("base");
@@ -281,12 +277,9 @@ $f-dropdown-font-size: $base-font-size;
 $f-dropdown-line-height: $base-line-height;
 $f-dropdown-list-padding: spacing("quarter");
 
-$modal-backdrop-color: color("greys", "darkest");
 $modal-width--large: 1280px;
 $modal-horizontalSpacing: spacing("single");
 $modal-verticalSpacing: spacing("single");
-$modal-header-horizontalSpacing: 0;
-
 $reveal-overlay-bg: overlay("fill");
 $reveal-modal-bg: $body-bg;
 $reveal-default-width: 900px;
