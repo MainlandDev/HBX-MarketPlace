@@ -20,6 +20,8 @@ Nothing here is a regression. Every item matches the pre-conversion output where
 | `a:hover`, `a:hover, a:focus`, `button:active, button:focus` | Element rules. In `base` they would lose to `.tab-title` (components beats base whatever the specificity). Not browser-tested in the other layer. | Tabs widget leaving `components`. |
 | Global focus ring (`@layer legacy`) | Layered `!important`: the earlier layer wins, so it must be last to lose to `focus:outline-none` (8 uses). A utility would need a class on every control, including merchant markup. | Nothing short of a design change. |
 
+Order matters: `.tab` and `.tab-title` appear twice, with the element rules between them. Do not reorder.
+
 ## 2. Routes tested (13 routes x 4 states = 52)
 
 States: 375px, 768px, 1280px, 1280px with `no-js`. Method: computed style of 59 properties hashed over every element of `body`, in hidden same-origin iframes, signed in. Head is compared with the control `f4bf7937` (the commit before the Citadel/Tailwind cleanup), each served from its own git worktree.
