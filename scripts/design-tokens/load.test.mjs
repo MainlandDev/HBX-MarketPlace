@@ -60,8 +60,8 @@ describe("loadTokens", () => {
     });
 
     it("fails with the token name when dark is missing", () => {
-        const file = fixture((t) => delete t.colors.onBrand.dark);
-        expect(() => loadTokens(file)).toThrow(/token onBrand: missing dark/);
+        const file = fixture((t) => delete t.colors.inkBorder.dark);
+        expect(() => loadTokens(file)).toThrow(/token inkBorder: missing dark/);
     });
 
     it("fails on a pair that names an unknown token", () => {
@@ -70,7 +70,7 @@ describe("loadTokens", () => {
     });
 
     it("fails on a malformed hex with the token name", () => {
-        const file = fixture((t) => (t.colors.onBrand.light = "#0007"));
-        expect(() => loadTokens(file)).toThrow(/token onBrand/);
+        const file = fixture((t) => (t.colors.inkBorder.light = "#0007"));
+        expect(() => loadTokens(file)).toThrow(/token inkBorder/);
     });
 });

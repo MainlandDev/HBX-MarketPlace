@@ -82,7 +82,7 @@ describe("renderScss with stencil", () => {
     });
 
     it("keeps the literal value of a colour with no configKey", () => {
-        expect(block(css, ":root {")).toContain("--config-token-on-brand: #000000;");
+        expect(block(css, ":root {")).toContain("--config-token-ink-border: #DDDDDD;");
     });
 
     it("writes plain hex for every colour unless stencil is asked for", () => {

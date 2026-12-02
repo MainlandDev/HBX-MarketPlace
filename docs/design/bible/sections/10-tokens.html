@@ -4,11 +4,11 @@
 
 <h3 id="brand-red">Brand red rules</h3>
 <div class="callout">
-<p><strong>Brand red <code>#EE0700</code> is kept exactly</strong> (header colour on the live site). Measured contrast: black on red is 4.67:1; white on red is 4.50:1, an AA pass by 0.0008 and not AAA for either. Because the white margin is that thin, anti-aliasing or any opacity can tip it under.</p>
+<p><strong>Brand red <code>{{token:brand}}</code> is kept exactly</strong> (header colour on the live site). Measured contrast: black on red is 4.67:1; white on red is 4.50:1, an AA pass by 0.0008 and not AAA for either. Because the white margin is that thin, anti-aliasing or any opacity can tip it under.</p>
 <ul>
 <li>Default to black text (<code>--config-token-on-brand</code>) on red.</li>
 <li>White on red only for large or bold text, never for small body text or thin icons.</li>
-<li>Red text or links on light surfaces use <code>--config-token-brand-text</code>, a darker red. Plain <code>#EE0700</code> on white is also only 4.50:1.</li>
+<li>Red text or links on light surfaces use <code>--config-token-brand-text</code>, a darker red. Plain <code>{{token:brand}}</code> on white is also only 4.50:1.</li>
 <li>Never place red text on the red surface, or pale text on amber.</li>
 </ul>
 </div>

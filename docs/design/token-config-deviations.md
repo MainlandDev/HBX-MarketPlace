@@ -4,15 +4,29 @@ Colour tokens read their value from `config.json` (`configKey`, and `darkConfigK
 
 Decided 2026-12-02. Revisit a row when its reason stops being true.
 
-## Colours with literal values
+## Linked since 2026-12-02 (exact value match)
 
-| Token | Value | Why it is not linked |
+Linked to a setting that already holds the same value, so the bible renders unchanged. Each link is shown on its swatch in the bible ("config.json: light …, dark …").
+
+| Token | Reads | Note |
 | --- | --- | --- |
-| `inkMuted` | `#454545` | Equals `input-font-color` only by coincidence. Linking it would make the muted text on light-only cards move whenever the input text colour is edited. |
-| `onBrand` | `#000000` | Text on the brand red. Equals `color-textBase` by coincidence; the 4.67:1 contrast against `brand` is the reason for the value (see the note in `tokens.json`). Linking it to the body text colour would let an unrelated edit break the contrast pair `onBrand on brand`. |
-| `onAmber` | `#000000` | Same as `onBrand`, for the amber accent. |
+| `inkMuted` | `color-textSecondary` | Same colour as `textMuted` light. Both follow the secondary text setting. |
+| `onBrand`, `onAmber` | `color-greyDarkest` | Black text on red and amber. A palette setting rather than `color-textBase`, so editing the body text colour does not move them. The pairs `onBrand on brand` and `onAmber on accent-amber` are still contrast-checked, so an edit that breaks AA fails `npm run check-design-tokens`. |
+| `accent-navy` (light) | `color-textLink` | The live site's navy is its link colour. Dark stays literal. |
 
-Not done, deliberately: a dedicated `token-*` setting for each of these three. They are fixed, contrast-driven values, and a theme-editor control would invite changes that fail AA. `npm run check-design-tokens` still checks them as part of the pairs.
+## Colours with literal values (no matching setting)
+
+`config.json` has no setting holding these values, and it is not changed to add one. The value stays in `tokens.json` until a setting exists; then add a `configKey` (see the README, "Editing"). The config has no dark-theme settings, so dark values are literal unless a token shares its light setting.
+
+| Token | Light | Closest setting, and why it is not used |
+| --- | --- | --- |
+| `inkBorder`, `border` | `#DDDDDD` | `container-border-global-color-base` is `#e5e5e5`. Only checkout settings hold `#dddddd`. |
+| `inkBrand`, `brandText` | `#BE0600` | None. A darker red for text on light surfaces. |
+| `focus`, `accent-blue` | `#1F4FFF` | None. `optimizedCheckout-colorFocus` is `#4496f6`. |
+| `accent-amber` | `#FBBE24` | None. `color-warning` is `#f1a500`. |
+| `tint` | `#E5EBFF` | None. |
+
+The dark values of `bg`, `surface`, `text`, `textMuted`, `link`, `success`, `error`, `brandText`, `border`, `focus`, `tint` and the accents are literal for the same reason.
 
 ## Non-colour tokens
 
