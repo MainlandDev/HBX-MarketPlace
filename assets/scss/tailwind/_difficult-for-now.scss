@@ -81,7 +81,7 @@
 
     /* stays: the store sets its own padding on the footer newsletter fieldset (non-important, must keep winning); error pages do not carry it */
     .form-fieldset {
-        @apply p-(--sass-fieldset-padding);
+        @apply p-[0];
     }
 
     /* Tabs. Stays: the merchant inline-tabs widget on the home page is injected markup, and the store styles it as well; as body-variant utilities it measured 188px wide, not 147px (round 5, reverted) */
@@ -101,7 +101,7 @@
     }
 
     .tab {
-        @apply relative list-none m-(--sass-tab-margin) p-(--sass-tab-navigation-container-padding);
+        @apply relative list-none m-[0] p-[0];
         border-bottom: var(--config-body-bg);
         display: var(--sass-tab-display);
     }
@@ -147,7 +147,7 @@
 
     /* Element rules that carry a pseudo-class. Stay in components: they beat single-class rules by specificity, so they cannot sit in the base layer (components beat base whatever the specificity, which would let `.tab-title` colour win over `a:hover`) */
     a:hover {
-        cursor: var(--sass-cursor-pointer-value);
+        cursor: pointer;
     }
 
     a:hover, a:focus {
@@ -172,7 +172,7 @@
     }
 
     .tab.is-active {
-        @apply border-l-(color:--config-body-bg) border-r-(color:--config-body-bg) small:mb-(--sass-tab-title-border-bottom-offset);
+        @apply border-l-(color:--config-body-bg) border-r-(color:--config-body-bg) small:mb-[-1px];
     }
 
     @media (min-width: 801px) {
@@ -184,7 +184,7 @@
 
     .tab-title {
         @apply py-(--sass-spacing-half-quarter) px-0 text-center small:text-left medium:py-(--sass-spacing-half) medium:px-(--sass-spacing-single) large:py-[0.78571rem] large:px-[1.28571rem];
-        text-decoration: var(--sass-tab-title-text-decoration);
+        text-decoration: none;
     }
 
     /* .form-inlineMessage (created by nod.js): converted, no rule here; it is a descendant-variant bundle on <body> in layout/base.tsx because nod.js can add only one class */

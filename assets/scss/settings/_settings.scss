@@ -19,7 +19,6 @@ $figure-figcaption-marginBottom: -(spacing("third"));
 $global-radius: 4px;
 
 $cursor-default-value: default;
-$cursor-pointer-value: pointer;
 
 
 
@@ -80,7 +79,6 @@ $input-border-radius: 4px;
 $input-disabled-cursor: not-allowed;
 
 $fieldset-border-width: 0;
-$fieldset-padding: 0;
 $fieldset-margin: 0;
 
 
@@ -140,16 +138,12 @@ $tabs-bottom-border: 1px solid stencilColor("container-border-global-color-base"
 $tabs-margin: 0;
 
 $tab-display: block;
-$tab-margin: 0;
 $tab-title-border: 1px solid stencilColor("body-bg");
-$tab-title-border-bottom-offset: -1px;
 $tab-navigation-display: block;
-$tab-navigation-container-padding: 0;
 
 $tabs-content-padding: spacing("single") 0;
 
 $tab-active-border: 1px solid stencilColor("container-border-global-color-base");
-$tab-title-text-decoration: none;
 
 // Icons
 // Icon size and alignment.
