@@ -11,9 +11,6 @@ $slick-play-pause-button-bgColor: rgba(stencilColor("carousel-play-pause-button-
 $slick-dot-bgColor: rgba(stencilColor("carousel-dot-bgColor"), 0.9);
 
 
-$figure-marginTop: spacing("single") + spacing("third");
-$figure-marginBottom: spacing("single") + spacing("third");
-$figure-figcaption-marginBottom: -(spacing("third"));
 
 
 $global-radius: 4px;
@@ -23,16 +20,13 @@ $cursor-default-value: default;
 
 
 
-$blockquote-cite-margin: spacing("third") 0 0;
-
-$heading-marginTop: spacing("single") + spacing("half");
 
 
 
 
 
 
-$hr-margin: spacing("single") + spacing("third");
+
 
 
 
