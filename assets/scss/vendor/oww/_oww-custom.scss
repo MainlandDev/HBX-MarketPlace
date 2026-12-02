@@ -70,7 +70,6 @@
     .c_global-container,
     .c_global-wrapper {
         width: 100%;
-        -webkit-box-sizing: border-box;
         box-sizing: border-box;
     }
 
@@ -367,12 +366,9 @@
 
     /* Brand Carousel Tile */
     .c_carousel-brand__tile:not(#pseudoID) {
-        -webkit-box-sizing: border-box;
         box-sizing: border-box;
         padding: var(--globalPadding);
         aspect-ratio: 9/16;
-        display: -webkit-box;
-        display: -ms-flexbox;
         display: flex;
         background-size: cover;
         background-position: center;
@@ -391,19 +387,11 @@
 // =============================================================================
 // OWW CUSTOMISATION  - JDS - Infinite Marquee Slider (CSS)
 
-    /*
-    * Prefixed by https://autoprefixer.github.io
-    * PostCSS: v8.4.14,
-    * Autoprefixer: v10.4.7
-    * Browsers: last 4 version
-    */
-    
     /* PARENT CONTAINER */
     .marquee-container {
         --_marquee-background: transparent;
         width: 100%;
-        -webkit-box-sizing: border-box;
-                box-sizing: border-box;
+        box-sizing: border-box;
         padding-inline: var(--globalPadding);
         background-color: var(--_marquee-background);
         max-width: var(--globalMaxWidth);
@@ -417,33 +405,18 @@
     .marquee[data-animated="true"] {
         overflow: hidden;
         -webkit-mask-image: linear-gradient(90deg, transparent, black 10% 90%, transparent);
-                mask-image: linear-gradient(90deg, transparent, black 10% 90%, transparent);
+        mask-image: linear-gradient(90deg, transparent, black 10% 90%, transparent);
     }
 
     .marquee[data-animated="true"] .marquee__inner {
-        width: -webkit-max-content;
-        width: -moz-max-content;
         width: max-content;
-        -ms-flex-wrap: nowrap;
-            flex-wrap: nowrap;
-        -webkit-box-pack: start;
-            -ms-flex-pack: start;
-                justify-content: flex-start;
-        -webkit-animation: 
-        scroll var(--_animation-duration, 40s)
-        var(--_animation-direction, forwards) 
-        linear 
-        infinite;
-                animation: 
-        scroll var(--_animation-duration, 40s)
-        var(--_animation-direction, forwards) 
-        linear 
-        infinite;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        animation: scroll var(--_animation-duration, 40s) var(--_animation-direction, forwards) linear infinite;
     }
 
     .marquee[data-animated="true"]:hover .marquee__inner {
-        -webkit-animation-play-state: paused;
-                animation-play-state: paused;
+        animation-play-state: paused;
     }
 
     .marquee[data-direction="right"] {
@@ -462,17 +435,9 @@
         --_animation-duration: 60s;
     }
 
-    @-webkit-keyframes scroll {
-        to {
-            -webkit-transform: translate(calc(-50% - (var(--globalGap) / 2)));
-                    transform: translate(calc(-50% - (var(--globalGap) / 2)));
-        }
-    }
-
     @keyframes scroll {
         to {
-            -webkit-transform: translate(calc(-50% - (var(--globalGap) / 2)));
-                    transform: translate(calc(-50% - (var(--globalGap) / 2)));
+            transform: translate(calc(-50% - (var(--globalGap) / 2)));
         }
     }
 
@@ -480,33 +445,19 @@
     .marquee__inner,
     .marquee__inner-center {
         padding-block: var(--globalPadding);
-        display: -webkit-box;
-        display: -ms-flexbox;
         display: flex;
-        -ms-flex-wrap: wrap;
-            flex-wrap: wrap;
+        flex-wrap: wrap;
         gap: var(--globalGap);
-        -webkit-box-pack: center;
-            -ms-flex-pack: center;
-                justify-content: center;
+        justify-content: center;
     }
     
 
     /* LINKS */
     .marquee__inner > * {
-        display: -webkit-box;
-        display: -ms-flexbox;
         display: flex;
-        -webkit-box-orient: vertical;
-        -webkit-box-direction: normal;
-            -ms-flex-direction: column;
-                flex-direction: column;
-        -webkit-box-pack: center;
-            -ms-flex-pack: center;
-                justify-content: center;
-        -webkit-box-align: center;
-            -ms-flex-align: center;
-                align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
         border-radius: var(--globalRadius);    
     }
 
@@ -559,7 +510,6 @@
         display: none;
     }
     .ckSwiper .cks-slides {
-        -ms-overflow-style: none;
         scrollbar-width: none;
     }
     /* HIDE SCROLLBARS - END */
