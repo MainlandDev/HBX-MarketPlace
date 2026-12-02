@@ -32,8 +32,10 @@ const sources = [
     ...themeScss.filter(({path}) => !/_css-vars.scss$/.test(path)),
 ];
 const referenced = scanReferences(sources);
-const scss = renderBridge(onlyReferenced(names, referenced), settingCalls, direct);
-console.log(`settings ${settingCalls.length}, declared ${names.length}, emitted ${onlyReferenced(names, referenced).length}, duplicates ${duplicates.length}${duplicates.length ? ` (${duplicates.join(", ")})` : ""}`);
+// The same rule holds for the --config-setting-* twins of the stencilColor() / stencilString() calls: no reader, no property.
+const usedSettingCalls = settingCalls.filter(({fn, key}) => referenced.has(settingName(fn, key)));
+const scss = renderBridge(onlyReferenced(names, referenced), usedSettingCalls, direct);
+console.log(`settings ${usedSettingCalls.length} of ${settingCalls.length}, declared ${names.length}, emitted ${onlyReferenced(names, referenced).length}, duplicates ${duplicates.length}${duplicates.length ? ` (${duplicates.join(", ")})` : ""}`);
 
 if (process.argv.includes("--write")) {
     writeFileSync(target, scss);
