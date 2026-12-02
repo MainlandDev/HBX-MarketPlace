@@ -26,7 +26,7 @@ export default (_props: PartialProps) => (
                         test={field.name}
                         operator={$string("===")}
                         rvalue={$string("__note")}
-                        $then={() => <dd className="productView-info-value float-none mb-(--sass-spacing-base) ml-0 text-[1rem] text-(--config-token-ink) [&_img]:mb-(--sass-spacing-half) [&_img]:max-w-[160px]">{$unescaped(field.value)}</dd>}
+                        $then={() => <dd className="productView-info-value float-none mb-(--sass-spacing-base) ml-0 text-[1rem] text-(--config-color-textBase) [&_img]:mb-(--sass-spacing-half) [&_img]:max-w-[160px]">{$unescaped(field.value)}</dd>}
                         $else={() => (
                             <$If
                                 test={$pointer("../theme_settings.show_custom_fields_tabs")}

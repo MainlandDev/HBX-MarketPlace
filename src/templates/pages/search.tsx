@@ -87,12 +87,12 @@ export default () => {
                                             rvalue={$string("product")}
                                             $then={() => (
                                         <aside className="page-sidebar sr-only relative float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/5" id="faceted-search-container">
-                                            <div className="rounded-(--sass-radius-card) bg-(--config-token-white) p-(--sass-spacing-single) text-(--config-token-ink)"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
+                                            <div className="rounded-(--sass-radius-card) bg-(--config-color-white) p-(--sass-spacing-single) text-(--config-color-textBase)"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
                                         </aside>
                                             )}
                                             $else={() => (
                                         <aside className="page-sidebar relative float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/5" id="faceted-search-container">
-                                            <div className="rounded-(--sass-radius-card) bg-(--config-token-white) p-(--sass-spacing-single) text-(--config-token-ink)"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
+                                            <div className="rounded-(--sass-radius-card) bg-(--config-color-white) p-(--sass-spacing-single) text-(--config-color-textBase)"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
                                         </aside>
                                             )}
                                         />
@@ -111,7 +111,7 @@ export default () => {
                                     <span id="search-tabs-widget-description" className="aria-description--hidden absolute top-0 left-0 -ml-[10000px] size-px overflow-hidden">
                                         <$Lang keyName={$string("search.tabs_accesibility_hint")} />
                                     </span>
-                                    <ul role="tablist" className="navBar-section [&_[aria-selected=true]]:font-bold [&_[aria-selected=true]]:text-(--config-token-ink-brand) [&_[aria-selected=true]]:underline [:where(&)]:list-none [:where(&)]:m-0 [:where(&)]:p-0 [:where(&)]:[display:flow-root] [:where(&>li)]:m-0 [:where(&>li)]:p-0 [:where(&_.navBar-item)]:[display:block] [:where(&_.navBar-action)]:[display:block] [:where([class~=navBar-section]+&)]:ml-(--sass-spacing-single) account-navigation float-none [&_.navBar-item]:float-none [&_.navBar-item]:mx-(--sass-spacing-half) [&_.navBar-item]:my-0 medium:[&_.navBar-item]:[display:inline-block] medium:[&_.navBar-item.is-active]:border-b medium:[&_.navBar-item.is-active]:border-b-(--config-setting-color-textBase) medium:[&_.navBar-item.navBar-item--separate]:m-0 medium:[&_.navBar-item.navBar-item--separate]:border-l medium:[&_.navBar-item.navBar-item--separate]:border-l-(--config-setting-color-textSecondary) medium:[&_.navBar-item.navBar-item--separate]:pl-(--sass-spacing-half) [&_.navBar-item.is-active>.navBar-action]:text-(--config-color-greyDark)" data-search-page-tabs={""}>
+                                    <ul role="tablist" className="navBar-section [&_[aria-selected=true]]:font-bold [&_[aria-selected=true]]:text-[#BE0600] [&_[aria-selected=true]]:underline [:where(&)]:list-none [:where(&)]:m-0 [:where(&)]:p-0 [:where(&)]:[display:flow-root] [:where(&>li)]:m-0 [:where(&>li)]:p-0 [:where(&_.navBar-item)]:[display:block] [:where(&_.navBar-action)]:[display:block] [:where([class~=navBar-section]+&)]:ml-(--sass-spacing-single) account-navigation float-none [&_.navBar-item]:float-none [&_.navBar-item]:mx-(--sass-spacing-half) [&_.navBar-item]:my-0 medium:[&_.navBar-item]:[display:inline-block] medium:[&_.navBar-item.is-active]:border-b medium:[&_.navBar-item.is-active]:border-b-(--config-setting-color-textBase) medium:[&_.navBar-item.navBar-item--separate]:m-0 medium:[&_.navBar-item.navBar-item--separate]:border-l medium:[&_.navBar-item.navBar-item--separate]:border-l-(--config-setting-color-textSecondary) medium:[&_.navBar-item.navBar-item--separate]:pl-(--sass-spacing-half) [&_.navBar-item.is-active>.navBar-action]:text-(--config-color-greyDark)" data-search-page-tabs={""}>
                                         <li role="presentation" className="navBar-item">
                                             <a
                                                 aria-describedby="search-tabs-widget-description"
@@ -170,7 +170,7 @@ export default () => {
                                         test={$pointer("forms.search.has_suggestions")}
                                         $then={() => (
                                             <Panel className="panel--large">
-                                                <PanelBody className="mb-(--sass-spacing-single-third) bg-transparent p-0 [&_a]:text-(--config-token-ink-brand)">
+                                                <PanelBody className="mb-(--sass-spacing-single-third) bg-transparent p-0 [&_a]:text-[#BE0600]">
                                                     <$If
                                                         test={$pointer("forms.search.suggested_query")}
                                                         $then={() => (

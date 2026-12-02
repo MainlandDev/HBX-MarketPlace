@@ -85,7 +85,7 @@ export default (_props: PartialProps) => {
                     )}
                 />
                 <li className="navUser-item [display:none] small:float-left medium:[display:block] navUser-item--account medium:relative medium:pl-[48px] [&_.navUser-action]:medium:block [&_.navUser-action]:medium:py-0 [&_.navUser-action]:medium:font-medium [&_.navUser-action]:medium:normal-case [&_.navUser-or]:[display:none]">
-                    <svg className="text-(--config-token-white) [display:none] medium:absolute medium:left-0 medium:top-1/2 medium:[display:block] medium:-translate-y-1/2" aria-hidden="true" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" /></svg>
+                    <svg className="text-(--config-color-white) [display:none] medium:absolute medium:left-0 medium:top-1/2 medium:[display:block] medium:-translate-y-1/2" aria-hidden="true" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" /></svg>
                     <$If
                         test={$pointer("customer")}
                         $then={() => (
@@ -126,7 +126,7 @@ export default (_props: PartialProps) => {
                 </li>
                 <li className="navUser-item navUser-item--cart [display:block] small:float-left [&.navUser-item--cart__hidden-s]:max-[551px]:[display:none]">
                     <a
-                        className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) [display:block] text-(--config-setting-navUser-color) hover:text-(--config-setting-navUser-color-hover) is-open:text-(--config-setting-navUser-color-hover) medium:rounded-(--sass-radius-card) medium:bg-(--config-token-brand-dark) medium:text-(--config-token-white)"
+                        className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) [display:block] text-(--config-setting-navUser-color) hover:text-(--config-setting-navUser-color-hover) is-open:text-(--config-setting-navUser-color-hover) medium:rounded-(--sass-radius-card) medium:bg-(--config-setting-button--primary-backgroundColorHover) medium:text-(--config-color-white)"
                         data-cart-preview={""}
                         data-dropdown="cart-preview-dropdown"
                         data-options="align:right"
@@ -137,7 +137,7 @@ export default (_props: PartialProps) => {
                         <span className="navUser-item-cartLabel [display:none] small:inline">
                             <$Lang keyName={$string("common.cart")} />
                         </span>
-                        <span className="countPill cart-quantity medium:bg-(--config-token-accent-amber) medium:text-(--config-token-on-amber) ml-(--sass-spacing-eighth) [display:none] size-[20px] rounded-[50%] bg-(--config-setting-navUser-indicator-backgroundColor) text-center text-(length:--sass-fontSize-tiny) leading-[20px] font-bold text-(--config-color-white) [&.countPill--positive]:inline-block"></span>
+                        <span className="countPill cart-quantity medium:bg-[#FBBE24] medium:text-(--config-color-greyDarkest) ml-(--sass-spacing-eighth) [display:none] size-[20px] rounded-[50%] bg-(--config-setting-navUser-indicator-backgroundColor) text-center text-(length:--sass-fontSize-tiny) leading-[20px] font-bold text-(--config-color-white) [&.countPill--positive]:inline-block"></span>
                     </a>
 
                     <div className="dropdown-menu [&:not([style*=max-width])]:max-w-[320px] is-open:top-auto is-open:right-[5px] is-open:left-auto medium:is-open:right-0 is-open:before:left-auto is-open:before:right-[calc(var(--sass-spacing-half)-5px)] medium:is-open:before:right-(--sass-spacing-half) is-open:after:left-auto is-open:after:right-[calc(var(--sass-spacing-half)-3px)] medium:is-open:after:right-[calc(var(--sass-spacing-half)+2px)] [:where(&)]:[list-style:var(--sass-f-dropdown-list-style)] [:where(&)]:ml-0 [:where(&)]:absolute [:where(&)]:[background:var(--config-color-greyLightest)] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:h-(--sass-f-dropdown-height) [:where(&)]:w-full [:where(&)]:z-[89] [:where(&)]:max-w-(--sass-f-dropdown-max-width) [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=left]))]:-left-[9999px] [&.open]:[display:block] [:where(&>*:first-child)]:mt-0 [:where(&>*:last-child)]:mb-0" id="cart-preview-dropdown" data-dropdown-content={""} aria-hidden="true"></div>

@@ -26,18 +26,18 @@ const li = "navPages-item medium:float-left medium:m-0 medium:p-0 medium:[displa
 const trigger =
     "navPages-action [display:none] medium:[display:flex] cursor-pointer appearance-none border-0 bg-transparent text-2xl items-center gap-[4px] py-(--sass-spacing-half-quarter) px-(--sass-spacing-half-quarter) text-(--config-setting-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
 const panel =
-    "navPage-mega z-(--sass-zIndex-high) bg-(--config-token-surface) text-(length:--config-fontSize-small) text-(--config-token-text) [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-(--sass-header-height) overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sass-nav-panel-top,113px))] medium:overflow-y-auto medium:overscroll-contain scroll-pb-40 medium:[display:none] medium:fixed medium:inset-x-0 medium:bottom-auto medium:top-(--sass-nav-panel-top,113px) medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:var(--sass-container-drop-shadow-base)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
+    "navPage-mega z-(--sass-zIndex-high) bg-(--config-container-fill-base) text-(length:--config-fontSize-small) text-(--config-color-textBase) [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-(--sass-header-height) overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sass-nav-panel-top,113px))] medium:overflow-y-auto medium:overscroll-contain scroll-pb-40 medium:[display:none] medium:fixed medium:inset-x-0 medium:bottom-auto medium:top-(--sass-nav-panel-top,113px) medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:var(--sass-container-drop-shadow-base)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
 const mobileTrigger =
-    "[display:flex] cursor-pointer items-center justify-between border-b border-(--config-container-border-global-color-base) bg-(--config-token-surface) px-(--sass-spacing-single) py-(--sass-spacing-single) text-base font-bold text-(--config-token-text) peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-(--config-token-brand) medium:[display:none]";
+    "[display:flex] cursor-pointer items-center justify-between border-b border-(--config-container-border-global-color-base) bg-(--config-container-fill-base) px-(--sass-spacing-single) py-(--sass-spacing-single) text-base font-bold text-(--config-color-textBase) peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-(--config-color-primary) medium:[display:none]";
 const backRow =
-    "[display:flex] cursor-pointer items-center gap-(--sass-spacing-half) border-b border-(--config-container-border-global-color-base) bg-(--config-token-surface) px-(--sass-spacing-single) py-(--sass-spacing-half) text-(--config-token-text) medium:[display:none]";
+    "[display:flex] cursor-pointer items-center gap-(--sass-spacing-half) border-b border-(--config-container-border-global-color-base) bg-(--config-container-fill-base) px-(--sass-spacing-single) py-(--sass-spacing-half) text-(--config-color-textBase) medium:[display:none]";
 // const viewAll =
-//     "[display:inline-flex] items-center gap-(--sass-spacing-half) py-(--sass-spacing-half) font-bold text-(--config-token-brand) no-underline hover:underline";
+//     "[display:inline-flex] items-center gap-(--sass-spacing-half) py-(--sass-spacing-half) font-bold text-(--config-color-primary) no-underline hover:underline";
 const gridCols = "[display:grid] gap-x-(--sass-spacing-double) small:grid-cols-[1fr_16rem] medium:grid-cols-1 large:grid-cols-4";
 const railAside =
     "small:border-l small:border-(--config-container-border-global-color-base) small:pl-(--sass-spacing-double) medium:border-l-0 medium:border-t medium:pl-0 medium:pt-(--sass-spacing-single) large:border-l large:border-t-0 large:pl-(--sass-spacing-double) large:pt-0";
-const heading = "mb-(--sass-spacing-half) text-(length:--config-fontSize-small) font-bold tracking-wider text-(--config-token-brand) uppercase";
-const linkCls = "[display:block] py-[6px] text-(--config-token-text) no-underline hover:text-(--config-token-brand) hover:underline";
+const heading = "mb-(--sass-spacing-half) text-(length:--config-fontSize-small) font-bold tracking-wider text-(--config-color-primary) uppercase";
+const linkCls = "[display:block] py-[6px] text-(--config-color-textBase) no-underline hover:text-(--config-color-primary) hover:underline";
 
 const NavIcon = ({children}: {children: unknown}) => (
     <span aria-hidden="true"
@@ -72,7 +72,7 @@ const MenuShell = ({id, label, icon, children}: MenuProps & {children: unknown})
         </label>
         <button type="button" className={trigger} aria-haspopup="true" aria-expanded="false">
             {icon ? <NavIcon>{icon}</NavIcon> : null}
-            <span className="text-(--config-token-white)">{label}</span>
+            <span className="text-(--config-color-white)">{label}</span>
             <ChevronDown aria-hidden="true"
                          className="transition-transform medium:group-hover/nav:rotate-180 medium:group-has-[:focus-visible]/nav:rotate-180" />
         </button>
@@ -96,7 +96,7 @@ const isFooterRecord = (item: FooterItem): item is Footer => !isValidElement(ite
 
 const FooterCard = ({item}: {item: FooterItem}) =>
     isFooterRecord(item) ? (
-        <a className="[display:block] text-(--config-token-text) no-underline hover:text-(--config-token-brand)" href={item.href}>
+        <a className="[display:block] text-(--config-color-textBase) no-underline hover:text-(--config-color-primary)" href={item.href}>
             <strong className="[display:block]">{item.title}</strong>
             <span className="[display:none] text-(--config-setting-color-textSecondary) medium:[display:inline]">{item.text}</span>
         </a>
@@ -108,7 +108,7 @@ const footerKey = (item: FooterItem, index: number) => (isFooterRecord(item) ? i
 
 /** Rounded "bubble" card for a footer cell. Pass it as a footer item (JSX override); `title`/`text` may be strings or HBX elements. */
 export const BubbleCard = ({title, text, href}: {title: unknown; text: unknown; href: string}) => (
-    <a className="[display:block] rounded-[1.25rem] bg-(--config-token-border) px-(--sass-spacing-single) py-(--sass-spacing-half) text-(--config-token-text) no-underline hover:text-(--config-token-brand)" href={href}>
+    <a className="[display:block] rounded-[1.25rem] bg-[#DDDDDD] px-(--sass-spacing-single) py-(--sass-spacing-half) text-(--config-color-textBase) no-underline hover:text-(--config-color-primary)" href={href}>
         <strong className="[display:block]">{title as ReactNode}</strong>
         <span className="text-(--config-setting-color-textSecondary)">{text as ReactNode}</span>
     </a>
@@ -138,7 +138,7 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
                 {promo ? (
                     <aside className={railAside}>
                         <h3 className={heading}>Featured</h3>
-                        <a className="mb-(--sass-spacing-half) [display:block] rounded-(--sass-radius-card) bg-(--config-token-border) p-(--sass-spacing-single) text-(--config-token-text) no-underline hover:text-(--config-token-brand)"
+                        <a className="mb-(--sass-spacing-half) [display:block] rounded-(--sass-radius-card) bg-[#DDDDDD] p-(--sass-spacing-single) text-(--config-color-textBase) no-underline hover:text-(--config-color-primary)"
                            href={promo.href}>
                             <strong className="[display:block]">{promo.title}</strong>
                             <span className="text-(--config-setting-color-textSecondary)">{promo.text}</span>
@@ -156,7 +156,7 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
             </div>
         </div>
         {footer ? (
-            <div className="sticky bottom-0 border-t border-(--config-container-border-global-color-base) bg-(--config-token-surface)">
+            <div className="sticky bottom-0 border-t border-(--config-container-border-global-color-base) bg-(--config-container-fill-base)">
                 <div className="mx-auto w-full max-w-(--sass-layout-widthMax) px-(--sass-spacing-double) py-(--sass-spacing-single)">
                     <div className={gridCols}>
                         <div className={`[display:grid] grid-cols-2 gap-x-(--sass-spacing-double) medium:grid-flow-col medium:auto-cols-fr ${footerPromo ? "large:col-span-3" : "large:col-span-4"}`}>
@@ -195,17 +195,17 @@ const CardImage = ({card, w, h, from = "medium"}: {card: Card; w: number; h: num
 );
 
 const BigCard = ({card}: {card: Card}) => (
-    <a className="group/card [display:block] text-(--config-token-text) no-underline" href={card.href}>
+    <a className="group/card [display:block] text-(--config-color-textBase) no-underline" href={card.href}>
         <CardImage card={card} w={640} h={480} />
-        <strong className="mt-(--sass-spacing-half) [display:block] group-hover/card:text-(--config-token-brand)">{card.title}</strong>
+        <strong className="mt-(--sass-spacing-half) [display:block] group-hover/card:text-(--config-color-primary)">{card.title}</strong>
         <span className="text-(--config-setting-color-textSecondary)">{card.text}</span>
     </a>
 );
 
 const RailCard = ({card}: {card: Card}) => (
-    <a className="group/card mb-(--sass-spacing-single) [display:block] text-(--config-token-text) no-underline" href={card.href}>
+    <a className="group/card mb-(--sass-spacing-single) [display:block] text-(--config-color-textBase) no-underline" href={card.href}>
         <CardImage card={card} w={440} h={200} from="small" />
-        <strong className="mt-(--sass-spacing-half) [display:block] group-hover/card:text-(--config-token-brand)">{card.title}</strong>
+        <strong className="mt-(--sass-spacing-half) [display:block] group-hover/card:text-(--config-color-primary)">{card.title}</strong>
         <span className="text-(--config-setting-color-textSecondary)">{card.text}</span>
     </a>
 );

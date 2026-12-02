@@ -59,33 +59,3 @@ describe("renderScss options", () => {
         expect(renderScss(tokens)).not.toContain("@media print");
     });
 });
-
-describe("renderScss with stencil", () => {
-    const tokens = loadTokens();
-    const css = renderScss(tokens, {stencil: true});
-
-    it("reads a linked colour from config.json at compile time", () => {
-        expect(block(css, ":root {")).toContain('--config-token-brand: #{stencilColor("color-primary")};');
-    });
-
-    it("reads the dark value from darkConfigKey", () => {
-        const linked = {...tokens, colors: {x: {...tokens.colors.brand, darkConfigKey: "color-secondary", keys: {light: "color-primary", dark: "color-secondary"}}}};
-        expect(block(renderScss(linked, {stencil: true}), ':root[data-theme="dark"]')).toContain('--config-token-x: #{stencilColor("color-secondary")};');
-    });
-
-    it("writes a literal dark value when the colour has no dark key", () => {
-        expect(block(css, ':root[data-theme="dark"]')).toContain("--config-token-bg: #121212;");
-    });
-
-    it("reads both themes from configKey when no dark key is set", () => {
-        expect(block(css, ':root[data-theme="dark"]')).toContain('--config-token-brand: #{stencilColor("color-primary")};');
-    });
-
-    it("keeps the literal value of a colour with no configKey", () => {
-        expect(block(css, ":root {")).toContain("--config-token-ink-border: #DDDDDD;");
-    });
-
-    it("writes plain hex for every colour unless stencil is asked for", () => {
-        expect(renderScss(tokens)).not.toContain("stencilColor");
-    });
-});

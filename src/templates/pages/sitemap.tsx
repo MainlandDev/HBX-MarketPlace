@@ -18,12 +18,12 @@ export default () => (
                     <h1 className="page-heading mx-0 mt-[14px] mb-[12px] text-center text-[25px] font-normal text-black">
                         <$Lang keyName={$string("sitemap.page_title")} />
                     </h1>
-                    <ul className="m-0 list-none rounded-[10px] border-[0.8px] border-(--config-token-ink-border) bg-(--config-token-white) p-[18px] text-[16px] text-(--config-token-ink) [&_a]:text-(--config-token-brand) [&_a]:underline [&_ul]:list-[circle] [&_ul]:pl-[19px] [&_ul_ul]:list-[square] [&_li]:my-[2px]">
+                    <ul className="m-0 list-none rounded-[10px] border-[0.8px] border-[#DDDDDD] bg-(--config-color-white) p-[18px] text-[16px] text-(--config-color-textBase) [&_a]:text-(--config-color-primary) [&_a]:underline [&_ul]:list-[circle] [&_ul]:pl-[19px] [&_ul_ul]:list-[square] [&_li]:my-[2px]">
                         <$Each
                             list={$pointer<SitemapSection[]>("sitemap")}
                             $then={(section) => (
                                 <li>
-                                    <h2 className="mt-[24px] mb-[12px] text-[22px] font-bold text-(--config-token-ink)">{section.label}</h2>
+                                    <h2 className="mt-[24px] mb-[12px] text-[22px] font-bold text-(--config-color-textBase)">{section.label}</h2>
                                     <ul>
                                         <$Each
                                             list={$pointer<SitemapLink[]>("body")}

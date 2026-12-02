@@ -7,7 +7,7 @@ export default () => (
             page: () => (
                 <main className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
                     <section className="page-content page-content--textCenter float-left w-full px-(--sass-spacing-gutter-half) text-center">
-                        <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center text-[25px] font-normal text-(--config-token-ink)">
+                        <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center text-[25px] font-normal text-(--config-color-textBase)">
                             <$Lang keyName={$string("create_account.created.heading")} />
                         </h1>
                         <p>

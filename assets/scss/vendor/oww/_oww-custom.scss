@@ -526,10 +526,10 @@
 // OWW CUSTOMISATION  - JDS - ckswiper custom carousels (CSS)
 
     :root {
-        --cks-bgColor: var(--config-token-white);
+        --cks-bgColor: var(--config-color-white);
         --cks-textColor: var(--color-primary);
-        --cks-btnColor: var(--config-token-white);
-        --cks-btnHover: var(--config-token-white);
+        --cks-btnColor: var(--config-color-white);
+        --cks-btnHover: var(--config-color-white);
         --cks-globalProductTileMinWidth: 150px;
     }
     /* SWIPERCSS - START */

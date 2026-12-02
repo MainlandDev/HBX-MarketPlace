@@ -10,7 +10,7 @@ interface SelectedFacet {
 
 export default (_props: PartialProps) => (
     <div className="facetedSearch-refineFilters sidebarBlock [display:none] medium:[display:block] [[class~=sidebarBlock]+&]:mt-(--sass-spacing-single-third) [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--config-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-(--sass-spacing-single-third)" role="region" aria-label={$lang($string("search.faceted.selected.facet-label"))}>
-        <h2 className="sidebarBlock-heading -mx-(--sass-spacing-single) -mt-(--sass-spacing-single) mb-(--sass-spacing-single) rounded-t-(--sass-radius-card) bg-(--config-token-ink-border) px-(--sass-spacing-single) py-(--sass-spacing-half) text-[13px] font-bold uppercase text-(--config-token-ink)">
+        <h2 className="sidebarBlock-heading -mx-(--sass-spacing-single) -mt-(--sass-spacing-single) mb-(--sass-spacing-single) rounded-t-(--sass-radius-card) bg-[#DDDDDD] px-(--sass-spacing-single) py-(--sass-spacing-half) text-[13px] font-bold uppercase text-(--config-color-textBase)">
             <$Lang keyName={$string("search.faceted.selected.title")} />
         </h2>
 

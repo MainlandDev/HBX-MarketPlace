@@ -486,9 +486,9 @@
  * Theme layer: breakpoints only. Colours, spacing, font sizes and radii are not theme entries. Every value bound to a variable is called
  * with the literal syntax, so the variable is visible at the call site: `bg-(--config-color-primary)`, `p-(--sass-spacing-half)`,
  * `text-(length:--config-fontSize-small)`. Naming rule (docs/design bible, "Variable naming and utility syntax"):
- *   --config-*  a value assigned directly from the theme config (config.json settings, docs/design/tokens.json)
+ *   --config-*  a value assigned directly from the theme config (config.json settings)
  *   --sass-*   a value derived or calculated in Sass or CSS
- * Both families are written by scripts/generate-bridge.mjs and scripts/generate-design-tokens.mjs, plus the hand-written
+ * Both families are written by scripts/generate-bridge.mjs, plus the hand-written
  * assets/scss/settings/global/_derived-vars.scss.
  *
  * Breakpoints must be literals (a media query cannot read a custom property): scripts/tailwind/scales.test.mjs fails when they

@@ -14,7 +14,7 @@ const cx = (...parts: Array<string | false>) => parts.filter(Boolean).join(" ");
 // The caller's className may be an HBX element: only a template literal (which HBX understands) may join it.
 const withClass = (base: string, extra: unknown) => (extra ? `${base} ${extra}` : base);
 
-const MODAL = "[:where(&)]:fixed small:[:where(&)]:right-0 [:where(&)]:z-[1005] [:where(&)]:rounded-(--sass-reveal-radius) [:where(&)]:bg-(--config-body-bg) [:where(&)]:[border-style:var(--sass-reveal-border-style)] [:where(&)]:[border-width:var(--sass-reveal-border-width)] [:where(&)]:border-(--config-container-border-global-color-base) [:where(&)]:[box-shadow:var(--sass-reveal-box-shadow)] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=visibility]))]:[visibility:hidden] [:where(&:not(.modal--small):not(.modal--large))]:w-full small:[:where(&:not(.modal--small):not(.modal--large))]:w-(--sass-reveal-default-width) [:where(&.modal--small)]:w-[500px] [:where(&.modal--large)]:w-[1280px] [:where(&_.column,&_.columns)]:min-w-0 [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 print:[:where(&)]:bg-(--config-token-white)";
+const MODAL = "[:where(&)]:fixed small:[:where(&)]:right-0 [:where(&)]:z-[1005] [:where(&)]:rounded-(--sass-reveal-radius) [:where(&)]:bg-(--config-body-bg) [:where(&)]:[border-style:var(--sass-reveal-border-style)] [:where(&)]:[border-width:var(--sass-reveal-border-width)] [:where(&)]:border-(--config-container-border-global-color-base) [:where(&)]:[box-shadow:var(--sass-reveal-box-shadow)] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=visibility]))]:[visibility:hidden] [:where(&:not(.modal--small):not(.modal--large))]:w-full small:[:where(&:not(.modal--small):not(.modal--large))]:w-(--sass-reveal-default-width) [:where(&.modal--small)]:w-[500px] [:where(&.modal--large)]:w-[1280px] [:where(&_.column,&_.columns)]:min-w-0 [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 print:[:where(&)]:bg-(--config-color-white)";
 
 /** `modal` (a Foundation reveal: JS toggles `modal--small` / `modal--large`, the open state is set by style attribute). */
 export const Modal = ({className, children, ...rest}: Props) => (
@@ -111,7 +111,7 @@ export const Card = ({className, children, ...rest}: Props) => (
 );
 
 export const CardFigure = ({className, children, ...rest}: Props) => (
-    <figure className={withClass(cx("card-figure", "[:where(&)]:bg-(--config-token-white) [:where(&)]:mb-0 [:where(&)]:p-0 [:where(&)]:relative"), className)} {...rest}>
+    <figure className={withClass(cx("card-figure", "[:where(&)]:bg-(--config-color-white) [:where(&)]:mb-0 [:where(&)]:p-0 [:where(&)]:relative"), className)} {...rest}>
         {children as ReactNode}
     </figure>
 );

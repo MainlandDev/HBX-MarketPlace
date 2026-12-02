@@ -25,7 +25,7 @@ export default () => (
                             test={$pointer("forms.edit_account.success")}
                             $then={() => <AlertAlertSuccess $positionalHash={$pointer("forms.edit_account.success")} />}
                         />
-                        <div className="rounded-(--sass-radius-card) border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)]"><AccountEditAccount /></div>
+                        <div className="rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]"><AccountEditAccount /></div>
                     </div>
                 ),
             }}
