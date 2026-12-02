@@ -45,7 +45,7 @@ export const ModalBody = ({className, children, ...rest}: Props) => (
     </div>
 );
 
-const ALERT_BASE = "[:where(&)]:relative [:where(&:not([style*=display]))]:[display:block] [:where(&)]:[border-style:none] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:font-normal [:where(&)]:mb-(--sass-spacing-half) [:where(&)]:pt-(--sass-spacing-half) [:where(&)]:pr-(--sass-alert-padding-default-float) [:where(&)]:pb-(--sass-spacing-half) [:where(&)]:pl-(--sass-alert-padding-default-float) [:where(&)]:[transition:opacity_300ms_ease-out]";
+const ALERT_BASE = "[:where(&)]:relative [:where(&:not([style*=display]))]:[display:block] [:where(&)]:[border-style:none] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:font-normal [:where(&)]:mb-(--sass-spacing-half) [:where(&)]:pt-(--sass-spacing-half) [:where(&)]:pr-[1.14286rem] [:where(&)]:pb-(--sass-spacing-half) [:where(&)]:pl-[1.14286rem] [:where(&)]:[transition:opacity_300ms_ease-out]";
 const ALERT_COLORS = {
     generic: "[:where(&)]:bg-(--config-color-greyLightest) [:where(&)]:border-(--config-color-greyLightest)",
     info: "[:where(&)]:bg-(--config-color-info) [:where(&)]:border-(--config-color-info)",
@@ -65,7 +65,7 @@ const ALERT_COLUMN = "[:where(&)]:[display:table-cell] [:where(&)]:[text-align:c
 /** `alertBox-column` plus `alertBox-icon` (the icon cell) or `alertBox-message` (the text cell). */
 export const AlertColumn = ({tag = "div", part, className, children, ...rest}: Props & {tag?: "div" | "p"; part: "icon" | "message"}) => {
     const Tag = tag as "div";
-    const own = part === "icon" ? "[:where(&)]:pr-(--sass-alert-padding-default-float)" : "[:where(&)]:[margin:0] [:where(&)]:[text-align:left] [:where(&)]:w-full";
+    const own = part === "icon" ? "[:where(&)]:pr-[1.14286rem]" : "[:where(&)]:[margin:0] [:where(&)]:[text-align:left] [:where(&)]:w-full";
     return (
         <Tag className={withClass(cx("alertBox-column", `alertBox-${part}`, ALERT_COLUMN, own), className)} {...rest}>
             {children as ReactNode}
@@ -80,7 +80,7 @@ export const Panel = ({className, children, ...rest}: Props) => (
 );
 
 export const PanelHeader = ({className, children, ...rest}: Props) => (
-    <div className={withClass(cx("panel-header", "[:where(&)]:bg-(--config-container-fill-dark) [:where(&)]:[margin:0] [:where(&)]:[padding:var(--sass-panel-header-padding)]"), className)} {...rest}>
+    <div className={withClass(cx("panel-header", "[:where(&)]:bg-(--config-container-fill-dark) [:where(&)]:[margin:0] [:where(&)]:[padding:1.5rem_2rem_0]"), className)} {...rest}>
         {children as ReactNode}
     </div>
 );
@@ -98,7 +98,7 @@ export const PanelTitle = ({tag = "h2", className, children, ...rest}: Props & {
 export const PanelBody = ({tag = "div", className, children, ...rest}: Props & {tag?: "div" | "span"}) => {
     const Tag = tag as "div";
     return (
-        <Tag className={withClass(cx("panel-body", "[:where(&)]:mb-(--sass-spacing-single) [:where(&)]:p-(--sass-panel-padding) [:where(&)]:bg-(--config-container-fill-dark) [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0"), className)} {...rest}>
+        <Tag className={withClass(cx("panel-body", "[:where(&)]:mb-(--sass-spacing-single) [:where(&)]:p-[1rem_2rem_1.5rem] [:where(&)]:bg-(--config-container-fill-dark) [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0"), className)} {...rest}>
             {children as ReactNode}
         </Tag>
     );
@@ -129,7 +129,7 @@ export const CardFigcaptionBody = ({className, children, ...rest}: Props) => (
 );
 
 export const CardBody = ({className, children, ...rest}: Props) => (
-    <div className={withClass(cx("card-body", "[:where(&)]:p-(--sass-card-body-padding) [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 [:where(&_.card-text)]:text-(--config-color-textSecondary)"), className)} {...rest}>
+    <div className={withClass(cx("card-body", "[:where(&)]:p-[0.78571rem_0_0] [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 [:where(&_.card-text)]:text-(--config-color-textSecondary)"), className)} {...rest}>
         {children as ReactNode}
     </div>
 );
@@ -141,7 +141,7 @@ export const PaginationList = ({className, children, ...rest}: Props) => (
     </ul>
 );
 
-const PAGINATION_ITEM = "[:where(&:not(:first-child))]:ml-(--sass-spacing-quarter) [:where(&:first-child)]:ml-0 [:where(&)]:text-(--config-color-textSecondary) [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:cursor-pointer [:where(&_a,&_button)]:rounded-[4px] [:where(&_a,&_button)]:[transition:background-color_300ms_ease-out] [:where(&_a,&_button)]:[background:none] [:where(&_a,&_button)]:[display:block] [:where(&_a,&_button)]:text-[1em] [:where(&_a,&_button)]:font-normal [:where(&_a,&_button)]:leading-[inherit] [:where(&_a,&_button)]:p-(--sass-pagination-link-pad)";
+const PAGINATION_ITEM = "[:where(&:not(:first-child))]:ml-(--sass-spacing-quarter) [:where(&:first-child)]:ml-0 [:where(&)]:text-(--config-color-textSecondary) [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:cursor-pointer [:where(&_a,&_button)]:rounded-[4px] [:where(&_a,&_button)]:[transition:background-color_300ms_ease-out] [:where(&_a,&_button)]:[background:none] [:where(&_a,&_button)]:[display:block] [:where(&_a,&_button)]:text-[1em] [:where(&_a,&_button)]:font-normal [:where(&_a,&_button)]:leading-[inherit] [:where(&_a,&_button)]:p-[0.28571rem_0.5rem]";
 const PAGINATION_LINK = "[:where(&_a,&_button)]:text-(--config-color-textSecondary)";
 const PAGINATION_LINK_CURRENT = "[:where(&_a,&_button)]:text-(--config-color-textLink) [:where(&_a,&_button)]:cursor-(--sass-cursor-default-value)";
 

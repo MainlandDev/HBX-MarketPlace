@@ -32,13 +32,10 @@ $cursor-default-value: default;
 
 $acronym-underline: 1px dotted stencilColor("color-greyLighter");
 
-$panel-padding: spacing("base") $container-padding-large $spacing-single;
-$panel-header-padding: $spacing-single $container-padding-large 0;
 
 $accordion-margin: 0 0 spacing("single");
 $accordion-navList-spacing: spacing("single") + spacing("third");
 
-$alert-padding-default-float: spacing("half") + spacing("quarter");
 
 $buttonStyle-default-backgroundColor: transparent;
 $buttonStyle-default-backgroundColorHover: transparent;
@@ -103,7 +100,6 @@ $table-layout: auto;
 $table-display: table-cell;
 $table-margin-bottom: spacing("single") + spacing("third");
 
-$pagination-link-pad: spacing("fifth") spacing("third");
 
 $tabs-bottom-border: 1px solid stencilColor("container-border-global-color-base");
 $tabs-margin: 0;
@@ -153,7 +149,6 @@ $form-error-icon-width: remCalc(14px);
 // Cards
 // Card margin, figcaption, quick-view button colours, text colour and body padding.
 $card-figcaption-button-background: rgba(stencilColor("card-figcaption-button-background"), 0.9);
-$card-body-padding: spacing("half") 0 0;
 
 // Loading overlay
 // Overlay background, fade transition and the spinner size, border and animation.
