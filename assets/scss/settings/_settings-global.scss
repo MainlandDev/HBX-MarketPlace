@@ -72,7 +72,6 @@ $color-textSecondary-hover:         stencilColor("color-textSecondary--hover");
 
 $color-textLink:                    stencilColor("color-textLink");
 $color-textLink-hover:              stencilColor("color-textLink--hover");
-$color-textLink-active:             stencilColor("color-textLink--active");
 
 $focusTooltip-textColor:            stencilColor("focusTooltip-textColor");
 $focusTooltip-backgroundColor:      stencilColor("focusTooltip-backgroundColor");
@@ -97,14 +96,10 @@ $fontSize-logo-medium:          2.5vw;
 $fontSize-logo-small:           $fontSize-logo-medium - 0.25vw;
 
 $lineHeight-base:               1.5;
-$lineHeight-hero:               50px;
-$lineHeight-largest:            37px;
-$lineHeight-larger:             32px;
 $lineHeight-large:              29px;
 $lineHeight-small:              24px;
 $lineHeight-smaller:            19px;
 $lineHeight-smallest:           15px;
-$lineHeight-tiny:               18px;
 
 // Layout and spacing
 // Page widths (max and fixed) and the spacing scale (half / single / double ...) that every margin and padding token resolves to.

@@ -28,23 +28,6 @@ $figure-marginBottom: spacing("single") + spacing("third");
 $figure-figcaption-marginBottom: -(spacing("third"));
 
 
-
-
-$text-direction: ltr;
-
-$default-float: left;
-
-$opposite-direction: right;
-
-@if $text-direction == ltr {
-    $default-float:             left;
-    $opposite-direction:        right;
-}
-@else {
-    $default-float:             right;
-    $opposite-direction:        left;
-}
-
 $global-radius: 4px;
 
 $cursor-auto-value: auto;
@@ -84,7 +67,7 @@ $list-nested-margin: 1.2rem;
 
 $blockquote-cite-font-color: stencilColor("blockquote-cite-font-color");
 
-$acronym-underline: 1px dotted color("greys", "lighter");
+$acronym-underline: 1px dotted $color-greyLighter;
 
 $panel-padding: spacing("base") $container-padding-large $spacing-single;
 $panel-header-margin: 0;
@@ -245,10 +228,10 @@ $radio-radius: 50%;
 $radio-pipInset: 3px;
 
 $form-inlineMessage-margin: spacing("quarter") 0 (-(spacing("third")));
-$form-success-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z' fill='#{rgba(color("success"), 0.999)}' /%3E%3C/svg%3E");
+$form-success-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z' fill='#{rgba($color-success, 0.999)}' /%3E%3C/svg%3E");
 $form-success-icon-right: spacing("third") + spacing("eighth");
 $form-success-icon-check-right: spacing("single") + spacing("half");
-$form-error-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z' fill='#{rgba(color("error"), 0.999)}' /%3E%3C/svg%3E");
+$form-error-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z' fill='#{rgba($color-error, 0.999)}' /%3E%3C/svg%3E");
 $form-error-icon-height: remCalc(14px);
 $form-error-icon-left: remCalc(-2px);
 $form-error-icon-marginRight: remCalc(1px);
