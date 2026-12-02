@@ -17,7 +17,7 @@ export default (_props: PartialProps) => (
             <div className="icon-content flex items-center text-[3.75em] [animation:animate-icon-content_0.5s]">!</div>
         </div>
 
-        <div className="modal-content text-(--config-color-textBase) text-[length:var(--sass-alert-font-bodySize)]"></div>
+        <div className="modal-content text-(--config-color-textBase) text-[length:1.14286rem]"></div>
 
         <div className="button-container mt-[25px] [&_.confirm]:border-(--config-button--primary-backgroundColor) [&_.confirm]:bg-(--config-button--primary-backgroundColor) [&_.confirm]:text-(--config-button--primary-color) [&_.confirm:focus]:border-(--config-button--primary-backgroundColorHover) [&_.confirm:focus]:bg-(--config-button--primary-backgroundColorHover) [&_.confirm:focus]:text-(--config-button--primary-colorHover) [&_.confirm:hover]:border-(--config-button--primary-backgroundColorHover) [&_.confirm:hover]:bg-(--config-button--primary-backgroundColorHover) [&_.confirm:hover]:text-(--config-button--primary-colorHover) [&_.confirm:active]:border-(--config-button--primary-backgroundColorActive) [&_.confirm:active]:bg-(--config-button--primary-backgroundColorActive) [&_.confirm:active]:text-(--config-button--primary-colorActive)">
             <Button type="button" className="confirm" data-reveal-close={""}>

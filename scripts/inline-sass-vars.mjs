@@ -36,14 +36,20 @@ const {files: next, substitutions, leftover} = inlineVars(files, values);
 
 // A declaration goes only when nothing reads the variable any more, in CSS or in Sass.
 const settingsPaths = readdirSync(join(root, "assets/scss/settings")).filter((f) => /^_settings.*\.scss$/.test(f)).map((f) => join(root, "assets/scss/settings", f));
-const removable = [...values.keys()].filter((name) => !leftover.includes(name));
-const out = next.map((file) => {
-    if (!settingsPaths.includes(file.path)) return file;
-    let text = file.text;
-    for (const name of removable) text = text.replace(new RegExp(`^\\$${name.replace(/[-.]/g, "\\$&")}[ \\t]*:[^;]*;[ \\t]*(?:\\r?\\n|$)`, "m"), "");
-    return {...file, text};
-});
-const sassRead = removable.filter((name) => out.some(({path, text}) => settingsPaths.includes(path) && new RegExp(`\\$${name.replace(/[-.]/g, "\\$&")}(?![\\w-])`).test(text)));
+const declaration = (name) => new RegExp(`^\\$${name.replace(/[-.]/g, "\\$&")}[ \\t]*:[^;]*;[ \\t]*(?:\\r?\\n|$)`, "m");
+const stripped = (names) => next.map((file) => (settingsPaths.includes(file.path) ? {...file, text: names.reduce((text, name) => text.replace(declaration(name), ""), file.text)} : file));
+// A name that another remaining declaration still reads as $name keeps its declaration (removing it would break the Sass compile); repeat until stable,
+// because dropping one declaration can free the names it read.
+let removable = [...values.keys()].filter((name) => !leftover.includes(name));
+const sassRead = [];
+for (let changedSet = true; changedSet; ) {
+    const view = stripped(removable);
+    const blocked = removable.filter((name) => view.some(({path, text}) => settingsPaths.includes(path) && new RegExp(`\\$${name.replace(/[-.]/g, "\\$&")}(?![\\w-])`).test(text)));
+    changedSet = blocked.length > 0;
+    removable = removable.filter((name) => !blocked.includes(name));
+    sassRead.push(...blocked);
+}
+const out = stripped(removable);
 const changed = out.filter(({text}, i) => text !== files[i].text);
 console.log(`${values.size} names, ${changed.length} files changed, ${substitutions.length} class tokens, ${removable.length} declarations removed`);
 if (leftover.length) console.log(`still read (declaration kept): ${leftover.join(", ")}`);

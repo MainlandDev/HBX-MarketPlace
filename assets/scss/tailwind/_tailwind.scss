@@ -241,11 +241,11 @@
     }
 
     figure {
-        margin: var(--sass-figure-marginTop) 0 var(--sass-figure-marginBottom);
+        margin: 2rem 0 2rem;
     }
 
     figure > figcaption {
-        margin-bottom: var(--sass-figure-figcaption-marginBottom);
+        margin-bottom: -0.5rem;
     }
 
     figcaption {
@@ -285,7 +285,7 @@
         font-weight: var(--config-weight-headings-font);
         letter-spacing: 0.25px;
         margin-bottom: var(--sass-spacing-half);
-        margin-top: var(--sass-heading-marginTop);
+        margin-top: 2.28571rem;
     }
 
     h1 small, h2 small, h3 small, h4 small, h5 small, h6 small {
@@ -327,7 +327,7 @@
         border-width: var(--sass-container-border-global-size) 0 0;
         clear: both;
         height: 0;
-        margin: var(--sass-hr-margin) 0 calc(var(--sass-hr-margin) - 0.07143rem);
+        margin: 2rem 0 calc(2rem - 0.07143rem);
     }
 
     em, i {
@@ -394,7 +394,7 @@
         display: block;
         font-size: var(--sass-fontSize-base);
         line-height: var(--sass-lineHeight-base);
-        margin: var(--sass-blockquote-cite-margin);
+        margin: 0.5rem 0 0;
     }
 
     /*
