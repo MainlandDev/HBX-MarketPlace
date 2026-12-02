@@ -53,6 +53,7 @@
       }
     ],
     "show_channels": false,
+
     "hide_breadcrumbs": false,
     "hide_page_heading": false,
     "hide_category_page_heading": false,
@@ -60,6 +61,7 @@
     "hide_contact_us_page_heading": false,
     "hide_content_navigation": false,
     "navigation_design": "simple",
+
     "homepage_new_products_count": 0,
     "homepage_featured_products_count": 0,
     "homepage_top_products_count": 0,
@@ -71,6 +73,7 @@
     "homepage_featured_products_column_count": 4,
     "homepage_top_products_column_count": 4,
     "homepage_blog_posts_count": 3,
+
     "productpage_videos_count": 8,
     "productpage_reviews_count": 9,
     "productpage_related_products_count": 10,
@@ -80,6 +83,7 @@
     "brandpage_products_per_page": 12,
     "searchpage_products_per_page": 16,
     "product_list_display_mode": "grid",
+
     "show_product_quick_view": true,
     "show_powered_by": false,
     "show_copyright_footer": true,
@@ -91,6 +95,7 @@
     "show_product_weight": true,
     "show_product_dimensions": false,
     "show_product_swatch_names": true,
+
     "shop_by_brand_show_footer": true,
     "show_accept_amex": false,
     "show_accept_discover": false,
@@ -118,6 +123,7 @@
       "paypal",
       "bank"
     ],
+
     "logo-position": "center",
     "logo_size": "250x100",
     "logo_fontSize": 28,
@@ -135,6 +141,7 @@
     "default_image_gift_certificate": "img/GiftCertificate.png",
     "swatch_option_size": "22x22",
     "lazyload_mode": "lazyload+lqip",
+
     "body-font": "Google_Poppins_400",
     "headings-font": "Google_Poppins_400",
     "fontSize-root": 14,
@@ -144,6 +151,7 @@
     "fontSize-h4": 20,
     "fontSize-h5": 15,
     "fontSize-h6": 13,
+
     "color-textBase": "#000000",
     "color-textBase--hover": "#757575",
     "color-textBase--active": "#757575",
@@ -154,6 +162,7 @@
     "color-textLink--hover": "#757575",
     "color-textLink--active": "#757575",
     "color-textHeading": "#000000",
+
     "color-primary": "#EE0700",
     "color-primaryDark": "#666666",
     "color-primaryDarker": "#333333",
@@ -180,9 +189,11 @@
     "color-greyLight": "#999999",
     "color-greyLighter": "#cccccc",
     "color-greyLightest": "#e5e5e5",
+
     "color-coupon-pill-background": "#fafafa",
     "color-coupon-pill-border": "#E5E7EB",
     "color-coupon-pill-text": "#333333",
+
     "banner--default-backgroundColor": "#707070",
     "button--default-color": "#666666",
     "button--default-colorHover": "#333333",
@@ -204,6 +215,7 @@
     "button--icon-svg-color": "#757575",
     "icon-ratingEmpty": "#777777",
     "icon-ratingFull": "#474747",
+
     "carousel-bgColor": "#ffffff",
     "carousel-title-color": "#444444",
     "carousel-description-color": "#333333",
@@ -218,6 +230,7 @@
     "carousel-play-pause-button-textColor--hover": "#474747",
     "carousel-play-pause-button-bgColor": "#ffffff",
     "carousel-play-pause-button-borderColor": "#ffffff",
+
     "card-title-color": "#333333",
     "card-title-color-hover": "#757575",
     "card-figcaption-button-background": "#ffffff",
@@ -225,6 +238,7 @@
     "card--alternate-backgroundColor": "#ffffff",
     "card--alternate-borderColor": "#ffffff",
     "card--alternate-color--hover": "#ffffff",
+
     "form-label-font-color": "#666666",
     "input-font-color": "#454545",
     "input-border-color": "#8A8A8A",
@@ -236,6 +250,7 @@
     "checkRadio-color": "#333333",
     "checkRadio-backgroundColor": "#ffffff",
     "checkRadio-borderColor": "#777777",
+
     "alert-backgroundColor": "#ffffff",
     "alert-color": "#333333",
     "alert-color-alt": "#ffffff",
@@ -256,6 +271,7 @@
     "spinner-borderColor-light": "#ffffff",
     "focusTooltip-textColor": "#ffffff",
     "focusTooltip-backgroundColor": "#313440",
+
     "navUser-color": "#333333",
     "navUser-color-hover": "#757575",
     "navUser-dropdown-backgroundColor": "#ffffff",
@@ -267,6 +283,7 @@
     "navPages-subMenu-separatorColor": "#cccccc",
     "dropdown--quickSearch-backgroundColor": "#e5e5e5",
     "dropdown--wishList-backgroundColor": "#ffffff",
+
     "product_sale_badges": "none",
     "color_badge_product_sale_badges": "#007dc6",
     "color_text_product_sale_badges": "#ffffff",
@@ -278,6 +295,7 @@
     "show_featured_promotions": true,
     "color_bg_featured_promotions": "#fef9e7",
     "color_text_featured_promotions": "#856404",
+
     "price_ranges": true,
     "pdp-price-label": "",
     "pdp_sale_badge_label": "",
@@ -286,8 +304,10 @@
     "pdp-non-sale-price-label": "",
     "pdp-retail-price-label": "",
     "pdp-custom-fields-tab-label": "",
+
     "social_icon_placement_top": false,
     "social_icon_placement_bottom": "bottom_none",
+
     "applePay-button": "black",
     "paymentbuttons-paypal-product-details-page-color": "gold",
     "paymentbuttons-paylater-product-details-page-color": "gold",
@@ -328,6 +348,7 @@
     "amazon-button-color": "Gold",
     "masterpass-button-color": "black",
     "paymentbuttons-provider-sorting": [],
+
     "optimizedCheckout-header-backgroundColor": "#f5f5f5",
     "optimizedCheckout-show-backgroundImage": false,
     "optimizedCheckout-backgroundImage": "",
@@ -396,6 +417,7 @@
     "optimizedCheckout-loadingToaster-backgroundColor": "#333333",
     "optimizedCheckout-loadingToaster-textColor": "#ffffff",
     "optimizedCheckout-link-hoverColor": "#002fe1",
+
     "token-ink-brand": "#BE0600",
     "token-ink-border": "#DDDDDD",
     "token-accent-amber": "#FBBE24",
