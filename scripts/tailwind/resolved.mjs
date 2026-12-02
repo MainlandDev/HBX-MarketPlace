@@ -55,9 +55,9 @@ export function resolveValue(value, vars, seen = []) {
     }
 }
 
-const normalise = (text) => text.replace(/\s+/g, " ").replace(/\s*([:,;(){}])\s*/g, "$1").trim();
+export const normalise = (text) => text.replace(/\s+/g, " ").replace(/\s*([:,;(){}])\s*/g, "$1").trim();
 
-const chain = (node) => {
+export const atRuleChain = (node) => {
     const parts = [];
     for (let parent = node.parent; parent && parent.type !== "root"; parent = parent.parent) {
         if (parent.type === "atrule") parts.unshift(`@${parent.name} ${parent.params}`.trim());
@@ -74,7 +74,7 @@ export function resolvedEntries(css) {
         rule.each((node) => {
             if (node.type === "decl" && !node.prop.startsWith("--")) decls.push(`${node.prop}:${normalise(resolveValue(node.value, vars))}${node.important ? "!important" : ""}`);
         });
-        if (decls.length) entries.push(`${chain(rule)}${SEP}${decls.join(";")}`);
+        if (decls.length) entries.push(`${atRuleChain(rule)}${SEP}${decls.join(";")}`);
     });
     return entries.sort();
 }
