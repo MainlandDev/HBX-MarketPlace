@@ -16,3 +16,4 @@ vendor/bundle
 /dist/
 /.superpowers/
 /.claude/
+/_samples/
