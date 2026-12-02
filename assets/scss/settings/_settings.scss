@@ -33,8 +33,6 @@ $cursor-default-value: default;
 $acronym-underline: 1px dotted stencilColor("color-greyLighter");
 
 
-$accordion-margin: 0 0 spacing("single");
-$accordion-navList-spacing: spacing("single") + spacing("third");
 
 
 $buttonStyle-default-backgroundColor: transparent;
@@ -172,7 +170,6 @@ $tag-padding: $spacing-quarter $spacing-third;
 
 // Faceted search
 // Filter panel borders and spacing.
-$facetedSearch-toggle-verticalSpacing: spacing("single") + spacing("third");
 
 // Main navigation
 // Borders, sub-menu size, highlight colours and the more-icon of the page navigation.
