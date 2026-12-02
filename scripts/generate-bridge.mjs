@@ -3,7 +3,7 @@
 import {readdirSync, readFileSync, writeFileSync} from "node:fs";
 import {join} from "node:path";
 import {fileURLToPath} from "node:url";
-import {isCurrent, onlyReferenced, renderBridge, scanMarkupSettings, scanReferences, scanSettingCalls, scanVariables, settingName} from "./tailwind/bridge.mjs";
+import {isCurrent, onlyReferenced, renderBridge, scanConfigReads, scanMarkupSettings, scanReferences, scanSettingCalls, scanVariables, settingName} from "./tailwind/bridge.mjs";
 
 // Every $variable declared in the settings files is a candidate: spacing(), fontSize() and container() read variables declared in _settings-global.scss and the maps in _settings-maps.scss.
 const roots = [fileURLToPath(new URL("../assets/scss/", import.meta.url))];
@@ -19,7 +19,7 @@ const walk = (dir, extension = /\.scss$/) =>
 // Theme settings sort first (declaration order only decides the order of the emitted properties). Of assets/scss only the settings files declare variables (the rest are entry points, helpers and generated files).
 const isSettings = (path) => /[\\/]_(settings|citadel)(-[a-z]+)?\.scss$/.test(path);
 const files = roots.flatMap((root) => walk(root).sort()).filter(isSettings).sort((a, b) => Number(/_citadel/.test(a)) - Number(/_citadel/.test(b))).map((path) => ({path, text: readFileSync(path, "utf8")}));
-const {names, duplicates, direct} = scanVariables(files);
+const {names, duplicates, direct, defs} = scanVariables(files);
 const themeScss = walk(fileURLToPath(new URL("../assets/scss/", import.meta.url))).sort().map((path) => ({path, text: readFileSync(path, "utf8")}));
 const config = JSON.parse(readFileSync(new URL("../config.json", import.meta.url), "utf8"));
 // src/server holds the shared helpers (navParts, formParts) whose utilities read --config-setting-* variables too.
@@ -34,7 +34,8 @@ const sources = [
 const referenced = scanReferences(sources);
 // The same rule holds for the --config-setting-* twins of the stencilColor() / stencilString() calls: no reader, no property.
 const usedSettingCalls = settingCalls.filter(({fn, key}) => referenced.has(settingName(fn, key)));
-const scss = renderBridge(onlyReferenced(names, referenced), usedSettingCalls, direct);
+const configReads = scanConfigReads(sources, config.settings);
+const scss = renderBridge(onlyReferenced(names, referenced), [...usedSettingCalls, ...configReads], direct, defs);
 console.log(`settings ${usedSettingCalls.length} of ${settingCalls.length}, declared ${names.length}, emitted ${onlyReferenced(names, referenced).length}, duplicates ${duplicates.length}${duplicates.length ? ` (${duplicates.join(", ")})` : ""}`);
 
 if (process.argv.includes("--write")) {

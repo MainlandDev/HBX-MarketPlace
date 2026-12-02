@@ -1,5 +1,5 @@
 import {describe, expect, it} from "vitest";
-import {isCurrent, onlyReferenced, renderBridge, scanMarkupSettings, scanReferences, scanSettingCalls, scanVariables, settingName} from "./bridge.mjs";
+import {configName, isCurrent, onlyReferenced, renderBridge, scanConfigReads, scanMarkupSettings, scanReferences, scanSettingCalls, scanVariables, settingName} from "./bridge.mjs";
 
 const scan = (...texts) => scanVariables(texts.map((text, i) => ({path: `f${i}.scss`, text})));
 
@@ -146,5 +146,74 @@ describe("scanReferences", () => {
         const used = scanReferences([{text: 'className="bg-(--config-color-primary) [padding:var(--sass-gap)]"'}, {text: ".x { color: var(--config-color-primary); }"}]);
         expect([...used].sort()).toEqual(["color-primary", "gap"]);
         expect(onlyReferenced(["color-primary", "gap", "unused"], used)).toEqual(["color-primary", "gap"]);
+    });
+});
+
+describe("scanVariables definitions", () => {
+    it("records the function and key of a direct variable", () => {
+        const {defs} = scan('$color-primary: stencilColor("color-primary");\n$gap: 1rem;\n');
+        expect([...defs]).toEqual([["color-primary", {fn: "stencilColor", key: "color-primary"}]]);
+    });
+});
+
+describe("configName", () => {
+    it("names a color or number by its key and a font by kind and key", () => {
+        expect(configName("stencilColor", "color-primary")).toBe("color-primary");
+        expect(configName("stencilNumber", "fontSize-h1")).toBe("fontSize-h1");
+        expect(configName("stencilFontFamily", "body-font")).toBe("family-body-font");
+        expect(configName("stencilFontWeight", "body-font")).toBe("weight-body-font");
+    });
+});
+
+describe("scanConfigReads", () => {
+    const settings = {"color-primary": "#ee0700", "body-font": "Google_Poppins_400", "fontSize-h1": 28, thumb_size: "100x100", default_image_product: "img/ProductDefault.gif", shop_by_price_visibility: true};
+    const read = (text) => scanConfigReads([{path: "a.tsx", text}], settings);
+
+    it("emits a color for a hex setting read as --config-<key>", () => {
+        expect(read("bg-(--config-color-primary)")).toEqual([{fn: "stencilColor", key: "color-primary", name: "color-primary"}]);
+    });
+
+    it("reads a font key as family or weight only with the kind prefix", () => {
+        expect(read("font-(family-name:--config-family-body-font)")).toEqual([{fn: "stencilFontFamily", key: "body-font", name: "family-body-font"}]);
+        expect(read("font-(weight:--config-weight-body-font)")).toEqual([{fn: "stencilFontWeight", key: "body-font", name: "weight-body-font"}]);
+    });
+
+    it("chooses number and string from the config value", () => {
+        expect(read("--config-fontSize-h1 --config-thumb_size")).toEqual([
+            {fn: "stencilNumber", key: "fontSize-h1", name: "fontSize-h1"},
+            {fn: "stencilString", key: "thumb_size", name: "thumb_size"},
+        ]);
+    });
+
+    it("skips image and boolean settings and keys that are not in the config", () => {
+        expect(read("--config-default_image_product --config-shop_by_price_visibility --config-nope --config-setting-color-primary")).toEqual([]);
+    });
+
+    it("reports each key once and ignores the oww alias names on the left of an alias", () => {
+        expect(read(":root { --color-primary: var(--config-color-primary); } .a { color: var(--config-color-primary); }")).toEqual([{fn: "stencilColor", key: "color-primary", name: "color-primary"}]);
+    });
+});
+
+describe("renderBridge with config reads", () => {
+    const read = {fn: "stencilColor", key: "color-primary", name: "color-primary"};
+    const defs = (key) => new Map([["color-primary", {fn: "stencilColor", key}]]);
+
+    it("emits a declared direct variable and a read of the same key once", () => {
+        const out = renderBridge(["color-primary"], [read], new Set(["color-primary"]), defs("color-primary"));
+        expect(out.match(/"color-primary"/g)).toHaveLength(1);
+        expect(out).toContain('@include bridge("config", "color-primary", $color-primary);');
+    });
+
+    it("emits a config read that no variable declares as --config-<key> straight from the setting", () => {
+        const out = renderBridge([], [read], new Set(), new Map());
+        expect(out).toContain('@include bridge("config", "color-primary", stencilColor("color-primary"));');
+    });
+
+    it("fails when a declared variable of that name is assigned a different setting", () => {
+        expect(() => renderBridge(["color-primary"], [read], new Set(["color-primary"]), defs("other"))).toThrow(/color-primary/);
+    });
+
+    it("fails when a derived variable has the name of a config key", () => {
+        expect(() => renderBridge(["color-primary"], [read], new Set(), new Map())).toThrow(/color-primary/);
     });
 });
