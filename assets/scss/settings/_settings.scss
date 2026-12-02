@@ -18,36 +18,23 @@ $figure-figcaption-marginBottom: -(spacing("third"));
 
 $global-radius: 4px;
 
-$cursor-auto-value: auto;
 $cursor-default-value: default;
 $cursor-pointer-value: pointer;
-$cursor-help-value: help;
 
 
 
-$anchor-transition: color 0.15s ease;
 
 $blockquote-cite-margin: spacing("third") 0 0;
 
 $heading-marginTop: spacing("single") + spacing("half");
-$heading-textTransform: uppercase;
 
 
-$h1-font-size: 25px;
-$h2-font-size: 28px;
-
-$small-font-size: 60%;
 
 
-$anchor-text-decoration: underline;
 
-$hr-border-style: solid;
+
 $hr-margin: spacing("single") + spacing("third");
 
-$list-style-position: outside;
-$list-side-margin: 1.15rem;
-$list-ordered-side-margin: 1.15rem;
-$list-nested-margin: 1.2rem;
 
 
 $acronym-underline: 1px dotted stencilColor("color-greyLighter");
