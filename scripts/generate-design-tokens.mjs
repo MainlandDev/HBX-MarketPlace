@@ -1,17 +1,14 @@
 // Generates assets/scss/settings/global/color/_design-tokens.scss from docs/design/tokens.json.
-// --write  write the file; --check  fail if the file is stale; always prints config.json drift.
+// --write  write the file; --check  fail if the file is stale (line endings are ignored: a Windows checkout has CRLF).
+// Colours linked to config.json are written as stencilColor() calls; colours without a configKey carry their literal value.
 import {readFileSync, writeFileSync} from "node:fs";
 import {fileURLToPath} from "node:url";
-import {configDrift, renderScss} from "./design-tokens/generate.mjs";
+import {renderScss} from "./design-tokens/generate.mjs";
 import {loadTokens} from "./design-tokens/load.mjs";
 
 const target = new URL("../assets/scss/settings/global/color/_design-tokens.scss", import.meta.url);
 const tokens = loadTokens();
-const scss = renderScss(tokens);
-const config = JSON.parse(readFileSync(new URL("../config.json", import.meta.url), "utf8"));
-
-const drift = configDrift(tokens, config);
-for (const d of drift) console.log(`config drift: ${d.key} is ${d.actual}, tokens say ${d.expected}`);
+const scss = renderScss(tokens, {stencil: true});
 
 if (process.argv.includes("--write")) {
     writeFileSync(target, scss);
@@ -21,7 +18,7 @@ if (process.argv.includes("--write")) {
     try {
         current = readFileSync(target, "utf8");
     } catch {}
-    if (current !== scss) {
+    if (current.replace(/\r\n/g, "\n") !== scss) {
         console.error("_design-tokens.scss is stale: run node scripts/generate-design-tokens.mjs --write");
         process.exit(1);
     }

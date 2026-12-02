@@ -1,10 +1,13 @@
 import {describe, expect, it} from "vitest";
-import {configDrift, renderScss} from "./generate.mjs";
+import {renderScss} from "./generate.mjs";
 import {loadTokens} from "./load.mjs";
 
+// A rule runs to the first closing brace at its own indent (a `#{...}` interpolation also contains a brace).
 const block = (css, opener) => {
     const start = css.indexOf(opener);
-    return start === -1 ? "" : css.slice(start, css.indexOf("}", start));
+    if (start === -1) return "";
+    const ends = ["\n}", "\n    }"].map((end) => css.indexOf(end, start)).filter((i) => i !== -1);
+    return css.slice(start, Math.min(...ends));
 };
 
 describe("renderScss", () => {
@@ -57,19 +60,27 @@ describe("renderScss options", () => {
     });
 });
 
-describe("configDrift", () => {
+describe("renderScss with stencil", () => {
     const tokens = loadTokens();
+    const css = renderScss(tokens, {stencil: true});
 
-    it("is empty when config matches", () => {
-        const settings = Object.fromEntries(Object.values(tokens.colors).filter((c) => c.configKey).map((c) => [c.configKey, c.light.toLowerCase()]));
-        expect(configDrift(tokens, {settings})).toEqual([]);
+    it("reads a linked colour from config.json at compile time", () => {
+        expect(block(css, ":root {")).toContain('--config-token-brand: #{stencilColor("color-primary")};');
     });
 
-    it("names the key that differs", () => {
-        const settings = Object.fromEntries(Object.values(tokens.colors).filter((c) => c.configKey).map((c) => [c.configKey, c.light]));
-        settings["color-textBase"] = "#333333";
-        const drift = configDrift(tokens, {settings});
-        expect(drift).toHaveLength(1);
-        expect(drift[0].key).toBe("color-textBase");
+    it("reads the dark value from darkConfigKey", () => {
+        expect(block(css, ':root[data-theme="dark"]')).toContain('--config-token-bg: #{stencilColor("token-bg-dark")};');
+    });
+
+    it("reads both themes from configKey when no dark key is set", () => {
+        expect(block(css, ':root[data-theme="dark"]')).toContain('--config-token-brand: #{stencilColor("color-primary")};');
+    });
+
+    it("keeps the literal value of a colour with no configKey", () => {
+        expect(block(css, ":root {")).toContain("--config-token-on-brand: #000000;");
+    });
+
+    it("writes plain hex for every colour unless stencil is asked for", () => {
+        expect(renderScss(tokens)).not.toContain("stencilColor");
     });
 });
