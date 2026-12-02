@@ -84,10 +84,8 @@ $select-backgroundPosition: right (spacing("quarter") + spacing("eighth")) top s
 $reveal-modal-paddingHorizontal: spacing("single") * 1.5;
 $reveal-modal-paddingVertical: spacing("single") * 1.5;
 $reveal-modal-padding: $reveal-modal-paddingVertical $reveal-modal-paddingHorizontal;
-$reveal-close-top: $spacing-single * 0.7;
 $reveal-close-side: $spacing-single * 0.5;
 
-$alert-font-bodySize: remCalc(stencilNumber("fontSize-root", "px") + 2px);
 $alert-modal-bgColor: stencilColor("alert-backgroundColor") !important;
 
 $table-width: 100%;
@@ -165,7 +163,6 @@ $tag-padding: $spacing-quarter $spacing-third;
 
 // Main navigation
 // Borders, sub-menu size, highlight colours and the more-icon of the page navigation.
-$navPage-subMenu-horizontal-width: rem-calc(215px);
 
 
 // User navigation
