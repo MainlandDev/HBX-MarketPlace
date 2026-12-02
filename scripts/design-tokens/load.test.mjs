@@ -2,7 +2,10 @@ import {mkdtempSync, writeFileSync} from "node:fs";
 import {tmpdir} from "node:os";
 import path from "node:path";
 import {describe, expect, it} from "vitest";
-import {loadTokens} from "./load.mjs";
+import {readFileSync} from "node:fs";
+import {DEFAULT_CONFIG_PATH, loadTokens} from "./load.mjs";
+
+const config = JSON.parse(readFileSync(DEFAULT_CONFIG_PATH, "utf8"));
 
 const fixture = (mutate) => {
     const tokens = structuredClone(loadTokens());
@@ -32,9 +35,25 @@ describe("loadTokens", () => {
         }
     });
 
+    it("takes a linked colour from config.json, upper-cased", () => {
+        const t = loadTokens(undefined, {settings: {...config.settings, "color-primary": "#aa0000"}});
+        expect(t.colors.brand.light).toBe("#AA0000");
+    });
+
+    it("uses darkConfigKey for the dark value and configKey when there is none", () => {
+        const t = loadTokens(undefined, {settings: {...config.settings, "token-bg-dark": "#010203"}});
+        expect(t.colors.bg.dark).toBe("#010203");
+        expect(t.colors.brand.dark).toBe(t.colors.brand.light);
+    });
+
+    it("names the token and the setting when config.json lacks the key", () => {
+        const {"color-primary": _omitted, ...settings} = config.settings;
+        expect(() => loadTokens(undefined, {settings})).toThrow(/token brand \(light\): config\.json has no colour setting "color-primary"/);
+    });
+
     it("fails with the token name when dark is missing", () => {
-        const file = fixture((t) => delete t.colors.brand.dark);
-        expect(() => loadTokens(file)).toThrow(/token brand: missing dark/);
+        const file = fixture((t) => delete t.colors.onBrand.dark);
+        expect(() => loadTokens(file)).toThrow(/token onBrand: missing dark/);
     });
 
     it("fails on a pair that names an unknown token", () => {
@@ -43,7 +62,7 @@ describe("loadTokens", () => {
     });
 
     it("fails on a malformed hex with the token name", () => {
-        const file = fixture((t) => (t.colors.brand.light = "#EE07"));
-        expect(() => loadTokens(file)).toThrow(/token brand/);
+        const file = fixture((t) => (t.colors.onBrand.light = "#0007"));
+        expect(() => loadTokens(file)).toThrow(/token onBrand/);
     });
 });
