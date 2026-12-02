@@ -41,9 +41,17 @@ describe("loadTokens", () => {
     });
 
     it("uses darkConfigKey for the dark value and configKey when there is none", () => {
-        const t = loadTokens(undefined, {settings: {...config.settings, "token-bg-dark": "#010203"}});
+        const file = fixture((t) => (t.colors.bg.darkConfigKey = "color-secondary"));
+        const t = loadTokens(file, {settings: {...config.settings, "color-secondary": "#010203"}});
         expect(t.colors.bg.dark).toBe("#010203");
         expect(t.colors.brand.dark).toBe(t.colors.brand.light);
+    });
+
+    it("keeps a literal dark value over configKey when there is no darkConfigKey", () => {
+        const file = fixture((t) => Object.assign(t.colors.bg, {configKey: "body-bg", dark: "#010203"}));
+        const t = loadTokens(file);
+        expect(t.colors.bg.dark).toBe("#010203");
+        expect(t.colors.bg.keys).toEqual({light: "body-bg", dark: undefined});
     });
 
     it("names the token and the setting when config.json lacks the key", () => {

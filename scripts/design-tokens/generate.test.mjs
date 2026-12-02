@@ -69,7 +69,12 @@ describe("renderScss with stencil", () => {
     });
 
     it("reads the dark value from darkConfigKey", () => {
-        expect(block(css, ':root[data-theme="dark"]')).toContain('--config-token-bg: #{stencilColor("token-bg-dark")};');
+        const linked = {...tokens, colors: {x: {...tokens.colors.brand, darkConfigKey: "color-secondary", keys: {light: "color-primary", dark: "color-secondary"}}}};
+        expect(block(renderScss(linked, {stencil: true}), ':root[data-theme="dark"]')).toContain('--config-token-x: #{stencilColor("color-secondary")};');
+    });
+
+    it("writes a literal dark value when the colour has no dark key", () => {
+        expect(block(css, ':root[data-theme="dark"]')).toContain("--config-token-bg: #121212;");
     });
 
     it("reads both themes from configKey when no dark key is set", () => {
