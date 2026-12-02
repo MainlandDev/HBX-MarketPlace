@@ -15,7 +15,7 @@ export default (_props: PartialProps) => {
     const id = $pointer("id");
     const required = $pointer("required");
     return (
-        <FormField className="[&_.unavailable]:opacity-[calc(var(--sass-productOptions-disable-opacity)*2)] [&_.unavailable]:line-through" data-product-attribute="set-radio" role="radiogroup" aria-labelledby={`radio-group-label-${id}`}>
+        <FormField className="[&_.unavailable]:opacity-[calc(0.3*2)] [&_.unavailable]:line-through" data-product-attribute="set-radio" role="radiogroup" aria-labelledby={`radio-group-label-${id}`}>
             <FormLabel className="form-label--alternate form-label--inlineSmall mb-(--sass-spacing-half) text-(length:--config-fontSize-smallest) font-(family-name:--sass-fontFamily-headings) [&_small]:float-none [&_small]:mt-(--sass-spacing-quarter) [&_small]:ml-(--sass-spacing-quarter) [&_small]:text-(--config-color-textSecondary) [&_small]:font-normal [&_small]:normal-case [&_small]:[font-size:inherit]" id={`radio-group-label-${id}`}>
                 {$pointer("display_name")}:{" "}
                 <RequirenessMsg />

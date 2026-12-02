@@ -94,7 +94,6 @@ $select-backgroundPosition: right (spacing("quarter") + spacing("eighth")) top s
 
 
 
-$modal-width--large: 1280px;
 $reveal-modal-paddingHorizontal: spacing("single") * 1.5;
 $reveal-modal-paddingVertical: spacing("single") * 1.5;
 $reveal-modal-padding: $reveal-modal-paddingVertical $reveal-modal-paddingHorizontal;
@@ -181,9 +180,6 @@ $actionBar-form-field-border: $input-border-width $input-border-style stencilCol
 // Brand link colours and the product option list borders, disabled and strike-through styling.
 
 $productOptions-list-border: 1px solid stencilColor("input-border-color");
-$productOptions-disable-opacity: 0.3;
-$productOptions-disable-background-color: #ddd;
-$productOptions-strikethrough-color: #000;
 
 // Tags
 // Size, colours and padding of product tags.
