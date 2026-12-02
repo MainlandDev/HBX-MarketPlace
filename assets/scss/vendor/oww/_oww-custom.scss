@@ -817,64 +817,17 @@
         background-image: radial-gradient(ellipse at center, white 0%, white 50%, transparent calc(50% + 1px));
         background-repeat: no-repeat;
     }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(2)) > *:is(:nth-child(2))::after {
-        background-position: var(--cksPaginationSize);
+    // One dot per slide, up to ten: the nth slide shifts its dot, and the pill grows to fit the slides present.
+    @for $i from 2 through 10 {
+        .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(#{$i})) > *:is(:nth-child(#{$i}))::after {
+            background-position: calc(var(--cksPaginationSize) * #{$i - 1});
+        }
     }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(2)) > *:is(:nth-child(3))::after {
-        background-position: calc(var(--cksPaginationSize) * 2);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(2)) > *:is(:nth-child(4))::after {
-        background-position: calc(var(--cksPaginationSize) * 3);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(2)) > *:is(:nth-child(5))::after {
-        background-position: calc(var(--cksPaginationSize) * 4);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(2)) > *:is(:nth-child(6))::after {
-        background-position: calc(var(--cksPaginationSize) * 5);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(2)) > *:is(:nth-child(7))::after {
-        background-position: calc(var(--cksPaginationSize) * 6);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(2)) > *:is(:nth-child(8))::after {
-        background-position: calc(var(--cksPaginationSize) * 7);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(2)) > *:is(:nth-child(9))::after {
-        background-position: calc(var(--cksPaginationSize) * 8);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(2)) > *:is(:nth-child(10))::after {
-        background-position: calc(var(--cksPaginationSize) * 9);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(3))::before,
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(3)) > *::after {
-        width: calc(var(--cksPaginationSize) * 3);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(4))::before,
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(4)) > *::after {
-        width: calc(var(--cksPaginationSize) * 4);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(5))::before,
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(5)) > *::after {
-        width: calc(var(--cksPaginationSize) * 5);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(6))::before,
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(6)) > *::after {
-        width: calc(var(--cksPaginationSize) * 6);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(7))::before,
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(7)) > *::after {
-        width: calc(var(--cksPaginationSize) * 7);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(8))::before,
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(8)) > *::after {
-        width: calc(var(--cksPaginationSize) * 8);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(9))::before,
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(9)) > *::after {
-        width: calc(var(--cksPaginationSize) * 9);
-    }
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(10))::before,
-    .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(10)) > *::after {
-        width: calc(var(--cksPaginationSize) * 10);
+    @for $i from 3 through 10 {
+        .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(#{$i}))::before,
+        .ckSwiper.cks-1tile.cks-pagination .cks-slides:has(> *:nth-child(#{$i})) > *::after {
+            width: calc(var(--cksPaginationSize) * #{$i});
+        }
     }
     /* PAGINATION - END */
     /* FULLWIDTH - END */
