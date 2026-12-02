@@ -39,21 +39,13 @@ $hr-margin: spacing("single") + spacing("third");
 $acronym-underline: 1px dotted stencilColor("color-greyLighter");
 
 $panel-padding: spacing("base") $container-padding-large $spacing-single;
-$panel-header-margin: 0;
 $panel-header-padding: $spacing-single $container-padding-large 0;
-$panel-title-margin: 0;
 
 $accordion-margin: 0 0 spacing("single");
 $accordion-navList-borderWidth: 1px;
 $accordion-navList-spacing: spacing("single") + spacing("third");
 
-$alert-column-textAlign: center;
-$alert-message-textAlign: left;
-$alert-message-margin: 0;
 $alert-padding-default-float: spacing("half") + spacing("quarter");
-$alert-border-style: none;
-$alert-transition-speed: 300ms;
-$alert-transition-ease: ease-out;
 
 $buttonStyle-default-backgroundColor: transparent;
 $buttonStyle-default-backgroundColorHover: transparent;
@@ -110,17 +102,12 @@ $f-dropdown-height: auto;
 $f-dropdown-list-style: none;
 
 $modal-width--large: 1280px;
-$reveal-default-width: 900px;
 $reveal-modal-paddingHorizontal: spacing("single") * 1.5;
 $reveal-modal-paddingVertical: spacing("single") * 1.5;
 $reveal-modal-padding: $reveal-modal-paddingVertical $reveal-modal-paddingHorizontal;
-$reveal-box-shadow: none;
 $reveal-close-top: $spacing-single * 0.7;
 $reveal-close-side: $spacing-single * 0.5;
 $reveal-close-weight: normal;
-$reveal-radius: 0;
-$reveal-border-style: solid;
-$reveal-border-width: 0;
 
 $alert-font-bodySize: remCalc(stencilNumber("fontSize-root", "px") + 2px);
 $alert-modal-bgColor: stencilColor("alert-backgroundColor") !important;
@@ -187,7 +174,6 @@ $navList-action-close-iconSize: 13px;
 
 // Cards
 // Card margin, figcaption, quick-view button colours, text colour and body padding.
-$card-figcaption-textAlign: center;
 $card-figcaption-button-background: rgba(stencilColor("card-figcaption-button-background"), 0.9);
 $card-body-padding: spacing("half") 0 0;
 
