@@ -123,7 +123,6 @@ $checkRadio-pip-zoomEnd: scale(1);
 $check-pip-color: rgba(stencilColor("checkRadio-color"), 0.999);
 
 
-$form-inlineMessage-margin: spacing("quarter") 0 (-(spacing("third")));
 $form-success-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z' fill='#{rgba(stencilColor("color-success"), 0.999)}' /%3E%3C/svg%3E");
 $form-success-icon-right: spacing("third") + spacing("eighth");
 $form-success-icon-check-right: spacing("single") + spacing("half");
