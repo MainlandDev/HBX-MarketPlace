@@ -226,8 +226,14 @@
     @include bridge("sass", "tabs-bottom-border", $tabs-bottom-border);
     @include bridge("sass", "tabs-margin", $tabs-margin);
     @include bridge("sass", "tab-display", $tab-display);
+    @include bridge("sass", "tab-margin", $tab-margin);
+    @include bridge("sass", "tab-title-border", $tab-title-border);
+    @include bridge("sass", "tab-title-border-bottom-offset", $tab-title-border-bottom-offset);
     @include bridge("sass", "tab-navigation-display", $tab-navigation-display);
+    @include bridge("sass", "tab-navigation-container-padding", $tab-navigation-container-padding);
     @include bridge("sass", "tabs-content-padding", $tabs-content-padding);
+    @include bridge("sass", "tab-active-border", $tab-active-border);
+    @include bridge("sass", "tab-title-text-decoration", $tab-title-text-decoration);
     @include bridge("config", "icon-color", $icon-color);
     @include bridge("sass", "icon-size", $icon-size);
     @include bridge("sass", "checkRadio-borderStyle", $checkRadio-borderStyle);
