@@ -214,7 +214,7 @@
     body {
         background: var(--config-body-bg);
         color: var(--config-color-textBase);
-        cursor: var(--sass-cursor-auto-value);
+        cursor: auto;
         font-family: var(--sass-fontFamily-sans);
         font-size: var(--sass-fontSize-base);
         font-weight: var(--config-weight-body-font);
@@ -236,8 +236,8 @@
     a {
         color: var(--config-color-textLink);
         line-height: inherit;
-        text-decoration: var(--sass-anchor-text-decoration);
-        transition: var(--sass-anchor-transition);
+        text-decoration: underline;
+        transition: color 0.15s ease;
     }
 
     figure {
@@ -290,16 +290,16 @@
 
     h1 small, h2 small, h3 small, h4 small, h5 small, h6 small {
         color: var(--config-color-textSecondary);
-        font-size: var(--sass-small-font-size);
+        font-size: 60%;
         line-height: 0;
     }
 
     h1 {
-        font-size: var(--sass-h1-font-size);
+        font-size: 25px;
     }
 
     h2 {
-        font-size: var(--sass-h2-font-size);
+        font-size: 28px;
     }
 
     h3 {
@@ -319,11 +319,11 @@
     }
 
     h5, h6 {
-        text-transform: var(--sass-heading-textTransform);
+        text-transform: uppercase;
     }
 
     hr {
-        border: var(--sass-hr-border-style) var(--config-container-border-global-color-base);
+        border: solid var(--config-container-border-global-color-base);
         border-width: var(--sass-container-border-global-size) 0 0;
         clear: both;
         height: 0;
@@ -341,26 +341,26 @@
     }
 
     small {
-        font-size: var(--sass-small-font-size);
+        font-size: 60%;
         line-height: inherit;
     }
 
     ul, ol, dl {
-        list-style-position: var(--sass-list-style-position);
+        list-style-position: outside;
         margin-bottom: var(--sass-spacing-single);
     }
 
     ul ul, ul ol, ol ul, ol ol {
         margin-bottom: 0;
-        margin-left: var(--sass-list-nested-margin);
+        margin-left: 1.2rem;
     }
 
     ul {
-        margin-left: var(--sass-list-side-margin);
+        margin-left: 1.15rem;
     }
 
     ol {
-        margin-left: var(--sass-list-ordered-side-margin);
+        margin-left: 1.15rem;
     }
 
     dl dt {
@@ -375,7 +375,7 @@
     abbr, abbr[title], acronym {
         border-bottom: var(--sass-acronym-underline);
         color: var(--config-color-textBase);
-        cursor: var(--sass-cursor-help-value);
+        cursor: help;
         font-size: 90%;
         text-transform: uppercase;
     }

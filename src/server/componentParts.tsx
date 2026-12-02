@@ -14,7 +14,7 @@ const cx = (...parts: Array<string | false>) => parts.filter(Boolean).join(" ");
 // The caller's className may be an HBX element: only a template literal (which HBX understands) may join it.
 const withClass = (base: string, extra: unknown) => (extra ? `${base} ${extra}` : base);
 
-const MODAL = "[:where(&)]:fixed small:[:where(&)]:right-0 [:where(&)]:z-[1005] [:where(&)]:rounded-(--sass-reveal-radius) [:where(&)]:bg-(--config-body-bg) [:where(&)]:[border-style:var(--sass-reveal-border-style)] [:where(&)]:[border-width:var(--sass-reveal-border-width)] [:where(&)]:border-(--config-container-border-global-color-base) [:where(&)]:[box-shadow:var(--sass-reveal-box-shadow)] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=visibility]))]:[visibility:hidden] [:where(&:not(.modal--small):not(.modal--large))]:w-full small:[:where(&:not(.modal--small):not(.modal--large))]:w-(--sass-reveal-default-width) [:where(&.modal--small)]:w-[500px] [:where(&.modal--large)]:w-[1280px] [:where(&_.column,&_.columns)]:min-w-0 [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 print:[:where(&)]:bg-(--config-color-white)";
+const MODAL = "[:where(&)]:fixed small:[:where(&)]:right-0 [:where(&)]:z-[1005] [:where(&)]:rounded-[0] [:where(&)]:bg-(--config-body-bg) [:where(&)]:[border-style:solid] [:where(&)]:[border-width:0] [:where(&)]:border-(--config-container-border-global-color-base) [:where(&)]:[box-shadow:none] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=visibility]))]:[visibility:hidden] [:where(&:not(.modal--small):not(.modal--large))]:w-full small:[:where(&:not(.modal--small):not(.modal--large))]:w-[900px] [:where(&.modal--small)]:w-[500px] [:where(&.modal--large)]:w-[1280px] [:where(&_.column,&_.columns)]:min-w-0 [:where(&>:first-child)]:mt-0 [:where(&>:last-child)]:mb-0 print:[:where(&)]:bg-(--config-color-white)";
 
 /** `modal` (a Foundation reveal: JS toggles `modal--small` / `modal--large`, the open state is set by style attribute). */
 export const Modal = ({className, children, ...rest}: Props) => (
@@ -45,7 +45,7 @@ export const ModalBody = ({className, children, ...rest}: Props) => (
     </div>
 );
 
-const ALERT_BASE = "[:where(&)]:relative [:where(&:not([style*=display]))]:[display:block] [:where(&)]:[border-style:var(--sass-alert-border-style)] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:font-normal [:where(&)]:mb-(--sass-spacing-half) [:where(&)]:pt-(--sass-spacing-half) [:where(&)]:pr-(--sass-alert-padding-default-float) [:where(&)]:pb-(--sass-spacing-half) [:where(&)]:pl-(--sass-alert-padding-default-float) [:where(&)]:[transition:opacity_var(--sass-alert-transition-speed)_var(--sass-alert-transition-ease)]";
+const ALERT_BASE = "[:where(&)]:relative [:where(&:not([style*=display]))]:[display:block] [:where(&)]:[border-style:none] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:font-normal [:where(&)]:mb-(--sass-spacing-half) [:where(&)]:pt-(--sass-spacing-half) [:where(&)]:pr-(--sass-alert-padding-default-float) [:where(&)]:pb-(--sass-spacing-half) [:where(&)]:pl-(--sass-alert-padding-default-float) [:where(&)]:[transition:opacity_300ms_ease-out]";
 const ALERT_COLORS = {
     generic: "[:where(&)]:bg-(--config-color-greyLightest) [:where(&)]:border-(--config-color-greyLightest)",
     info: "[:where(&)]:bg-(--config-color-info) [:where(&)]:border-(--config-color-info)",
@@ -61,11 +61,11 @@ export const AlertBox = ({variant = "generic", className, children, ...rest}: Pr
     </div>
 );
 
-const ALERT_COLUMN = "[:where(&)]:[display:table-cell] [:where(&)]:[text-align:var(--sass-alert-column-textAlign)] [:where(&)]:align-middle";
+const ALERT_COLUMN = "[:where(&)]:[display:table-cell] [:where(&)]:[text-align:center] [:where(&)]:align-middle";
 /** `alertBox-column` plus `alertBox-icon` (the icon cell) or `alertBox-message` (the text cell). */
 export const AlertColumn = ({tag = "div", part, className, children, ...rest}: Props & {tag?: "div" | "p"; part: "icon" | "message"}) => {
     const Tag = tag as "div";
-    const own = part === "icon" ? "[:where(&)]:pr-(--sass-alert-padding-default-float)" : "[:where(&)]:[margin:var(--sass-alert-message-margin)] [:where(&)]:[text-align:var(--sass-alert-message-textAlign)] [:where(&)]:w-full";
+    const own = part === "icon" ? "[:where(&)]:pr-(--sass-alert-padding-default-float)" : "[:where(&)]:[margin:0] [:where(&)]:[text-align:left] [:where(&)]:w-full";
     return (
         <Tag className={withClass(cx("alertBox-column", `alertBox-${part}`, ALERT_COLUMN, own), className)} {...rest}>
             {children as ReactNode}
@@ -80,7 +80,7 @@ export const Panel = ({className, children, ...rest}: Props) => (
 );
 
 export const PanelHeader = ({className, children, ...rest}: Props) => (
-    <div className={withClass(cx("panel-header", "[:where(&)]:bg-(--config-container-fill-dark) [:where(&)]:[margin:var(--sass-panel-header-margin)] [:where(&)]:[padding:var(--sass-panel-header-padding)]"), className)} {...rest}>
+    <div className={withClass(cx("panel-header", "[:where(&)]:bg-(--config-container-fill-dark) [:where(&)]:[margin:0] [:where(&)]:[padding:var(--sass-panel-header-padding)]"), className)} {...rest}>
         {children as ReactNode}
     </div>
 );
@@ -88,7 +88,7 @@ export const PanelHeader = ({className, children, ...rest}: Props) => (
 export const PanelTitle = ({tag = "h2", className, children, ...rest}: Props & {tag?: "h1" | "h2" | "h3" | "h4"}) => {
     const Tag = tag as "h2";
     return (
-        <Tag className={withClass(cx("panel-title", "[:where(&)]:[line-height:var(--sass-lineHeight-base)] [:where(&)]:[margin:var(--sass-panel-title-margin)]"), className)} {...rest}>
+        <Tag className={withClass(cx("panel-title", "[:where(&)]:[line-height:var(--sass-lineHeight-base)] [:where(&)]:[margin:0]"), className)} {...rest}>
             {children as ReactNode}
         </Tag>
     );
@@ -117,7 +117,7 @@ export const CardFigure = ({className, children, ...rest}: Props) => (
 );
 
 export const CardFigcaption = ({className, children, ...rest}: Props) => (
-    <figcaption className={withClass(cx("card-figcaption", "[:where(&)]:absolute [:where(&)]:inset-0 [:where(&)]:h-full [:where(&)]:opacity-0 [:where(&)]:[text-align:var(--sass-card-figcaption-textAlign)]"), className)} {...rest}>
+    <figcaption className={withClass(cx("card-figcaption", "[:where(&)]:absolute [:where(&)]:inset-0 [:where(&)]:h-full [:where(&)]:opacity-0 [:where(&)]:[text-align:center]"), className)} {...rest}>
         {children as ReactNode}
     </figcaption>
 );

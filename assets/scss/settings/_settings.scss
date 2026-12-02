@@ -9,7 +9,6 @@
 $slick-arrow-bgColor: rgba(stencilColor("carousel-arrow-bgColor"), 0.9);
 $slick-play-pause-button-bgColor: rgba(stencilColor("carousel-play-pause-button-bgColor"), 0.9);
 $slick-dot-bgColor: rgba(stencilColor("carousel-dot-bgColor"), 0.9);
-$slick-arrows-offset: -5px;
 
 
 $figure-marginTop: spacing("single") + spacing("third");
@@ -19,56 +18,33 @@ $figure-figcaption-marginBottom: -(spacing("third"));
 
 $global-radius: 4px;
 
-$cursor-auto-value: auto;
 $cursor-default-value: default;
-$cursor-pointer-value: pointer;
-$cursor-help-value: help;
 
 
 
-$anchor-transition: color 0.15s ease;
 
 $blockquote-cite-margin: spacing("third") 0 0;
 
 $heading-marginTop: spacing("single") + spacing("half");
-$heading-textTransform: uppercase;
 
 
-$h1-font-size: 25px;
-$h2-font-size: 28px;
-
-$small-font-size: 60%;
 
 
-$anchor-text-decoration: underline;
 
-$hr-border-style: solid;
+
 $hr-margin: spacing("single") + spacing("third");
 
-$list-style-position: outside;
-$list-side-margin: 1.15rem;
-$list-ordered-side-margin: 1.15rem;
-$list-nested-margin: 1.2rem;
 
 
 $acronym-underline: 1px dotted stencilColor("color-greyLighter");
 
 $panel-padding: spacing("base") $container-padding-large $spacing-single;
-$panel-header-margin: 0;
 $panel-header-padding: $spacing-single $container-padding-large 0;
-$panel-title-margin: 0;
 
 $accordion-margin: 0 0 spacing("single");
-$accordion-navList-borderWidth: 1px;
 $accordion-navList-spacing: spacing("single") + spacing("third");
 
-$alert-column-textAlign: center;
-$alert-message-textAlign: left;
-$alert-message-margin: 0;
 $alert-padding-default-float: spacing("half") + spacing("quarter");
-$alert-border-style: none;
-$alert-transition-speed: 300ms;
-$alert-transition-ease: ease-out;
 
 $buttonStyle-default-backgroundColor: transparent;
 $buttonStyle-default-backgroundColorHover: transparent;
@@ -84,8 +60,6 @@ $button-font-align: center;
 $button-border-width: 1px;
 $button-border-style: solid;
 
-$form-label-pointer: pointer;
-$form-label-small-transform: uppercase;
 
 $input-font-family: inherit;
 $input-border-style: solid;
@@ -94,14 +68,12 @@ $input-border-radius: 4px;
 $input-disabled-cursor: not-allowed;
 
 $fieldset-border-width: 0;
-$fieldset-padding: 0;
 $fieldset-margin: 0;
 
 
 $form-verticalSpacing: spacing("single") + spacing("third");
 $form-margin: 0 0 spacing("single");
 
-$formField-maxWidth: none;
 $formField-margin: 0 0 $form-verticalSpacing;
 
 $form-label-small-fontSize: remCalc(10px);
@@ -121,26 +93,15 @@ $select-backgroundImage: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http
 $select-backgroundPosition: right (spacing("quarter") + spacing("eighth")) top spacing("third") + spacing("eighth");
 
 
-$f-dropdown-max-width: 200px;
-$f-dropdown-height: auto;
-$f-dropdown-list-style: none;
 
-$modal-width--large: 1280px;
-$reveal-default-width: 900px;
 $reveal-modal-paddingHorizontal: spacing("single") * 1.5;
 $reveal-modal-paddingVertical: spacing("single") * 1.5;
 $reveal-modal-padding: $reveal-modal-paddingVertical $reveal-modal-paddingHorizontal;
-$reveal-box-shadow: none;
 $reveal-close-top: $spacing-single * 0.7;
 $reveal-close-side: $spacing-single * 0.5;
-$reveal-close-weight: normal;
-$reveal-radius: 0;
-$reveal-border-style: solid;
-$reveal-border-width: 0;
 
 $alert-font-bodySize: remCalc(stencilNumber("fontSize-root", "px") + 2px);
 $alert-modal-bgColor: stencilColor("alert-backgroundColor") !important;
-$alert-modal-borderRadius: 4px;
 
 $table-width: 100%;
 $table-numericData-textAlign: right;
@@ -154,20 +115,15 @@ $tabs-bottom-border: 1px solid stencilColor("container-border-global-color-base"
 $tabs-margin: 0;
 
 $tab-display: block;
-$tab-margin: 0;
 $tab-title-border: 1px solid stencilColor("body-bg");
-$tab-title-border-bottom-offset: -1px;
 $tab-navigation-display: block;
-$tab-navigation-container-padding: 0;
 
 $tabs-content-padding: spacing("single") 0;
 
 $tab-active-border: 1px solid stencilColor("container-border-global-color-base");
-$tab-title-text-decoration: none;
 
 // Icons
 // Icon size and alignment.
-$icon-size: 16px;
 
 // Checkbox and radio
 // Box and pip sizes, borders and colours of custom checkboxes and radios, plus input addons.
@@ -183,8 +139,6 @@ $checkRadio-label-spacing: spacing("single") + spacing("quarter");
 
 $check-pip-color: rgba(stencilColor("checkRadio-color"), 0.999);
 
-$radio-radius: 50%;
-$radio-pipInset: 3px;
 
 $form-inlineMessage-margin: spacing("quarter") 0 (-(spacing("third")));
 $form-success-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z' fill='#{rgba(stencilColor("color-success"), 0.999)}' /%3E%3C/svg%3E");
@@ -196,31 +150,20 @@ $form-error-icon-left: remCalc(-2px);
 $form-error-icon-marginRight: remCalc(1px);
 $form-error-icon-top: remCalc(3px);
 $form-error-icon-width: remCalc(14px);
-$form-inlineMessage-backgroundSize: 100%;
 
 
 // Navigation lists
 // Nav bar and nav list link colours, font size and the close icon.
 
-$navList-action-close-transition: opacity 0.3s ease;
-$navList-action-close-iconSize: 13px;
 
 // Cards
 // Card margin, figcaption, quick-view button colours, text colour and body padding.
-$card-figcaption-textAlign: center;
 $card-figcaption-button-background: rgba(stencilColor("card-figcaption-button-background"), 0.9);
 $card-body-padding: spacing("half") 0 0;
 
 // Loading overlay
 // Overlay background, fade transition and the spinner size, border and animation.
-$loadingOverlay-transitionProperty: all;
-$loadingOverlay-transitionSpeed: 250ms;
-$loadingOverlay-transitionEase: ease-out;
-$loadingOverlay-spinner-size: 40px;
-$loadingOverlay-spinner-borderWidth: 2px;
 $loadingOverlay-spinner-borderColor: stencilColor("spinner-borderColor-light") stencilColor("spinner-borderColor-light") stencilColor("spinner-borderColor-dark") stencilColor("spinner-borderColor-dark");
-$loadingOverlay-spinner-duration: 500ms;
-$loadingOverlay-spinner-easing: cubic-bezier(0.69, 0.31, 0.56, 0.83);
 
 // Action bar
 // Spacing and alignment of the bar of sort/filter controls above listings.
@@ -230,9 +173,6 @@ $actionBar-form-field-border: $input-border-width $input-border-style stencilCol
 // Brand link colours and the product option list borders, disabled and strike-through styling.
 
 $productOptions-list-border: 1px solid stencilColor("input-border-color");
-$productOptions-disable-opacity: 0.3;
-$productOptions-disable-background-color: #ddd;
-$productOptions-strikethrough-color: #000;
 
 // Tags
 // Size, colours and padding of product tags.
@@ -240,7 +180,6 @@ $tag-padding: $spacing-quarter $spacing-third;
 
 // Facet labels
 // Colours and font of faceted search labels.
-$facetLabel-borderRadius: 4px;
 
 // Faceted search
 // Filter panel borders and spacing.
@@ -248,10 +187,8 @@ $facetedSearch-toggle-verticalSpacing: spacing("single") + spacing("third");
 
 // Main navigation
 // Borders, sub-menu size, highlight colours and the more-icon of the page navigation.
-$navPage-subMenu-horizontal-height: auto;
 $navPage-subMenu-horizontal-width: rem-calc(215px);
 
-$navPages-action-moreIcon-borderColor: #d6cdc0;
 
 // User navigation
 // Colours of the account / cart bar links.

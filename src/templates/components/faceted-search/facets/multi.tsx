@@ -45,7 +45,7 @@ export default (_props: PartialProps) => (
                                             test={$pointer("../show_product_counts")}
                                             $then={() => <span>({item.count})</span>}
                                         />{" "}
-                                        <span className="navList-action-close float-right inline-block rounded-[100%] bg-(--config-container-fill-dark) p-(--sass-spacing-sixth) leading-[0] opacity-0 [visibility:hidden] [transition:var(--sass-navList-action-close-transition)] [&_.icon]:size-(--sass-navList-action-close-iconSize) [&_.icon]:fill-(--config-color-textLink) [[class~=navList-action][class~=is-selected]:hover_&]:opacity-100 [[class~=navList-action][class~=is-selected]:hover_&]:[visibility:visible]" aria-hidden="true">
+                                        <span className="navList-action-close float-right inline-block rounded-[100%] bg-(--config-container-fill-dark) p-(--sass-spacing-sixth) leading-[0] opacity-0 [visibility:hidden] [transition:opacity_0.3s_ease] [&_.icon]:size-[13px] [&_.icon]:fill-(--config-color-textLink) [[class~=navList-action][class~=is-selected]:hover_&]:opacity-100 [[class~=navList-action][class~=is-selected]:hover_&]:[visibility:visible]" aria-hidden="true">
                                             <Icon tag="svg">
                                                 <use href="#icon-close" />
                                             </Icon>
