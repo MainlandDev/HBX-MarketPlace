@@ -2,7 +2,6 @@
  * Quarantine: the rules that could not become utilities, or could not be verified as utilities, yet. Isolated here so the rest of _tailwind.scss
  * is only converted-or-structural. Moved verbatim, in the same order, at the same point of the cascade: the compiled theme CSS is unchanged.
  * Reasons per rule are in the comments below and in docs/design/compat-verdicts.md; the route/state test status is in docs/design/difficult-for-now.md.
- * Do not reorder: `.tab` and `.tab-title` appear twice on purpose (the element rules sit between them).
  */
 
 @layer components {
@@ -84,66 +83,109 @@
         @apply p-(--sass-fieldset-padding);
     }
 
-    /* Tabs. Stays: the merchant inline-tabs widget on the home page is injected markup, and the store styles it as well; as body-variant utilities it measured 188px wide, not 147px (round 5, reverted) */
+    /* Tabs. Stays: the merchant inline-tabs widget on the home page is injected markup, and the store styles it as well; as body-variant utilities it measured 188px wide, not 147px (round 5, reverted).
+       Plain CSS with the values written out. Breakpoints are literals: small 551px, medium 801px, large 1261px. */
     .tabs {
-        @apply m-(--sass-tabs-margin);
-        /* no utility takes a variable for this */
-        border-bottom: var(--sass-tabs-bottom-border);
+        margin: 0;
+        border-bottom: 1px solid var(--config-container-border-global-color-base);
     }
 
     .tabs::before,
-    .tabs::after {
-        @apply content-['_'] [display:table];
+    .tabs::after,
+    .tabs-contents::before,
+    .tabs-contents::after {
+        content: " ";
+        display: table;
     }
 
-    .tabs::after {
-        @apply clear-both;
+    .tabs::after,
+    .tabs-contents::after {
+        clear: both;
     }
 
     .tab {
-        @apply relative list-none m-(--sass-tab-margin) p-(--sass-tab-navigation-container-padding);
+        position: relative;
+        float: none;
+        display: block;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        border-top: 1px solid var(--config-container-border-global-color-base);
         border-bottom: var(--config-body-bg);
-        display: var(--sass-tab-display);
+    }
+
+    .tab.is-active {
+        border-left-color: var(--config-body-bg);
+        border-right-color: var(--config-body-bg);
     }
 
     .tab-title {
-        @apply text-(color:--config-color-textSecondary) text-(length:--config-fontSize-smaller) py-(--sass-spacing-half) px-[calc(var(--sass-spacing-half)*2)];
-        display: var(--sass-tab-navigation-display);
+        display: block;
+        padding: var(--sass-spacing-half-quarter) 0;
+        text-align: center;
+        text-decoration: none;
+        color: var(--config-color-textSecondary);
+        font-size: var(--config-fontSize-smaller);
     }
 
     .tab-title:hover {
-        @apply text-(color:--config-color-textBase);
+        color: var(--config-color-textBase);
     }
 
     .tab.is-active .tab-title {
-        @apply text-(color:--config-color-textBase) font-bold;
+        color: var(--config-color-textBase);
+        font-weight: 700;
     }
 
     .tabs-contents {
-        @apply mb-(--sass-spacing-single);
-    }
-
-    .tabs-contents::before,
-    .tabs-contents::after {
-        @apply content-['_'] [display:table];
-    }
-
-    .tabs-contents::after {
-        @apply clear-both;
+        margin-bottom: var(--sass-spacing-single);
     }
 
     .tab-content {
-        @apply [display:none] p-(--sass-tabs-content-padding);
+        display: none;
+        padding: var(--sass-spacing-single) 0;
     }
 
     .tab-content.is-active {
-        @apply [display:block];
+        display: block;
     }
 
     .no-js .tab-content {
-        @apply [display:block] float-none;
+        display: block;
+        float: none;
     }
 
+    @media (min-width: 551px) {
+        .tab.is-active {
+            margin-bottom: -1px;
+        }
+
+        .tab-title {
+            text-align: left;
+        }
+    }
+
+    @media (min-width: 801px) {
+        .tab {
+            float: left;
+            border-top-color: var(--config-body-bg);
+        }
+
+        .tab.is-active {
+            border: 1px solid var(--config-container-border-global-color-base);
+            border-bottom: 1px solid var(--config-body-bg);
+        }
+
+        .tab-title {
+            padding: var(--sass-spacing-half) var(--sass-spacing-single);
+        }
+    }
+
+    @media (min-width: 1261px) {
+        .tab-title {
+            padding: 0.78571rem 1.28571rem;
+        }
+    }
 
     /* Element rules that carry a pseudo-class. Stay in components: they beat single-class rules by specificity, so they cannot sit in the base layer (components beat base whatever the specificity, which would let `.tab-title` colour win over `a:hover`) */
     a:hover {
@@ -157,34 +199,6 @@
     button:active, button:focus {
         box-shadow: none;
         outline: none;
-    }
-
-    /* stays: second half of the merchant tabs widget rules above (.tab, .tab.is-active, .tab-title), kept after the element rules so the cascade order is unchanged */
-    .tab {
-        @apply float-none medium:float-left;
-        border-top: var(--sass-tab-active-border);
-    }
-
-    @media (min-width: 801px) {
-        .tab {
-            border-top-color: var(--config-body-bg);
-        }
-    }
-
-    .tab.is-active {
-        @apply border-l-(color:--config-body-bg) border-r-(color:--config-body-bg) small:mb-(--sass-tab-title-border-bottom-offset);
-    }
-
-    @media (min-width: 801px) {
-        .tab.is-active {
-            border: var(--sass-tab-active-border);
-            border-bottom: var(--sass-tab-title-border);
-        }
-    }
-
-    .tab-title {
-        @apply py-(--sass-spacing-half-quarter) px-0 text-center small:text-left medium:py-(--sass-spacing-half) medium:px-(--sass-spacing-single) large:py-[0.78571rem] large:px-[1.28571rem];
-        text-decoration: var(--sass-tab-title-text-decoration);
     }
 
     /* .form-inlineMessage (created by nod.js): converted, no rule here; it is a descendant-variant bundle on <body> in layout/base.tsx because nod.js can add only one class */
