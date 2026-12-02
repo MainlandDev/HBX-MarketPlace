@@ -42,7 +42,6 @@ $panel-padding: spacing("base") $container-padding-large $spacing-single;
 $panel-header-padding: $spacing-single $container-padding-large 0;
 
 $accordion-margin: 0 0 spacing("single");
-$accordion-navList-borderWidth: 1px;
 $accordion-navList-spacing: spacing("single") + spacing("third");
 
 $alert-padding-default-float: spacing("half") + spacing("quarter");
@@ -169,8 +168,6 @@ $form-inlineMessage-backgroundSize: 100%;
 // Navigation lists
 // Nav bar and nav list link colours, font size and the close icon.
 
-$navList-action-close-transition: opacity 0.3s ease;
-$navList-action-close-iconSize: 13px;
 
 // Cards
 // Card margin, figcaption, quick-view button colours, text colour and body padding.
@@ -206,7 +203,6 @@ $tag-padding: $spacing-quarter $spacing-third;
 
 // Facet labels
 // Colours and font of faceted search labels.
-$facetLabel-borderRadius: 4px;
 
 // Faceted search
 // Filter panel borders and spacing.
