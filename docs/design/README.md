@@ -13,7 +13,7 @@ The single design reference for the marketplace-hbx theme (replacement for onlin
 | `npm run design` | Check contrast, build the bible, lint it |
 | `npm run check-design-tokens` | Fail if any token pair misses WCAG AA (AAA is reported) |
 | `npm run build-bible` / `npm run check-bible` | Build / lint the document |
-| `npm run generate-bridge` / `npm run check-bridge` | Write / check `assets/scss/settings/global/_css-vars.scss` (SCSS variables as `--config-*` when set directly from `config.json`, otherwise `--sass-*`) |
+| `npm run generate-bridge` / `npm run check-bridge` | Write / check `assets/scss/settings/global/_css-vars.scss` (`--config-<key>` for each `config.json` key a source file reads, `--sass-*` for the SCSS variables that are calculated or shared) |
 | `npm run tw-diff -- before.json after.json` | Compare two computed-style snapshots (see `tailwind-playbook.md`) |
 | `npm run tw-inventory` / `-- --classes <partial>` | SCSS partials by size, classes defined and files still using them |
 | `npm run tw-helper -- "<root>"` | Print the in-page parity helper to run in Edge |
@@ -24,7 +24,7 @@ The single design reference for the marketplace-hbx theme (replacement for onlin
 
 - Colours: change the value in `config.json` (the `token-*` settings, or the existing setting a colour is linked to), then `npm run design`. A new colour needs a `configKey` (plus `darkConfigKey` if the dark theme differs) in `tokens.json` and matching settings in `config.json` and `schema.json`; give it literal `light` and `dark` values only as a recorded deviation. List new text/background combinations in `pairs` so they are contrast-checked.
 - Type, space, radius, motion: edit `tokens.json`, then `npm run design`. The font stack follows the `body-font` setting.
-- Variable names and utility syntax: `--config-*` is a value assigned directly from the theme config, `--sass-*` is derived or calculated, and every bound value is called with the literal variable (`p-(--sass-spacing-half)`, `bg-(--config-color-primary)`). There are no named shortcuts (`p-half`, `bg-primary`). See the bible, "Variable naming and utility syntax".
+- Variable names and utility syntax: `--config-X` means X is a key in `config.json` (one name per key), `--sass-*` is derived or calculated, and every bound value is called with the literal variable (`p-(--sass-spacing-half)`, `bg-(--config-color-primary)`). There are no named shortcuts (`p-half`, `bg-primary`). See the bible, "Variable naming and utility syntax".
 - Colours in bible text: write `{{token:brand}}` (light) or `{{token:bg.dark}}` in a section or in `bible.css` instead of a hex. The build resolves it from the token, so a `config.json` edit reaches the prose and samples. An unknown name fails the build. Each swatch lists the `config.json` key it reads.
 - Content: edit `docs/design/bible/sections/*.html` and list new sections in `docs/design/bible/manifest.json` (order is document order). A section starts with `<h2 id="...">` to appear in the contents.
 - Component entries are `<article class="component" data-kind="static|island">` and must contain `.no-js`, `.states`, `.a11y` and `.tokens-used` blocks (the lint enforces this).

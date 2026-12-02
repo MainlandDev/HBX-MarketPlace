@@ -1,5 +1,5 @@
 import {describe, expect, it} from "vitest";
-import {configName, isCurrent, onlyReferenced, renderBridge, scanConfigReads, scanMarkupSettings, scanReferences, scanSettingCalls, scanVariables, settingName} from "./bridge.mjs";
+import {configName, isCurrent, onlyReferenced, renderBridge, scanConfigReads, scanReferences, scanVariables} from "./bridge.mjs";
 
 const scan = (...texts) => scanVariables(texts.map((text, i) => ({path: `f${i}.scss`, text})));
 
@@ -78,66 +78,6 @@ describe("isCurrent", () => {
     it("still detects real changes and a missing file", () => {
         expect(isCurrent("a\nc\n", "a\nb\n")).toBe(false);
         expect(isCurrent("", "a\n")).toBe(false);
-    });
-});
-
-describe("scanSettingCalls", () => {
-    it("lists each stencil setting read directly in the SCSS once, with the function that reads it", () => {
-        const found = scanSettingCalls([
-            {path: "a.scss", text: '.a { color: stencilColor("optimizedCheckout-link-color"); font-family: stencilFontFamily("headings"); }\n// stencilColor("commented")\n'},
-            {path: "b.scss", text: '.b { color: stencilColor("optimizedCheckout-link-color"); content: stencilString("quote"); w: stencilNumber("gap", em); }'},
-        ]);
-        expect(found).toEqual([
-            {fn: "stencilColor", key: "optimizedCheckout-link-color"},
-            {fn: "stencilFontFamily", key: "headings"},
-            {fn: "stencilString", key: "quote"},
-            {fn: "stencilNumber", key: "gap"},
-        ]);
-    });
-
-    it("ignores image and boolean settings, which have no custom-property form", () => {
-        expect(scanSettingCalls([{path: "a.scss", text: 'a { b: stencilImage("x", 1); c: stencilBoolean("y"); }'}])).toEqual([]);
-    });
-});
-
-describe("renderBridge with settings", () => {
-    it("emits one --config-setting-<key> property per setting call", () => {
-        const out = renderBridge(["a"], [{fn: "stencilColor", key: "label-color"}]);
-        expect(out).toContain('@include bridge("config", "setting-label-color", stencilColor("label-color"));');
-        expect(out).toMatch(/@include bridge\("sass", "a", \$a\);[\s\S]*setting-label-color/);
-    });
-});
-
-describe("scanMarkupSettings", () => {
-    // A converted rule leaves the SCSS, so its setting would drop out of the bridge while the markup still reads it.
-    it("keeps a setting that markup reads as --config-setting-<key>, choosing the stencil function from the config value", () => {
-        const found = scanMarkupSettings(
-            [{path: "a.tsx", text: '<p className="text-(--config-setting-label-color) bg-(--config-setting-label-backgroundColor) text-(--config-setting-fontFamily-headings)">'}],
-            {"label-color": "#ffffff", "label-backgroundColor": "#ff0000", "fontFamily-headings": "Montserrat_700"},
-        );
-        expect(found).toEqual([
-            {fn: "stencilColor", key: "label-color"},
-            {fn: "stencilColor", key: "label-backgroundColor"},
-            {fn: "stencilString", key: "fontFamily-headings"},
-        ]);
-    });
-
-    it("ignores a key that is not in the config", () => {
-        expect(scanMarkupSettings([{path: "a.tsx", text: "text-(--config-setting-nope)"}], {})).toEqual([]);
-    });
-});
-
-describe("settingName", () => {
-    it("keeps the font family and weight of one setting key apart", () => {
-        expect(settingName("stencilColor", "label-color")).toBe("setting-label-color");
-        expect(settingName("stencilFontFamily", "headings-font")).toBe("setting-family-headings-font");
-        expect(settingName("stencilFontWeight", "headings-font")).toBe("setting-weight-headings-font");
-    });
-
-    it("renders both properties for a key that is read as family and as weight", () => {
-        const out = renderBridge([], [{fn: "stencilFontFamily", key: "h"}, {fn: "stencilFontWeight", key: "h"}]);
-        expect(out).toContain('bridge("config", "setting-family-h", stencilFontFamily("h"))');
-        expect(out).toContain('bridge("config", "setting-weight-h", stencilFontWeight("h"))');
     });
 });
 

@@ -61,7 +61,7 @@ describe("JS state class variants", () => {
 
 describe("merchant settings bridge", () => {
     it("exposes a stencil setting read directly in the SCSS as a custom property utilities can use", async () => {
-        const css = await compile(["text-(--config-setting-optimizedCheckout-link-color)"]);
-        expect(css).toContain("color: var(--config-setting-optimizedCheckout-link-color)");
+        const css = await compile(["text-(--config-optimizedCheckout-link-color)"]);
+        expect(css).toContain("color: var(--config-optimizedCheckout-link-color)");
     });
 });
