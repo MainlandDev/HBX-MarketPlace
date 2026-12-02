@@ -93,9 +93,6 @@ $select-backgroundImage: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http
 $select-backgroundPosition: right (spacing("quarter") + spacing("eighth")) top spacing("third") + spacing("eighth");
 
 
-$f-dropdown-max-width: 200px;
-$f-dropdown-height: auto;
-$f-dropdown-list-style: none;
 
 $modal-width--large: 1280px;
 $reveal-modal-paddingHorizontal: spacing("single") * 1.5;
@@ -103,11 +100,9 @@ $reveal-modal-paddingVertical: spacing("single") * 1.5;
 $reveal-modal-padding: $reveal-modal-paddingVertical $reveal-modal-paddingHorizontal;
 $reveal-close-top: $spacing-single * 0.7;
 $reveal-close-side: $spacing-single * 0.5;
-$reveal-close-weight: normal;
 
 $alert-font-bodySize: remCalc(stencilNumber("fontSize-root", "px") + 2px);
 $alert-modal-bgColor: stencilColor("alert-backgroundColor") !important;
-$alert-modal-borderRadius: 4px;
 
 $table-width: 100%;
 $table-numericData-textAlign: right;
@@ -203,7 +198,6 @@ $facetedSearch-toggle-verticalSpacing: spacing("single") + spacing("third");
 
 // Main navigation
 // Borders, sub-menu size, highlight colours and the more-icon of the page navigation.
-$navPage-subMenu-horizontal-height: auto;
 $navPage-subMenu-horizontal-width: rem-calc(215px);
 
 $navPages-action-moreIcon-borderColor: #d6cdc0;
