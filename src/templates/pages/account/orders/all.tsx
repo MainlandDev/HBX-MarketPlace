@@ -27,7 +27,7 @@ export default () => (
                                 rvalue={$number(0)}
                                 $then={() => (
                                     <>
-                                        <AlertBox className="alertBox--storeCredit rounded-[4px] text-(--config-setting-alert-color)">
+                                        <AlertBox className="alertBox--storeCredit rounded-[4px] text-(--config-alert-color)">
                                             {$unescaped(
                                                 $lang($string("common.store_credit"), {store_credit: $pointer("customer.store_credit.formatted")}),
                                             )}

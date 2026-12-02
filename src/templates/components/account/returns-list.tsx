@@ -46,7 +46,7 @@ export default (_props: PartialProps) => (
                                         operator={$string("===")}
                                         rvalue={$string("ReturnStatusPending")}
                                         $then={() => (
-                                            <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-setting-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-setting-label-color)">
+                                            <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-label-color)">
                                                 <$Lang keyName={$string("account.returns.status.pending")} />
                                             </h6>
                                         )}
@@ -56,7 +56,7 @@ export default (_props: PartialProps) => (
                                                 operator: $string("==="),
                                                 rvalue: $string("ReturnStatusReceived"),
                                                 $then: () => (
-                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-setting-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-setting-label-color)">
+                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-label-color)">
                                                         <$Lang keyName={$string("account.returns.status.received")} />
                                                     </h6>
                                                 ),
@@ -66,7 +66,7 @@ export default (_props: PartialProps) => (
                                                 operator: $string("==="),
                                                 rvalue: $string("ReturnStatusAuthorized"),
                                                 $then: () => (
-                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-setting-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-setting-label-color)">
+                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-label-color)">
                                                         <$Lang keyName={$string("account.returns.status.authorized")} />
                                                     </h6>
                                                 ),
@@ -76,7 +76,7 @@ export default (_props: PartialProps) => (
                                                 operator: $string("==="),
                                                 rvalue: $string("ReturnStatusRepaired"),
                                                 $then: () => (
-                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-setting-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-setting-label-color)">
+                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-label-color)">
                                                         <$Lang keyName={$string("account.returns.status.repaired")} />
                                                     </h6>
                                                 ),
@@ -86,7 +86,7 @@ export default (_props: PartialProps) => (
                                                 operator: $string("==="),
                                                 rvalue: $string("ReturnStatusRefunded"),
                                                 $then: () => (
-                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-setting-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-setting-label-color)">
+                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-label-color)">
                                                         <$Lang keyName={$string("account.returns.status.refunded")} />
                                                     </h6>
                                                 ),
@@ -96,7 +96,7 @@ export default (_props: PartialProps) => (
                                                 operator: $string("==="),
                                                 rvalue: $string("ReturnStatusRejected"),
                                                 $then: () => (
-                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-setting-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-setting-label-color)">
+                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-label-color)">
                                                         <$Lang keyName={$string("account.returns.status.rejected")} />
                                                     </h6>
                                                 ),
@@ -106,7 +106,7 @@ export default (_props: PartialProps) => (
                                                 operator: $string("==="),
                                                 rvalue: $string("ReturnStatusCancelled"),
                                                 $then: () => (
-                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-setting-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-setting-label-color)">
+                                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-label-color)">
                                                         <$Lang keyName={$string("account.returns.status.cancelled")} />
                                                     </h6>
                                                 ),

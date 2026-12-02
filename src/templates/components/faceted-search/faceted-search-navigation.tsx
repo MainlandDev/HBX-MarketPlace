@@ -10,7 +10,7 @@ export default (_props: PartialProps) => (
             $then={() => (
                 <button
                     type="button"
-                    className="accordion-navigation toggleLink [:where(&)]:cursor-pointer [:where(&)]:border-y [:where(&)]:border-x-0 [:where(&)]:border-solid [:where(&)]:border-(--config-container-border-global-color-base) [:where(&)]:mb-0 text-(--config-setting-color-textSecondary) hover:text-(--config-setting-color-textSecondary--hover) relative flex w-full flex-row items-center justify-between pr-[1rem] no-underline medium:mb-(--sass-spacing-half) medium:border-0 medium:p-0 medium:[background-position:right_0_top_50%]"
+                    className="accordion-navigation toggleLink [:where(&)]:cursor-pointer [:where(&)]:border-y [:where(&)]:border-x-0 [:where(&)]:border-solid [:where(&)]:border-(--config-container-border-global-color-base) [:where(&)]:mb-0 text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover) relative flex w-full flex-row items-center justify-between pr-[1rem] no-underline medium:mb-(--sass-spacing-half) medium:border-0 medium:p-0 medium:[background-position:right_0_top_50%]"
                     data-collapsible={`#facetedSearch-content--${$dashcase($pointer("facet"))}`}
                     aria-label={$lang($string("search.faceted.toggleSection"), {title: $pointer("title")})}
                 >
@@ -29,7 +29,7 @@ export default (_props: PartialProps) => (
             $else={() => (
                 <button
                     type="button"
-                    className="accordion-navigation toggleLink [:where(&)]:cursor-pointer [:where(&)]:border-y [:where(&)]:border-x-0 [:where(&)]:border-solid [:where(&)]:border-(--config-container-border-global-color-base) [:where(&)]:mb-0 text-(--config-setting-color-textSecondary) hover:text-(--config-setting-color-textSecondary--hover) relative flex w-full flex-row items-center justify-between pr-[1rem] no-underline medium:mb-(--sass-spacing-half) medium:border-0 medium:p-0 medium:[background-position:right_0_top_50%] is-open"
+                    className="accordion-navigation toggleLink [:where(&)]:cursor-pointer [:where(&)]:border-y [:where(&)]:border-x-0 [:where(&)]:border-solid [:where(&)]:border-(--config-container-border-global-color-base) [:where(&)]:mb-0 text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover) relative flex w-full flex-row items-center justify-between pr-[1rem] no-underline medium:mb-(--sass-spacing-half) medium:border-0 medium:p-0 medium:[background-position:right_0_top_50%] is-open"
                     data-collapsible={`#facetedSearch-content--${$dashcase($pointer("facet"))}`}
                     aria-label={$lang($string("search.faceted.toggleSection"), {title: $pointer("title")})}
                 >
@@ -49,7 +49,7 @@ export default (_props: PartialProps) => (
         <$If
             test={$pointer("selected")}
             $then={() => (
-                <a href={$pointer("remove_url")} className="facetedSearch-clearLink absolute top-1/2 right-[40px] [transform:translateY(-50%)] text-(--config-setting-color-textSecondary) hover:text-(--config-setting-color-textSecondary--hover) medium:top-[3px] medium:right-[20px] medium:[transform:none]" data-faceted-search-facet={""}>
+                <a href={$pointer("remove_url")} className="facetedSearch-clearLink absolute top-1/2 right-[40px] [transform:translateY(-50%)] text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover) medium:top-[3px] medium:right-[20px] medium:[transform:none]" data-faceted-search-facet={""}>
                     <$Lang keyName={$string("search.faceted.clear")} />
                 </a>
             )}

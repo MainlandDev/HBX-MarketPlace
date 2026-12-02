@@ -213,7 +213,9 @@ describe("renderBridge with config reads", () => {
         expect(() => renderBridge(["color-primary"], [read], new Set(["color-primary"]), defs("other"))).toThrow(/color-primary/);
     });
 
-    it("fails when a derived variable has the name of a config key", () => {
-        expect(() => renderBridge(["color-primary"], [read], new Set(), new Map())).toThrow(/color-primary/);
+    it("keeps a derived variable that shares a name with a key: it is --sass-<name>, the read is --config-<name>", () => {
+        const out = renderBridge(["color-primary"], [read], new Set(), new Map());
+        expect(out).toContain('@include bridge("sass", "color-primary", $color-primary);');
+        expect(out).toContain('@include bridge("config", "color-primary", stencilColor("color-primary"));');
     });
 });

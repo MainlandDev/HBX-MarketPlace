@@ -14,7 +14,7 @@
     @return $value;
 }
 
-@function remCalc($values, $base-value: $fontSize-root) {
+@function remCalc($values, $base-value: stencilNumber("fontSize-root")) {
 
     $max: length($values);
 

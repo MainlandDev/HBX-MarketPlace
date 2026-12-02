@@ -185,7 +185,7 @@ export default () => {
                                                 test={order.order_instructions}
                                                 $then={() => (
                                                     <>
-                                                        <dt className="order-payments-description mt-(--sass-spacing-single) font-normal text-(--config-setting-color-primary)">
+                                                        <dt className="order-payments-description mt-(--sass-spacing-single) font-normal text-(--config-color-primary)">
                                                             <$Lang keyName={$string("account.orders.details.how_to_pay")} />
                                                         </dt>
                                                         <dd className="order-payments-value order-payments-value--long">{$nl2br(order.order_instructions)}</dd>

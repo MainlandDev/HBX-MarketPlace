@@ -96,7 +96,7 @@ export default (_props: PartialProps) => {
                 )}
             />
 
-            <AlertBox className="productAttributes-message rounded-[4px] text-(--config-setting-alert-color)" variant="error" style={{display: "none"}}>
+            <AlertBox className="productAttributes-message rounded-[4px] text-(--config-alert-color)" variant="error" style={{display: "none"}}>
                 <AlertColumn className="[&_.icon]:size-[25px] [&_svg]:fill-(--config-color-error)" part="icon">
                     <Icon glyph="ic-error" tag="icon" aria-hidden="true">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
@@ -126,7 +126,7 @@ export default (_props: PartialProps) => {
                 <$If
                     test={$pointer("with_wallet_buttons")}
                     $then={() => (
-                        <div className="add-to-cart-wallet-buttons mt-(--sass-spacing-half) [&_div[data-smart-button-container-id]]:mt-[6px] [&_div[data-smart-button-container-id]]:leading-[0] [&_div[data-smart-button-container-id]_button]:w-full [&_div[data-smart-button-container-id]_div]:w-full [&_button.show-more-button]:mt-(--sass-spacing-quarter) [&_button.show-more-button]:w-full [&_button.show-more-button]:py-(--sass-spacing-quarter) [&_button.show-more-button]:px-0 [&_button.show-more-button]:text-center [&_button.show-more-button]:align-middle [&_button.show-more-button]:text-(--config-color-textSecondary) [&_button.show-more-button]:underline [&_button.show-more-button]:[display:block] [&_button.show-more-button]:hover:text-(--config-setting-color-textSecondary--hover)" data-add-to-cart-wallet-buttons={""}>
+                        <div className="add-to-cart-wallet-buttons mt-(--sass-spacing-half) [&_div[data-smart-button-container-id]]:mt-[6px] [&_div[data-smart-button-container-id]]:leading-[0] [&_div[data-smart-button-container-id]_button]:w-full [&_div[data-smart-button-container-id]_div]:w-full [&_button.show-more-button]:mt-(--sass-spacing-quarter) [&_button.show-more-button]:w-full [&_button.show-more-button]:py-(--sass-spacing-quarter) [&_button.show-more-button]:px-0 [&_button.show-more-button]:text-center [&_button.show-more-button]:align-middle [&_button.show-more-button]:text-(--config-color-textSecondary) [&_button.show-more-button]:underline [&_button.show-more-button]:[display:block] [&_button.show-more-button]:hover:text-(--config-color-textSecondary--hover)" data-add-to-cart-wallet-buttons={""}>
                             <WalletButtons />
                         </div>
                     )}

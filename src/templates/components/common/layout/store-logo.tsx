@@ -3,7 +3,7 @@ import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
 import {$getImageSrcset1x2x, $If, $pointer, $string, $raw} from "@mainlanddev/hbx-bigcommerce";
 
 export default (_props: PartialProps) => (
-    <a href={$pointer("urls.home")} className="header-logo__link relative z-(--sass-zIndex-low) mx-auto flex h-[inherit] w-[70%] items-center justify-center text-(--config-storeName-color) no-underline hover:text-(--config-color-textBase-hover) active:text-(--config-color-textBase-active) medium:[display:inline-flex] medium:w-auto medium:border-b-0 medium:bg-none medium:p-0" data-header-logo-link={""}>
+    <a href={$pointer("urls.home")} className="header-logo__link relative z-(--sass-zIndex-low) mx-auto flex h-[inherit] w-[70%] items-center justify-center text-(--config-storeName-color) no-underline hover:text-(--config-color-textBase--hover) active:text-(--config-color-textBase--active) medium:[display:inline-flex] medium:w-auto medium:border-b-0 medium:bg-none medium:p-0" data-header-logo-link={""}>
         <$If
             test={$pointer("settings.store_logo.image")}
             $then={() => (
@@ -33,7 +33,7 @@ export default (_props: PartialProps) => (
                 />
             )}
             $else={() => (
-                <span className="header-logo-text [display:block] mx-auto overflow-hidden text-ellipsis whitespace-nowrap uppercase tracking-[2px] [font-family:var(--sass-fontFamily-headings)] text-[length:var(--sass-fontSize-logo-small)] font-normal small:text-[length:var(--sass-fontSize-logo-medium)] medium:[display:inline] medium:max-w-none medium:overflow-auto medium:whitespace-normal medium:px-[10px] medium:text-[length:var(--config-fontSize-logo-large)]">{$pointer("settings.store_logo.title")}</span>
+                <span className="header-logo-text [display:block] mx-auto overflow-hidden text-ellipsis whitespace-nowrap uppercase tracking-[2px] [font-family:var(--sass-fontFamily-headings)] text-[length:var(--sass-fontSize-logo-small)] font-normal small:text-[length:var(--sass-fontSize-logo-medium)] medium:[display:inline] medium:max-w-none medium:overflow-auto medium:whitespace-normal medium:px-[10px] medium:text-[length:var(--config-logo_fontSize)]">{$pointer("settings.store_logo.title")}</span>
             )}
         />
     </a>

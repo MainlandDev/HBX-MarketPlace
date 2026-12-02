@@ -49,13 +49,13 @@
     --color-warning: var(--config-color-warning);
     --color-warningLight: var(--config-color-warningLight);
     --color-textBase: var(--config-color-textBase);
-    --color-textBase-hover: var(--config-color-textBase-hover);
-    --color-textBase-active: var(--config-color-textBase-active);
+    --color-textBase-hover: var(--config-color-textBase--hover);
+    --color-textBase-active: var(--config-color-textBase--active);
     --color-textSecondary: var(--config-color-textSecondary);
-    --color-textSecondary-hover: var(--config-color-textSecondary-hover);
+    --color-textSecondary-hover: var(--config-color-textSecondary--hover);
     --color-textSecondary-active: var(--sass-color-textSecondary-active);
     --color-textLink: var(--config-color-textLink);
-    --color-textLink-hover: var(--config-color-textLink-hover);
+    --color-textLink-hover: var(--config-color-textLink--hover);
 }
 
 // =============================================================================

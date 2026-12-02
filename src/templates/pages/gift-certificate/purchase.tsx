@@ -193,7 +193,7 @@ export default () => (
                                             <$Lang keyName={$string("common.required")} />
                                         </small>
                                     </FormLabel>
-                                    <FormField className="form-field-group rounded-[4px] border border-(--config-setting-input-border-color) p-(--sass-spacing-single)">
+                                    <FormField className="form-field-group rounded-[4px] border border-(--config-input-border-color) p-(--sass-spacing-single)">
                                         <$Each
                                             list={$pointer<Theme[]>("forms.gift_certificate.themes")}
                                             $then={(theme) => (

@@ -82,7 +82,7 @@ export default (_props: PartialProps) => {
                         <>
                             <a
                                 href={`${product.url}${$If({test: isAjax, $then: () => "#write_review"})}`}
-                                className="productView-reviewLink productView-reviewLink--new ml-(--sass-spacing-quarter) inline-block p-0 align-middle text-(--config-setting-button--primary-backgroundColorHover) underline hover:text-(--config-color-textBase)"
+                                className="productView-reviewLink productView-reviewLink--new ml-(--sass-spacing-quarter) inline-block p-0 align-middle text-(--config-button--primary-backgroundColorHover) underline hover:text-(--config-color-textBase)"
                                 dangerouslyInlineAttributes={{
                                     attributes: `${$Unless({test: isAjax, $then: () => $raw('data-reveal-id="modal-review-form"')})}`,
                                 }}

@@ -41,13 +41,13 @@ export default (_props: PartialProps) => (
                     }
                 />
                 <div
-                    className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-setting-navPages-subMenu-backgroundColor) medium:px-(--sass-spacing-single) medium:pt-(--sass-spacing-single) medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:left-0 medium:is-open:w-full"
+                    className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-(--sass-spacing-single) medium:pt-(--sass-spacing-single) medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:left-0 medium:is-open:w-full"
                     id={`navPages-${$pointer("id")}`}
                     aria-hidden="true"
                     tabIndex={-1}
                 >
                     <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-(--sass-layout-widthMax) medium:flow-root medium:p-0">
-                        <li className="navPage-subMenu-item py-(--sass-spacing-half) medium:float-left medium:m-0 medium:w-1/4 medium:px-[0.75rem] medium:py-0 medium:[&>a]:mb-(--sass-spacing-half-quarter) medium:[&>a]:border-b medium:[&>a]:border-(--config-setting-navPages-subMenu-separatorColor) medium:[&_a]:w-full medium:[&_a]:normal-case">
+                        <li className="navPage-subMenu-item py-(--sass-spacing-half) medium:float-left medium:m-0 medium:w-1/4 medium:px-[0.75rem] medium:py-0 medium:[&>a]:mb-(--sass-spacing-half-quarter) medium:[&>a]:border-b medium:[&>a]:border-(--config-navPages-subMenu-separatorColor) medium:[&_a]:w-full medium:[&_a]:normal-case">
                             {navLink("sub", false, {href: $pointer("url"), "aria-label": $lang($string("category.view_all.name"), {category: $pointer("name")})}, (
                                 <$Lang keyName={$string("category.view_all.name")} category={$pointer("name")} />
                             ))}
@@ -55,7 +55,7 @@ export default (_props: PartialProps) => (
                         <$Each
                             list={$pointer<NavChild[]>("children")}
                             $then={(child) => (
-                                <li className="navPage-subMenu-item py-(--sass-spacing-half) medium:float-left medium:m-0 medium:w-1/4 medium:px-[0.75rem] medium:py-0 medium:[&>a]:mb-(--sass-spacing-half-quarter) medium:[&>a]:border-b medium:[&>a]:border-(--config-setting-navPages-subMenu-separatorColor) medium:[&_a]:w-full medium:[&_a]:normal-case">
+                                <li className="navPage-subMenu-item py-(--sass-spacing-half) medium:float-left medium:m-0 medium:w-1/4 medium:px-[0.75rem] medium:py-0 medium:[&>a]:mb-(--sass-spacing-half-quarter) medium:[&>a]:border-b medium:[&>a]:border-(--config-navPages-subMenu-separatorColor) medium:[&_a]:w-full medium:[&_a]:normal-case">
                                     <$If
                                         test={child.children}
                                         $then={() => (
@@ -96,7 +96,7 @@ export default (_props: PartialProps) => (
                                                     }
                                                 />
                                                 <ul
-                                                    className="navPage-childList [display:none] is-open:[display:block] my-(--sass-spacing-quarter) ml-(--sass-spacing-double) mr-(--sass-spacing-half) border-l border-(--config-navPage-borderColor) pl-(--sass-spacing-half) medium:[display:block] medium:m-0 medium:border-0 medium:p-0"
+                                                    className="navPage-childList [display:none] is-open:[display:block] my-(--sass-spacing-quarter) ml-(--sass-spacing-double) mr-(--sass-spacing-half) border-l border-(--config-navPages-subMenu-separatorColor) pl-(--sass-spacing-half) medium:[display:block] medium:m-0 medium:border-0 medium:p-0"
                                                     id={`navPages-${child.id}`}
                                                 >
                                                     <$Each

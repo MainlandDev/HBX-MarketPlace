@@ -12,7 +12,7 @@ interface Coupon {
 export default (_props: PartialProps) => (
     <div className="cart-coupons w-full pb-(--sass-spacing-base) border-b border-(--config-container-border-global-color-base) small:float-right small:w-[75%] medium:w-[58.3333%] large:w-[41.6667%]">
         <div className="cart-coupon-trigger">
-            <a href="#" className="cart-coupon-link inline-flex items-center font-normal no-underline text-(--config-setting-optimizedCheckout-link-color) hover:underline hover:text-(--config-setting-optimizedCheckout-link-color)" data-coupon-trigger={""}>
+            <a href="#" className="cart-coupon-link inline-flex items-center font-normal no-underline text-(--config-optimizedCheckout-link-color) hover:underline hover:text-(--config-optimizedCheckout-link-color)" data-coupon-trigger={""}>
                 <$Lang keyName={$string("cart.coupons.apply_coupon_code")} />
             </a>
         </div>
@@ -46,7 +46,7 @@ export default (_props: PartialProps) => (
                         <$Each
                             list={$pointer<Coupon[]>("cart.coupons")}
                             $then={(coupon) => (
-                                <li className="cart-coupon-item inline-flex max-w-full items-center gap-[0.5rem] rounded-[3px] border border-(color:--config-setting-color-coupon-pill-border) bg-(--config-setting-color-coupon-pill-background) p-[0.5rem] text-(--config-setting-color-coupon-pill-text) [&_svg]:fill-(--config-setting-icon-color)">
+                                <li className="cart-coupon-item inline-flex max-w-full items-center gap-[0.5rem] rounded-[3px] border border-(color:--config-color-coupon-pill-border) bg-(--config-color-coupon-pill-background) p-[0.5rem] text-(--config-color-coupon-pill-text) [&_svg]:fill-(--config-icon-color)">
                                     <Icon aria-hidden="true">
                                         <svg>
                                             <use href="#icon-promotions" />

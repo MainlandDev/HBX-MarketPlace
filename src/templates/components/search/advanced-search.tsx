@@ -69,7 +69,7 @@ export default (_props: PartialProps) => (
                             <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)">
                                 <$Lang keyName={$string("forms.search.categories")} />
                             </FormLabel>
-                            <div className="form-field-group rounded-[4px] border border-(--config-setting-input-border-color) p-(--sass-spacing-single)" data-search-category-tree={""}></div>
+                            <div className="form-field-group rounded-[4px] border border-(--config-input-border-color) p-(--sass-spacing-single)" data-search-category-tree={""}></div>
                         </FormField>
                         <FormField>
                             <FormCheck

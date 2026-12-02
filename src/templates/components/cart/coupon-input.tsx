@@ -7,7 +7,7 @@ export default (_props: PartialProps) => (
     <>
         <div className="cart-total-value">
             <button
-                className="coupon-code-add p-0 text-(--config-color-textSecondary) underline [transition:color_0.15s_ease] hover:text-(--config-setting-color-textSecondary--hover)"
+                className="coupon-code-add p-0 text-(--config-color-textSecondary) underline [transition:color_0.15s_ease] hover:text-(--config-color-textSecondary--hover)"
                 aria-label={$lang($string("cart.coupons.add_coupon"))}
                 aria-controls="add-coupon"
                 aria-expanded="false"
@@ -16,7 +16,7 @@ export default (_props: PartialProps) => (
             </button>
 
             <button
-                className="coupon-code-cancel italic p-0 text-(--config-color-textSecondary) underline [transition:color_0.15s_ease] hover:text-(--config-setting-color-textSecondary--hover)"
+                className="coupon-code-cancel italic p-0 text-(--config-color-textSecondary) underline [transition:color_0.15s_ease] hover:text-(--config-color-textSecondary--hover)"
                 style={{display: "none"}}
                 aria-label={$lang($string("cart.coupons.add_coupon"))}
                 aria-controls="add-coupon"
