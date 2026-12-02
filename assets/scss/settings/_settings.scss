@@ -2,7 +2,7 @@
 // COMPONENT SETTINGS
 // =============================================================================
 // Carousel, Foundation and Stencil component variables, one declaration each. Loaded last: _settings-global.scss (theme values) and _settings-maps.scss (lookup maps and functions) come first.
-// The bridge (npm run generate-bridge) re-emits the variables the markup reads as --config-* and --sass-* custom properties; the rest feed those values.
+// Only calculated or shared values are declared here. The bridge (npm run generate-bridge) re-emits the ones the markup reads as --sass-* custom properties, and emits every config.json key the markup reads as --config-<key> without a declaration. A value used in one place is written at that place.
 
 // Carousel (slick)
 // Arrow and dot colours, play/pause button colours and arrow offsets of the hero and product carousels.
