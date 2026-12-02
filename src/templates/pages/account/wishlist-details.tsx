@@ -51,7 +51,7 @@ export default () => (
                     <$If
                         test={$pointer("wishlist.items")}
                         $then={() => (
-                            <div className="rounded-(--sass-radius-card) border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)]">
+                            <div className="rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                                 <AccountWishlistItemList show_remove={$pointer("wishlist.is_editable")} />
                             </div>
                         )}

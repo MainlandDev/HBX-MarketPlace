@@ -10,9 +10,7 @@ The single design reference for the marketplace-hbx theme (replacement for onlin
 
 | Command | What it does |
 | --- | --- |
-| `npm run design` | Generate SCSS tokens, check contrast, build the bible, lint it |
-| `npm run generate-design-tokens` | Write `assets/scss/settings/global/color/_design-tokens.scss` |
-| `node scripts/generate-design-tokens.mjs --check` | Fail if the SCSS is stale (line endings are ignored) |
+| `npm run design` | Check contrast, build the bible, lint it |
 | `npm run check-design-tokens` | Fail if any token pair misses WCAG AA (AAA is reported) |
 | `npm run build-bible` / `npm run check-bible` | Build / lint the document |
 | `npm run generate-bridge` / `npm run check-bridge` | Write / check `assets/scss/settings/global/_css-vars.scss` (SCSS variables as `--config-*` when set directly from `config.json`, otherwise `--sass-*`) |

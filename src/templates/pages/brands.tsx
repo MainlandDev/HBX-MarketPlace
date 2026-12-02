@@ -27,7 +27,7 @@ export default () => (
                             <$Lang keyName={$string("brand.label")} />
                         </h1>
                         {region("brands_below_header")}
-                        <ul className="brandGrid mt-0 mb-(--sass-spacing-single) w-auto max-w-none flow-root list-none rounded-(--sass-radius-card) bg-(--config-token-white) p-(--sass-spacing-single) text-[0px] text-(--config-token-ink) [&_.card]:border-0 [&_.card]:bg-transparent [&_.card]:shadow-none [&_.card-body]:bg-transparent [&_.card-title>a]:text-(--config-token-ink)">
+                        <ul className="brandGrid mt-0 mb-(--sass-spacing-single) w-auto max-w-none flow-root list-none rounded-(--sass-radius-card) bg-(--config-color-white) p-(--sass-spacing-single) text-[0px] text-(--config-color-textBase) [&_.card]:border-0 [&_.card]:bg-transparent [&_.card]:shadow-none [&_.card-body]:bg-transparent [&_.card-title>a]:text-(--config-color-textBase)">
                             <$Each
                                 list={$pointer<Brand[]>("brands")}
                                 $then={(brand) => (

@@ -4,11 +4,9 @@ import {fileURLToPath} from "node:url";
 import postcss from "postcss";
 import tailwind from "@tailwindcss/postcss";
 import {describe, expect, it} from "vitest";
-import {loadTokens} from "../design-tokens/load.mjs";
 import {classSelectors} from "./inventory.mjs";
 
 const entry = fileURLToPath(new URL("../../assets/scss/tailwind/_tailwind.scss", import.meta.url));
-const kebab = (name) => name.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
 
 const compile = async (candidates) => {
     const source = `${readFileSync(entry, "utf8")}\n@source inline("${candidates.join(" ")}");`;
@@ -29,17 +27,11 @@ describe("theme layer", () => {
         expect(css).toContain("color: var(--config-color-greyLightest)");
     });
 
-    it("calls every design token colour as bg-(--config-token-*)", async () => {
-        const names = Object.keys(loadTokens().colors).map(kebab);
-        const css = await compile(names.map((n) => `bg-(--config-token-${n})`));
-        for (const name of names) expect(css, name).toContain(`background-color: var(--config-token-${name})`);
-    });
-
     it("calls derived values as p-(--sass-*), with a type hint where the prefix is ambiguous", async () => {
-        const css = await compile(["p-(--sass-spacing-single)", "text-(length:--config-fontSize-small)", "text-(--config-token-ink)"]);
+        const css = await compile(["p-(--sass-spacing-single)", "text-(length:--config-fontSize-small)", "text-(--config-color-textBase)"]);
         expect(css).toContain("padding: var(--sass-spacing-single)");
         expect(css).toContain("font-size: var(--config-fontSize-small)");
-        expect(css).toContain("color: var(--config-token-ink)");
+        expect(css).toContain("color: var(--config-color-textBase)");
     });
 });
 

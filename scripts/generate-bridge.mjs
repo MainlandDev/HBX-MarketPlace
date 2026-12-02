@@ -24,8 +24,7 @@ const themeScss = walk(fileURLToPath(new URL("../assets/scss/", import.meta.url)
 const config = JSON.parse(readFileSync(new URL("../config.json", import.meta.url), "utf8"));
 // src/server holds the shared helpers (navParts, formParts) whose utilities read --config-setting-* variables too.
 const markup = ["../src/templates/", "../src/server/"].flatMap((dir) => walk(fileURLToPath(new URL(dir, import.meta.url)), /\.tsx$/).sort()).map((path) => ({path, text: readFileSync(path, "utf8")}));
-// _design-tokens.scss reads its colours with stencilColor() and already exposes them as --config-token-*, so its settings need no --config-setting-* twin.
-const settingCalls = [...scanSettingCalls(themeScss.filter(({path}) => !/_design-tokens\.scss$/.test(path))), ...scanMarkupSettings([...markup, ...themeScss], config.settings)].filter((call, index, all) => all.findIndex((other) => settingName(other.fn, other.key) === settingName(call.fn, call.key)) === index);
+const settingCalls = [...scanSettingCalls(themeScss), ...scanMarkupSettings([...markup, ...themeScss], config.settings)].filter((call, index, all) => all.findIndex((other) => settingName(other.fn, other.key) === settingName(call.fn, call.key)) === index);
 // Only the variables a source file reads (var(--config-NAME) or var(--sass-NAME)) become custom properties: the other settings stay SCSS-only and cost no CSS.
 const sources = [
     ...markup,

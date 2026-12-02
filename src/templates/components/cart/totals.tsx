@@ -87,7 +87,7 @@ export default (_props: PartialProps) => {
     const cart = $pointer<Cart>("cart");
     const multi = cart.multi_coupon_ui_enabled;
     return (
-        <ul className="cart-totals mb-(--sass-spacing-single) ml-0 w-full rounded-(--sass-radius-card) border-[0.8px] border-(--config-token-ink-border) bg-(--config-token-white) p-(--sass-spacing-single) text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)] text-right [list-style-type:none] small:clear-both small:float-right small:w-9/12 medium:mb-(--sass-spacing-base) medium:w-7/12 large:w-5/12" dangerouslyInlineAttributes={{attributes: `${$If({test: multi, $then: () => 'data-enhanced=""'})}`}}>
+        <ul className="cart-totals mb-(--sass-spacing-single) ml-0 w-full rounded-(--sass-radius-card) border-[0.8px] border-[#DDDDDD] bg-(--config-color-white) p-(--sass-spacing-single) text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] text-right [list-style-type:none] small:clear-both small:float-right small:w-9/12 medium:mb-(--sass-spacing-base) medium:w-7/12 large:w-5/12" dangerouslyInlineAttributes={{attributes: `${$If({test: multi, $then: () => 'data-enhanced=""'})}`}}>
             <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
                 <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                     <strong>
@@ -135,7 +135,7 @@ export default (_props: PartialProps) => {
                                                         <$If
                                                             test={cart.order_based_auto_discount_max_limit_reached}
                                                             $then={() => (
-                                                                <span className="cart-coupon-limit text-(length:--sass-fontSize-tiny) text-(--config-token-success)">
+                                                                <span className="cart-coupon-limit text-(length:--sass-fontSize-tiny) text-(--config-color-success)">
                                                                     <$Lang keyName={$string("cart.coupons.maximum_discount_applied")} />
                                                                 </span>
                                                             )}
@@ -187,7 +187,7 @@ export default (_props: PartialProps) => {
                                                         <$If
                                                             test={coupon.has_max_limit_reached}
                                                             $then={() => (
-                                                                <span className="cart-coupon-limit text-(length:--sass-fontSize-tiny) text-(--config-token-success)">
+                                                                <span className="cart-coupon-limit text-(length:--sass-fontSize-tiny) text-(--config-color-success)">
                                                                     <$Lang keyName={$string("cart.coupons.maximum_discount_applied")} />
                                                                 </span>
                                                             )}
@@ -451,7 +451,7 @@ export default (_props: PartialProps) => {
                                     test={cart.total_discount.value}
                                     $then={() => (
                                         <span className="cart-total-savings mt-(--sass-spacing-eighth) font-(family-name:--sass-fontFamily-sans) text-(length:--config-fontSize-smaller) font-bold text-(--config-color-textSecondary) [display:block]">
-                                            <$Lang keyName={$string("cart.checkout.you_saved")} /> <span className="cart-savings-amount text-(--config-token-success)">{cart.total_discount.formatted}</span>{" "}
+                                            <$Lang keyName={$string("cart.checkout.you_saved")} /> <span className="cart-savings-amount text-(--config-color-success)">{cart.total_discount.formatted}</span>{" "}
                                             <$Lang keyName={$string("cart.checkout.in_total")} />
                                         </span>
                                     )}

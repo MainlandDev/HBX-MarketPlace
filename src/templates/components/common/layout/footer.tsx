@@ -59,7 +59,7 @@ export default (_props: PartialProps) => {
                     </div>
                 )}
             />
-            <footer className="footer relative bg-(--config-token-bg) pb-(--sass-spacing-double) [&_.footer-info-col]:text-[16px] [&_.footer-info-list_a]:text-(--config-token-text) [&_.footer-info-list_a]:text-[16px] [&_.footer-info-list]:list-disc [&_.footer-info-list]:pl-[14px] [&_.footer-info-list]:marker:text-(--config-token-ink-muted) [transform:translateZ(0)]" role="contentinfo">
+            <footer className="footer relative bg-(--config-body-bg) pb-(--sass-spacing-double) [&_.footer-info-col]:text-[16px] [&_.footer-info-list_a]:text-(--config-color-textBase) [&_.footer-info-list_a]:text-[16px] [&_.footer-info-list]:list-disc [&_.footer-info-list]:pl-[14px] [&_.footer-info-list]:marker:text-(--config-color-textSecondary) [transform:translateZ(0)]" role="contentinfo">
                 <h2 className="footer-title-sr-only absolute top-auto -left-[10000px] size-px overflow-hidden">
                     <$Lang keyName={$string("footer.title")} />
                 </h2>
@@ -68,7 +68,7 @@ export default (_props: PartialProps) => {
                 <$If
                     test={$pointer("settings.show_newsletter_box")}
                     $then={() => (
-                        <div className="footer-newsletter mb-(--sass-spacing-double) bg-(--config-token-border) py-[14px]">
+                        <div className="footer-newsletter mb-(--sass-spacing-double) bg-[#DDDDDD] py-[14px]">
                             <Container>
                                 <SubscriptionForm />
                             </Container>
@@ -92,7 +92,7 @@ export default (_props: PartialProps) => {
                                         className="footer-info-col footer-info-col--social w-full px-(--sass-spacing-gutter-half) [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) text-center small:text-left footer-info-col--left small:p-0"
                                         data-section-type="footer-webPages"
                                     >
-                                        <h3 className="footer-info-heading text-(length:--sass-fontSize-base) font-bold text-(--config-token-text) [text-transform:inherit]">
+                                        <h3 className="footer-info-heading text-(length:--sass-fontSize-base) font-bold text-(--config-color-textBase) [text-transform:inherit]">
                                             <$Lang keyName={$string("social.connect")} />
                                         </h3>
                                         <SocialLinks />
@@ -103,7 +103,7 @@ export default (_props: PartialProps) => {
                                         className="footer-info-col footer-info-col--social w-full px-(--sass-spacing-gutter-half) [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) text-center small:text-left footer-info-col--right small:left-1/2 small:[position:inherit] small:w-1/2 medium:left-0 medium:p-0 medium:text-right medium:w-full"
                                         data-section-type="footer-webPages"
                                     >
-                                        <h3 className="footer-info-heading text-(length:--sass-fontSize-base) font-bold text-(--config-token-text) [text-transform:inherit]">
+                                        <h3 className="footer-info-heading text-(length:--sass-fontSize-base) font-bold text-(--config-color-textBase) [text-transform:inherit]">
                                             <$Lang keyName={$string("social.connect")} />
                                         </h3>
                                         <SocialLinks />
@@ -115,7 +115,7 @@ export default (_props: PartialProps) => {
 
                     <section className="footer-info -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root text-[0px]">
                         <article className="footer-info-col footer-info-col--small w-full px-(--sass-spacing-gutter-half) [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) text-center small:text-left small:w-1/2 medium:w-1/6" data-section-type="footer-webPages">
-                            <h3 className="footer-info-heading text-(length:--sass-fontSize-base) font-bold text-(--config-token-text) [text-transform:inherit]">
+                            <h3 className="footer-info-heading text-(length:--sass-fontSize-base) font-bold text-(--config-color-textBase) [text-transform:inherit]">
                                 <$Lang keyName={$string("footer.navigate")} />
                             </h3>
                             <ul className="footer-info-list list-none ml-0 [&_a]:inline-block [&_a]:py-(--sass-spacing-sixth) [&_a]:text-(--config-color-textSecondary) [&_a]:no-underline [&_a:hover]:text-(--config-color-textSecondary-hover)">
@@ -136,7 +136,7 @@ export default (_props: PartialProps) => {
                         </article>
 
                         <article className="footer-info-col footer-info-col--small w-full px-(--sass-spacing-gutter-half) [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) text-center small:text-left small:w-1/2 medium:w-1/6" data-section-type="footer-categories">
-                            <h3 className="footer-info-heading text-(length:--sass-fontSize-base) font-bold text-(--config-token-text) [text-transform:inherit]">
+                            <h3 className="footer-info-heading text-(length:--sass-fontSize-base) font-bold text-(--config-color-textBase) [text-transform:inherit]">
                                 <$Lang keyName={$string("footer.categories")} />
                             </h3>
                             <ul className="footer-info-list list-none ml-0 [&_a]:inline-block [&_a]:py-(--sass-spacing-sixth) [&_a]:text-(--config-color-textSecondary) [&_a]:no-underline [&_a:hover]:text-(--config-color-textSecondary-hover)">
@@ -156,7 +156,7 @@ export default (_props: PartialProps) => {
                             b={$pointer("shop_by_brand.length")}
                             $then={() => (
                                 <article className="footer-info-col footer-info-col--small w-full px-(--sass-spacing-gutter-half) [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) text-center small:text-left small:w-1/2 medium:w-1/3" data-section-type="footer-brands">
-                                    <h3 className="footer-info-heading text-(length:--sass-fontSize-base) font-bold text-(--config-token-text) [text-transform:inherit]">
+                                    <h3 className="footer-info-heading text-(length:--sass-fontSize-base) font-bold text-(--config-color-textBase) [text-transform:inherit]">
                                         <$Lang keyName={$string("footer.brands")} />
                                     </h3>
                                     <ul className="footer-info-list list-none ml-0 medium:columns-2 [&_a]:inline-block [&_a]:py-(--sass-spacing-sixth) [&_a]:text-(--config-color-textSecondary) [&_a]:no-underline [&_a:hover]:text-(--config-color-textSecondary-hover)">
@@ -208,7 +208,7 @@ export default (_props: PartialProps) => {
                 </Container>
                 {region("footer_below_columns--global")}
                 {region("footer_bottom--global")}
-                <a href="#" aria-label="Back to top" className="[position:fixed] right-[24px] bottom-[24px] z-(--sass-zIndex-high) [display:flex] size-[48px] items-center justify-center rounded-full bg-(--config-token-white) text-(--config-token-ink) [box-shadow:0_3px_5px_var(--config-token-ink-border)]">
+                <a href="#" aria-label="Back to top" className="[position:fixed] right-[24px] bottom-[24px] z-(--sass-zIndex-high) [display:flex] size-[48px] items-center justify-center rounded-full bg-(--config-color-white) text-(--config-color-textBase) [box-shadow:0_3px_5px_#DDDDDD]">
                     <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="m6 15 6-6 6 6" /></svg>
                 </a>
                 {region("ssl_site_seal--global")}

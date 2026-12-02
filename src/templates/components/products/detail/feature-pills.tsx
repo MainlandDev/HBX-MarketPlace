@@ -18,7 +18,7 @@ export default (_props: PartialProps) => (
                     operator={$string("===")}
                     rvalue={$string("Features")}
                     $then={() => (
-                        <li className="m-0 rounded-[6px] border border-(--config-token-ink-border) bg-(--config-token-white) px-(--sass-spacing-half) py-(--sass-spacing-quarter) text-[0.9rem] font-bold text-(--config-token-ink) uppercase">
+                        <li className="m-0 rounded-[6px] border border-[#DDDDDD] bg-(--config-color-white) px-(--sass-spacing-half) py-(--sass-spacing-quarter) text-[0.9rem] font-bold text-(--config-color-textBase) uppercase">
                             <span aria-hidden="true" className="mr-(--sass-spacing-quarter)">✦</span>
                             {$unescaped(field.value)}
                         </li>

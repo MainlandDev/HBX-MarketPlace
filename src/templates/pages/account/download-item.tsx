@@ -14,7 +14,7 @@ export default () => (
                     </h1>
                     <AccountNavigation account_page={$string("orders")} />
 
-                    <div className="account account--fixedLarge mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-3/4 rounded-(--sass-radius-card) border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)]">
+                    <div className="account account--fixedLarge mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-3/4 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                         <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
                             <figure className="account-sidebar float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/3 medium:[.account-content--fixedSmall+&]:float-right">
                                 <$Each

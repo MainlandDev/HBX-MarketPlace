@@ -11,7 +11,7 @@ export default () => (
             page: () => (
                 <div className="mx-auto mt-(--sass-spacing-double) mb-[calc(var(--sass-spacing-double)*2)] max-w-[900px] text-[16px] [&_.breadcrumbs]:text-center">
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-[1rem] text-center text-[25px] font-normal text-(--config-token-ink)">
+                    <h1 className="page-heading mx-0 mt-0 mb-[1rem] text-center text-[25px] font-normal text-(--config-color-textBase)">
                         <$Lang keyName={$string("login.heading")} />
                     </h1>
                     <$If
@@ -23,7 +23,7 @@ export default () => (
                         $then={() => <AlertAlertSuccess $positionalHash={$pointer("forms.login.success")} />}
                     />
                     <div className="login-row mx-auto w-full max-w-(--sass-layout-widthMax) medium:flex medium:items-start medium:gap-[45px]">
-                        <form className="login-form form w-full medium:w-[450px] medium:shrink-0 mb-[1rem] rounded-(--sass-radius-card) border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)] [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.auth.check_login")} method="post">
+                        <form className="login-form form w-full medium:w-[450px] medium:shrink-0 mb-[1rem] rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.auth.check_login")} method="post">
                             <$Inject keyName={$string("useValidEmail")} value={$lang($string("forms.validate.common.email_address"))} />{" "}
                             <$Inject keyName={$string("enterPass")} value={$lang($string("forms.validate.common.password"))} />
                             <FormField>
@@ -40,7 +40,7 @@ export default () => (
                             </FormField>
                             <div className="form-actions mx-auto w-full max-w-(--sass-layout-widthMax) flow-root text-left [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                                 <Button type="submit" tag="input" variant="primary" className="font-bold uppercase" value={$lang($string("login.submit_value"))} />{" "}
-                                <a className="forgot-password text-(--config-token-brand) underline" href={$pointer("urls.auth.forgot_password")}>
+                                <a className="forgot-password text-(--config-color-primary) underline" href={$pointer("urls.auth.forgot_password")}>
                                     <$Lang keyName={$string("login.forgot_password")} />
                                 </a>
                             </div>
@@ -48,10 +48,10 @@ export default () => (
                         <$If
                             test={$pointer("settings.account_creation_enabled")}
                             $then={() => (
-                                <div className="new-customer w-full medium:flex-1 rounded-(--sass-radius-card) border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)]">
+                                <div className="new-customer w-full medium:flex-1 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                                     <Panel>
                                         <PanelHeader className="bg-transparent p-0 mb-[1rem]">
-                                            <PanelTitle className="text-[1.3rem] font-bold text-(--config-token-ink)">
+                                            <PanelTitle className="text-[1.3rem] font-bold text-(--config-color-textBase)">
                                                 <$Lang keyName={$string("login.new_customer.heading")} />
                                             </PanelTitle>
                                         </PanelHeader>

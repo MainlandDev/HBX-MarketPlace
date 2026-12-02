@@ -12,10 +12,10 @@ export default () => (
                 page: () => (
                     <div className="account account--fixedSmall mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-1/2">
                         <div className="[&_.breadcrumbs]:text-center"><Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} /></div>
-                        <h1 className="page-heading mx-0 mt-0 mb-[1rem] text-center text-[25px] font-normal text-(--config-token-ink)">
+                        <h1 className="page-heading mx-0 mt-0 mb-[1rem] text-center text-[25px] font-normal text-(--config-color-textBase)">
                             <$Lang keyName={$string("reset_password.heading")} />
                         </h1>
-                        <div className="rounded-(--sass-radius-card) border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) shadow-[0_3px_5px_var(--config-token-ink-border)]">
+                        <div className="rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                         <p>
                             <$Lang keyName={$string("reset_password.intro")} />
                         </p>

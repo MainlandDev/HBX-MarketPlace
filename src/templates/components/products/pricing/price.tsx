@@ -45,10 +45,10 @@ If you are making a change here or in price-range.html, you probably want to mak
                     attributes: `${$Unless({test: price.rrp_with_tax, $then: () => $raw('style="display: none;"')})}`,
                 }}
             >
-                <span className="mr-[4px] text-[14px] text-(--config-token-ink-muted)">
+                <span className="mr-[4px] text-[14px] text-(--config-color-textSecondary)">
                     <ProductsPriceLabel label_value={settings["pdp-retail-price-label"]} fallback={$lang($string("page_builder.pdp-retail-price-label"))} />
                 </span>
-                <span data-product-rrp-with-tax={""} className="price price--rrp text-[20px] text-(--config-token-ink-muted) line-through">
+                <span data-product-rrp-with-tax={""} className="price price--rrp text-[20px] text-(--config-color-textSecondary) line-through">
                     {price.rrp_with_tax.formatted}
                 </span>
             </div>

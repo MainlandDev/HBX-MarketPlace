@@ -93,7 +93,7 @@ export default () => {
                                                         list={$pointer<{url: string; name: string}[]>("category.subcategories")}
                                                         $then={(subcategory) => (
                                                             <li className="m-0 shrink-0">
-                                                                <a className="[display:block] rounded-(--sass-radius-card) bg-(--config-token-white) px-(--sass-spacing-double) py-(--sass-spacing-single) text-center text-[13px] font-bold text-(--config-token-ink) no-underline shadow-[0_3px_5px_var(--config-token-ink-border)] hover:text-(--config-token-brand)" href={subcategory.url}>
+                                                                <a className="[display:block] rounded-(--sass-radius-card) bg-(--config-color-white) px-(--sass-spacing-double) py-(--sass-spacing-single) text-center text-[13px] font-bold text-(--config-color-textBase) no-underline shadow-[0_3px_5px_#DDDDDD] hover:text-(--config-color-primary)" href={subcategory.url}>
                                                                     {subcategory.name}
                                                                 </a>
                                                             </li>

@@ -221,7 +221,7 @@ export default (_props: PartialProps) => {
             )}
             $else={() => (
                 <Card
-                    className="group/card rounded-[10px] border-[0.8px] border-solid border-(--config-token-ink-border) bg-(--config-token-white) p-[12px] text-(--config-token-ink) [box-shadow:0_3px_5px_0_var(--config-token-ink-border)] [&_.card-title>a]:text-(--config-token-ink) [&_.card-text]:text-(--config-token-ink-muted) [&_.price]:text-(--config-token-ink) [&_.price--rrp]:text-(--config-token-ink-muted)"
+                    className="group/card rounded-[10px] border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) [box-shadow:0_3px_5px_0_#DDDDDD] [&_.card-title>a]:text-(--config-color-textBase) [&_.card-text]:text-(--config-color-textSecondary) [&_.price]:text-(--config-color-textBase) [&_.price--rrp]:text-(--config-color-textSecondary)"
                     data-test={`card-${id}`}
                     data-event-type={$pointer("event")}
                     data-entity-id={id}
