@@ -1,7 +1,7 @@
 // =============================================================================
 // GLOBAL SETTINGS
 // =============================================================================
-// Palette, type, spacing, breakpoints and z-index. Loaded first; _settings-maps.scss and _settings.scss read these.
+// Breakpoints, z-index layers, type, spacing and container values. Colours are not declared here: markup reads them as --config-<key>. Loaded first; _settings-maps.scss and _settings.scss read these.
 
 // Screens
 // Breakpoint widths. Keep in step with --breakpoint-* in tailwind/_tailwind.scss (scripts/tailwind/scales.test.mjs fails on drift).
@@ -23,23 +23,8 @@ $zIndex-high:                   50;
 $zIndex-higher:                 100;
 $zIndex-highest:                500;
 
-// Colours
-// Palette: neutrals, brand and semantic colours (error, info, success, warning), text colours, hover/active shades. Most come from the merchant's theme editor settings.
-
-
-
-
-
-
-
-
-
-
-
-
-
 // Typography
-// Font families, the size / line-height / weight / letter-spacing scales, and the root font size that rem values hang off.
+// Font families and the font-size and line-height scales. The font-size names (largest to smallest) are a deliberate vocabulary for the config keys fontSize-h1 to fontSize-h6.
 $fontFamily-sans:               stencilFontFamily("body-font"), Arial, Helvetica, sans-serif;
 $fontFamily-headings:           stencilFontFamily("headings-font"), Arial, Helvetica, sans-serif;
 
@@ -80,17 +65,14 @@ $spacing-sixth:                 remCalc(round($spacingRhythm / 6));
 $spacing-eighth:                remCalc(round($spacingRhythm / 8));
 
 // Containers
-// Border, drop shadow, fill, padding and margin of boxed containers (panels, cards, modals).
+// Border and drop shadow of boxed containers (panels, cards, modals).
 $container-border-global-size:          1px;
 
 $container-border-global-style:         solid;
 
-
 $container-border-global-base:          $container-border-global-size $container-border-global-style stencilColor("container-border-global-color-base");
 
 $container-drop-shadow-base:            0 1px 2px rgba(stencilColor("color-black"), 0.13);
-
-
 
 // Overlay
 // Fill colour of the backdrop behind modals.
