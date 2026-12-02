@@ -60,8 +60,6 @@ $button-font-align: center;
 $button-border-width: 1px;
 $button-border-style: solid;
 
-$form-label-pointer: pointer;
-$form-label-small-transform: uppercase;
 
 $input-font-family: inherit;
 $input-border-style: solid;
@@ -76,7 +74,6 @@ $fieldset-margin: 0;
 $form-verticalSpacing: spacing("single") + spacing("third");
 $form-margin: 0 0 spacing("single");
 
-$formField-maxWidth: none;
 $formField-margin: 0 0 $form-verticalSpacing;
 
 $form-label-small-fontSize: remCalc(10px);
@@ -133,7 +130,6 @@ $tab-active-border: 1px solid stencilColor("container-border-global-color-base")
 
 // Icons
 // Icon size and alignment.
-$icon-size: 16px;
 
 // Checkbox and radio
 // Box and pip sizes, borders and colours of custom checkboxes and radios, plus input addons.
@@ -149,8 +145,6 @@ $checkRadio-label-spacing: spacing("single") + spacing("quarter");
 
 $check-pip-color: rgba(stencilColor("checkRadio-color"), 0.999);
 
-$radio-radius: 50%;
-$radio-pipInset: 3px;
 
 $form-inlineMessage-margin: spacing("quarter") 0 (-(spacing("third")));
 $form-success-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z' fill='#{rgba(stencilColor("color-success"), 0.999)}' /%3E%3C/svg%3E");
@@ -162,7 +156,6 @@ $form-error-icon-left: remCalc(-2px);
 $form-error-icon-marginRight: remCalc(1px);
 $form-error-icon-top: remCalc(3px);
 $form-error-icon-width: remCalc(14px);
-$form-inlineMessage-backgroundSize: 100%;
 
 
 // Navigation lists
