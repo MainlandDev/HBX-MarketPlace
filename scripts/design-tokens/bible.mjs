@@ -7,14 +7,26 @@ const FRAGILE_BELOW = 4.6;
 // The generated partial is SCSS; `//` comments are invalid in a plain <style> and would corrupt the next selector.
 const plainCss = (scss) => scss.replace(/^[ \t]*\/\/.*\n/gm, "");
 
+// {{token:name}} (light) and {{token:name.dark}} in a section or in bible.css become the resolved hex, so no colour is typed twice.
+export function bindTokens(text, tokens) {
+    return text.replace(/\{\{token:([\w-]+)(?:\.(light|dark))?\}\}/g, (match, name, theme = "light") => {
+        const value = tokens.colors[name]?.[theme];
+        if (!value) throw new Error(`unknown token in bible text: ${match}`);
+        return value;
+    });
+}
+
+const source = (key) => (key ? `<code>${esc(key)}</code>` : "literal");
+
 function renderSwatches(tokens) {
     const cards = Object.entries(tokens.colors).map(([name, v]) => {
+        const from = `<p class="swatch-note">config.json: light ${source(v.keys.light)}, dark ${source(v.keys.dark)}</p>`;
         const note = v.note ? `<p class="swatch-note">${esc(v.note)}</p>` : "";
         return `<li class="swatch"><h3>${esc(name)}</h3>
 <div class="swatch-pair">
 <div><span class="chip" style="background:${v.light}" role="img" aria-label="${esc(name)} light ${v.light}"></span><code>${v.light}</code><small>light</small></div>
 <div><span class="chip" style="background:${v.dark}" role="img" aria-label="${esc(name)} dark ${v.dark}"></span><code>${v.dark}</code><small>dark</small></div>
-</div>${note}</li>`;
+</div>${from}${note}</li>`;
     });
     return `<ul class="swatches">${cards.join("\n")}</ul>`;
 }
@@ -54,7 +66,7 @@ export function assembleBible({manifest, readSection, tokens, report, css}) {
             if (error.code === "ENOENT") throw new Error(`section missing: ${name}`);
             throw error;
         }
-        return html.replace("<!--tokens-->", () => renderSwatches(tokens)).replace("<!--contrast-->", () => renderContrast(report));
+        return bindTokens(html, tokens).replace("<!--tokens-->", () => renderSwatches(tokens)).replace("<!--contrast-->", () => renderContrast(report));
     });
     const body = sections.join("\n");
     const toc = [...body.matchAll(/<h2 id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => `<li><a href="#${m[1]}">${m[2].replace(/<[^>]+>/g, "")}</a></li>`);
@@ -67,7 +79,7 @@ export function assembleBible({manifest, readSection, tokens, report, css}) {
 <title>Online Workwear Design Bible</title>
 <style>
 ${plainCss(renderScss(tokens, {bible: true}))}
-${css}
+${bindTokens(css, tokens)}
 </style>
 </head>
 <body>

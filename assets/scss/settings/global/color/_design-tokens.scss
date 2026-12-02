@@ -3,11 +3,11 @@
     --config-token-brand: #{stencilColor("color-primary")};
     --config-token-brand-dark: #{stencilColor("button--primary-backgroundColorHover")};
     --config-token-ink: #{stencilColor("color-textBase")};
-    --config-token-ink-muted: #454545;
+    --config-token-ink-muted: #{stencilColor("color-textSecondary")};
     --config-token-ink-border: #DDDDDD;
     --config-token-ink-brand: #BE0600;
     --config-token-white: #{stencilColor("color-white")};
-    --config-token-on-brand: #000000;
+    --config-token-on-brand: #{stencilColor("color-greyDarkest")};
     --config-token-brand-text: #BE0600;
     --config-token-bg: #{stencilColor("body-bg")};
     --config-token-surface: #{stencilColor("container-fill-base")};
@@ -18,9 +18,9 @@
     --config-token-focus: #1F4FFF;
     --config-token-accent-amber: #FBBE24;
     --config-token-accent-blue: #1F4FFF;
-    --config-token-accent-navy: #0023A3;
+    --config-token-accent-navy: #{stencilColor("color-textLink")};
     --config-token-tint: #E5EBFF;
-    --config-token-on-amber: #000000;
+    --config-token-on-amber: #{stencilColor("color-greyDarkest")};
     --config-token-success: #{stencilColor("color-success")};
     --config-token-error: #{stencilColor("color-error")};
     --config-token-font-stack: #{stencilFontFamily("body-font")}, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
@@ -55,11 +55,11 @@
         --config-token-brand: #{stencilColor("color-primary")};
         --config-token-brand-dark: #{stencilColor("button--primary-backgroundColorHover")};
         --config-token-ink: #{stencilColor("color-textBase")};
-        --config-token-ink-muted: #454545;
+        --config-token-ink-muted: #{stencilColor("color-textSecondary")};
         --config-token-ink-border: #DDDDDD;
         --config-token-ink-brand: #BE0600;
         --config-token-white: #{stencilColor("color-white")};
-        --config-token-on-brand: #000000;
+        --config-token-on-brand: #{stencilColor("color-greyDarkest")};
         --config-token-brand-text: #FF7A73;
         --config-token-bg: #121212;
         --config-token-surface: #1E1E1E;
@@ -72,7 +72,7 @@
         --config-token-accent-blue: #9DB2FF;
         --config-token-accent-navy: #C2CEFF;
         --config-token-tint: #1B2340;
-        --config-token-on-amber: #000000;
+        --config-token-on-amber: #{stencilColor("color-greyDarkest")};
         --config-token-success: #7BD87F;
         --config-token-error: #FF8A91;
     }
@@ -82,11 +82,11 @@
     --config-token-brand: #{stencilColor("color-primary")};
     --config-token-brand-dark: #{stencilColor("button--primary-backgroundColorHover")};
     --config-token-ink: #{stencilColor("color-textBase")};
-    --config-token-ink-muted: #454545;
+    --config-token-ink-muted: #{stencilColor("color-textSecondary")};
     --config-token-ink-border: #DDDDDD;
     --config-token-ink-brand: #BE0600;
     --config-token-white: #{stencilColor("color-white")};
-    --config-token-on-brand: #000000;
+    --config-token-on-brand: #{stencilColor("color-greyDarkest")};
     --config-token-brand-text: #FF7A73;
     --config-token-bg: #121212;
     --config-token-surface: #1E1E1E;
@@ -99,7 +99,7 @@
     --config-token-accent-blue: #9DB2FF;
     --config-token-accent-navy: #C2CEFF;
     --config-token-tint: #1B2340;
-    --config-token-on-amber: #000000;
+    --config-token-on-amber: #{stencilColor("color-greyDarkest")};
     --config-token-success: #7BD87F;
     --config-token-error: #FF8A91;
 }

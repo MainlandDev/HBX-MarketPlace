@@ -1,5 +1,5 @@
 import {describe, expect, it} from "vitest";
-import {assembleBible, checkManifest} from "./bible.mjs";
+import {assembleBible, bindTokens, checkManifest} from "./bible.mjs";
 import {loadTokens} from "./load.mjs";
 import {buildReport} from "./report.mjs";
 
@@ -91,5 +91,31 @@ describe("assembleBible theme handling", () => {
         const html = assembleBible({manifest: ["00-cover"], readSection: () => "<h1>x</h1>", tokens, report, css: ""});
         expect(html).toContain("color-scheme: light dark;");
         expect(html).toMatch(/@media print[\s\S]*--config-token-bg: #F2F2F2;/);
+    });
+});
+
+describe("bindTokens", () => {
+    it("resolves a token to its light hex by default and to a named theme", () => {
+        expect(bindTokens("{{token:brand}}", tokens)).toBe(tokens.colors.brand.light);
+        expect(bindTokens("{{token:bg.dark}}", tokens)).toBe("#121212");
+    });
+
+    it("fails on an unknown token instead of leaving the marker in the page", () => {
+        expect(() => bindTokens("{{token:nope}}", tokens)).toThrow(/unknown token in bible text: {{token:nope}}/);
+    });
+
+    it("is applied to section text and to the css", () => {
+        const html = assembleBible({manifest: ["00-cover"], readSection: () => "<h1>x</h1><p>{{token:brand}}</p>", tokens, report, css: "a{color:{{token:text.dark}}}"});
+        expect(html).toContain(`<p>${tokens.colors.brand.light}</p>`);
+        expect(html).toContain(`a{color:${tokens.colors.text.dark}}`);
+        expect(html).not.toContain("{{token");
+    });
+});
+
+describe("swatches", () => {
+    it("name the config.json key each theme reads, or say literal", () => {
+        const html = build();
+        expect(html).toContain("config.json: light <code>color-primary</code>, dark <code>color-primary</code>");
+        expect(html).toContain("light literal, dark literal");
     });
 });

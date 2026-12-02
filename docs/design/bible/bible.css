@@ -51,7 +51,7 @@ main:focus { outline: none; }
 
 /* Samples used by component and page sections */
 .sample { background: var(--config-token-surface); border: 1px solid var(--config-token-border); border-radius: var(--config-token-radius-md); padding: var(--config-token-space-4); margin: var(--config-token-space-3) 0; break-inside: avoid; }
-.sample[data-theme-sample="dark"] { background: #121212; color: #F2F2F2; border-color: #3A3A3A; }
+.sample[data-theme-sample="dark"] { background: {{token:bg.dark}}; color: {{token:text.dark}}; border-color: {{token:border.dark}}; }
 .component { border-top: 1px solid var(--config-token-border); padding: var(--config-token-space-4) 0; break-inside: avoid-page; }
 .component > h3 { margin-top: 0; }
 .component dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--config-token-space-1) var(--config-token-space-4); font-size: var(--config-token-font-size-sm); }
