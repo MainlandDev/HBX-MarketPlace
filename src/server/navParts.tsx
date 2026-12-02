@@ -34,19 +34,19 @@ export const moreIcon = (kind: "top" | "child" | "max" | "maxRoot" | "maxNested"
             );
         case "max":
             return (
-                <Icon className="navPages-action-moreIcon ml-(--sass-spacing-half) size-[8px] [transform:rotate(-90deg)] group-is-open:float-left group-is-open:-mt-[10px] group-is-open:size-[35px] group-is-open:rounded-[4px] group-is-open:border group-is-open:border-(--sass-navPages-action-moreIcon-borderColor) group-is-open:p-[11.7px] group-is-open:[transform:rotate(90deg)] medium:[transform:none] medium:group-is-open:float-none medium:group-is-open:mt-0 medium:group-is-open:size-[8px] medium:group-is-open:rounded-none medium:group-is-open:border-0 medium:group-is-open:p-0 medium:group-is-open:[transform:rotate(-90deg)]" aria-hidden="true">
+                <Icon className="navPages-action-moreIcon ml-(--sass-spacing-half) size-[8px] [transform:rotate(-90deg)] group-is-open:float-left group-is-open:-mt-[10px] group-is-open:size-[35px] group-is-open:rounded-[4px] group-is-open:border group-is-open:border-[#d6cdc0] group-is-open:p-[11.7px] group-is-open:[transform:rotate(90deg)] medium:[transform:none] medium:group-is-open:float-none medium:group-is-open:mt-0 medium:group-is-open:size-[8px] medium:group-is-open:rounded-none medium:group-is-open:border-0 medium:group-is-open:p-0 medium:group-is-open:[transform:rotate(-90deg)]" aria-hidden="true">
                     {maxSvg}
                 </Icon>
             );
         case "maxRoot":
             return (
-                <Icon className="navPages-action-moreIcon ml-(--sass-spacing-half) size-[8px] [transform:rotate(-90deg)] group-is-open:float-left group-is-open:-mt-[10px] group-is-open:size-[35px] group-is-open:rounded-[4px] group-is-open:border group-is-open:border-(--sass-navPages-action-moreIcon-borderColor) group-is-open:p-[11.7px] group-is-open:[transform:rotate(90deg)] medium:[transform:none] medium:group-is-open:float-none medium:group-is-open:mt-0 medium:group-is-open:size-[8px] medium:group-is-open:rounded-none medium:group-is-open:border-0 medium:group-is-open:p-0 medium:group-is-open:[transform:rotate(0)]" aria-hidden="true">
+                <Icon className="navPages-action-moreIcon ml-(--sass-spacing-half) size-[8px] [transform:rotate(-90deg)] group-is-open:float-left group-is-open:-mt-[10px] group-is-open:size-[35px] group-is-open:rounded-[4px] group-is-open:border group-is-open:border-[#d6cdc0] group-is-open:p-[11.7px] group-is-open:[transform:rotate(90deg)] medium:[transform:none] medium:group-is-open:float-none medium:group-is-open:mt-0 medium:group-is-open:size-[8px] medium:group-is-open:rounded-none medium:group-is-open:border-0 medium:group-is-open:p-0 medium:group-is-open:[transform:rotate(0)]" aria-hidden="true">
                     {maxSvg}
                 </Icon>
             );
         default:
             return (
-                <Icon className="navPages-action-moreIcon ml-(--sass-spacing-half) size-[8px] [transform:rotate(-90deg)] group-is-open:float-left group-is-open:-mt-[10px] group-is-open:size-[35px] group-is-open:rounded-[4px] group-is-open:border group-is-open:border-(--sass-navPages-action-moreIcon-borderColor) group-is-open:p-[11.7px] group-is-open:[transform:rotate(90deg)] medium:[display:inline-block] medium:[transform:rotate(-90deg)] medium:group-is-open:float-none medium:group-is-open:mt-0 medium:group-is-open:size-[8px] medium:group-is-open:rounded-none medium:group-is-open:border-0 medium:group-is-open:p-0 medium:group-is-open:[transform:rotate(-90deg)]" aria-hidden="true">
+                <Icon className="navPages-action-moreIcon ml-(--sass-spacing-half) size-[8px] [transform:rotate(-90deg)] group-is-open:float-left group-is-open:-mt-[10px] group-is-open:size-[35px] group-is-open:rounded-[4px] group-is-open:border group-is-open:border-[#d6cdc0] group-is-open:p-[11.7px] group-is-open:[transform:rotate(90deg)] medium:[display:inline-block] medium:[transform:rotate(-90deg)] medium:group-is-open:float-none medium:group-is-open:mt-0 medium:group-is-open:size-[8px] medium:group-is-open:rounded-none medium:group-is-open:border-0 medium:group-is-open:p-0 medium:group-is-open:[transform:rotate(-90deg)]" aria-hidden="true">
                     {maxSvg}
                 </Icon>
             );
