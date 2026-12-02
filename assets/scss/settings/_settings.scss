@@ -163,14 +163,7 @@ $card-body-padding: spacing("half") 0 0;
 
 // Loading overlay
 // Overlay background, fade transition and the spinner size, border and animation.
-$loadingOverlay-transitionProperty: all;
-$loadingOverlay-transitionSpeed: 250ms;
-$loadingOverlay-transitionEase: ease-out;
-$loadingOverlay-spinner-size: 40px;
-$loadingOverlay-spinner-borderWidth: 2px;
 $loadingOverlay-spinner-borderColor: stencilColor("spinner-borderColor-light") stencilColor("spinner-borderColor-light") stencilColor("spinner-borderColor-dark") stencilColor("spinner-borderColor-dark");
-$loadingOverlay-spinner-duration: 500ms;
-$loadingOverlay-spinner-easing: cubic-bezier(0.69, 0.31, 0.56, 0.83);
 
 // Action bar
 // Spacing and alignment of the bar of sort/filter controls above listings.
