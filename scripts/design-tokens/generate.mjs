@@ -3,7 +3,7 @@ const kebab = (name) => name.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
 // stencil: a colour linked to config.json is written as stencilColor("<key>"), so the theme editor and variations flow through at compile time.
 // The bible (a standalone page, no Stencil) and unlinked colours get the resolved hex.
 const colorValue = (value, theme, stencil) => {
-    const key = value.configKey && (theme === "dark" ? (value.darkConfigKey ?? value.configKey) : value.configKey);
+    const key = value.keys[theme];
     return stencil && key ? `#{stencilColor("${key}")}` : value[theme];
 };
 
