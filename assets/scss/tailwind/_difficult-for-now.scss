@@ -18,8 +18,8 @@
     /* stays: merchant page content (/contact-support/, account banner) has bare `<a class="button">` that cannot take utilities; the radius cannot be an important utility because the store's `:not(#pseudoID)` radius must keep winning */
     .button {
         @apply relative cursor-pointer appearance-none no-underline transition-all duration-150 ease-[ease] leading-[16px] m-0 mb-(--sass-spacing-base)
-            rounded-(--sass-global-radius) border-(length:--sass-button-border-width) border-(color:--config-buttonStyle-default-borderColor)
-            bg-(--sass-buttonStyle-default-backgroundColor) text-(color:--config-buttonStyle-default-color) text-(length:--sass-fontSize-base)
+            rounded-(--sass-global-radius) border-(length:--sass-button-border-width) border-(color:--config-button--default-borderColor)
+            bg-(--sass-buttonStyle-default-backgroundColor) text-(color:--config-button--default-color) text-(length:--sass-fontSize-base)
             font-(family-name:--sass-fontFamily-headings) font-bold align-(--sass-button-vAlign)
             py-(--sass-buttonSize-default-verticalPadding) px-(--sass-buttonSize-default-horizontalPadding);
         /* no utility takes a variable for these */
@@ -32,30 +32,30 @@
     .button:focus,
     .button.is-active,
     .button.active {
-        @apply bg-(--sass-buttonStyle-default-backgroundColorHover) border-(color:--config-buttonStyle-default-borderColorHover) text-(color:--config-buttonStyle-default-colorHover);
+        @apply bg-(--sass-buttonStyle-default-backgroundColorHover) border-(color:--config-button--default-borderColorHover) text-(color:--config-button--default-colorHover);
     }
 
     .button:active {
-        @apply bg-(--sass-buttonStyle-default-backgroundColorActive) border-(color:--config-buttonStyle-default-borderColorActive) text-(color:--config-buttonStyle-default-colorActive);
+        @apply bg-(--sass-buttonStyle-default-backgroundColorActive) border-(color:--config-button--default-borderColorActive) text-(color:--config-button--default-colorActive);
     }
 
     .button--primary {
-        @apply bg-(--config-buttonStyle-primary-backgroundColor) border-(color:--config-buttonStyle-primary-backgroundColor) text-(color:--config-buttonStyle-primary-color);
+        @apply bg-(--config-button--primary-backgroundColor) border-(color:--config-button--primary-backgroundColor) text-(color:--config-button--primary-color);
     }
 
     .button--primary:hover,
     .button--primary:focus,
     .button--primary.is-active,
     .button--primary.active {
-        @apply bg-(--config-buttonStyle-primary-backgroundColorHover) border-(color:--config-buttonStyle-primary-backgroundColorHover) text-(color:--config-buttonStyle-primary-colorHover);
+        @apply bg-(--config-button--primary-backgroundColorHover) border-(color:--config-button--primary-backgroundColorHover) text-(color:--config-button--primary-colorHover);
     }
 
     .button--primary:active {
-        @apply bg-(--config-buttonStyle-primary-backgroundColorActive) border-(color:--config-buttonStyle-primary-backgroundColorActive) text-(color:--config-buttonStyle-primary-colorActive);
+        @apply bg-(--config-button--primary-backgroundColorActive) border-(color:--config-button--primary-backgroundColorActive) text-(color:--config-button--primary-colorActive);
     }
 
     .button[disabled] {
-        @apply cursor-not-allowed bg-(--config-buttonStyle-disabled-backgroundColor) border-(color:--config-buttonStyle-disabled-borderColor) text-(color:--config-buttonStyle-disabled-color);
+        @apply cursor-not-allowed bg-(--config-button--disabled-backgroundColor) border-(color:--config-button--disabled-borderColor) text-(color:--config-button--disabled-color);
     }
 
     .button--large {
@@ -151,7 +151,7 @@
     }
 
     a:hover, a:focus {
-        color: var(--config-color-textLink-hover);
+        color: var(--config-color-textLink--hover);
     }
 
     button:active, button:focus {

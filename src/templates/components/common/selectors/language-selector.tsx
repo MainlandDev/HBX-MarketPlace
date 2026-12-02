@@ -13,7 +13,7 @@ export default (_props: PartialProps) => (
     <ul className="navUser-section float-left flow-root [.navUser-section+&]:ml-(--sass-spacing-single) medium:relative">
         <li className="navUser-item [display:none] small:float-left medium:[display:block]">
             <a
-                className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) [display:inline-flex] items-center flex-nowrap whitespace-nowrap text-(--config-setting-navUser-color) hover:text-(--config-setting-navUser-color-hover) is-open:text-(--config-setting-navUser-color-hover) navUser-action--languageSelector has-dropdown"
+                className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) [display:inline-flex] items-center flex-nowrap whitespace-nowrap text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) navUser-action--languageSelector has-dropdown"
                 href="#"
                 data-locale-code={$pointer("language_selector.active_language_code")}
                 data-dropdown="languageSelection"
@@ -24,7 +24,7 @@ export default (_props: PartialProps) => (
                 <span>
                     <$Lang keyName={$string("common.locale")} /> <strong>{$pointer("language_selector.active_language_code")}</strong>
                 </span>
-                <Icon className="size-[8px] m-0 ml-(--sass-spacing-quarter) [&_svg]:fill-(--config-setting-navUser-color) [&_svg]:stroke-(--config-setting-navUser-color) [&_svg]:transition-all [&_svg]:duration-150 [&_svg]:ease-[ease] [.navUser-action:hover_&_svg]:fill-(--config-setting-navUser-color-hover) [.navUser-action:hover_&_svg]:stroke-(--config-setting-navUser-color-hover) [.navUser-action.is-open_&_svg]:fill-(--config-setting-navUser-color-hover) [.navUser-action.is-open_&_svg]:stroke-(--config-setting-navUser-color-hover)" aria-hidden="true">
+                <Icon className="size-[8px] m-0 ml-(--sass-spacing-quarter) [&_svg]:fill-(--config-navUser-color) [&_svg]:stroke-(--config-navUser-color) [&_svg]:transition-all [&_svg]:duration-150 [&_svg]:ease-[ease] [.navUser-action:hover_&_svg]:fill-(--config-navUser-color-hover) [.navUser-action:hover_&_svg]:stroke-(--config-navUser-color-hover) [.navUser-action.is-open_&_svg]:fill-(--config-navUser-color-hover) [.navUser-action.is-open_&_svg]:stroke-(--config-navUser-color-hover)" aria-hidden="true">
                     <svg>
                         <use href="#icon-chevron-down" />
                     </svg>

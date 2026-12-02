@@ -25,63 +25,24 @@ $zIndex-highest:                500;
 
 // Colours
 // Palette: neutrals, brand and semantic colours (error, info, success, warning), text colours, hover/active shades. Most come from the merchant's theme editor settings.
-$color-black:                       stencilColor("color-black");
-$color-white:                       stencilColor("color-white");
-$color-whitesBase:                  stencilColor("color-whitesBase");
 
-$color-grey:                        stencilColor("color-grey");
-$color-greyDarkest:                 stencilColor("color-greyDarkest");
-$color-greyDarker:                  stencilColor("color-greyDarker");
-$color-greyDark:                    stencilColor("color-greyDark");
-$color-greyMedium:                  stencilColor("color-greyMedium");
-$color-greyLight:                   stencilColor("color-greyLight");
-$color-greyLighter:                 stencilColor("color-greyLighter");
-$color-greyLightest:                stencilColor("color-greyLightest");
 
-$color-primary:                     stencilColor("color-primary");
-$color-primaryDarker:               stencilColor("color-primaryDarker");
-$color-primaryDark:                 stencilColor("color-primaryDark");
-$color-primaryLight:                stencilColor("color-primaryLight");
 
-$color-secondary:                   stencilColor("color-secondary");
-$color-secondaryDarker:             stencilColor("color-secondaryDarker");
-$color-secondaryDark:               stencilColor("color-secondaryDark");
 
-$color-highlight:                   stencilColor("color-highlight");
-$color-highlightDarker:             stencilColor("color-highlightDarker");
-$color-highlightDark:               stencilColor("color-highlightDark");
 
-$color-error:                       stencilColor("color-error");
-$color-errorLight:                  stencilColor("color-errorLight");
 
-$color-info:                        stencilColor("color-info");
-$color-infoLight:                   stencilColor("color-infoLight");
 
-$color-success:                     stencilColor("color-success");
-$color-successLight:                stencilColor("color-successLight");
 
-$color-warning:                     stencilColor("color-warning");
-$color-warningLight:                stencilColor("color-warningLight");
 
-$color-textBase:                    stencilColor("color-textBase");
-$color-textBase-hover:              stencilColor("color-textBase--hover");
-$color-textBase-active:             stencilColor("color-textBase--active");
 
-$color-textSecondary:               stencilColor("color-textSecondary");
-$color-textSecondary-hover:         stencilColor("color-textSecondary--hover");
 
-$color-textLink:                    stencilColor("color-textLink");
-$color-textLink-hover:              stencilColor("color-textLink--hover");
 
-$focusTooltip-textColor:            stencilColor("focusTooltip-textColor");
-$focusTooltip-backgroundColor:      stencilColor("focusTooltip-backgroundColor");
 
 // Typography
 // Font families, the size / line-height / weight / letter-spacing scales, and the root font size that rem values hang off.
 $fontFamily-sans:               stencilFontFamily("body-font"), Arial, Helvetica, sans-serif;
 $fontFamily-headings:           stencilFontFamily("headings-font"), Arial, Helvetica, sans-serif;
 
-$fontSize-root:                 stencilNumber("fontSize-root");
 $fontSize-base:                 16px;
 $fontSize-hero:                 50px;
 $fontSize-largest:              stencilNumber("fontSize-h1");
@@ -91,7 +52,6 @@ $fontSize-small:                stencilNumber("fontSize-h4");
 $fontSize-smaller:              stencilNumber("fontSize-h5");
 $fontSize-smallest:             stencilNumber("fontSize-h6");
 $fontSize-tiny:                 12px;
-$fontSize-logo-large:           stencilNumber("logo_fontSize");
 $fontSize-logo-medium:          2.5vw;
 $fontSize-logo-small:           $fontSize-logo-medium - 0.25vw;
 
@@ -107,7 +67,7 @@ $layout-widthMax:               remCalc(1200px);
 
 $layout-widthFixed:             100%;
 
-$spacingRhythm:                 $fontSize-root * $lineHeight-base;
+$spacingRhythm:                 stencilNumber("fontSize-root") * $lineHeight-base;
 
 $spacing-base:                  1rem;
 $spacing-single:                remCalc($spacingRhythm);
@@ -125,14 +85,11 @@ $container-border-global-size:          1px;
 
 $container-border-global-style:         solid;
 
-$container-border-global-color-base:    stencilColor("container-border-global-color-base");
 
-$container-border-global-base:          $container-border-global-size $container-border-global-style $container-border-global-color-base;
+$container-border-global-base:          $container-border-global-size $container-border-global-style stencilColor("container-border-global-color-base");
 
-$container-drop-shadow-base:            0 1px 2px rgba($color-black, 0.13);
+$container-drop-shadow-base:            0 1px 2px rgba(stencilColor("color-black"), 0.13);
 
-$container-fill-base:                   stencilColor("container-fill-base");
-$container-fill-dark:                   stencilColor("container-fill-dark");
 
 $container-padding-large:               $spacing-single + $spacing-third;
 

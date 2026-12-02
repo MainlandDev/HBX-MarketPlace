@@ -40,14 +40,14 @@ export default (_props: PartialProps) => (
                             </div>
                             <div className="account-product-body relative overflow-hidden pb-(--sass-spacing-double-third) small:pb-0 [&_.definitionList]:mb-0 [&_.definitionList]:text-(length:--config-fontSize-smaller)">
                                 <div className="account-orderStatus absolute bottom-0 left-0 small:float-right small:text-right small:[position:inherit]">
-                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-setting-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-setting-label-color)">{order.status}</h6>
+                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-label-color)">{order.status}</h6>
                                     <$If
                                         test={$pointer("../settings.returns_enabled")}
                                         $then={() => (
                                             <$If
                                                 test={order.return_url}
                                                 $then={() => (
-                                                    <a className="account-orderStatus-action ml-(--sass-spacing-half) inline-block align-top text-right text-(length:--sass-fontSize-tiny) tracking-[0.25px] text-(--config-color-textSecondary) italic underline hover:text-(--config-setting-color-textSecondary--hover) small:ml-0 small:[display:block]" href={order.return_url}>
+                                                    <a className="account-orderStatus-action ml-(--sass-spacing-half) inline-block align-top text-right text-(length:--sass-fontSize-tiny) tracking-[0.25px] text-(--config-color-textSecondary) italic underline hover:text-(--config-color-textSecondary--hover) small:ml-0 small:[display:block]" href={order.return_url}>
                                                         <$Lang keyName={$string("account.orders.return_items")} />
                                                     </a>
                                                 )}

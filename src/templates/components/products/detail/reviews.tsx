@@ -23,7 +23,7 @@ export default (_props: PartialProps) => {
                         <$If
                             test={$pointer("theme_settings.show_product_reviews")}
                             $then={() => (
-                                <a className="toggleLink is-open float-right leading-[24px] text-(--config-setting-color-textSecondary) hover:text-(--config-setting-color-textSecondary--hover)" data-collapsible={""} href="#productReviews-content">
+                                <a className="toggleLink is-open float-right leading-[24px] text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover)" data-collapsible={""} href="#productReviews-content">
                                     <span className="toggleLink-text toggleLink-text--on text-(length:--config-fontSize-smallest) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
                                         <$Lang keyName={$string("products.reviews.hide")} />
                                     </span>

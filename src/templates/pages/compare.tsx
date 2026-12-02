@@ -93,7 +93,7 @@ export default () => (
                                                                 </p>
                                                             )}
                                                         />
-                                                        <h3 className="card-title [&>a]:text-(--config-setting-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-setting-card-title-color-hover) mb-(--sass-spacing-sixth) text-(length:--config-fontSize-smaller) mt-0">
+                                                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-(--sass-spacing-sixth) text-(length:--config-fontSize-smaller) mt-0">
                                                             <a href={product.url}>{product.name}</a>
                                                         </h3>
                                                         <$Or values={[$pointer("../customer"), $unlessExpression($pointer("../settings.hide_price_from_guests"))]} $then={() => (<><$If

@@ -111,14 +111,14 @@ export default () => {
                                     <span id="search-tabs-widget-description" className="aria-description--hidden absolute top-0 left-0 -ml-[10000px] size-px overflow-hidden">
                                         <$Lang keyName={$string("search.tabs_accesibility_hint")} />
                                     </span>
-                                    <ul role="tablist" className="navBar-section [&_[aria-selected=true]]:font-bold [&_[aria-selected=true]]:text-[#BE0600] [&_[aria-selected=true]]:underline [:where(&)]:list-none [:where(&)]:m-0 [:where(&)]:p-0 [:where(&)]:[display:flow-root] [:where(&>li)]:m-0 [:where(&>li)]:p-0 [:where(&_.navBar-item)]:[display:block] [:where(&_.navBar-action)]:[display:block] [:where([class~=navBar-section]+&)]:ml-(--sass-spacing-single) account-navigation float-none [&_.navBar-item]:float-none [&_.navBar-item]:mx-(--sass-spacing-half) [&_.navBar-item]:my-0 medium:[&_.navBar-item]:[display:inline-block] medium:[&_.navBar-item.is-active]:border-b medium:[&_.navBar-item.is-active]:border-b-(--config-setting-color-textBase) medium:[&_.navBar-item.navBar-item--separate]:m-0 medium:[&_.navBar-item.navBar-item--separate]:border-l medium:[&_.navBar-item.navBar-item--separate]:border-l-(--config-setting-color-textSecondary) medium:[&_.navBar-item.navBar-item--separate]:pl-(--sass-spacing-half) [&_.navBar-item.is-active>.navBar-action]:text-(--config-color-greyDark)" data-search-page-tabs={""}>
+                                    <ul role="tablist" className="navBar-section [&_[aria-selected=true]]:font-bold [&_[aria-selected=true]]:text-[#BE0600] [&_[aria-selected=true]]:underline [:where(&)]:list-none [:where(&)]:m-0 [:where(&)]:p-0 [:where(&)]:[display:flow-root] [:where(&>li)]:m-0 [:where(&>li)]:p-0 [:where(&_.navBar-item)]:[display:block] [:where(&_.navBar-action)]:[display:block] [:where([class~=navBar-section]+&)]:ml-(--sass-spacing-single) account-navigation float-none [&_.navBar-item]:float-none [&_.navBar-item]:mx-(--sass-spacing-half) [&_.navBar-item]:my-0 medium:[&_.navBar-item]:[display:inline-block] medium:[&_.navBar-item.is-active]:border-b medium:[&_.navBar-item.is-active]:border-b-(--config-color-textBase) medium:[&_.navBar-item.navBar-item--separate]:m-0 medium:[&_.navBar-item.navBar-item--separate]:border-l medium:[&_.navBar-item.navBar-item--separate]:border-l-(--config-color-textSecondary) medium:[&_.navBar-item.navBar-item--separate]:pl-(--sass-spacing-half) [&_.navBar-item.is-active>.navBar-action]:text-(--config-color-greyDark)" data-search-page-tabs={""}>
                                         <li role="presentation" className="navBar-item">
                                             <a
                                                 aria-describedby="search-tabs-widget-description"
                                                 role="tab"
                                                 aria-controls="product-listing-container"
                                                 id="search-results-product-count"
-                                                className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-setting-color-textSecondary--hover)"
+                                                className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-color-textSecondary--hover)"
                                                 href={$pointer("forms.search.product_url")}
                                                 data-product-results-toggle={""}
                                             >
@@ -131,7 +131,7 @@ export default () => {
                                                 role="tab"
                                                 aria-controls="search-results-content"
                                                 id="search-results-content-count"
-                                                className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-setting-color-textSecondary--hover)"
+                                                className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-color-textSecondary--hover)"
                                                 href={$pointer("forms.search.content_url")}
                                                 data-content-results-toggle={""}
                                             >
@@ -143,7 +143,7 @@ export default () => {
                                             $then={() => (
                                                 <li className="navBar-item navBar-item--separate">
                                                     <a
-                                                        className="navBar-action toggleLink p-0 text-(length:--sass-fontSize-base) no-underline text-(--config-setting-color-textSecondary) hover:text-(--config-setting-color-textSecondary--hover)"
+                                                        className="navBar-action toggleLink p-0 text-(length:--sass-fontSize-base) no-underline text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover)"
                                                         data-collapsible="advanced-search-content"
                                                         href="#"
                                                         aria-controls="advanced-search-content"

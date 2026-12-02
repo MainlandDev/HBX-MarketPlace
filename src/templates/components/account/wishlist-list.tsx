@@ -18,7 +18,7 @@ interface Wishlist {
 export default (_props: PartialProps) => (
     <>
         <table className="table table--line [:where(&)]:w-(--sass-table-width) [:where(&)]:mb-(--sass-table-margin-bottom) [:where(&)]:[table-layout:var(--sass-table-layout)] [:where(&_tr_th,&_tr_td)]:py-(--sass-spacing-half) [:where(&_tr_th,&_tr_td)]:px-(--sass-spacing-single) [:where(&_tr_th,&_tr_td)]:[text-align:left] [:where(&_thead_tr_th,&_thead_tr_td)]:text-(length:--sass-fontSize-base) [:where(&_thead_tr_th)]:font-bold [:where(&_tr_th,&_tr_td)]:[display:var(--sass-table-display)] [:where(&_th.table-header--numericData,&_td.table-cell--numericData)]:[text-align:var(--sass-table-numericData-textAlign)] mx-auto mt-[2rem] max-w-(--sass-layout-widthMax) border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base)">
-            <thead className="table-thead border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) bg-(--config-setting-body-bg)">
+            <thead className="table-thead border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) bg-(--config-body-bg)">
                 <tr>
                     <th className="px-0 small:text-center small:first:text-left small:last:text-right [th+&]:pl-(--sass-spacing-single)">
                         <$Lang keyName={$string("account.wishlists.name")} />

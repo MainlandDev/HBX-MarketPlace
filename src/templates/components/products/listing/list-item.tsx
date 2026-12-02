@@ -98,7 +98,7 @@ export default (_props: PartialProps) => {
                             test={settings.show_product_quick_view}
                             $then={() => (
                                 <div className="listItem-figureBody text-center opacity-100 large:absolute large:top-1/2 large:left-1/2 large:opacity-0 large:[transform:translateX(-50%)_translateY(-50%)] large:[[class~=listItem]:hover_&]:opacity-100">
-                                    <Button type="button" data-event-type="product-click" size="small" className="listItem-button quickview my-(--sass-spacing-single) mx-0 bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color) hover:bg-(--config-card-figcaption-button-backgroundHover) hover:text-(--config-card-figcaption-button-color) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:text-(--config-card-figcaption-button-color) large:pointer-events-auto large:m-0 large:[display:inline-block]" data-product-id={id}>
+                                    <Button type="button" data-event-type="product-click" size="small" className="listItem-button quickview my-(--sass-spacing-single) mx-0 bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color) hover:bg-(--config-card-figcaption-button-background) hover:text-(--config-card-figcaption-button-color) focus:bg-(--config-card-figcaption-button-background) focus:text-(--config-card-figcaption-button-color) large:pointer-events-auto large:m-0 large:[display:inline-block]" data-product-id={id}>
                                         <$Lang keyName={$string("products.quick_view")} />
                                     </Button>
                                 </div>

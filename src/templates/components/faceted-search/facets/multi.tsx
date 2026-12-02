@@ -45,7 +45,7 @@ export default (_props: PartialProps) => (
                                             test={$pointer("../show_product_counts")}
                                             $then={() => <span>({item.count})</span>}
                                         />{" "}
-                                        <span className="navList-action-close float-right inline-block rounded-[100%] bg-(--config-container-fill-dark) p-(--sass-spacing-sixth) leading-[0] opacity-0 [visibility:hidden] [transition:var(--sass-navList-action-close-transition)] [&_.icon]:size-(--sass-navList-action-close-iconSize) [&_.icon]:fill-(--config-setting-color-textLink) [[class~=navList-action][class~=is-selected]:hover_&]:opacity-100 [[class~=navList-action][class~=is-selected]:hover_&]:[visibility:visible]" aria-hidden="true">
+                                        <span className="navList-action-close float-right inline-block rounded-[100%] bg-(--config-container-fill-dark) p-(--sass-spacing-sixth) leading-[0] opacity-0 [visibility:hidden] [transition:var(--sass-navList-action-close-transition)] [&_.icon]:size-(--sass-navList-action-close-iconSize) [&_.icon]:fill-(--config-color-textLink) [[class~=navList-action][class~=is-selected]:hover_&]:opacity-100 [[class~=navList-action][class~=is-selected]:hover_&]:[visibility:visible]" aria-hidden="true">
                                             <Icon tag="svg">
                                                 <use href="#icon-close" />
                                             </Icon>
@@ -59,7 +59,7 @@ export default (_props: PartialProps) => (
                     <$If
                         test={$pointer("show_more_toggle")}
                         $then={() => (
-                            <a href={`#facetedSearch-navList--${$dashcase($pointer("facet"))}`} role="button" className="toggleLink text-(--config-setting-color-textSecondary) hover:text-(--config-setting-color-textSecondary--hover)">
+                            <a href={`#facetedSearch-navList--${$dashcase($pointer("facet"))}`} role="button" className="toggleLink text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover)">
                                 <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
                                     <$Lang keyName={$string("search.faceted.show-more")} />
                                 </span>

@@ -12,7 +12,7 @@ export default (_props: PartialProps) => (
     <section className="toggle videoGallery mb-(--sass-spacing-single-half) border-t border-(--config-container-border-global-color-base) last-of-type:mb-[calc(calc(var(--sass-spacing-single)+var(--sass-spacing-half))*2)]" data-video-gallery={""}>
         <h4 className="toggle-title mb-(--sass-spacing-single-half)">
             <$Lang keyName={$string("products.videos.header")} />
-            <a href="#videoGallery-content" className="toggleLink is-open float-right leading-[24px] text-(--config-setting-color-textSecondary) hover:text-(--config-setting-color-textSecondary--hover)" data-collapsible={""}>
+            <a href="#videoGallery-content" className="toggleLink is-open float-right leading-[24px] text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover)" data-collapsible={""}>
                 <span className="toggleLink-text toggleLink-text--on text-(length:--config-fontSize-smallest) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
                     <$Lang keyName={$string("products.videos.hide")} />
                 </span>

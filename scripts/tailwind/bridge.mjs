@@ -60,10 +60,11 @@ export const settingName = (fn, key) => (fn === "stencilFontFamily" ? `setting-f
 // The property name of a setting read as --config-<name> (no `setting-` prefix): the key itself, or kind and key for a font.
 export const configName = (fn, key) => (fn === "stencilFontFamily" ? `family-${key}` : fn === "stencilFontWeight" ? `weight-${key}` : key);
 
-// `settings` entries carry an explicit `name` when they come from a --config-<key> read. A declared variable of that name that is
-// assigned the same setting already emits the property; any other declared variable of that name would silently change the value.
+// `settings` entries carry an explicit `name` when they come from a --config-<key> read. A declared direct variable of that name is emitted
+// as the same --config-<name> property: if it is assigned the same setting it already emits it, any other setting would silently change the value.
+// A derived variable of that name is emitted as --sass-<name> and does not collide.
 export function renderBridge(names, settings = [], direct = new Set(), defs = new Map()) {
-    const declared = new Set(names);
+    const declared = new Set(names.filter((name) => direct.has(name)));
     const standalone = settings.filter(({name, key}) => {
         if (name === undefined || !declared.has(name)) return true;
         if (defs.get(name)?.key !== key) throw new Error(`$${name} is declared, but --config-${name} reads the setting "${key}": rename or remove the variable`);

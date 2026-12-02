@@ -36,7 +36,7 @@ export default (_props: PartialProps) => {
                                         $else={() => (
                                             <li className="breadcrumb [:where(&)]:text-(--config-color-textSecondary) [:where(&)]:text-(length:--config-fontSize-smallest) [:where(&)]:[line-height:var(--sass-lineHeight-base)] [:where(&)]:m-0 [:where(&)]:before:text-(--config-color-textSecondary) [:where(&)]:before:relative [:where(&)]:before:top-px first:before:content-['_'] first:before:m-0 float-none mr-[0.25rem] inline-block not-first:before:mx-[0.25rem] not-first:before:inline-block not-first:before:h-[0.8em] not-first:before:border-r-[0.1em] not-first:before:border-r-(--config-color-primary) not-first:before:[transform:rotate(15deg)] not-first:before:content-['']">
                                                 <a
-                                                className="breadcrumb-label [:where(&)]:text-(--config-color-textSecondary) [:where(&)]:cursor-pointer [:where(&:hover)]:text-(--config-color-textSecondary-hover) [:where(&:hover)]:no-underline"
+                                                className="breadcrumb-label [:where(&)]:text-(--config-color-textSecondary) [:where(&)]:cursor-pointer [:where(&:hover)]:text-(--config-color-textSecondary--hover) [:where(&:hover)]:no-underline"
                                                 href={crumb.url}
                                                 dangerouslyInlineAttributes={{attributes: `${$raw('{{#if @last}}aria-current="page"{{/if}}')}`}}
                                             >

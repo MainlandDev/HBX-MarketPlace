@@ -414,7 +414,7 @@ export default (_props: PartialProps) => {
                                     list={cart.gift_certificates}
                                     $then={(certificate) => (
                                         <li className="cart-total cart-total-gift-certificate-list-item flow-root border-b-0">
-                                            <div className="cart-total-label float-left flex w-auto max-w-[80%] flex-wrap items-center gap-(--sass-spacing-third) py-(--sass-spacing-third) pr-0 pl-0 text-left text-(--config-color-textSecondary) [&_.icon]:shrink-0 [&_a]:text-(--config-setting-optimizedCheckout-link-color) [&_a]:font-normal [&_a]:no-underline [&_a]:hover:underline">
+                                            <div className="cart-total-label float-left flex w-auto max-w-[80%] flex-wrap items-center gap-(--sass-spacing-third) py-(--sass-spacing-third) pr-0 pl-0 text-left text-(--config-color-textSecondary) [&_.icon]:shrink-0 [&_a]:text-(--config-optimizedCheckout-link-color) [&_a]:font-normal [&_a]:no-underline [&_a]:hover:underline">
                                                 <Icon aria-hidden="true">
                                                     <svg>
                                                         <use href="#icon-gifts" />

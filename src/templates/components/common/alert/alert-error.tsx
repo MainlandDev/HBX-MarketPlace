@@ -5,7 +5,7 @@ import {Icon} from "../../../../server/formParts.tsx";
 import {AlertBox, AlertColumn} from "../../../../server/componentParts.tsx";
 
 export default (_props: PartialProps) => (
-    <AlertBox className="rounded-[4px] text-(--config-setting-alert-color)" variant="error">
+    <AlertBox className="rounded-[4px] text-(--config-alert-color)" variant="error">
         <AlertColumn className="[&_.icon]:size-[25px] [&_svg]:fill-(--config-color-error)" part="icon">
             <Icon glyph="ic-error" tag="icon" aria-hidden="true">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">

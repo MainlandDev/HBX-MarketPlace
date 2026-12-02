@@ -24,7 +24,7 @@ type MenuProps = {
 
 const li = "navPages-item medium:float-left medium:m-0 medium:p-0 medium:[display:block]";
 const trigger =
-    "navPages-action [display:none] medium:[display:flex] cursor-pointer appearance-none border-0 bg-transparent text-2xl items-center gap-[4px] py-(--sass-spacing-half-quarter) px-(--sass-spacing-half-quarter) text-(--config-setting-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
+    "navPages-action [display:none] medium:[display:flex] cursor-pointer appearance-none border-0 bg-transparent text-2xl items-center gap-[4px] py-(--sass-spacing-half-quarter) px-(--sass-spacing-half-quarter) text-(--config-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
 const panel =
     "navPage-mega z-(--sass-zIndex-high) bg-(--config-container-fill-base) text-(length:--config-fontSize-small) text-(--config-color-textBase) [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-(--sass-header-height) overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sass-nav-panel-top,113px))] medium:overflow-y-auto medium:overscroll-contain scroll-pb-40 medium:[display:none] medium:fixed medium:inset-x-0 medium:bottom-auto medium:top-(--sass-nav-panel-top,113px) medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:var(--sass-container-drop-shadow-base)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
 const mobileTrigger =
@@ -98,7 +98,7 @@ const FooterCard = ({item}: {item: FooterItem}) =>
     isFooterRecord(item) ? (
         <a className="[display:block] text-(--config-color-textBase) no-underline hover:text-(--config-color-primary)" href={item.href}>
             <strong className="[display:block]">{item.title}</strong>
-            <span className="[display:none] text-(--config-setting-color-textSecondary) medium:[display:inline]">{item.text}</span>
+            <span className="[display:none] text-(--config-color-textSecondary) medium:[display:inline]">{item.text}</span>
         </a>
     ) : (
         (item as ReactNode)
@@ -110,7 +110,7 @@ const footerKey = (item: FooterItem, index: number) => (isFooterRecord(item) ? i
 export const BubbleCard = ({title, text, href}: {title: unknown; text: unknown; href: string}) => (
     <a className="[display:block] rounded-[1.25rem] bg-[#DDDDDD] px-(--sass-spacing-single) py-(--sass-spacing-half) text-(--config-color-textBase) no-underline hover:text-(--config-color-primary)" href={href}>
         <strong className="[display:block]">{title as ReactNode}</strong>
-        <span className="text-(--config-setting-color-textSecondary)">{text as ReactNode}</span>
+        <span className="text-(--config-color-textSecondary)">{text as ReactNode}</span>
     </a>
 );
 
@@ -141,7 +141,7 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
                         <a className="mb-(--sass-spacing-half) [display:block] rounded-(--sass-radius-card) bg-[#DDDDDD] p-(--sass-spacing-single) text-(--config-color-textBase) no-underline hover:text-(--config-color-primary)"
                            href={promo.href}>
                             <strong className="[display:block]">{promo.title}</strong>
-                            <span className="text-(--config-setting-color-textSecondary)">{promo.text}</span>
+                            <span className="text-(--config-color-textSecondary)">{promo.text}</span>
                         </a>
                         <h3 className={`${heading} mt-(--sass-spacing-double)`}>Latest</h3>
                         <ul className="m-0 border-l border-(--config-container-border-global-color-base) p-0 pl-(--sass-spacing-half)">
@@ -198,7 +198,7 @@ const BigCard = ({card}: {card: Card}) => (
     <a className="group/card [display:block] text-(--config-color-textBase) no-underline" href={card.href}>
         <CardImage card={card} w={640} h={480} />
         <strong className="mt-(--sass-spacing-half) [display:block] group-hover/card:text-(--config-color-primary)">{card.title}</strong>
-        <span className="text-(--config-setting-color-textSecondary)">{card.text}</span>
+        <span className="text-(--config-color-textSecondary)">{card.text}</span>
     </a>
 );
 
@@ -206,7 +206,7 @@ const RailCard = ({card}: {card: Card}) => (
     <a className="group/card mb-(--sass-spacing-single) [display:block] text-(--config-color-textBase) no-underline" href={card.href}>
         <CardImage card={card} w={440} h={200} from="small" />
         <strong className="mt-(--sass-spacing-half) [display:block] group-hover/card:text-(--config-color-primary)">{card.title}</strong>
-        <span className="text-(--config-setting-color-textSecondary)">{card.text}</span>
+        <span className="text-(--config-color-textSecondary)">{card.text}</span>
     </a>
 );
 

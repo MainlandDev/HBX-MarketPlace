@@ -51,7 +51,7 @@ export default (_props: PartialProps) => {
             test={$pointer("alternate")}
             $then={() => (
                 <Card
-                    className="group/card card--alternate border-[3px] border-solid border-(--config-setting-card--alternate-borderColor) [transition:all_0.15s_ease] hover:border-(--config-setting-color-primary) [&_.card-body]:bg-(--config-setting-card--alternate-backgroundColor) [&_.card-body]:p-(--sass-spacing-half) small:[&_.card-body]:p-(--sass-spacing-single) [&_.card-body]:[transition:all_0.15s_ease] hover:[&_.card-body]:bg-(--config-setting-color-primary) hover:[&_.card-body_.card-text]:text-(--config-setting-card--alternate-color--hover) hover:[&_.card-title>a]:text-(--config-setting-card--alternate-color--hover)"
+                    className="group/card card--alternate border-[3px] border-solid border-(--config-card--alternate-borderColor) [transition:all_0.15s_ease] hover:border-(--config-color-primary) [&_.card-body]:bg-(--config-card--alternate-backgroundColor) [&_.card-body]:p-(--sass-spacing-half) small:[&_.card-body]:p-(--sass-spacing-single) [&_.card-body]:[transition:all_0.15s_ease] hover:[&_.card-body]:bg-(--config-color-primary) hover:[&_.card-body_.card-text]:text-(--config-card--alternate-color--hover) hover:[&_.card-title>a]:text-(--config-card--alternate-color--hover)"
                     data-test={`card-${id}`}
                     data-event-type={$pointer("event")}
                     data-entity-id={id}
@@ -113,7 +113,7 @@ export default (_props: PartialProps) => {
                                             $then={() => (
                                                 <Button
                                                     type="button"
-                                                    size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] quickview bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)"
+                                                    size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] quickview bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)"
                                                     data-event-type="product-click"
                                                     data-product-id={id}
                                                 >
@@ -126,7 +126,7 @@ export default (_props: PartialProps) => {
                                 <$If
                                     test={$pointer("show_compare")}
                                     $then={() => (
-                                        <Button tag="label" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" htmlFor={`compare-${id}`}>
+                                        <Button tag="label" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" htmlFor={`compare-${id}`}>
                                             <$Lang keyName={$string("products.compare")} /> <input type="checkbox" name="products[]" value={id} id={`compare-${id}`} data-compare-id={id} />
                                         </Button>
                                     )}
@@ -138,7 +138,7 @@ export default (_props: PartialProps) => {
                                             <$If
                                                 test={$pointer("has_options")}
                                                 $then={() => (
-                                                    <Button href={url} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" data-product-id={id}>
+                                                    <Button href={url} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" data-product-id={id}>
                                                         <$Lang keyName={$string("products.choose_options")} />
                                                     </Button>
                                                 )}
@@ -146,7 +146,7 @@ export default (_props: PartialProps) => {
                                             <$If
                                                 test={$pointer("pre_order")}
                                                 $then={() => (
-                                                    <Button href={$pointer("pre_order_add_to_cart_url")} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)">
+                                                    <Button href={$pointer("pre_order_add_to_cart_url")} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)">
                                                         <$Lang keyName={$string("products.pre_order")} />
                                                     </Button>
                                                 )}
@@ -155,7 +155,7 @@ export default (_props: PartialProps) => {
                                                 test={addToCartUrl}
                                                 $then={() => (
                                                     <>
-                                                        <Button href={addToCartUrl} data-event-type="product-click" data-button-type="add-cart" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)">
+                                                        <Button href={addToCartUrl} data-event-type="product-click" data-button-type="add-cart" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)">
                                                             <$Lang keyName={$string("products.add_to_cart")} />
                                                         </Button>
                                                         <span className="product-status-message aria-description--hidden absolute top-0 left-0 -ml-[10000px] size-px overflow-hidden">
@@ -167,7 +167,7 @@ export default (_props: PartialProps) => {
                                             <$If
                                                 test={outOfStockMessage}
                                                 $then={() => (
-                                                    <Button href={url} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" data-product-id={id}>
+                                                    <Button href={url} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" data-product-id={id}>
                                                         {outOfStockMessage}
                                                     </Button>
                                                 )}
@@ -198,7 +198,7 @@ export default (_props: PartialProps) => {
                                 </p>
                             )}
                         />
-                        <h3 className="card-title [&>a]:text-(--config-setting-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-setting-card-title-color-hover) mb-(--sass-spacing-sixth) text-(length:--config-fontSize-smaller) mt-0">
+                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-(--sass-spacing-sixth) text-(length:--config-fontSize-smaller) mt-0">
                             <a aria-label={ProductInfo({})} href={url} data-event-type="product-click">
                                 {name}
                             </a>
@@ -283,7 +283,7 @@ export default (_props: PartialProps) => {
                                             $then={() => (
                                                 <Button
                                                     type="button"
-                                                    size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] quickview bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)"
+                                                    size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] quickview bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)"
                                                     data-event-type="product-click"
                                                     data-product-id={id}
                                                 >
@@ -296,7 +296,7 @@ export default (_props: PartialProps) => {
                                 <$If
                                     test={$pointer("show_compare")}
                                     $then={() => (
-                                        <Button tag="label" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" htmlFor={`compare-${id}`}>
+                                        <Button tag="label" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" htmlFor={`compare-${id}`}>
                                             <$Lang keyName={$string("products.compare")} /> <input type="checkbox" name="products[]" value={id} id={`compare-${id}`} data-compare-id={id} />
                                         </Button>
                                     )}
@@ -308,7 +308,7 @@ export default (_props: PartialProps) => {
                                             <$If
                                                 test={$pointer("has_options")}
                                                 $then={() => (
-                                                    <Button href={url} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" data-product-id={id}>
+                                                    <Button href={url} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" data-product-id={id}>
                                                         <$Lang keyName={$string("products.choose_options")} />
                                                     </Button>
                                                 )}
@@ -316,7 +316,7 @@ export default (_props: PartialProps) => {
                                             <$If
                                                 test={$pointer("pre_order")}
                                                 $then={() => (
-                                                    <Button href={$pointer("pre_order_add_to_cart_url")} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)">
+                                                    <Button href={$pointer("pre_order_add_to_cart_url")} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)">
                                                         <$Lang keyName={$string("products.pre_order")} />
                                                     </Button>
                                                 )}
@@ -325,7 +325,7 @@ export default (_props: PartialProps) => {
                                                 test={addToCartUrl}
                                                 $then={() => (
                                                     <>
-                                                        <Button href={addToCartUrl} data-event-type="product-click" data-button-type="add-cart" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)">
+                                                        <Button href={addToCartUrl} data-event-type="product-click" data-button-type="add-cart" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)">
                                                             <$Lang keyName={$string("products.add_to_cart")} />
                                                         </Button>
                                                         <span className="product-status-message aria-description--hidden absolute top-0 left-0 -ml-[10000px] size-px overflow-hidden">
@@ -337,7 +337,7 @@ export default (_props: PartialProps) => {
                                             <$If
                                                 test={outOfStockMessage}
                                                 $then={() => (
-                                                    <Button href={url} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-backgroundHover) focus:bg-(--config-card-figcaption-button-backgroundHover) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" data-product-id={id}>
+                                                    <Button href={url} data-event-type="product-click" tag="a" size="small" className="card-figcaption-button m-0 mt-(--sass-spacing-quarter) first:mt-0 border-none active:bg-(--config-card-figcaption-button-background) focus:bg-(--config-card-figcaption-button-background) focus:[outline:revert] [display:block] bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color)" data-product-id={id}>
                                                         {outOfStockMessage}
                                                     </Button>
                                                 )}
@@ -368,7 +368,7 @@ export default (_props: PartialProps) => {
                                 </p>
                             )}
                         />
-                        <h3 className="card-title [&>a]:text-(--config-setting-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-setting-card-title-color-hover) mb-(--sass-spacing-sixth) text-(length:--config-fontSize-smaller) mt-0">
+                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-(--sass-spacing-sixth) text-(length:--config-fontSize-smaller) mt-0">
                             <a aria-label={ProductInfo({})} href={url} data-event-type="product-click">
                                 {name}
                             </a>

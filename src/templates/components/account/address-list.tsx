@@ -86,7 +86,7 @@ export default (_props: PartialProps) => (
                     <PanelBody className="min-h-[250px] border border-(--config-container-border-global-color-base) bg-transparent p-(--sass-spacing-single) [display:block] small:pb-(--sass-spacing-single-double)" tag="span">
                         <span className="absolute top-1/2 left-1/2 [transform:translateX(-50%)_translateY(-55%)]">
                             <span className="text-(length:--sass-fontSize-hero) leading-none">{$raw("&plus;")}</span>
-                            <h5 className="m-0 [text-transform:none] [transition:all_0.15s_ease] group-hover:text-(--config-color-textLink-hover)">
+                            <h5 className="m-0 [text-transform:none] [transition:all_0.15s_ease] group-hover:text-(--config-color-textLink--hover)">
                                 <$Lang keyName={$string("account.addresses.new_address")} />
                             </h5>
                         </span>
