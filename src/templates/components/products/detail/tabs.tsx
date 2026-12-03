@@ -1,5 +1,5 @@
 "use server";
-import ProductsCarousel from "../listing/carousel.tsx";
+import ProductsCarousel from "../../carousel-broken/products-carousel.tsx";
 import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
 import {$If, $Lang, $number, $pointer, $string, $Unless} from "@mainlanddev/hbx-bigcommerce";
 import {Tabs, TabsContents} from "../../../../server/componentParts.tsx";
