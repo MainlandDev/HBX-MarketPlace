@@ -1,5 +1,5 @@
 import type {PageContext, ThemeSettingsObject} from "@mainlanddev/hbx-bigcommerce";
-import Carousel from "../components/carousel.tsx";
+import Carousel from "../components/carousel-broken/hero-carousel.tsx";
 import ProductsFeatured from "../components/products/listing/featured.tsx";
 import ProductsTop from "../components/products/listing/top.tsx";
 import ProductsNew from "../components/products/listing/new.tsx";

@@ -1,8 +1,10 @@
-const SLIDE_NUMBER = '[SLIDE_NUMBER]';
-const SLIDES_QUANTITY = '[SLIDES_QUANTITY]';
-
-export default (textForChange, slideNumber, slidesQuantity) => (
-    textForChange
-        .replace(SLIDE_NUMBER, slideNumber)
-        .replace(SLIDES_QUANTITY, slidesQuantity)
-);
+// SLICK REMOVED: whole file commented out until the React carousel lands. Kept as patch notes.
+// const SLIDE_NUMBER = '[SLIDE_NUMBER]';
+// const SLIDES_QUANTITY = '[SLIDES_QUANTITY]';
+//
+// export default (textForChange, slideNumber, slidesQuantity) => (
+//     textForChange
+//         .replace(SLIDE_NUMBER, slideNumber)
+//         .replace(SLIDES_QUANTITY, slidesQuantity)
+// );
+//

@@ -1,11 +1,12 @@
 "use server";
-import CarouselContent from "./carousel-content.tsx";
-import CarouselContentAnnouncement from "./carousel-content-announcement.tsx";
-import CarouselPlayPauseButton from "./carousel-play-pause-button.tsx";
+// BROKEN: Slick removed, awaiting React carousel. The data-slick settings and .slick-* classes below are the old config: use as patch notes.
+import CarouselContent from "../carousel-content.tsx";
+import CarouselContentAnnouncement from "../carousel-content-announcement.tsx";
+import CarouselPlayPauseButton from "../carousel-play-pause-button.tsx";
 import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
-import ResponsiveImg from "./common/responsive-img.tsx";
+import ResponsiveImg from "../common/responsive-img.tsx";
 import {$add, $Each, $If, $Or, $lang, $number, $pointer, $string} from "@mainlanddev/hbx-bigcommerce";
-import {SLICK_HOST} from "../../server/carouselParts.ts";
+import {SLICK_HOST} from "../../../server/carouselParts.ts";
 
 interface Slide {
     url: string;

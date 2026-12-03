@@ -1,9 +1,10 @@
 "use server";
-import ProductsCard from "./card.tsx";
-import CarouselContentAnnouncement from "../../carousel-content-announcement.tsx";
+// BROKEN: Slick removed, awaiting React carousel. The data-slick settings and .slick-* classes below are the old config: use as patch notes.
+import ProductsCard from "../products/listing/card.tsx";
+import CarouselContentAnnouncement from "../carousel-content-announcement.tsx";
 import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
 import {$add, $Each, $If, $number, $pointer, $string} from "@mainlanddev/hbx-bigcommerce";
-import {SLICK_HOST} from "../../../../server/carouselParts.ts";
+import {SLICK_HOST} from "../../../server/carouselParts.ts";
 
 export default (_props: PartialProps) => (
     <section
