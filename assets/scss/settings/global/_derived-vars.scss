@@ -1,11 +1,11 @@
 // Custom properties that need Sass functions (image-size ratios and widths read from config.json strings such as "190x190", a translucent merchant colour),
 // so the bridge cannot pass them through unchanged. Hand-written companion of the generated _css-vars.scss; read as var(--sass-derived-*).
 :root {
-    // The half spacing step (1.5rem rhythm from fontSize-root 14px, halved and rounded), the select/form icons (colours baked in: a data: URI cannot take var()) and the font stacks (family from config.json, then the fallback).
+    // The half spacing step (1.5rem rhythm from fontSize-root 14px, halved and rounded), the select/form icons (lucide paths, colours baked in: a data: URI cannot take var()) and the font stacks (family from config.json, then the fallback).
     --sass-spacing-half: 0.78571rem;
-    --sass-select-backgroundImage: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z' fill='rgba(117, 117, 117, 0.999)' /%3E%3C/svg%3E");
-    --sass-form-success-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z' fill='rgba(0, 107, 5, 0.999)' /%3E%3C/svg%3E");
-    --sass-form-error-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z' fill='rgba(179, 32, 42, 0.999)' /%3E%3C/svg%3E");
+    --sass-select-backgroundImage: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgba(117, 117, 117, 0.999)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6' /%3E%3C/svg%3E");
+    --sass-form-success-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgba(0, 107, 5, 0.999)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5' /%3E%3C/svg%3E");
+    --sass-form-error-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgba(179, 32, 42, 0.999)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18' /%3E%3Cpath d='m6 6 12 12' /%3E%3C/svg%3E");
     --sass-fontFamily-sans: var(--config-family-body-font), Arial, Helvetica, sans-serif;
     --sass-fontFamily-headings: var(--config-family-headings-font), Arial, Helvetica, sans-serif;
     --sass-derived-blog-thumb-width: #{get-width(stencilString("blog_size"))};
@@ -14,8 +14,6 @@
     --sass-derived-swatch-width: #{get-width(stencilString("swatch_option_size"))};
     --sass-derived-swatch-height: #{get-height(stencilString("swatch_option_size"))};
     --sass-derived-loadingOverlay-bg: #{rgba(stencilColor("loadingOverlay-backgroundColor"), 0.9)};
-    // The checkbox mark: a data: URI cannot take var(), so the colour is baked in (it was baked into the compat rule before).
-    --sass-derived-checkmark: #{"url(\"data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z' fill='rgba(51, 51, 51, 0.999)' /%3E%3C/svg%3E\")"};
 }
 // Calculated from the --sass-spacing-* scale (and single values with no setting behind them), called as p-(--sass-spacing-single-third), rounded-(--sass-radius-card).
 :root {
