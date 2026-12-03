@@ -10,7 +10,7 @@ interface ShopByBrand {
 }
 
 export default (_props: PartialProps) => (
-    <nav aria-label="Filters" className="rounded-(--sass-radius-card) bg-(--config-color-white) p-(--sass-spacing-single) text-(--config-color-textBase)">
+    <nav aria-label="Filters" className="rounded-(--sass-radius-card) bg-(--config-color-white) p-[1.5rem] text-(--config-color-textBase)">
         <$If
             test={$pointer("brand.faceted_search_enabled")}
             $then={() => <FacetedSearchIndex $positionalHash={$pointer("brand")} />}

@@ -8,19 +8,19 @@
     --globalRadius: 12px;
     --globalRadiusSmall: 6px;
     --globalMaxWidth: 85.71429rem;
-    --globalPadding: var(--sass-spacing-half);
-    --globalContainerPadding: var(--sass-spacing-single);
-    --globalGap: var(--sass-spacing-half);
+    --globalPadding: 0.78571rem;
+    --globalContainerPadding: 1.5rem;
+    --globalGap: 0.78571rem;
     --global-shadow: 0 1px 3px rgb(0 0 0 / 0.15);
 
-    --spacing-single: var(--sass-spacing-single);
-    --spacing-double: var(--sass-spacing-double);
-    --spacing-half: var(--sass-spacing-half);
-    --spacing-third: var(--sass-spacing-third);
-    --spacing-quarter: var(--sass-spacing-quarter);
-    --spacing-fifth: var(--sass-spacing-fifth);
-    --spacing-sixth: var(--sass-spacing-sixth);
-    --spacing-eighth: var(--sass-spacing-eighth);
+    --spacing-single: 1.5rem;
+    --spacing-double: 3rem;
+    --spacing-half: 0.78571rem;
+    --spacing-third: 0.5rem;
+    --spacing-quarter: 0.35714rem;
+    --spacing-fifth: 0.28571rem;
+    --spacing-sixth: 0.28571rem;
+    --spacing-eighth: 0.21429rem;
 
     // No --color-black alias: Tailwind's own `text-black` / `bg-black` read --color-black, and the config's color-black is #ffffff (it would turn them white).
     --color-whitesBase: var(--config-color-whitesBase);

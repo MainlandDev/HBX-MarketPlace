@@ -16,7 +16,7 @@ export default () => (
                         <h1 className="page-heading mx-0 mt-0 mb-[1rem] text-center text-[25px] font-normal text-(--config-color-textBase)">
                             <$Lang keyName={$string("create_account.heading")} />
                         </h1>
-                        <div className="account account--fixed mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                        <div className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                             <div className="account-body flow-root w-auto max-w-none">
                                 <$If
                                     test={$pointer("forms.create_account.error")}
@@ -29,7 +29,7 @@ export default () => (
                                             action={$pointer("urls.auth.save_new_account")}
                                             data-create-account-form={""}
                                             method="post"
-                                            className="form [:where(&)]:[margin:var(--sass-form-margin)]"
+                                            className="form [:where(&)]:[margin:0_0_1.5rem]"
                                         >
                                             <div className="form-row form-row--half small:[&>.form-field:nth-child(odd)]:clear-left [:where(&)]:-mx-[0.75rem] [:where(&)]:max-w-none [:where(&)]:w-auto [:where(&)]:[display:flow-root] [:where(&_.form-field)]:float-left [:where(&_.form-field)]:w-full [:where(&_.form-field)]:max-w-none [:where(&_.form-field)]:px-[0.75rem] small:[:where(&_.form-field)]:w-1/2">
                                                 <$Each
@@ -44,7 +44,7 @@ export default () => (
                                                 <$Inject keyName={$string("state_error")} value={$lang($string("errors.state_error"))} />
                                             </div>
                                             {$unescaped($pointer("forms.create_account.recaptcha.markup"))}
-                                            <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-left [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+                                            <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-left [display:block] small:mt-[1.5rem] [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-[0.78571rem] small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-[0.78571rem] [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                                                 <Button
                                                     type="submit"
                                                     tag="input" variant="primary" className="font-bold uppercase"

@@ -21,7 +21,7 @@
             rounded-[4px] border-[length:1px] border-(color:--config-button--default-borderColor)
             bg-[transparent] text-(color:--config-button--default-color) text-[length:16px]
             font-(family-name:--sass-fontFamily-headings) font-bold align-[middle]
-            py-[16px] px-(--sass-buttonSize-default-horizontalPadding);
+            py-[16px] px-[2.28571rem];
         /* no utility takes a variable for these */
         border-style: solid;
         display: inline-block;
@@ -63,15 +63,15 @@
     }
 
     .button--small {
-        @apply text-(length:--config-fontSize-smallest) py-(--sass-buttonSize-small-verticalPadding) px-(--sass-spacing-single);
+        @apply text-(length:--config-fontSize-smallest) py-[0.57143rem] px-[1.5rem];
     }
 
     .button--icon {
-        @apply text-[length:16px] py-(--sass-spacing-half) px-(--sass-spacing-half);
+        @apply text-[length:16px] py-[0.78571rem] px-[0.78571rem];
     }
 
     .button + .button {
-        @apply medium:ml-(--sass-spacing-half);
+        @apply medium:ml-[0.78571rem];
     }
 
     /* stays: the store injects a non-important `:not(#pseudoID)` radius on the search and newsletter inputs that an important utility would beat; error pages carry none, so this shows there */
@@ -88,7 +88,7 @@
     .tabs {
         @apply m-[0];
         /* no utility takes a variable for this */
-        border-bottom: var(--sass-tabs-bottom-border);
+        border-bottom: 1px solid #e5e5e5;
     }
 
     .tabs::before,
@@ -107,7 +107,7 @@
     }
 
     .tab-title {
-        @apply text-(color:--config-color-textSecondary) text-(length:--config-fontSize-smaller) py-(--sass-spacing-half) px-[calc(var(--sass-spacing-half)*2)];
+        @apply text-(color:--config-color-textSecondary) text-(length:--config-fontSize-smaller) py-[0.78571rem] px-[calc(0.78571rem*2)];
         display: block;
     }
 
@@ -120,7 +120,7 @@
     }
 
     .tabs-contents {
-        @apply mb-(--sass-spacing-single);
+        @apply mb-[1.5rem];
     }
 
     .tabs-contents::before,
@@ -133,7 +133,7 @@
     }
 
     .tab-content {
-        @apply [display:none] p-(--sass-tabs-content-padding);
+        @apply [display:none] p-[1.5rem_0];
     }
 
     .tab-content.is-active {
@@ -162,7 +162,7 @@
     /* stays: second half of the merchant tabs widget rules above (.tab, .tab.is-active, .tab-title), kept after the element rules so the cascade order is unchanged */
     .tab {
         @apply float-none medium:float-left;
-        border-top: var(--sass-tab-active-border);
+        border-top: 1px solid #e5e5e5;
     }
 
     @media (min-width: 801px) {
@@ -177,13 +177,13 @@
 
     @media (min-width: 801px) {
         .tab.is-active {
-            border: var(--sass-tab-active-border);
-            border-bottom: var(--sass-tab-title-border);
+            border: 1px solid #e5e5e5;
+            border-bottom: 1px solid #f2f2f2;
         }
     }
 
     .tab-title {
-        @apply py-(--sass-spacing-half-quarter) px-0 text-center small:text-left medium:py-(--sass-spacing-half) medium:px-(--sass-spacing-single) large:py-[0.78571rem] large:px-[1.28571rem];
+        @apply py-(--sass-spacing-half-quarter) px-0 text-center small:text-left medium:py-[0.78571rem] medium:px-[1.5rem] large:py-[0.78571rem] large:px-[1.28571rem];
         text-decoration: none;
     }
 
@@ -191,7 +191,7 @@
 
     /* stays: the merchant injects a div.container on the account page (a bare class that cannot take utilities); as utilities it measured 1284px wide, not 663px (round 5, reverted); the theme's own columns use the Container helper (componentParts.tsx) */
     .container {
-        @apply relative mx-auto w-[100%] max-w-[calc(85.71429rem+var(--sass-spacing-single)*4)] py-0 px-(--sass-spacing-single) large:px-[calc(var(--sass-spacing-single)*4)];
+        @apply relative mx-auto w-[100%] max-w-[calc(85.71429rem+1.5rem*4)] py-0 px-[1.5rem] large:px-[calc(1.5rem*4)];
     }
 
     /* stays: brand image box. Its position and ::after ratio spacer are utilities in pages/brand.tsx; the width cap stays here because the store injects a non-important

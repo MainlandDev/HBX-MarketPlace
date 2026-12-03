@@ -71,14 +71,14 @@ export default () => {
                                     ]}
                                 />
                                 <main className="page-content float-left w-full px-(--sass-spacing-gutter-half) medium:[.page-sidebar+&]:w-4/5">
-                                    <div className="[&_.breadcrumbs]:text-left [&_.breadcrumbs]:mb-(--sass-spacing-half)">
+                                    <div className="[&_.breadcrumbs]:text-left [&_.breadcrumbs]:mb-[0.78571rem]">
                                         <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
                                     </div>
                                     <$Unless
                                         test={settings.hide_category_page_heading}
                                         $then={() => (
                                             <>
-                                                <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-single) text-left text-[25px] font-normal">{$pointer("category.name")}</h1>
+                                                <h1 className="page-heading mx-0 mt-0 mb-[1.5rem] text-left text-[25px] font-normal">{$pointer("category.name")}</h1>
                                                 {region("category_below_header")}
                                             </>
                                         )}
@@ -87,13 +87,13 @@ export default () => {
                                     <$If
                                         test={$pointer("category.subcategories")}
                                         $then={() => (
-                                            <nav aria-label="Subcategories" className="mb-(--sass-spacing-single)">
-                                                <ul className="m-0 flex list-none gap-(--sass-spacing-half) overflow-x-auto px-0 pb-(--sass-spacing-half) pt-(--sass-spacing-half)">
+                                            <nav aria-label="Subcategories" className="mb-[1.5rem]">
+                                                <ul className="m-0 flex list-none gap-[0.78571rem] overflow-x-auto px-0 pb-[0.78571rem] pt-[0.78571rem]">
                                                     <$Each
                                                         list={$pointer<{url: string; name: string}[]>("category.subcategories")}
                                                         $then={(subcategory) => (
                                                             <li className="m-0 shrink-0">
-                                                                <a className="[display:block] rounded-(--sass-radius-card) bg-(--config-color-white) px-(--sass-spacing-double) py-(--sass-spacing-single) text-center text-[13px] font-bold text-(--config-color-textBase) no-underline shadow-[0_3px_5px_#DDDDDD] hover:text-(--config-color-primary)" href={subcategory.url}>
+                                                                <a className="[display:block] rounded-(--sass-radius-card) bg-(--config-color-white) px-[3rem] py-[1.5rem] text-center text-[13px] font-bold text-(--config-color-textBase) no-underline shadow-[0_3px_5px_#DDDDDD] hover:text-(--config-color-primary)" href={subcategory.url}>
                                                                     {subcategory.name}
                                                                 </a>
                                                             </li>
@@ -103,7 +103,7 @@ export default () => {
                                             </nav>
                                         )}
                                     />
-                                    <form className="categoryPage-searchInCategory-form mb-(--sass-spacing-single) [&_input]:rounded-[4px]" method="get" role="search" action={$pointer("urls.search")}>
+                                    <form className="categoryPage-searchInCategory-form mb-[1.5rem] [&_input]:rounded-[4px]" method="get" role="search" action={$pointer("urls.search")}>
                                         <fieldset className="form-fieldset m-0 border-0 p-0">
                                             <input type="hidden" name="category[]" value={$pointer("category.id")} />
                                             <input type="hidden" name="searchsubs" value="ON" />

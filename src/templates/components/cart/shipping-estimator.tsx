@@ -17,7 +17,7 @@ export default (_props: PartialProps) => (
         <$If
             test={$pointer("shipping_cost")}
             $then={() => (
-                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold [&_.shipping-estimate-show]:p-0 [&_.shipping-estimate-show]:text-(--config-color-textSecondary) [&_.shipping-estimate-show]:underline [&_.shipping-estimate-show]:[transition:color_0.15s_ease] [&_.shipping-estimate-show]:hover:text-(--config-color-textSecondary--hover) [&_.shipping-estimate-show[aria-expanded=true]]:italic [[data-enhanced]_&]:[&_.price--discounted]:text-(--config-color-greyLight)">
+                <div className="cart-total-value float-left py-[0.5rem] pr-0 pl-[1.5rem] text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-[0.5rem] [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold [&_.shipping-estimate-show]:p-0 [&_.shipping-estimate-show]:text-(--config-color-textSecondary) [&_.shipping-estimate-show]:underline [&_.shipping-estimate-show]:[transition:color_0.15s_ease] [&_.shipping-estimate-show]:hover:text-(--config-color-textSecondary--hover) [&_.shipping-estimate-show[aria-expanded=true]]:italic [[data-enhanced]_&]:[&_.price--discounted]:text-(--config-color-greyLight)">
                     <div className={`subtotal${$Unless({test: $pointer("multi_coupon_ui_enabled"), $then: () => " shipping-estimate-show"})}`}>
                         <$If
                             test={$pointer("multi_coupon_ui_enabled")}
@@ -28,7 +28,7 @@ export default (_props: PartialProps) => (
                                 </>
                             )}
                             $else={() => (
-                                <a href="#" className="shipping-estimate-value [&_#shipping-cost-discounted]:ml-(--sass-spacing-quarter)">
+                                <a href="#" className="shipping-estimate-value [&_#shipping-cost-discounted]:ml-[0.35714rem]">
                                     <$If
                                         test={$pointer("shipping_cost_discounted")}
                                         $then={() => <span className="price--discounted line-through">{$pointer("shipping_cost.formatted")}</span>}
@@ -47,16 +47,16 @@ export default (_props: PartialProps) => (
         />
 
         <div id="add-shipping" className="shipping-estimator [display:none]">
-            <form className="form estimator-form mb-0 [&_.button--primary]:w-[60%] [:where(&)]:[margin:var(--sass-form-margin)]" data-shipping-estimator={""}>
+            <form className="form estimator-form mb-0 [&_.button--primary]:w-[60%] [:where(&)]:[margin:0_0_1.5rem]" data-shipping-estimator={""}>
                 <dl>
                     <dt className="estimator-form-label clear-both float-left mb-0 font-normal [&_.form-label]:mb-0 [&_.form-label]:leading-[32px]">
-                        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="shipping-country">
+                        <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="shipping-country">
                             <$Lang keyName={$string("cart.shipping_estimator.select_a_country")} />
                         </FormLabel>
                     </dt>
 
                     <dd className="estimator-form-input float-right mb-[1em] w-[60%]">
-                        <FormSelect className="mb-0 h-[32px] px-(--sass-spacing-half) py-0 [background-position:right_5px_center] [background-size:20px_20px]" id="shipping-country" name="shipping-country" data-field-type="Country">
+                        <FormSelect className="mb-0 h-[32px] px-[0.78571rem] py-0 [background-position:right_5px_center] [background-size:20px_20px]" id="shipping-country" name="shipping-country" data-field-type="Country">
                             <option>
                                 <$Lang keyName={$string("cart.shipping_estimator.select_a_country")} />
                             </option>
@@ -76,7 +76,7 @@ export default (_props: PartialProps) => (
                     </dd>
 
                     <dt className="estimator-form-label clear-both float-left mb-0 font-normal [&_.form-label]:mb-0 [&_.form-label]:leading-[32px]">
-                        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="shipping-state">
+                        <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="shipping-state">
                             <$Lang keyName={$string("cart.shipping_estimator.select_a_state")} />
                         </FormLabel>
                     </dt>
@@ -85,7 +85,7 @@ export default (_props: PartialProps) => (
                         <$If
                             test={$pointer("states.length")}
                             $then={() => (
-                                <FormSelect className="mb-0 h-[32px] px-(--sass-spacing-half) py-0 [background-position:right_5px_center] [background-size:20px_20px]" id="shipping-state" name="shipping-state" data-field-type="State">
+                                <FormSelect className="mb-0 h-[32px] px-[0.78571rem] py-0 [background-position:right_5px_center] [background-size:20px_20px]" id="shipping-state" name="shipping-state" data-field-type="State">
                                     <option>
                                         <$Lang keyName={$string("cart.shipping_estimator.select_a_state")} />
                                     </option>
@@ -105,7 +105,7 @@ export default (_props: PartialProps) => (
                             )}
                             $else={() => (
                                 <FormInput
-                                    className="mb-0 inline-block h-[32px] w-full p-(--sass-spacing-third) align-top"
+                                    className="mb-0 inline-block h-[32px] w-full p-[0.5rem] align-top"
                                     type="text"
                                     id="shipping-state"
                                     name="shipping-state"
@@ -117,13 +117,13 @@ export default (_props: PartialProps) => (
                     </dd>
 
                     <dt className="estimator-form-label clear-both float-left mb-0 font-normal [&_.form-label]:mb-0 [&_.form-label]:leading-[32px]">
-                        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="shipping-city">
+                        <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="shipping-city">
                             <$Lang keyName={$string("cart.shipping_estimator.suburb_city")} />
                         </FormLabel>
                     </dt>
                     <dd className="estimator-form-input float-right mb-[1em] w-[60%]">
                         <FormInput
-                            className="mb-0 inline-block h-[32px] w-full p-(--sass-spacing-third) align-top"
+                            className="mb-0 inline-block h-[32px] w-full p-[0.5rem] align-top"
                             type="text"
                             id="shipping-city"
                             name="shipping-city"
@@ -133,14 +133,14 @@ export default (_props: PartialProps) => (
                     </dd>
 
                     <dt className="estimator-form-label clear-both float-left mb-0 font-normal [&_.form-label]:mb-0 [&_.form-label]:leading-[32px]">
-                        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="shipping-zip">
+                        <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="shipping-zip">
                             <$Lang keyName={$string("cart.shipping_estimator.zip_postal_code")} />
                         </FormLabel>
                     </dt>
                     <dd className="estimator-form-input float-right mb-[1em] w-[60%]">
                         <FormInput
                             autoComplete="postal-code"
-                            className="mb-0 inline-block h-[32px] w-full p-(--sass-spacing-third) align-top"
+                            className="mb-0 inline-block h-[32px] w-full p-[0.5rem] align-top"
                             type="text"
                             id="shipping-zip"
                             name="shipping-zip"

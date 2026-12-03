@@ -44,7 +44,7 @@ export default (_props: PartialProps) => {
                 <$If
                     test={relatedProducts}
                     $then={() => (
-                        <div role="tabpanel" aria-hidden="false" className="tab-content has-jsContent is-active [display:block] h-0 overflow-hidden p-0 [visibility:hidden] is-active:h-auto is-active:overflow-visible is-active:[padding:var(--sass-tabs-content-padding)] is-active:[visibility:visible]" id="tab-related">
+                        <div role="tabpanel" aria-hidden="false" className="tab-content has-jsContent is-active [display:block] h-0 overflow-hidden p-0 [visibility:hidden] is-active:h-auto is-active:overflow-visible is-active:[padding:1.5rem_0] is-active:[visibility:visible]" id="tab-related">
                             <ProductsCarousel products={$pointer("product.related_products")} columns={$number(6)} list={$string("Related Products")} />
                         </div>
                     )}
@@ -55,7 +55,7 @@ export default (_props: PartialProps) => {
                     $then={() => (
                         <div
                             role="tabpanel"
-                            className={`tab-content has-jsContent [display:block] h-0 overflow-hidden p-0 [visibility:hidden] is-active:h-auto is-active:overflow-visible is-active:[padding:var(--sass-tabs-content-padding)] is-active:[visibility:visible]${$Unless({test: relatedProducts, $then: () => " is-active"})}`}
+                            className={`tab-content has-jsContent [display:block] h-0 overflow-hidden p-0 [visibility:hidden] is-active:h-auto is-active:overflow-visible is-active:[padding:1.5rem_0] is-active:[visibility:visible]${$Unless({test: relatedProducts, $then: () => " is-active"})}`}
                             id="tab-similar"
                             aria-hidden={$If({test: relatedProducts, $then: () => "true", $else: () => "false"})}
                         >

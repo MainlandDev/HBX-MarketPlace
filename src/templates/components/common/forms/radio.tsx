@@ -16,7 +16,7 @@ export default (_props: PartialProps) => {
     const name = $pointer("name");
     return (
         <FormField id={$pointer("id")} data-validation={$pointer("validation")}>
-            <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)">
+            <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]">
                 {$pointer("label")}
                 <$If test={$pointer("required")} $then={() => <small><$Lang keyName={$string("common.required")} /></small>} />
             </FormLabel>
@@ -40,7 +40,7 @@ export default (_props: PartialProps) => {
                                         attributes: `name="${name}" value="${item.value}" ${$If({test: $pointer("checked"), $then: () => "checked"})} ${$ifAttribute("data-field-type", "private_id")}`,
                                     }}
                                 />
-                                <FormLabel check="radio" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor={`${name}_${loop["@index"]}`}>
+                                <FormLabel check="radio" className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor={`${name}_${loop["@index"]}`}>
                                     {item.label}
                                 </FormLabel>
                             </>

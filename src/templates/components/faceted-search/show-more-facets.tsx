@@ -17,7 +17,7 @@ interface Facet {
 }
 
 export default (_props: PartialProps) => (
-    <ModalBody className="overflow-auto p-(--sass-reveal-modal-padding) [-webkit-overflow-scrolling:touch]">
+    <ModalBody className="overflow-auto p-[2.25rem_2.25rem] [-webkit-overflow-scrolling:touch]">
         <h1 className="facet-quick-heading capitalize">
             <$If
                 test={$pointer("facet_title")}

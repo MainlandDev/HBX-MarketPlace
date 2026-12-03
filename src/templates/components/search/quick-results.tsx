@@ -10,7 +10,7 @@ export default (_props: PartialProps) => (
         $then={() => (
             <>
                 <ModalModalCloseBtn additional_attr={$string("data-drop-down-close")} />
-                <ul className="productGrid -mx-(--sass-spacing-gutter-half) mb-(--sass-spacing-single) w-auto max-w-none flow-root text-[0px] [list-style-type:none]" data-list-name="Quick Search Results">
+                <ul className="productGrid -mx-(--sass-spacing-gutter-half) mb-[1.5rem] w-auto max-w-none flow-root text-[0px] [list-style-type:none]" data-list-name="Quick Search Results">
                     <$Each
                         list={$pointer<unknown[]>("product_results.products")}
                         $then={() => (
@@ -23,7 +23,7 @@ export default (_props: PartialProps) => (
             </>
         )}
         $else={() => (
-            <p className="quickSearchMessage mx-0 mt-(--sass-spacing-single) mb-0 text-(length:--config-fontSize-largest) text-center">
+            <p className="quickSearchMessage mx-0 mt-[1.5rem] mb-0 text-(length:--config-fontSize-largest) text-center">
                 {$unescaped(
                     $lang($string("search.results.quick_count"), {
                         count: $pointer<number>("pagination.product_results.total"),

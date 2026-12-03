@@ -11,12 +11,12 @@ export default () => (
             page: () => (
                 <>
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
+                    <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
                         <$Lang keyName={$string("account.returns.new_return")} />
                     </h1>
                     <AccountNavigation account_page={$string("returns")} />
 
-                    <main className="account account--fixed mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-2/3 account--addReturn rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                    <main className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 account--addReturn rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                         <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
                             <section className="account-content float-left w-full px-(--sass-spacing-gutter-half)">
                                 <h3 className="account-heading m-0 border-b border-(--config-container-border-global-color-base) pb-[1rem]">
@@ -28,38 +28,38 @@ export default () => (
                                     $then={() => (
                                         <form
                                             action={$pointer("urls.account.orders.save_new_return")}
-                                            className="form [:where(&)]:[margin:var(--sass-form-margin)]"
+                                            className="form [:where(&)]:[margin:0_0_1.5rem]"
                                             method="post"
                                             data-account-return-form-error={$lang($string("account.returns.error_no_qty"))}
                                             data-account-return-form={""}
                                         >
                                             <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                                 <input type="hidden" name="order_id" value={$pointer("forms.return.order_id")} />
-                                                <table className="table table--line [:where(&)]:w-[100%] [:where(&)]:mb-(--sass-table-margin-bottom) [:where(&)]:[table-layout:auto] [:where(&_tr_th,&_tr_td)]:py-(--sass-spacing-half) [:where(&_tr_th,&_tr_td)]:px-(--sass-spacing-single) [:where(&_tr_th,&_tr_td)]:[text-align:left] [:where(&_thead_tr_th,&_thead_tr_td)]:text-[length:16px] [:where(&_thead_tr_th)]:font-bold [:where(&_tr_th,&_tr_td)]:[display:table-cell] [:where(&_th.table-header--numericData,&_td.table-cell--numericData)]:[text-align:right] mt-[2rem] border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) [display:block] mb-(--sass-spacing-double) small:[display:table] small:mb-[calc(var(--sass-spacing-double)*2)]">
+                                                <table className="table table--line [:where(&)]:w-[100%] [:where(&)]:mb-[2rem] [:where(&)]:[table-layout:auto] [:where(&_tr_th,&_tr_td)]:py-[0.78571rem] [:where(&_tr_th,&_tr_td)]:px-[1.5rem] [:where(&_tr_th,&_tr_td)]:[text-align:left] [:where(&_thead_tr_th,&_thead_tr_td)]:text-[length:16px] [:where(&_thead_tr_th)]:font-bold [:where(&_tr_th,&_tr_td)]:[display:table-cell] [:where(&_th.table-header--numericData,&_td.table-cell--numericData)]:[text-align:right] mt-[2rem] border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) [display:block] mb-[3rem] small:[display:table] small:mb-[calc(3rem*2)]">
                                                     <thead className="table-thead border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) bg-(--config-body-bg) [display:none] small:[display:table-header-group]">
-                                                        <tr className="py-(--sass-spacing-single) small:p-0 [display:block] small:[display:table-row]">
-                                                            <th className="return-itemName w-[60%] p-0 text-(length:--config-fontSize-smaller) font-bold [display:block] small:[display:table-cell] small:py-(--sass-spacing-half) small:font-normal">
+                                                        <tr className="py-[1.5rem] small:p-0 [display:block] small:[display:table-row]">
+                                                            <th className="return-itemName w-[60%] p-0 text-(length:--config-fontSize-smaller) font-bold [display:block] small:[display:table-cell] small:py-[0.78571rem] small:font-normal">
                                                                 <$Lang keyName={$string("account.orders.return.order_item")} />
                                                             </th>
-                                                            <th className="return-itemPrice mb-(--sass-spacing-quarter) p-0 pl-0 text-(length:--config-fontSize-smaller) text-(--config-color-greyLight) [display:block] small:[display:table-cell] small:mb-0 small:py-(--sass-spacing-half) small:pl-(--sass-spacing-single) small:text-center small:text-inherit">
+                                                            <th className="return-itemPrice mb-[0.35714rem] p-0 pl-0 text-(length:--config-fontSize-smaller) text-(--config-color-greyLight) [display:block] small:[display:table-cell] small:mb-0 small:py-[0.78571rem] small:pl-[1.5rem] small:text-center small:text-inherit">
                                                                 <$Lang keyName={$string("account.orders.return.item_price")} />
                                                             </th>
-                                                            <th className="return-itemQuantity p-0 pl-0 text-(length:--config-fontSize-smaller) [display:block] small:[display:table-cell] small:py-(--sass-spacing-half) small:pl-(--sass-spacing-single) small:text-right">
+                                                            <th className="return-itemQuantity p-0 pl-0 text-(length:--config-fontSize-smaller) [display:block] small:[display:table-cell] small:py-[0.78571rem] small:pl-[1.5rem] small:text-right">
                                                                 <$Lang keyName={$string("account.orders.return.quantity")} />
                                                             </th>
                                                         </tr>
                                                     </thead>
-                                                    <tbody className="table-tbody [:where(&>tr)]:[border-bottom:var(--sass-container-border-global-base)] [:where(&>tr:last-child)]:[border-bottom:0] [display:block] small:[display:table-row-group]">
+                                                    <tbody className="table-tbody [:where(&>tr)]:[border-bottom:1px_solid_#e5e5e5] [:where(&>tr:last-child)]:[border-bottom:0] [display:block] small:[display:table-row-group]">
                                                         <$Each
                                                             list={$pointer<ReturnProduct[]>("forms.return.order_products")}
                                                             $then={(product) => (
-                                                                <tr className="py-(--sass-spacing-single) small:p-0 [display:block] small:[display:table-row]">
-                                                                    <td className="return-itemName p-0 text-(length:--config-fontSize-smaller) font-bold [display:block] small:[display:table-cell] small:py-(--sass-spacing-half) small:text-base small:font-normal">
+                                                                <tr className="py-[1.5rem] small:p-0 [display:block] small:[display:table-row]">
+                                                                    <td className="return-itemName p-0 text-(length:--config-fontSize-smaller) font-bold [display:block] small:[display:table-cell] small:py-[0.78571rem] small:text-base small:font-normal">
                                                                         <span className="return-itemTitle">{product.name}</span>
                                                                         <$If
                                                                             test={product.options}
                                                                             $then={() => (
-                                                                                <dl className="definitionList flow-root mt-(--sass-spacing-eighth)">
+                                                                                <dl className="definitionList flow-root mt-[0.21429rem]">
                                                                                     <$Each
                                                                                         list={product.options}
                                                                                         $then={(option) => (
@@ -75,9 +75,9 @@ export default () => (
                                                                             )}
                                                                         />
                                                                     </td>
-                                                                    <td className="return-itemPrice mb-(--sass-spacing-quarter) p-0 pl-0 text-(--config-color-greyLight) [display:block] small:[display:table-cell] small:mb-0 small:py-(--sass-spacing-half) small:pl-(--sass-spacing-single) small:text-center small:text-inherit">{product.price.formatted}</td>
-                                                                    <td className="return-itemQuantity p-0 pl-0 [display:block] small:[display:table-cell] small:py-(--sass-spacing-half) small:pl-(--sass-spacing-single) small:text-right">
-                                                                        <FormLabel className="[display:inline] mr-(--sass-spacing-quarter) small:absolute small:size-px small:overflow-hidden small:border-0 small:p-0 small:[clip:rect(1px,1px,1px,1px)]">
+                                                                    <td className="return-itemPrice mb-[0.35714rem] p-0 pl-0 text-(--config-color-greyLight) [display:block] small:[display:table-cell] small:mb-0 small:py-[0.78571rem] small:pl-[1.5rem] small:text-center small:text-inherit">{product.price.formatted}</td>
+                                                                    <td className="return-itemQuantity p-0 pl-0 [display:block] small:[display:table-cell] small:py-[0.78571rem] small:pl-[1.5rem] small:text-right">
+                                                                        <FormLabel className="[display:inline] mr-[0.35714rem] small:absolute small:size-px small:overflow-hidden small:border-0 small:p-0 small:[clip:rect(1px,1px,1px,1px)]">
                                                                             <$Lang keyName={$string("account.orders.return.quantity")} />:
                                                                         </FormLabel>
                                                                         <FormSelect
@@ -102,7 +102,7 @@ export default () => (
                                             <div className="account--addReturn-row -mx-[1rem] flow-root w-auto max-w-none">
                                                 <fieldset className="form-fieldset account--addReturn-column float-left w-full px-[1rem] small:w-1/2 [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                                     <FormField>
-                                                        <FormLabel htmlFor="return_reason" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)">
+                                                        <FormLabel htmlFor="return_reason" className="[&_small]:float-right [&_small]:mt-[0.35714rem]">
                                                             <$Lang keyName={$string("account.orders.return.reason")} />{" "}
                                                             <small>
                                                                 <$Lang keyName={$string("common.required")} />
@@ -118,7 +118,7 @@ export default () => (
                                                         </FormSelect>
                                                     </FormField>
                                                     <FormField>
-                                                        <FormLabel htmlFor="return_action" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)">
+                                                        <FormLabel htmlFor="return_action" className="[&_small]:float-right [&_small]:mt-[0.35714rem]">
                                                             <$Lang keyName={$string("account.orders.return.action")} />
                                                         </FormLabel>
                                                         <FormSelect name="return_action" id="return_action">
@@ -133,14 +133,14 @@ export default () => (
                                                 </fieldset>
                                                 <fieldset className="form-fieldset account--addReturn-column float-left w-full px-[1rem] small:w-1/2 [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                                     <FormField>
-                                                        <FormLabel htmlFor="return_comments" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)">
+                                                        <FormLabel htmlFor="return_comments" className="[&_small]:float-right [&_small]:mt-[0.35714rem]">
                                                             <$Lang keyName={$string("account.orders.return.comments")} />
                                                         </FormLabel>
                                                         <FormInput tag="textarea" rows={8} name="return_comments" id="return_comments" />
                                                     </FormField>
                                                 </fieldset>
                                             </div>
-                                            <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+                                            <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-[1.5rem] [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-[0.78571rem] small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-[0.78571rem] [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                                                 <Button
                                                     tag="input" variant="primary"
                                                     type="submit"

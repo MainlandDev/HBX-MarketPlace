@@ -13,12 +13,12 @@ interface NavChild {
 
 export default (_props: PartialProps) => (
     <div
-        className="navPage-subMenu navPage-subMenu-horizontal [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-(--sass-spacing-single) medium:pt-(--sass-spacing-single) medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:top-0 medium:is-open:left-0 medium:is-open:ml-[rem-calc(215px)] medium:is-open:w-[calc(rem-calc(215px)+1px)] medium:is-open:[display:inherit] medium:is-open:h-[auto] medium:is-open:border-l medium:is-open:border-(--config-navPages-subMenu-separatorColor) medium:is-open:p-0 medium:[[class~=has-subMenu][class~=is-root]+&]:top-[inherit] medium:[[class~=has-subMenu][class~=is-root]+&]:left-[inherit] medium:[[class~=has-subMenu][class~=is-root]+&]:m-auto medium:[[class~=has-subMenu][class~=is-root]+&]:h-[auto] medium:[[class~=has-subMenu][class~=is-root]+&]:w-[rem-calc(215px)] medium:[[class~=has-subMenu][class~=is-root]+&]:border-l-0"
+        className="navPage-subMenu navPage-subMenu-horizontal [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-[1.5rem] medium:pt-[1.5rem] medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:top-0 medium:is-open:left-0 medium:is-open:ml-[rem-calc(215px)] medium:is-open:w-[calc(rem-calc(215px)+1px)] medium:is-open:[display:inherit] medium:is-open:h-[auto] medium:is-open:border-l medium:is-open:border-(--config-navPages-subMenu-separatorColor) medium:is-open:p-0 medium:[[class~=has-subMenu][class~=is-root]+&]:top-[inherit] medium:[[class~=has-subMenu][class~=is-root]+&]:left-[inherit] medium:[[class~=has-subMenu][class~=is-root]+&]:m-auto medium:[[class~=has-subMenu][class~=is-root]+&]:h-[auto] medium:[[class~=has-subMenu][class~=is-root]+&]:w-[rem-calc(215px)] medium:[[class~=has-subMenu][class~=is-root]+&]:border-l-0"
         id={`navPages-${$pointer("id")}`}
         aria-hidden="true"
         tabIndex={-1}
     >
-        <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-(--sass-spacing-half) pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
+        <ul className="navPage-subMenu-list my-[0.35714rem] ml-0 mr-[0.78571rem] pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
             <li className="navPage-subMenu-item-parent w-full medium:m-0 medium:p-0">
                 {navLink("maxLeaf", false, {href: $pointer("url")}, <$Lang keyName={$string("category.view_all.name")} category={$pointer("name")} />)}
             </li>

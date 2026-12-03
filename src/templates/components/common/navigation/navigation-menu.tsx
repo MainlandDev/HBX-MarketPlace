@@ -18,7 +18,7 @@ interface Currency {
 }
 
 const accountLink = (url: string, key: string) => (
-    <li className="navPage-subMenu-item py-(--sass-spacing-half) medium:float-left medium:m-0 medium:w-1/4 medium:px-[0.75rem] medium:py-0 medium:[&>a]:mb-(--sass-spacing-half-quarter) medium:[&>a]:border-b medium:[&>a]:border-(--config-navPages-subMenu-separatorColor) medium:[&_a]:w-full medium:[&_a]:normal-case">
+    <li className="navPage-subMenu-item py-[0.78571rem] medium:float-left medium:m-0 medium:w-1/4 medium:px-[0.75rem] medium:py-0 medium:[&>a]:mb-(--sass-spacing-half-quarter) medium:[&>a]:border-b medium:[&>a]:border-(--config-navPages-subMenu-separatorColor) medium:[&_a]:w-full medium:[&_a]:normal-case">
         {navLink("sub", false, {href: $pointer(url), "aria-label": $lang($string(key))}, <$Lang keyName={$string(key)} />)}
     </li>
 );
@@ -50,8 +50,8 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
         </>
     );
     return (
-        <nav className="navPages h-full overflow-y-auto bg-(--config-navPages-subMenu-backgroundColor) p-(--sass-spacing-single) [&_ul]:list-none medium:mx-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:overflow-y-visible medium:[background:none] medium:p-0 medium:text-center medium:text-[0px]">
-            <div className="navPages-quickSearch mb-(--sass-spacing-half) border-b border-(--config-container-border-global-color-base) medium:[display:none] [&>[class~=container]]:p-0 [&_[class~=form]]:m-0 [&_[class~=form-field]]:mb-0"><QuickSearch name={$string("nav-menu-quick-search")} /></div>
+        <nav className="navPages h-full overflow-y-auto bg-(--config-navPages-subMenu-backgroundColor) p-[1.5rem] [&_ul]:list-none medium:mx-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:overflow-y-visible medium:[background:none] medium:p-0 medium:text-center medium:text-[0px]">
+            <div className="navPages-quickSearch mb-[0.78571rem] border-b border-(--config-container-border-global-color-base) medium:[display:none] [&>[class~=container]]:p-0 [&_[class~=form]]:m-0 [&_[class~=form-field]]:mb-0"><QuickSearch name={$string("nav-menu-quick-search")} /></div>
             <$If
                 test={$pointer("theme_settings.navigation_design")}
                 operator={$string("!==")}
@@ -59,7 +59,7 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
                 $then={() => <ul className="navPages-list navPages-list-depth-max m-0 medium:inline-block medium:float-none medium:p-0">{listItems}</ul>}
                 $else={() => <ul className="navPages-list m-0 medium:inline-block medium:float-none medium:p-0">{listItems}</ul>}
             />
-            <ul className="navPages-list navPages-list--user m-0 mt-(--sass-spacing-half) border-t border-(--config-navPages-subMenu-separatorColor) pt-(--sass-spacing-half) medium:[display:none]">
+            <ul className="navPages-list navPages-list--user m-0 mt-[0.78571rem] border-t border-(--config-navPages-subMenu-separatorColor) pt-[0.78571rem] medium:[display:none]">
                 <$And a={$pointer("language_selector")} b={$pointer("language_selector.languages.length")} rest={[$string(">"), $number(1)]} $then={() => (<><li className="navPages-item medium:[display:block] medium:float-left medium:m-0 medium:p-0"><LanguageSelectorMobile /></li></>)} />
                 <$If
                     test={$pointer("currency_selector.currencies.length")}
@@ -82,12 +82,12 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
                             {moreIcon("top")}
                         </>,
                     )}
-                    <div className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-(--sass-spacing-single) medium:pt-(--sass-spacing-single) medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:left-0 medium:is-open:w-full" id="navPages-currency" aria-hidden="true" tabIndex={-1}>
-                        <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
+                    <div className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-[1.5rem] medium:pt-[1.5rem] medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:left-0 medium:is-open:w-full" id="navPages-currency" aria-hidden="true" tabIndex={-1}>
+                        <ul className="navPage-subMenu-list my-[0.35714rem] ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
                             <$Each
                                 list={$pointer<Currency[]>("currency_selector.currencies")}
                                 $then={(currency) => (
-                                    <li className="navPage-subMenu-item py-(--sass-spacing-half) medium:float-left medium:m-0 medium:w-1/4 medium:px-[0.75rem] medium:py-0 medium:[&>a]:mb-(--sass-spacing-half-quarter) medium:[&>a]:border-b medium:[&>a]:border-(--config-navPages-subMenu-separatorColor) medium:[&_a]:w-full medium:[&_a]:normal-case">
+                                    <li className="navPage-subMenu-item py-[0.78571rem] medium:float-left medium:m-0 medium:w-1/4 medium:px-[0.75rem] medium:py-0 medium:[&>a]:mb-(--sass-spacing-half-quarter) medium:[&>a]:border-b medium:[&>a]:border-(--config-navPages-subMenu-separatorColor) medium:[&_a]:w-full medium:[&_a]:normal-case">
                                         {navLink(
                                             "sub",
                                             false,
@@ -121,7 +121,7 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
                     rvalue={$number(0)}
                     $then={() => (
                 <li className="navPages-item medium:[display:block] medium:float-left medium:m-0 medium:p-0">
-                    <a className="navPages-action navPages-action--storeCredit [display:block] py-(--sass-spacing-half) text-(length:--config-fontSize-smaller) font-bold text-(--config-color-textSecondary) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:inline-block medium:px-(--sass-spacing-half-quarter) medium:pt-(--sass-spacing-half) medium:pb-(--sass-spacing-half-quarter)">
+                    <a className="navPages-action navPages-action--storeCredit [display:block] py-[0.78571rem] text-(length:--config-fontSize-smaller) font-bold text-(--config-color-textSecondary) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:inline-block medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)">
                         <$Lang keyName={$string("common.store_credit_overview")} credit={$pointer("customer.store_credit.formatted")} />
                     </a>
                 </li>
@@ -133,9 +133,9 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
                     rvalue={$string("list")}
                     $then={() => (
                 <li className="navPages-item medium:[display:block] medium:float-left medium:m-0 medium:p-0">
-                    <a className="navPages-action navPages-action--compare [display:none] [&.show]:[display:block] py-(--sass-spacing-half) text-(length:--config-fontSize-smaller) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:px-(--sass-spacing-half-quarter) medium:pt-(--sass-spacing-half) medium:pb-(--sass-spacing-half-quarter)" href={$pointer("urls.compare")} data-compare-nav={""} aria-label={$lang($string("common.compare"))}>
+                    <a className="navPages-action navPages-action--compare [display:none] [&.show]:[display:block] py-[0.78571rem] text-(length:--config-fontSize-smaller) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" href={$pointer("urls.compare")} data-compare-nav={""} aria-label={$lang($string("common.compare"))}>
                         <$Lang keyName={$string("common.compare")} />{" "}
-                        <span className="countPill countPill--positive countPill--alt ml-(--sass-spacing-eighth) inline-block size-[20px] rounded-[50%] bg-(--config-color-greyLighter) text-center text-[length:12px] leading-[20px] font-bold text-(--config-color-greyDarker)"></span>
+                        <span className="countPill countPill--positive countPill--alt ml-[0.21429rem] inline-block size-[20px] rounded-[50%] bg-(--config-color-greyLighter) text-center text-[length:12px] leading-[20px] font-bold text-(--config-color-greyDarker)"></span>
                     </a>
                 </li>
                     )}
@@ -154,8 +154,8 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
                                         {moreIcon("top")}
                                     </>,
                                 )}
-                                <div className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-(--sass-spacing-single) medium:pt-(--sass-spacing-single) medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:left-0 medium:is-open:w-full" id="navPages-account" aria-hidden="true" tabIndex={-1}>
-                                    <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
+                                <div className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-[1.5rem] medium:pt-[1.5rem] medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:left-0 medium:is-open:w-full" id="navPages-account" aria-hidden="true" tabIndex={-1}>
+                                    <ul className="navPage-subMenu-list my-[0.35714rem] ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
                                         {accountLink("urls.account.orders.all", "account.nav.orders")}
                                         <$If test={$pointer("settings.returns_enabled")} $then={() => accountLink("urls.account.returns", "account.nav.returns")} />
                                         {accountLink("urls.account.inbox", "account.mobile_nav.messages")}

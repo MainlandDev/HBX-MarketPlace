@@ -8,9 +8,9 @@ export default () => (
     <$Page
         blocks={{
             page: () => (
-                <div className="account mb-(--sass-spacing-single)">
+                <div className="account mb-[1.5rem]">
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
+                    <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
                         <$Lang keyName={$string("account.returns.heading")} />
                     </h1>
                     <AccountNavigation account_page={$string("returns")} />

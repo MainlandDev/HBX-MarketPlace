@@ -103,12 +103,12 @@ export default () => {
                     <>
                         <$Inject keyName={$string("selectItem")} value={$lang($string("forms.validate.account.reorder.select_item"))} />
                         <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                        <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center title">
+                        <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center title">
                             <$Lang keyName={$string("account.orders.details.heading")} number={order.id} />
                         </h1>
                         <AccountNavigation account_page={$string("orders")} />
 
-                        <div className="account mb-(--sass-spacing-single) rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                        <div className="account mb-[1.5rem] rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                             <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
                                 <$Each
                                     list={order.status_messages}
@@ -117,7 +117,7 @@ export default () => {
                                 <div className="account-content account-content--fixedSmall float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/2">
                                     <AccountOrderContents order={order} />
 
-                                    <dl className="float-right -mt-(--sass-spacing-single) w-2/3 text-(length:--config-fontSize-smaller)">
+                                    <dl className="float-right -mt-[1.5rem] w-2/3 text-(length:--config-fontSize-smaller)">
                                         <$Each
                                             list={order.total_rows}
                                             $then={(row) => (
@@ -125,15 +125,15 @@ export default () => {
                                                     test={row.value.value}
                                                     $then={() => (
                                                         <>
-                                                            <dt className="float-left m-0 py-(--sass-spacing-single) font-normal text-(--config-color-textSecondary) last-of-type:relative last-of-type:top-(--sass-spacing-fifth)">{row.label}:</dt>
-                                                            <dd className="m-0 border-b border-(--config-container-border-global-color-base) py-(--sass-spacing-single) text-right last:border-b-0 last:text-(length:--config-fontSize-small)">{row.value.formatted}</dd>
+                                                            <dt className="float-left m-0 py-[1.5rem] font-normal text-(--config-color-textSecondary) last-of-type:relative last-of-type:top-[0.28571rem]">{row.label}:</dt>
+                                                            <dd className="m-0 border-b border-(--config-container-border-global-color-base) py-[1.5rem] text-right last:border-b-0 last:text-(length:--config-fontSize-small)">{row.value.formatted}</dd>
                                                             <$If
                                                                 test={row.shipping_discounts}
                                                                 $then={() => (
                                                                     <dl>
                                                                         <$Each
                                                                             list={row.shipping_discounts}
-                                                                            $then={(discount) => <dt className="account-orderTotal-discount m-0 border-b-0 py-(--sass-spacing-half) text-right font-normal last-of-type:border-b last-of-type:border-(--config-container-border-global-color-base) last-of-type:pt-0">{discount.label}</dt>}
+                                                                            $then={(discount) => <dt className="account-orderTotal-discount m-0 border-b-0 py-[0.78571rem] text-right font-normal last-of-type:border-b last-of-type:border-(--config-container-border-global-color-base) last-of-type:pt-0">{discount.label}</dt>}
                                                                         />
                                                                     </dl>
                                                                 )}
@@ -147,20 +147,20 @@ export default () => {
                                 </div>
 
                                 <aside className="account-sidebar float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/3 medium:[.account-content--fixedSmall+&]:float-right">
-                                    <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
+                                    <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-[3rem]">
+                                        <h3 className="account-heading m-0 mb-[1.5rem] border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                             <$Lang keyName={$string("account.orders.details.order_details")} />
                                         </h3>
                                         <dl className="definitionList flow-root">
-                                            <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                            <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                 <$Lang keyName={$string("account.orders.details.order_status")} />
                                             </dt>
                                             <dd className="definitionList-value m-0">{order.status_text}</dd>
-                                            <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                            <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                 <$Lang keyName={$string("account.orders.details.payment_date")} />
                                             </dt>
                                             <dd className="definitionList-value m-0">{order.date}</dd>
-                                            <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                            <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                 <$Lang keyName={$string("account.orders.details.order_total")} />
                                             </dt>
                                             <dd className="definitionList-value m-0">{order.total.formatted}</dd>
@@ -168,7 +168,7 @@ export default () => {
                                                 test={order.payment_method}
                                                 $then={() => (
                                                     <>
-                                                        <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                                        <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                             <$Lang keyName={$string("account.orders.details.payment_method")} />
                                                         </dt>
                                                         <dd className="definitionList-value m-0">
@@ -185,7 +185,7 @@ export default () => {
                                                 test={order.order_instructions}
                                                 $then={() => (
                                                     <>
-                                                        <dt className="order-payments-description mt-(--sass-spacing-single) font-normal text-(--config-color-primary)">
+                                                        <dt className="order-payments-description mt-[1.5rem] font-normal text-(--config-color-primary)">
                                                             <$Lang keyName={$string("account.orders.details.how_to_pay")} />
                                                         </dt>
                                                         <dd className="order-payments-value order-payments-value--long">{$nl2br(order.order_instructions)}</dd>
@@ -202,8 +202,8 @@ export default () => {
                                     <$If
                                         test={order.shipping_address}
                                         $then={() => (
-                                            <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
+                                            <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-[3rem]">
+                                                <h3 className="account-heading m-0 mb-[1.5rem] border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                                     <$Lang keyName={$string("account.orders.details.ship_to")} />
                                                 </h3>
                                                 <ul className="account-order-address ml-0 list-none [&_ul]:mb-0 [&_ul]:list-none [&_ol]:mb-0 [&_ol]:list-none">{addressLines(order.shipping_address)}</ul>
@@ -217,8 +217,8 @@ export default () => {
                                     <$If
                                         test={order.pickup_addresses}
                                         $then={() => (
-                                            <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
+                                            <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-[3rem]">
+                                                <h3 className="account-heading m-0 mb-[1.5rem] border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                                     <$Lang keyName={$string("account.orders.details.pickup")} />
                                                 </h3>
                                                 <$Each
@@ -226,7 +226,7 @@ export default () => {
                                                     $then={(pickup) => (
                                                         <>
                                                             <dl className="definitionList flow-root">
-                                                                <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                                                <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                                     <$Lang keyName={$string("account.orders.details.pickup_method")} />
                                                                 </dt>
                                                                 <dd className="definitionList-value m-0">{$sanitize(pickup.pickup_method_display_name)}</dd>
@@ -250,7 +250,7 @@ export default () => {
                                                                     test={pickup.location_phone}
                                                                     $then={() => (
                                                                         <>
-                                                                            <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                                                            <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                                                 <$Lang keyName={$string("account.orders.details.phone")} />
                                                                             </dt>
                                                                             <dd className="definitionList-value m-0">{$unescaped($sanitize(pickup.location_phone))}</dd>
@@ -261,7 +261,7 @@ export default () => {
                                                                     test={pickup.location_email}
                                                                     $then={() => (
                                                                         <>
-                                                                            <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                                                            <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                                                 <$Lang keyName={$string("account.orders.details.email")} />
                                                                             </dt>
                                                                             <dd className="definitionList-value m-0">{$unescaped($sanitize(pickup.location_email))}</dd>
@@ -285,8 +285,8 @@ export default () => {
                                             <$If
                                                 test={order.has_multiple_shipping_addresses}
                                                 $then={() => (
-                                                    <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
+                                                    <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-[3rem]">
+                                                        <h3 className="account-heading m-0 mb-[1.5rem] border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                                             <$Lang keyName={$string("account.orders.details.ship_to")} />
                                                         </h3>
                                                         <div className="account-order-address ml-0 list-none [&_ul]:mb-0 [&_ul]:list-none [&_ol]:mb-0 [&_ol]:list-none">
@@ -302,8 +302,8 @@ export default () => {
                                         )}
                                     />
 
-                                    <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
+                                    <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-[3rem]">
+                                        <h3 className="account-heading m-0 mb-[1.5rem] border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                             <$Lang keyName={$string("account.orders.details.bill_to")} />
                                         </h3>
                                         <ul className="account-order-address ml-0 list-none [&_ul]:mb-0 [&_ul]:list-none [&_ol]:mb-0 [&_ol]:list-none">{addressLines(order.billing_address)}</ul>
@@ -312,23 +312,23 @@ export default () => {
                                     <$If
                                         test={shipments}
                                         $then={() => (
-                                            <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
+                                            <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-[3rem]">
+                                                <h3 className="account-heading m-0 mb-[1.5rem] border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                                     <$Lang keyName={$string("account.orders.details.shipments.header")} />
                                                 </h3>
                                                 <$Each
                                                     list={shipments}
                                                     $then={(shipment) => (
                                                         <dl className="definitionList flow-root">
-                                                            <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                                            <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                                 <$Lang keyName={$string("account.orders.details.shipments.date")} />:
                                                             </dt>
                                                             <dd className="definitionList-value m-0">{shipment.date_shipped}</dd>
-                                                            <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                                            <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                                 <$Lang keyName={$string("account.orders.details.shipments.method")} />:
                                                             </dt>
                                                             <dd className="definitionList-value m-0">{shipment.shipping_provider}</dd>
-                                                            <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                                            <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                                 <$Lang keyName={$string("account.orders.details.shipments.link")} />:
                                                             </dt>
                                                             <dd className="definitionList-value m-0">
@@ -363,8 +363,8 @@ export default () => {
                                     <$If
                                         test={order.comments}
                                         $then={() => (
-                                            <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
+                                            <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-[3rem]">
+                                                <h3 className="account-heading m-0 mb-[1.5rem] border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                                     <$Lang keyName={$string("account.orders.details.comments")} />
                                                 </h3>
                                                 <p>{order.comments}</p>
@@ -372,8 +372,8 @@ export default () => {
                                         )}
                                     />
 
-                                    <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
+                                    <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-[3rem]">
+                                        <h3 className="account-heading m-0 mb-[1.5rem] border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                             <$Lang keyName={$string("account.orders.details.actions")} />
                                         </h3>
                                         <div className="order-details-info">

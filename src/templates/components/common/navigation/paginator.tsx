@@ -11,7 +11,7 @@ interface PageLink {
 
 export default (_props: PartialProps) => (
     <nav className="pagination" aria-label="pagination">
-        <PaginationList className="flow-root text-[0px] mb-(--sass-spacing-single) text-center">
+        <PaginationList className="flow-root text-[0px] mb-[1.5rem] text-center">
             <$If
                 test={$pointer("previous")}
                 $then={() => (

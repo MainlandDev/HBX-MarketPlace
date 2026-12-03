@@ -10,7 +10,7 @@ export default () => (
     <$Page
         blocks={{
             page: () => (
-                <div className="account mb-(--sass-spacing-single) [&_.pagination]:mt-(--sass-spacing-double) [&_.pagination]:text-center [&_.pagination]:text-(--config-color-greyLight)">
+                <div className="account mb-[1.5rem] [&_.pagination]:mt-[3rem] [&_.pagination]:text-center [&_.pagination]:text-(--config-color-greyLight)">
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
                     <h2 className="account-heading m-0 border-b border-(--config-container-border-global-color-base) pb-[1rem] title">
                         <$Lang keyName={$string("account.orders.heading")} />

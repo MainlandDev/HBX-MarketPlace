@@ -14,13 +14,13 @@ export default () => (
             page: () => (
                 <>
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
+                    <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
                         <$Lang keyName={$string("account.orders.heading")} />
                     </h1>
                     <AccountNavigation account_page={$string("orders")} />
 
-                    <main className="account account--fixed mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] [&_.pagination]:mt-(--sass-spacing-double) [&_.pagination]:text-center [&_.pagination]:text-(--config-color-greyLight)">
-                        <div className="account-head mb-(--sass-spacing-double) text-center empty:hidden [&_.alertBox]:px-(--sass-spacing-double) [&_.alertBox]:text-left">
+                    <main className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] [&_.pagination]:mt-[3rem] [&_.pagination]:text-center [&_.pagination]:text-(--config-color-greyLight)">
+                        <div className="account-head mb-[3rem] text-center empty:hidden [&_.alertBox]:px-[3rem] [&_.alertBox]:text-left">
                             <$If
                                 test={$pointer("customer.store_credit.value")}
                                 operator={$string(">")}

@@ -42,13 +42,13 @@ export default () => (
 
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
 
-                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
+                    <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
                         <$Lang keyName={$string("forms.payment_methods.add.heading")} />
                     </h1>
 
                     <AccountNavigation account_page={$string("payment_methods")} />
 
-                    <div className="account account--fixed mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                    <div className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                         <$If
                             test={$pointer("forms.error")}
                             $then={() => <AlertAlertError $positionalHash={$pointer("forms.error")} />}
@@ -70,12 +70,12 @@ export default () => (
                                 </>
                             )}
                             $else={() => (
-                                <form data-payment-method-form={""} className="form [:where(&)]:[margin:var(--sass-form-margin)]">
+                                <form data-payment-method-form={""} className="form [:where(&)]:[margin:0_0_1.5rem]">
                                     <input type="hidden" name="email" value={$pointer("customer.email")} />
                                     <input type="hidden" name="provider_id" value={$pointer("forms.provider")} />
                                     <input type="hidden" name="currency_code" value={$pointer("currency_selector.active_currency_code")} />
 
-                                    <h3 className="paymentMethodForm-heading mt-(--sass-spacing-single) font-(family-name:--sass-fontFamily-sans) text-(--config-color-greyDarker) capitalize">
+                                    <h3 className="paymentMethodForm-heading mt-[1.5rem] font-(family-name:--sass-fontFamily-sans) text-(--config-color-greyDarker) capitalize">
                                         <$Lang keyName={$string("account.payment_methods.payment_method")} />
                                     </h3>
                                     <div className="paymentMethodForm small:max-w-[60%]">
@@ -86,7 +86,7 @@ export default () => (
                                                     list={$pointer<string[]>("../theme_settings.supported_card_type_icons")}
                                                     $then={() => (
                                                         <img
-                                                            className="paymentMethodForm-cards-icon mr-(--sass-spacing-eighth) w-[34px]"
+                                                            className="paymentMethodForm-cards-icon mr-[0.21429rem] w-[34px]"
                                                             src={$cdn($concat($concat($string("img/payment-methods/"), $this<string>()), $string(".svg")))}
                                                             alt={$lang($concat($string("account.payment_methods.card_types."), $this<string>()))}
                                                             title={$lang($concat($string("account.payment_methods.card_types."), $this<string>()))}
@@ -96,22 +96,22 @@ export default () => (
                                             </span>
                                         </p>
                                         <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
-                                            <div className="paymentMethodForm-column small:flex small:[&:first-child_.form-field]:mb-(--sass-spacing-half)">
-                                                <div className="paymentMethodForm-inputs relative small:first:w-[70%] small:last:w-[30%] small:last:pl-(--sass-spacing-single)">
+                                            <div className="paymentMethodForm-column small:flex small:[&:first-child_.form-field]:mb-[0.78571rem]">
+                                                <div className="paymentMethodForm-inputs relative small:first:w-[70%] small:last:w-[30%] small:last:pl-[1.5rem]">
                                                     <FormsText id={$string("credit_card_number")} name={$string("credit_card_number")} label={$lang($string("account.payment_methods.credit_card_number"))} />
                                                     <Icon tag="svg" className="paymentMethodForm-inputs-icon absolute top-[39px] right-[9px] size-[21px] fill-(--config-color-greyLight)">
                                                         <use href="#icon-lock" />
                                                     </Icon>
                                                 </div>
-                                                <div className="paymentMethodForm-inputs relative small:first:w-[70%] small:last:w-[30%] small:last:pl-(--sass-spacing-single)">
+                                                <div className="paymentMethodForm-inputs relative small:first:w-[70%] small:last:w-[30%] small:last:pl-[1.5rem]">
                                                     <FormsText id={$string("expiration")} name={$string("expiration")} label={$lang($string("account.payment_methods.expiration"))} placeholder={$string("MM/YY")} />
                                                 </div>
                                             </div>
-                                            <div className="paymentMethodForm-column small:flex small:[&:first-child_.form-field]:mb-(--sass-spacing-half)">
-                                                <div className="paymentMethodForm-inputs relative small:first:w-[70%] small:last:w-[30%] small:last:pl-(--sass-spacing-single)">
+                                            <div className="paymentMethodForm-column small:flex small:[&:first-child_.form-field]:mb-[0.78571rem]">
+                                                <div className="paymentMethodForm-inputs relative small:first:w-[70%] small:last:w-[30%] small:last:pl-[1.5rem]">
                                                     <FormsText id={$string("name_on_card")} name={$string("name_on_card")} label={$lang($string("account.payment_methods.name_on_card"))} />
                                                 </div>
-                                                <div className="paymentMethodForm-inputs relative small:first:w-[70%] small:last:w-[30%] small:last:pl-(--sass-spacing-single)">
+                                                <div className="paymentMethodForm-inputs relative small:first:w-[70%] small:last:w-[30%] small:last:pl-[1.5rem]">
                                                     <FormsText id={$string("cvv")} name={$string("cvv")} label={$lang($string("account.payment_methods.cvv"))} />
                                                     <Icon tag="svg" className="paymentMethodForm-inputs-icon absolute top-[39px] right-[9px] size-[21px] fill-(--config-color-greyLight)">
                                                         <use href="#icon-lock" />
@@ -126,14 +126,14 @@ export default () => (
                                                     data-label={$lang($string("forms.payment_methods.default_instrument"))}
                                                     kind="checkbox" className="[&+.form-label]:before:top-[0.21429rem] [&+.form-label]:after:top-[0.28571rem] [&+.form-label:last-child]:-mb-[0.28571rem] [&+.form-label:last-child]:[display:block]"
                                                 />
-                                                <FormLabel check="checkbox" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="default_instrument">
+                                                <FormLabel check="checkbox" className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="default_instrument">
                                                     <$Lang keyName={$string("forms.payment_methods.default_instrument")} />
                                                 </FormLabel>
                                             </FormField>
                                         </fieldset>
                                     </div>
 
-                                    <h3 className="paymentMethodForm-heading mt-(--sass-spacing-single) font-(family-name:--sass-fontFamily-sans) text-(--config-color-greyDarker) capitalize">
+                                    <h3 className="paymentMethodForm-heading mt-[1.5rem] font-(family-name:--sass-fontFamily-sans) text-(--config-color-greyDarker) capitalize">
                                         <$Lang keyName={$string("account.payment_methods.billing_address")} />
                                     </h3>
 
@@ -151,7 +151,7 @@ export default () => (
                                             <FormsText private_id={$string("Zip")} required={$boolean(true)} id={$string("postal_code")} name={$string("postal_code")} label={$lang($string("forms.payment_methods.postal_code"))} />
                                         </div>
                                     </fieldset>
-                                    <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+                                    <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-[1.5rem] [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-[0.78571rem] small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-[0.78571rem] [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                                         <Button type="submit" tag="input" variant="primary" value={$lang($string("forms.payment_methods.submit_value"))} />
                                         <Button href={$pointer("urls.account.payment_methods.all")} tag="a">
                                             <$Lang keyName={$string("common.cancel")} />

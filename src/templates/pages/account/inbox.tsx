@@ -12,12 +12,12 @@ export default () => (
             page: () => (
                 <>
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
+                    <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
                         <$Lang keyName={$string("account.messages.heading")} />
                     </h1>
                     <AccountNavigation account_page={$string("messages")} />
 
-                    <main className="account account--fixed mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                    <main className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                         <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
                             <section className="account-content float-left w-full px-(--sass-spacing-gutter-half)">
                                 <$If

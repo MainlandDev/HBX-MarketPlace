@@ -10,12 +10,12 @@ export default () => (
     <$Page
         blocks={{
             page: () => (
-                <div className="account mb-(--sass-spacing-single) [&_.pagination]:mt-(--sass-spacing-double) [&_.pagination]:text-center [&_.pagination]:text-(--config-color-greyLight)" data-pagination-wishlist={""}>
+                <div className="account mb-[1.5rem] [&_.pagination]:mt-[3rem] [&_.pagination]:text-center [&_.pagination]:text-(--config-color-greyLight)" data-pagination-wishlist={""}>
                     <$If
                         test={$pointer("wishlist.is_editable")}
                         $then={() => <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />}
                     />
-                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
+                    <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
                         <$Lang keyName={$string("account.wishlists.view_heading")} name={$pointer("wishlist.name")} />
                     </h1>
                     <$If

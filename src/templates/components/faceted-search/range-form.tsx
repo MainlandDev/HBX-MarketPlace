@@ -4,7 +4,7 @@ import {$If, $lang, $Lang, $pointer, $string} from "@mainlanddev/hbx-bigcommerce
 import {Button, FormField, FormInput} from "../../../server/formParts.tsx";
 
 export default (_props: PartialProps) => (
-    <form id="facet-range-form" className="form [:where(&)]:[margin:var(--sass-form-margin)]" method="get" data-faceted-search-range={""} noValidate={true}>
+    <form id="facet-range-form" className="form [:where(&)]:[margin:0_0_1.5rem]" method="get" data-faceted-search-range={""} noValidate={true}>
         <input type="hidden" name="search_query" value={$pointer("search_query")} />
         <$If
             test={$pointer("this.sort")}

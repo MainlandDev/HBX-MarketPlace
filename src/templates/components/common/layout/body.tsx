@@ -6,7 +6,7 @@ import type {PartialProps} from "@mainlanddev/hbx-bigcommerce";
 import {$pointer, $string, $StencilBlock} from "@mainlanddev/hbx-bigcommerce";
 
 export default (_props: PartialProps) => (
-    <div className="body mt-(--sass-spacing-single) mb-[calc(var(--sass-spacing-double)*2)] medium:mt-0" id="main-content" data-currency-code={$pointer("currency_selector.active_currency_code")}>
+    <div className="body mt-[1.5rem] mb-[calc(3rem*2)] medium:mt-0" id="main-content" data-currency-code={$pointer("currency_selector.active_currency_code")}>
         <$StencilBlock name={$string("hero")} $then={() => " "} />
         <Container>
             <$StencilBlock name={$string("page")} $then={() => " "} />

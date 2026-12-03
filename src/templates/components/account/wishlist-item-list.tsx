@@ -12,7 +12,7 @@ interface WishlistItem {
 
 export default (_props: PartialProps) => (
     <>
-        <ul className="productGrid -mx-(--sass-spacing-gutter-half) mb-(--sass-spacing-single) w-auto max-w-none flow-root text-[0px] [list-style-type:none]">
+        <ul className="productGrid -mx-(--sass-spacing-gutter-half) mb-[1.5rem] w-auto max-w-none flow-root text-[0px] [list-style-type:none]">
             <$Each
                 list={$pointer<WishlistItem[]>("wishlist.items")}
                 $then={(item) => (
@@ -22,7 +22,7 @@ export default (_props: PartialProps) => (
                         <$If
                             test={$pointer("../show_remove")}
                             $then={() => (
-                                <form action={item.remove_url} className="form [:where(&)]:[margin:var(--sass-form-margin)]" method="post">
+                                <form action={item.remove_url} className="form [:where(&)]:[margin:0_0_1.5rem]" method="post">
                                     <Button type="submit" tag="input" variant="primary" size="small" value={$lang($string("account.wishlists.remove_item"))} />
                                 </form>
                             )}

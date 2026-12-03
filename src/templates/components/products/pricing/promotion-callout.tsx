@@ -15,8 +15,8 @@ export default (_props: PartialProps) => (
                 operator={$string("===")}
                 rvalue={$string("compact")}
                 $then={() => (
-                    <div className="promotionCallout promotionCallout--compact mt-(--sass-spacing-quarter)">
-                        <div className="promotionCallout-item flex flex-wrap items-center gap-(--sass-spacing-quarter) rounded-[4px] border border-[rgba(0,0,0,0.08)] bg-(--config-color_bg_featured_promotions) px-(--sass-spacing-half) py-(--sass-spacing-quarter)">
+                    <div className="promotionCallout promotionCallout--compact mt-[0.35714rem]">
+                        <div className="promotionCallout-item flex flex-wrap items-center gap-[0.35714rem] rounded-[4px] border border-[rgba(0,0,0,0.08)] bg-(--config-color_bg_featured_promotions) px-[0.78571rem] py-[0.35714rem]">
                             <span className="promotionCallout-text text-(length:--config-fontSize-smaller) leading-[15px] font-semibold text-(--config-color_text_featured_promotions)">{$pointer("promotions.[0].text")}</span>
                             <$If
                                 test={$pointer("promotions.[1]")}
@@ -31,11 +31,11 @@ export default (_props: PartialProps) => (
                     </div>
                 )}
                 $else={() => (
-                    <ul className="promotionCallout promotionCallout--full m-0 mb-(--sass-spacing-half) p-0 [list-style:none] [&_.promotionCallout-item+.promotionCallout-item]:mt-(--sass-spacing-quarter)">
+                    <ul className="promotionCallout promotionCallout--full m-0 mb-[0.78571rem] p-0 [list-style:none] [&_.promotionCallout-item+.promotionCallout-item]:mt-[0.35714rem]">
                         <$Each
                             list={$pointer<Promotion[]>("promotions")}
                             $then={(promotion) => (
-                                <li className="promotionCallout-item flex flex-wrap items-center gap-(--sass-spacing-quarter) rounded-[4px] border border-[rgba(0,0,0,0.08)] bg-(--config-color_bg_featured_promotions) px-(--sass-spacing-half) py-(--sass-spacing-quarter)">
+                                <li className="promotionCallout-item flex flex-wrap items-center gap-[0.35714rem] rounded-[4px] border border-[rgba(0,0,0,0.08)] bg-(--config-color_bg_featured_promotions) px-[0.78571rem] py-[0.35714rem]">
                                     <span className="promotionCallout-text text-(length:--config-fontSize-smaller) leading-[15px] font-semibold text-(--config-color_text_featured_promotions)">{promotion.text}</span>
                                 </li>
                             )}

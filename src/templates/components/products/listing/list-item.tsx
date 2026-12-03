@@ -54,7 +54,7 @@ export default (_props: PartialProps) => {
                 attributes: `data-product-category="${$Each({list: $pointer<string[]>("category"), $then: (item, loop) => `${$If({test: loop["@last"], $then: () => `${item}`, $else: () => `${item}, `})}`})}" data-product-price="${$Or({values: [$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))], $then: () => ` ${$If({test: price.with_tax, $then: () => ` ${price.with_tax.value} `, $else: () => ` ${price.without_tax.value} `})} `, $else: () => ` ${$lang($string("common.login_for_pricing"))} `})}"`,
             }}
         >
-            <figure className="listItem-figure relative m-0 mb-(--sass-spacing-single) small:mb-0 small:w-3/12 small:px-(--sass-spacing-half) small:align-top small:[display:table-cell] large:align-middle">
+            <figure className="listItem-figure relative m-0 mb-[1.5rem] small:mb-0 small:w-3/12 small:px-[0.78571rem] small:align-top small:[display:table-cell] large:align-middle">
                 <a
                     href={url}
                     className="listItem-figure__link m-[3px] [display:block] [&_.listItem-image]:w-full"
@@ -98,7 +98,7 @@ export default (_props: PartialProps) => {
                             test={settings.show_product_quick_view}
                             $then={() => (
                                 <div className="listItem-figureBody text-center opacity-100 large:absolute large:top-1/2 large:left-1/2 large:opacity-0 large:[transform:translateX(-50%)_translateY(-50%)] large:[[class~=listItem]:hover_&]:opacity-100">
-                                    <Button type="button" data-event-type="product-click" size="small" className="listItem-button quickview my-(--sass-spacing-single) mx-0 bg-(--sass-card-figcaption-button-background) text-(--config-card-figcaption-button-color) hover:bg-(--config-card-figcaption-button-background) hover:text-(--config-card-figcaption-button-color) focus:bg-(--config-card-figcaption-button-background) focus:text-(--config-card-figcaption-button-color) large:pointer-events-auto large:m-0 large:[display:inline-block]" data-product-id={id}>
+                                    <Button type="button" data-event-type="product-click" size="small" className="listItem-button quickview my-[1.5rem] mx-0 bg-[rgba(255,_255,_255,_0.9)] text-(--config-card-figcaption-button-color) hover:bg-(--config-card-figcaption-button-background) hover:text-(--config-card-figcaption-button-color) focus:bg-(--config-card-figcaption-button-background) focus:text-(--config-card-figcaption-button-color) large:pointer-events-auto large:m-0 large:[display:inline-block]" data-product-id={id}>
                                         <$Lang keyName={$string("products.quick_view")} />
                                     </Button>
                                 </div>
@@ -107,29 +107,29 @@ export default (_props: PartialProps) => {
                     )}
                 />
             </figure>
-            <div className="listItem-body small:w-9/12 small:pr-(--sass-spacing-half) small:pl-(--sass-spacing-base-sixth) small:align-top small:[display:table-cell] large:align-middle">
+            <div className="listItem-body small:w-9/12 small:pr-[0.78571rem] small:pl-(--sass-spacing-base-sixth) small:align-top small:[display:table-cell] large:align-middle">
                 <div className="listItem-content large:[display:table]">
-                    <div className="listItem-details large:pr-[calc(var(--sass-spacing-double)*2)] large:align-top large:[display:table-cell] large:[&>:last-child]:mb-0 large:[[class~=page-sidebar]+[class~=page-content]_&]:pr-(--sass-spacing-double)">
+                    <div className="listItem-details large:pr-[calc(3rem*2)] large:align-top large:[display:table-cell] large:[&>:last-child]:mb-0 large:[[class~=page-sidebar]+[class~=page-content]_&]:pr-[3rem]">
                         <$If
                             test={$pointer("show_rating")}
                             $then={() => (
-                                <p className="listItem-rating mb-(--sass-spacing-quarter)">
+                                <p className="listItem-rating mb-[0.35714rem]">
                                     <ProductsRatings rating_target={name} rating={$pointer("rating")} />
                                 </p>
                             )}
                         />
                         <$If
                             test={brand.name}
-                            $then={() => <p className="listItem-brand m-0 mb-(--sass-spacing-eighth) text-[length:16px] text-(--config-color-greyLight) medium:mb-0 medium:text-(length:--config-fontSize-smaller)">{brand.name}</p>}
+                            $then={() => <p className="listItem-brand m-0 mb-[0.21429rem] text-[length:16px] text-(--config-color-greyLight) medium:mb-0 medium:text-(length:--config-fontSize-smaller)">{brand.name}</p>}
                         />
-                        <h4 className="listItem-title m-0 mb-(--sass-spacing-eighth) text-(length:--config-fontSize-smaller) medium:text-(length:--config-fontSize-small) [&>a]:no-underline">
+                        <h4 className="listItem-title m-0 mb-[0.21429rem] text-(length:--config-fontSize-smaller) medium:text-(length:--config-fontSize-small) [&>a]:no-underline">
                             <a href={url} aria-label={ProductInfo({})} data-event-type="product-click">
                                 {name}
                             </a>
                         </h4>
                         <$If test={$pointer("summary")} $then={() => <p>{$unescaped($pointer("summary"))}</p>} />
                     </div>
-                    <div className="listItem-actions [&_.button]:mb-0 large:w-[22%] large:align-middle large:[display:table-cell] large:[&_.button]:w-full large:[&_.button+.button]:m-0 large:[&_.button+.button]:mt-(--sass-spacing-half) large:[[class~=page-sidebar]+[class~=page-content]_&]:w-[30%]">
+                    <div className="listItem-actions [&_.button]:mb-0 large:w-[22%] large:align-middle large:[display:table-cell] large:[&_.button]:w-full large:[&_.button+.button]:m-0 large:[&_.button+.button]:mt-[0.78571rem] large:[[class~=page-sidebar]+[class~=page-content]_&]:w-[30%]">
                         <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<><$If
                             test={$pointer("price")}
                             $then={() => (
