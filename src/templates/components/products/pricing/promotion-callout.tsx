@@ -17,11 +17,11 @@ export default (_props: PartialProps) => (
                 $then={() => (
                     <div className="promotionCallout promotionCallout--compact mt-[0.35714rem]">
                         <div className="promotionCallout-item flex flex-wrap items-center gap-[0.35714rem] rounded-[4px] border border-[rgba(0,0,0,0.08)] bg-(--config-color_bg_featured_promotions) px-[0.78571rem] py-[0.35714rem]">
-                            <span className="promotionCallout-text text-(length:--config-fontSize-smaller) leading-[15px] font-semibold text-(--config-color_text_featured_promotions)">{$pointer("promotions.[0].text")}</span>
+                            <span className="promotionCallout-text text-(length:--config-fontSize-h5) leading-[15px] font-semibold text-(--config-color_text_featured_promotions)">{$pointer("promotions.[0].text")}</span>
                             <$If
                                 test={$pointer("promotions.[1]")}
                                 $then={() => (
-                                    <span className="promotionCallout-more basis-full text-(length:--config-fontSize-smallest) opacity-70 text-(--config-color_text_featured_promotions)">
+                                    <span className="promotionCallout-more basis-full text-(length:--config-fontSize-h6) opacity-70 text-(--config-color_text_featured_promotions)">
                                         +{$subtract($pointer("promotions.length"), $number(1))}{" "}
                                         {$lang($string("products.featured_promotions.more_offers"), {count: $subtract($pointer("promotions.length"), $number(1))})}
                                     </span>
@@ -36,7 +36,7 @@ export default (_props: PartialProps) => (
                             list={$pointer<Promotion[]>("promotions")}
                             $then={(promotion) => (
                                 <li className="promotionCallout-item flex flex-wrap items-center gap-[0.35714rem] rounded-[4px] border border-[rgba(0,0,0,0.08)] bg-(--config-color_bg_featured_promotions) px-[0.78571rem] py-[0.35714rem]">
-                                    <span className="promotionCallout-text text-(length:--config-fontSize-smaller) leading-[15px] font-semibold text-(--config-color_text_featured_promotions)">{promotion.text}</span>
+                                    <span className="promotionCallout-text text-(length:--config-fontSize-h5) leading-[15px] font-semibold text-(--config-color_text_featured_promotions)">{promotion.text}</span>
                                 </li>
                             )}
                         />

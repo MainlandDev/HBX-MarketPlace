@@ -32,12 +32,12 @@ export default (_props: PartialProps) => {
                     <$If
                         test={$pointer("is_blog_post")}
                         $then={() => (
-                            <h1 className="blog-title mx-[1.5rem] mt-0 mb-[0.35714rem] text-(length:--config-fontSize-large)">
+                            <h1 className="blog-title mx-[1.5rem] mt-0 mb-[0.35714rem] text-(length:--config-fontSize-h3)">
                                 <a className="no-underline" href={$pointer("post.url")}>{$pointer("post.title")}</a>
                             </h1>
                         )}
                         $else={() => (
-                            <h2 className="blog-title mx-[1.5rem] mt-0 mb-[0.35714rem] text-(length:--config-fontSize-large)">
+                            <h2 className="blog-title mx-[1.5rem] mt-0 mb-[0.35714rem] text-(length:--config-fontSize-h3)">
                                 <a className="no-underline" href={$pointer("post.url")}>{$pointer("post.title")}</a>
                             </h2>
                         )}
@@ -56,7 +56,7 @@ export default (_props: PartialProps) => {
                     </p>
                 </header>
 
-                <div className="blog-post text-left text-(length:--config-fontSize-smaller)">
+                <div className="blog-post text-left text-(length:--config-fontSize-h5)">
                     <$If
                         test={$pointer("post.body")}
                         $then={() => <>{$unescaped($pointer("post.body"))}</>}

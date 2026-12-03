@@ -32,7 +32,7 @@ export default (_props: PartialProps) => {
                     <>
                         <$Inject keyName={$string("productQuantityErrorMessage")} value={$lang($string("products.quantity_error_message"))} />
                         <FormField className="form-field--increments">
-                            <FormLabel className="form-label--alternate mb-[0.78571rem] text-(length:--config-fontSize-smallest) font-(family-name:--sass-fontFamily-headings) [&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="qty[]">
+                            <FormLabel className="form-label--alternate mb-[0.78571rem] text-(length:--config-fontSize-h6) font-(family-name:--sass-fontFamily-headings) [&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="qty[]">
                                 <$Lang keyName={$string("products.quantity")} />
                             </FormLabel>
                             <div className="form-increment [&_.button]:m-0 [&_.button]:px-[0.35714rem] [&_.button]:py-[0.21429rem]" data-quantity-change={""}>
@@ -47,7 +47,7 @@ export default (_props: PartialProps) => {
                                     </Icon>
                                 </Button>
                                 <FormInput
-                                    className="form-input--incrementTotal inline-block h-auto w-[2.5rem] border-0 p-0 text-center align-middle text-(length:--config-fontSize-smaller) font-bold [[class~=form-field--success]_&]:float-none"
+                                    className="form-input--incrementTotal inline-block h-auto w-[2.5rem] border-0 p-0 text-center align-middle text-(length:--config-fontSize-h5) font-bold [[class~=form-field--success]_&]:float-none"
                                     id="qty[]"
                                     name="qty[]"
                                     type="tel"

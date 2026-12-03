@@ -152,7 +152,7 @@ export const PaginationItem = ({current, className, children, ...rest}: Props & 
     </li>
 );
 
-const NAV_LIST = "[:where(&)]:[display:flow-root] [:where(&_.navList-item)]:[display:block] [:where(&_.navList-action)]:text-(--config-color-textLink) [:where(&_.navList-action:not(.navList-action--checkbox))]:text-(length:--config-fontSize-smaller) [:where(&_.navList-action)]:py-[0.21429rem] [:where(&_.navList-action)]:pr-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:pl-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:[display:block] [:where(&_.navList-action:is(:hover,:focus))]:text-(--config-color-textLink--hover)";
+const NAV_LIST = "[:where(&)]:[display:flow-root] [:where(&_.navList-item)]:[display:block] [:where(&_.navList-action)]:text-(--config-color-textLink) [:where(&_.navList-action:not(.navList-action--checkbox))]:text-(length:--config-fontSize-h5) [:where(&_.navList-action)]:py-[0.21429rem] [:where(&_.navList-action)]:pr-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:pl-0 [:where(&_.navList-action:not(.navList-action--checkbox))]:[display:block] [:where(&_.navList-action:is(:hover,:focus))]:text-(--config-color-textLink--hover)";
 
 /** `navList`: the list of links of a sidebar block or facet. */
 export const NavList = ({className, children, ...rest}: Props) => (
@@ -182,7 +182,7 @@ export const NavListCheckbox = ({className, children, ...rest}: Props) => (
 
 // The merchant tab widget on the home page is injected markup, so tabs/tab/tab-title/tabs-contents/tab-content keep a compat rule in
 // _tailwind.scss for it. Our own tabs get the same rules here, as utilities on the list and the wrapper of the panes (the items hold template literals).
-const TABS = "[:where(&)]:[border-bottom:1px_solid_#e5e5e5] [:where(&)]:[margin:0] [:where(&)]:[display:flow-root] [:where(&>.tab)]:[display:block] [:where(&>.tab)]:list-none [:where(&>.tab)]:m-0 [:where(&>.tab)]:p-0 [:where(&>.tab)]:relative [:where(&>.tab)]:border-b-(color:--config-body-bg) [:where(&>.tab>.tab-title)]:[display:block] [:where(&>.tab>.tab-title)]:text-(length:--config-fontSize-smaller) [:where(&>.tab:not(.is-active)>.tab-title)]:text-(--config-color-textSecondary) [:where(&>.tab:not(.is-active)>.tab-title:hover)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:font-bold";
+const TABS = "[:where(&)]:[border-bottom:1px_solid_#e5e5e5] [:where(&)]:[margin:0] [:where(&)]:[display:flow-root] [:where(&>.tab)]:[display:block] [:where(&>.tab)]:list-none [:where(&>.tab)]:m-0 [:where(&>.tab)]:p-0 [:where(&>.tab)]:relative [:where(&>.tab)]:border-b-(color:--config-body-bg) [:where(&>.tab>.tab-title)]:[display:block] [:where(&>.tab>.tab-title)]:text-(length:--config-fontSize-h5) [:where(&>.tab:not(.is-active)>.tab-title)]:text-(--config-color-textSecondary) [:where(&>.tab:not(.is-active)>.tab-title:hover)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:font-bold";
 
 export const Tabs = ({className, children, ...rest}: Props) => (
     <ul className={withClass(cx("tabs", TABS), className)} {...rest}>

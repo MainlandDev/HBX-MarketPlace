@@ -53,7 +53,7 @@ export default () => (
                         <div className="page-content float-left w-full px-(--sass-spacing-gutter-half)">
                             <table className="compareTable w-full border-t border-(--config-container-border-global-color-base) [table-layout:fixed]">
                                 <tr className="compareTable-row align-top">
-                                    <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-smaller) font-normal medium:w-3/12"></th>
+                                    <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-h5) font-normal medium:w-3/12"></th>
                                     <$Each
                                         list={$pointer<Comparison[]>("comparisons")}
                                         $then={(product) => (
@@ -93,7 +93,7 @@ export default () => (
                                                                 </p>
                                                             )}
                                                         />
-                                                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-[0.28571rem] text-(length:--config-fontSize-smaller) mt-0">
+                                                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-[0.28571rem] text-(length:--config-fontSize-h5) mt-0">
                                                             <a href={product.url}>{product.name}</a>
                                                         </h3>
                                                         <$Or values={[$pointer("../customer"), $unlessExpression($pointer("../settings.hide_price_from_guests"))]} $then={() => (<><$If
@@ -108,7 +108,7 @@ export default () => (
                                     />
                                 </tr>
                                 <tr className="compareTable-row align-top">
-                                    <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-smaller) font-normal medium:w-3/12 border-t border-(--config-container-border-global-color-base) empty:border-t-0"></th>
+                                    <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-h5) font-normal medium:w-3/12 border-t border-(--config-container-border-global-color-base) empty:border-t-0"></th>
                                     <$Each
                                         list={$pointer<Comparison[]>("comparisons")}
                                         $then={(product) => (
@@ -172,7 +172,7 @@ export default () => (
                                     />
                                 </tr>
                                 <tr className="compareTable-row align-top">
-                                    <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-smaller) font-normal medium:w-3/12 border-t border-(--config-container-border-global-color-base) empty:border-t-0">
+                                    <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-h5) font-normal medium:w-3/12 border-t border-(--config-container-border-global-color-base) empty:border-t-0">
                                         <span className="compareTable-headingText absolute top-(--sass-spacing-base-sixth) whitespace-nowrap medium:[position:inherit] medium:[top:inherit]">
                                             <$Lang keyName={$string("products.description")} />
                                         </span>
@@ -188,7 +188,7 @@ export default () => (
                                     test={$pointer("settings.show_product_rating")}
                                     $then={() => (
                                         <tr className="compareTable-row align-top">
-                                            <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-smaller) font-normal medium:w-3/12 border-t border-(--config-container-border-global-color-base) empty:border-t-0">
+                                            <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-h5) font-normal medium:w-3/12 border-t border-(--config-container-border-global-color-base) empty:border-t-0">
                                                 <span className="compareTable-headingText absolute top-(--sass-spacing-base-sixth) whitespace-nowrap medium:[position:inherit] medium:[top:inherit]">
                                                     <$Lang keyName={$string("products.reviews.rating_label")} />
                                                 </span>
@@ -209,7 +209,7 @@ export default () => (
                                     )}
                                 />
                                 <tr className="compareTable-row align-top">
-                                    <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-smaller) font-normal medium:w-3/12 border-t border-(--config-container-border-global-color-base) empty:border-t-0">
+                                    <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-h5) font-normal medium:w-3/12 border-t border-(--config-container-border-global-color-base) empty:border-t-0">
                                         <span className="compareTable-headingText absolute top-(--sass-spacing-base-sixth) whitespace-nowrap medium:[position:inherit] medium:[top:inherit]">
                                             <$Lang keyName={$string("products.availability")} />
                                         </span>
@@ -228,7 +228,7 @@ export default () => (
                                     />
                                 </tr>
                                 <tr className="compareTable-row align-top">
-                                    <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-smaller) font-normal medium:w-3/12 border-t border-(--config-container-border-global-color-base) empty:border-t-0">
+                                    <th className="compareTable-heading font-(family-name:--sass-fontFamily-headings) relative w-0 px-[1rem] py-(--sass-spacing-base-sixth) text-right text-(length:--config-fontSize-h5) font-normal medium:w-3/12 border-t border-(--config-container-border-global-color-base) empty:border-t-0">
                                         <span className="compareTable-headingText absolute top-(--sass-spacing-base-sixth) whitespace-nowrap medium:[position:inherit] medium:[top:inherit]">
                                             <$Lang keyName={$string("common.other_details")} />
                                         </span>

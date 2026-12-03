@@ -59,11 +59,11 @@
     }
 
     .button--large {
-        @apply text-(length:--config-fontSize-smaller);
+        @apply text-(length:--config-fontSize-h5);
     }
 
     .button--small {
-        @apply text-(length:--config-fontSize-smallest) py-[0.57143rem] px-[1.5rem];
+        @apply text-(length:--config-fontSize-h6) py-[0.57143rem] px-[1.5rem];
     }
 
     .button--icon {
@@ -107,7 +107,7 @@
     }
 
     .tab-title {
-        @apply text-(color:--config-color-textSecondary) text-(length:--config-fontSize-smaller) py-[0.78571rem] px-[calc(0.78571rem*2)];
+        @apply text-(color:--config-color-textSecondary) text-(length:--config-fontSize-h5) py-[0.78571rem] px-[calc(0.78571rem*2)];
         display: block;
     }
 

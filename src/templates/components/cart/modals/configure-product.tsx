@@ -8,7 +8,7 @@ import {ModalBody, ModalHeader, ModalTitle} from "../../../../server/componentPa
 export default (_props: PartialProps) => (
     <>
         <ModalHeader className="pl-[2.25rem] pr-[calc(32px+0.75rem)]">
-            <ModalTitle className="text-center text-(length:--config-fontSize-large) medium:text-(length:--config-fontSize-larger)" data-product-variant={""} data-name={$pointer("product_name")}>
+            <ModalTitle className="text-center text-(length:--config-fontSize-h3) medium:text-(length:--config-fontSize-h2)" data-product-variant={""} data-name={$pointer("product_name")}>
                 <$Lang keyName={$string("cart.reconfigure_product")} name={$pointer("product_name")} />
             </ModalTitle>
         </ModalHeader>

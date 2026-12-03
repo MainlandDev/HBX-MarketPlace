@@ -7,7 +7,7 @@ interface CustomField {
     value: string;
 }
 
-const NAME_CLASS = "productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal";
+const NAME_CLASS = "productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-h6) small:font-normal";
 const VALUE_CLASS = "productView-info-value float-left mb-[0.35714rem] small:float-none small:mb-[1rem]";
 /** Live shows "Features" as pill badges and the merchant "__note" as a text block; other fields are hidden only inside the info list (`.cf-hidden`), so the custom-fields tab still lists them. */
 const HIDDEN_CLASS = "cf-hidden";

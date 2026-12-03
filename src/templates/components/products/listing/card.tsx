@@ -198,7 +198,7 @@ export default (_props: PartialProps) => {
                                 </p>
                             )}
                         />
-                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-[0.28571rem] text-(length:--config-fontSize-smaller) mt-0">
+                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-[0.28571rem] text-(length:--config-fontSize-h5) mt-0">
                             <a aria-label={ProductInfo({})} href={url} data-event-type="product-click">
                                 {name}
                             </a>
@@ -368,7 +368,7 @@ export default (_props: PartialProps) => {
                                 </p>
                             )}
                         />
-                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-[0.28571rem] text-(length:--config-fontSize-smaller) mt-0">
+                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-[0.28571rem] text-(length:--config-fontSize-h5) mt-0">
                             <a aria-label={ProductInfo({})} href={url} data-event-type="product-click">
                                 {name}
                             </a>

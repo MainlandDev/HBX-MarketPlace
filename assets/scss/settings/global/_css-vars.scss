@@ -6,18 +6,7 @@
 }
 
 :root {
-    @include bridge("sass", "fontFamily-sans", $fontFamily-sans);
-    @include bridge("sass", "fontFamily-headings", $fontFamily-headings);
-    @include bridge("config", "fontSize-largest", $fontSize-largest);
-    @include bridge("config", "fontSize-larger", $fontSize-larger);
-    @include bridge("config", "fontSize-large", $fontSize-large);
-    @include bridge("config", "fontSize-small", $fontSize-small);
-    @include bridge("config", "fontSize-smaller", $fontSize-smaller);
-    @include bridge("config", "fontSize-smallest", $fontSize-smallest);
-    @include bridge("sass", "spacing-half", $spacing-half);
-    @include bridge("sass", "select-backgroundImage", $select-backgroundImage);
-    @include bridge("sass", "form-success-icon", $form-success-icon);
-    @include bridge("sass", "form-error-icon", $form-error-icon);
+    @include bridge("config", "fontSize-h5", stencilNumber("fontSize-h5"));
     @include bridge("config", "color-textSecondary", stencilColor("color-textSecondary"));
     @include bridge("config", "container-border-global-color-base", stencilColor("container-border-global-color-base"));
     @include bridge("config", "color-textLink--hover", stencilColor("color-textLink--hover"));
@@ -27,9 +16,12 @@
     @include bridge("config", "color-textBase", stencilColor("color-textBase"));
     @include bridge("config", "color-greyDark", stencilColor("color-greyDark"));
     @include bridge("config", "color-textSecondary--hover", stencilColor("color-textSecondary--hover"));
+    @include bridge("config", "fontSize-h6", stencilNumber("fontSize-h6"));
     @include bridge("config", "label-backgroundColor", stencilColor("label-backgroundColor"));
     @include bridge("config", "label-color", stencilColor("label-color"));
     @include bridge("config", "body-bg", stencilColor("body-bg"));
+    @include bridge("config", "fontSize-h3", stencilNumber("fontSize-h3"));
+    @include bridge("config", "fontSize-h4", stencilNumber("fontSize-h4"));
     @include bridge("config", "carousel-title-color", stencilColor("carousel-title-color"));
     @include bridge("config", "carousel-description-color", stencilColor("carousel-description-color"));
     @include bridge("config", "carousel-bgColor", stencilColor("carousel-bgColor"));
@@ -43,6 +35,8 @@
     @include bridge("config", "color-coupon-pill-border", stencilColor("color-coupon-pill-border"));
     @include bridge("config", "color-coupon-pill-background", stencilColor("color-coupon-pill-background"));
     @include bridge("config", "color-coupon-pill-text", stencilColor("color-coupon-pill-text"));
+    @include bridge("config", "fontSize-h2", stencilNumber("fontSize-h2"));
+    @include bridge("config", "fontSize-h1", stencilNumber("fontSize-h1"));
     @include bridge("config", "color-success", stencilColor("color-success"));
     @include bridge("config", "input-border-color-active", stencilColor("input-border-color-active"));
     @include bridge("config", "color-textLink", stencilColor("color-textLink"));
@@ -127,6 +121,8 @@
     @include bridge("config", "carousel-arrow-color--hover", stencilColor("carousel-arrow-color--hover"));
     @include bridge("config", "carousel-dot-color", stencilColor("carousel-dot-color"));
     @include bridge("config", "carousel-dot-color-active", stencilColor("carousel-dot-color-active"));
+    @include bridge("config", "family-body-font", stencilFontFamily("body-font"));
+    @include bridge("config", "family-headings-font", stencilFontFamily("headings-font"));
     @include bridge("config", "fontSize-root", stencilNumber("fontSize-root"));
     @include bridge("config", "weight-body-font", stencilFontWeight("body-font"));
     @include bridge("config", "weight-headings-font", stencilFontWeight("headings-font"));

@@ -19,7 +19,7 @@ interface AddedItem {
 export default (_props: PartialProps) => (
     <>
         <ModalHeader className="pl-[2.25rem] pr-[calc(32px+0.75rem)]">
-            <ModalTitle id="modal-header-title" className="text-center text-(length:--config-fontSize-large) medium:text-(length:--config-fontSize-larger)" tag="h1">
+            <ModalTitle id="modal-header-title" className="text-center text-(length:--config-fontSize-h3) medium:text-(length:--config-fontSize-h2)" tag="h1">
                 <$Lang keyName={$string("cart.added_to_cart.what_next")} num_products={$pointer<number>("cart.quantity")} />
             </ModalTitle>
         </ModalHeader>
@@ -53,7 +53,7 @@ export default (_props: PartialProps) => (
 
                     <div className="previewCartCheckout-subtotal my-[1.5rem] [display:block]">
                         <$Lang keyName={$string("cart.added_to_cart.order_subtotal")} />{" "}
-                        <strong className="previewCartCheckout-price text-center text-(length:--config-fontSize-largest) font-bold [display:block]">
+                        <strong className="previewCartCheckout-price text-center text-(length:--config-fontSize-h1) font-bold [display:block]">
                             <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<>{$pointer("cart.sub_total.formatted")}</>)} $else={() => (<><LoginForPricing /></>)} />
                         </strong>
                     </div>
@@ -83,11 +83,11 @@ export default (_props: PartialProps) => (
                                 </figure>
 
                                 <div className="productView-details float-left w-full px-[1rem] pb-(--sass-spacing-single-third) medium:clear-right medium:w-5/12 medium:px-(--sass-spacing-gutter-half)">
-                                    <h2 className="productView-title mt-0 mr-0 mb-[0.35714rem] ml-0 text-(length:--config-fontSize-small) large:text-(length:--config-fontSize-largest)">{$pointer("name")}</h2>
+                                    <h2 className="productView-title mt-0 mr-0 mb-[0.35714rem] ml-0 text-(length:--config-fontSize-h4) large:text-(length:--config-fontSize-h1)">{$pointer("name")}</h2>
 
-                                    <div className="productView-brand m-0 mb-[0.78571rem] text-(length:--config-fontSize-smaller) text-(--config-color-textSecondary) large:-mt-[0.21429rem] large:mb-[1rem] large:text-(length:--config-fontSize-small) [&_a]:text-(--config-color-textSecondary) [&_a]:hover:text-(--config-color-textSecondary--hover)">{$pointer("brand.name")}</div>
+                                    <div className="productView-brand m-0 mb-[0.78571rem] text-(length:--config-fontSize-h5) text-(--config-color-textSecondary) large:-mt-[0.21429rem] large:mb-[1rem] large:text-(length:--config-fontSize-h4) [&_a]:text-(--config-color-textSecondary) [&_a]:hover:text-(--config-color-textSecondary--hover)">{$pointer("brand.name")}</div>
 
-                                    <div className="productView-price mb-[0.5rem] text-(length:--config-fontSize-smaller) medium:mb-[1rem] medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit]">
+                                    <div className="productView-price mb-[0.5rem] text-(length:--config-fontSize-h5) medium:mb-[1rem] medium:text-(length:--config-fontSize-h2) [&_.price-section--saving]:text-(length:--config-fontSize-h5) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit]">
                                         <$Or values={[$pointer("../customer"), $unlessExpression($pointer("../settings.hide_price_from_guests"))]} $then={() => (<>{$pointer("quantity")} {$raw("&times;")} {$pointer("price.formatted")}</>)} $else={() => (<><LoginForPricing /></>)} />
                                     </div>
 
@@ -95,7 +95,7 @@ export default (_props: PartialProps) => (
                                         list={$pointer<Array<{name: string}>>("options")}
                                         $then={() => (
                                             <dl className="productView-info mt-[0.78571rem] flow-root small:mt-0 small:[&>:first-child]:mt-[1.5rem] [&>:last-child]:mb-0">
-                                                <dt className="productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">{$pointer("name")}</dt>
+                                                <dt className="productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-h6) small:font-normal">{$pointer("name")}</dt>
                                                 <dd className="productView-info-value float-left mb-[0.35714rem] small:float-none small:mb-[1rem]"><ProductOptions /></dd>
                                             </dl>
                                         )}

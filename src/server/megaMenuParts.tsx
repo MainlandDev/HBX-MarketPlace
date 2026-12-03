@@ -26,7 +26,7 @@ const li = "navPages-item medium:float-left medium:m-0 medium:p-0 medium:[displa
 const trigger =
     "navPages-action [display:none] medium:[display:flex] cursor-pointer appearance-none border-0 bg-transparent text-2xl items-center gap-[4px] py-(--sass-spacing-half-quarter) px-(--sass-spacing-half-quarter) text-(--config-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
 const panel =
-    "navPage-mega z-[50] bg-(--config-container-fill-base) text-(length:--config-fontSize-small) text-(--config-color-textBase) [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-[55px] overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sass-nav-panel-top,113px))] medium:overflow-y-auto medium:overscroll-contain scroll-pb-40 medium:[display:none] medium:fixed medium:inset-x-0 medium:bottom-auto medium:top-(--sass-nav-panel-top,113px) medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:0_1px_2px_rgba(255,_255,_255,_0.13)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
+    "navPage-mega z-[50] bg-(--config-container-fill-base) text-(length:--config-fontSize-h4) text-(--config-color-textBase) [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-[55px] overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sass-nav-panel-top,113px))] medium:overflow-y-auto medium:overscroll-contain scroll-pb-40 medium:[display:none] medium:fixed medium:inset-x-0 medium:bottom-auto medium:top-(--sass-nav-panel-top,113px) medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:0_1px_2px_rgba(255,_255,_255,_0.13)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
 const mobileTrigger =
     "[display:flex] cursor-pointer items-center justify-between border-b border-(--config-container-border-global-color-base) bg-(--config-container-fill-base) px-[1.5rem] py-[1.5rem] text-base font-bold text-(--config-color-textBase) peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-(--config-color-primary) medium:[display:none]";
 const backRow =
@@ -36,7 +36,7 @@ const backRow =
 const gridCols = "[display:grid] gap-x-[3rem] small:grid-cols-[1fr_16rem] medium:grid-cols-1 large:grid-cols-4";
 const railAside =
     "small:border-l small:border-(--config-container-border-global-color-base) small:pl-[3rem] medium:border-l-0 medium:border-t medium:pl-0 medium:pt-[1.5rem] large:border-l large:border-t-0 large:pl-[3rem] large:pt-0";
-const heading = "mb-[0.78571rem] text-(length:--config-fontSize-small) font-bold tracking-wider text-(--config-color-primary) uppercase";
+const heading = "mb-[0.78571rem] text-(length:--config-fontSize-h4) font-bold tracking-wider text-(--config-color-primary) uppercase";
 const linkCls = "[display:block] py-[6px] text-(--config-color-textBase) no-underline hover:text-(--config-color-primary) hover:underline";
 
 const NavIcon = ({children}: {children: unknown}) => (

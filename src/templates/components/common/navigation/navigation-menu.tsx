@@ -121,7 +121,7 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
                     rvalue={$number(0)}
                     $then={() => (
                 <li className="navPages-item medium:[display:block] medium:float-left medium:m-0 medium:p-0">
-                    <a className="navPages-action navPages-action--storeCredit [display:block] py-[0.78571rem] text-(length:--config-fontSize-smaller) font-bold text-(--config-color-textSecondary) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:inline-block medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)">
+                    <a className="navPages-action navPages-action--storeCredit [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-color-textSecondary) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:inline-block medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)">
                         <$Lang keyName={$string("common.store_credit_overview")} credit={$pointer("customer.store_credit.formatted")} />
                     </a>
                 </li>
@@ -133,7 +133,7 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
                     rvalue={$string("list")}
                     $then={() => (
                 <li className="navPages-item medium:[display:block] medium:float-left medium:m-0 medium:p-0">
-                    <a className="navPages-action navPages-action--compare [display:none] [&.show]:[display:block] py-[0.78571rem] text-(length:--config-fontSize-smaller) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" href={$pointer("urls.compare")} data-compare-nav={""} aria-label={$lang($string("common.compare"))}>
+                    <a className="navPages-action navPages-action--compare [display:none] [&.show]:[display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" href={$pointer("urls.compare")} data-compare-nav={""} aria-label={$lang($string("common.compare"))}>
                         <$Lang keyName={$string("common.compare")} />{" "}
                         <span className="countPill countPill--positive countPill--alt ml-[0.21429rem] inline-block size-[20px] rounded-[50%] bg-(--config-color-greyLighter) text-center text-[length:12px] leading-[20px] font-bold text-(--config-color-greyDarker)"></span>
                     </a>

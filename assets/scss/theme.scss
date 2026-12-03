@@ -8,11 +8,6 @@
 // Sass helpers (rem conversion, image-size parsing).
 @import "tools/tools";
 
-// Variables, in load order: the global values and the defaults that read them, then the component values that override them.
-@import "settings/settings-global";
-@import "settings/settings-maps";
-@import "settings/settings";
-
 // Custom properties for the markup: the generated --config-* and --sass-* bridge (npm run generate-bridge) and the hand-written
 // --sass-derived-* values that need Sass functions.
 @import "settings/global/fonts";

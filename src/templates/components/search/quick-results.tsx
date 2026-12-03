@@ -23,7 +23,7 @@ export default (_props: PartialProps) => (
             </>
         )}
         $else={() => (
-            <p className="quickSearchMessage mx-0 mt-[1.5rem] mb-0 text-(length:--config-fontSize-largest) text-center">
+            <p className="quickSearchMessage mx-0 mt-[1.5rem] mb-0 text-(length:--config-fontSize-h1) text-center">
                 {$unescaped(
                     $lang($string("search.results.quick_count"), {
                         count: $pointer<number>("pagination.product_results.total"),

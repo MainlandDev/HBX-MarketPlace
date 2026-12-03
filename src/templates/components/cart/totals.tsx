@@ -440,17 +440,17 @@ export default (_props: PartialProps) => {
                     test={multi}
                     $then={() => (
                         <>
-                            <div className="cart-total-label float-left w-4/12 py-[0.5rem] pr-0 pl-[1.5rem] text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-[0.5rem] [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase) text-(length:--config-fontSize-larger)">
+                            <div className="cart-total-label float-left w-4/12 py-[0.5rem] pr-0 pl-[1.5rem] text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-[0.5rem] [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase) text-(length:--config-fontSize-h2)">
                                 <strong>
                                     <$Lang keyName={$string("cart.checkout.total")} />
                                 </strong>
                             </div>
-                            <div className="cart-total-value cart-total-grandTotal relative float-right flex flex-col py-[0.5rem] pr-0 pl-0 text-right font-(family-name:--sass-fontFamily-headings) text-(length:--config-fontSize-small) font-normal medium:-top-[0.28571rem] medium:w-6/12">
-                                <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<><span className="cart-total-amount text-(length:--config-fontSize-larger) font-semibold">{cart.grand_total.formatted}</span>
+                            <div className="cart-total-value cart-total-grandTotal relative float-right flex flex-col py-[0.5rem] pr-0 pl-0 text-right font-(family-name:--sass-fontFamily-headings) text-(length:--config-fontSize-h4) font-normal medium:-top-[0.28571rem] medium:w-6/12">
+                                <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<><span className="cart-total-amount text-(length:--config-fontSize-h2) font-semibold">{cart.grand_total.formatted}</span>
                                 <$If
                                     test={cart.total_discount.value}
                                     $then={() => (
-                                        <span className="cart-total-savings mt-[0.21429rem] font-(family-name:--sass-fontFamily-sans) text-(length:--config-fontSize-smaller) font-bold text-(--config-color-textSecondary) [display:block]">
+                                        <span className="cart-total-savings mt-[0.21429rem] font-(family-name:--sass-fontFamily-sans) text-(length:--config-fontSize-h5) font-bold text-(--config-color-textSecondary) [display:block]">
                                             <$Lang keyName={$string("cart.checkout.you_saved")} /> <span className="cart-savings-amount text-(--config-color-success)">{cart.total_discount.formatted}</span>{" "}
                                             <$Lang keyName={$string("cart.checkout.in_total")} />
                                         </span>
@@ -466,7 +466,7 @@ export default (_props: PartialProps) => {
                                     <$Lang keyName={$string("cart.checkout.grand_total")} />:
                                 </strong>
                             </div>
-                            <div className="cart-total-value cart-total-grandTotal relative float-left py-[0.21429rem] pr-0 pl-[1.5rem] text-left font-(family-name:--sass-fontFamily-headings) text-(length:--config-fontSize-small) small:text-right medium:-top-[0.28571rem] medium:w-6/12 medium:py-[1rem]">
+                            <div className="cart-total-value cart-total-grandTotal relative float-left py-[0.21429rem] pr-0 pl-[1.5rem] text-left font-(family-name:--sass-fontFamily-headings) text-(length:--config-fontSize-h4) small:text-right medium:-top-[0.28571rem] medium:w-6/12 medium:py-[1rem]">
                                 <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<><span>{cart.grand_total.formatted}</span></>)} $else={() => (<><LoginForPricing /></>)} />
                             </div>
                         </>
