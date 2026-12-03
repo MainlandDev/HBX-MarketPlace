@@ -34,8 +34,8 @@ export default () => (
                     <>
                         <$Inject keyName={$string("invalidEntryMessage")} value={$lang($string("cart.invalid_entry_message"))} />{" "}
                         <$Inject keyName={$string("multiCouponUIEnabled")} value={$pointer("cart.multi_coupon_ui_enabled")} />
-                        <div className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
-                            <div className="page-content float-left w-full px-(--sass-spacing-gutter-half)" data-cart={""}>
+                        <div className="page -mx-[0.75rem] w-auto max-w-none flow-root">
+                            <div className="page-content float-left w-full px-[0.75rem]" data-cart={""}>
                                 <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
                                 <CartPageTitle />
                                 {region("cart_below_title")}

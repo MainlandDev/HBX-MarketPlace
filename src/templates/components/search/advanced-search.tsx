@@ -9,8 +9,8 @@ interface Brand {
 }
 
 export default (_props: PartialProps) => (
-    <div className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
-        <div className="page-content page-content--centered float-left w-full px-(--sass-spacing-gutter-half) medium:float-none medium:mx-auto medium:w-8/12">
+    <div className="page -mx-[0.75rem] w-auto max-w-none flow-root">
+        <div className="page-content page-content--centered float-left w-full px-[0.75rem] medium:float-none medium:mx-auto medium:w-8/12">
             <form
                 className="advancedSearch-form toggle-content mb-[3rem] [:where(&:not(.is-open))]:[display:none] [:where(&.is-open)]:[display:block]"
                 action={$pointer("forms.search.action")}

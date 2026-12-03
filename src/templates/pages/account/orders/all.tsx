@@ -19,7 +19,7 @@ export default () => (
                     </h1>
                     <AccountNavigation account_page={$string("orders")} />
 
-                    <main className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] [&_.pagination]:mt-[3rem] [&_.pagination]:text-center [&_.pagination]:text-(--config-color-greyLight)">
+                    <main className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 rounded-[12px] border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] [&_.pagination]:mt-[3rem] [&_.pagination]:text-center [&_.pagination]:text-(--config-color-greyLight)">
                         <div className="account-head mb-[3rem] text-center empty:hidden [&_.alertBox]:px-[3rem] [&_.alertBox]:text-left">
                             <$If
                                 test={$pointer("customer.store_credit.value")}
@@ -36,8 +36,8 @@ export default () => (
                                 )}
                             />
                         </div>
-                        <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
-                            <section className="account-content float-left w-full px-(--sass-spacing-gutter-half)">
+                        <div className="account-body -mx-[0.75rem] flow-root w-auto max-w-none">
+                            <section className="account-content float-left w-full px-[0.75rem]">
                                 <$If
                                     test={$pointer("customer.orders.length")}
                                     $then={() => (

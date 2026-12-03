@@ -9,8 +9,8 @@ interface Video {
 }
 
 export default (_props: PartialProps) => (
-    <section className="toggle videoGallery mb-(--sass-spacing-single-half) border-t border-(--config-container-border-global-color-base) last-of-type:mb-[calc(calc(1.5rem+0.78571rem)*2)]" data-video-gallery={""}>
-        <h4 className="toggle-title mb-(--sass-spacing-single-half)">
+    <section className="toggle videoGallery mb-[2.28571rem] border-t border-(--config-container-border-global-color-base) last-of-type:mb-[calc(calc(1.5rem+0.78571rem)*2)]" data-video-gallery={""}>
+        <h4 className="toggle-title mb-[2.28571rem]">
             <$Lang keyName={$string("products.videos.header")} />
             <a href="#videoGallery-content" className="toggleLink is-open float-right leading-[24px] text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover)" data-collapsible={""}>
                 <span className="toggleLink-text toggleLink-text--on text-(length:--config-fontSize-h6) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
@@ -23,7 +23,7 @@ export default (_props: PartialProps) => (
         </h4>
 
         <div className="toggle-content is-open [:where(&:not(.is-open))]:[display:none] [:where(&.is-open)]:[display:block]" id="videoGallery-content">
-            <div className="videoGallery-main widescreen relative mb-(--sass-spacing-single-quarter) h-0 overflow-hidden pt-0 pb-[56.34%] [&_iframe]:absolute [&_iframe]:top-0 [&_iframe]:left-0 [&_iframe]:size-full">
+            <div className="videoGallery-main widescreen relative mb-[1.85714rem] h-0 overflow-hidden pt-0 pb-[56.34%] [&_iframe]:absolute [&_iframe]:top-0 [&_iframe]:left-0 [&_iframe]:size-full">
                 <iframe
                     id="player"
                     className="lazyload"
@@ -36,11 +36,11 @@ export default (_props: PartialProps) => (
                     data-video-player={""}
                 ></iframe>
             </div>
-            <ul className="videoGallery-list -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root text-[0px] [list-style-type:none]">
+            <ul className="videoGallery-list -mx-[0.75rem] w-auto max-w-none flow-root text-[0px] [list-style-type:none]">
                 <$Each
                     list={$pointer<Video[]>("this.list")}
                     $then={(video, loop) => (
-                        <li className="videoGallery-item inline-block w-full px-(--sass-spacing-gutter-half) align-top medium:w-6/12 [&_.video]:mb-(--sass-spacing-single-quarter) [&_.video]:flow-root [&_.video]:opacity-40 [&_.video]:no-underline [&_.video]:[display:block] [&_.video]:[transition:opacity_100ms_ease-out] [&_.video:hover]:text-(--config-color-greyDarker) [&_.video:hover]:opacity-100 [&_.video.is-active]:text-(--config-color-greyDarker) [&_.video.is-active]:opacity-100 [&_.video-figure]:float-left [&_.video-figure]:mr-(--sass-spacing-single-quarter) [&_.video-figure>img]:[display:block] [&_.video-body]:flow-root [&_.video-title]:my-0 [&_.video-title]:normal-case [&_.video-description]:mb-0 [&_.video-description]:text-[length:16px]">
+                        <li className="videoGallery-item inline-block w-full px-[0.75rem] align-top medium:w-6/12 [&_.video]:mb-[1.85714rem] [&_.video]:flow-root [&_.video]:opacity-40 [&_.video]:no-underline [&_.video]:[display:block] [&_.video]:[transition:opacity_100ms_ease-out] [&_.video:hover]:text-(--config-color-greyDarker) [&_.video:hover]:opacity-100 [&_.video.is-active]:text-(--config-color-greyDarker) [&_.video.is-active]:opacity-100 [&_.video-figure]:float-left [&_.video-figure]:mr-[1.85714rem] [&_.video-figure>img]:[display:block] [&_.video-body]:flow-root [&_.video-title]:my-0 [&_.video-title]:normal-case [&_.video-description]:mb-0 [&_.video-description]:text-[length:16px]">
                             <a href="#" className={`video ${$If({test: loop["@first"], $then: () => "is-active"})}`} data-video-item={""} data-video-id={video.id}>
                                 <div className="video-figure">
                                     <img

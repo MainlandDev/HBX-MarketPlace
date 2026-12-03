@@ -5,8 +5,8 @@ export default () => (
     <$Page
         blocks={{
             page: () => (
-                <main className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
-                    <section className="page-content page-content--textCenter float-left w-full px-(--sass-spacing-gutter-half) text-center">
+                <main className="page -mx-[0.75rem] w-auto max-w-none flow-root">
+                    <section className="page-content page-content--textCenter float-left w-full px-[0.75rem] text-center">
                         <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center text-[25px] font-normal text-(--config-color-textBase)">
                             <$Lang keyName={$string("create_account.created.heading")} />
                         </h1>

@@ -17,8 +17,8 @@ export default (_props: PartialProps) => {
         <$If
             test={$pointer("reviews.total")}
             $then={() => (
-                <section className="toggle productReviews mb-(--sass-spacing-single-half) border-t border-(--config-container-border-global-color-base) [[class~=tab-content]_&]:border-t-0 last-of-type:mb-[calc(calc(1.5rem+0.78571rem)*2)]" id="product-reviews" data-product-reviews={""}>
-                    <h4 className="toggle-title mb-(--sass-spacing-single-half)">
+                <section className="toggle productReviews mb-[2.28571rem] border-t border-(--config-container-border-global-color-base) [[class~=tab-content]_&]:border-t-0 last-of-type:mb-[calc(calc(1.5rem+0.78571rem)*2)]" id="product-reviews" data-product-reviews={""}>
+                    <h4 className="toggle-title mb-[2.28571rem]">
                         <$Lang keyName={$string("products.reviews.header")} total={$pointer<number>("reviews.total")} />
                         <$If
                             test={$pointer("theme_settings.show_product_reviews")}
@@ -35,11 +35,11 @@ export default (_props: PartialProps) => {
                         />
                     </h4>
                     <div className="toggle-content is-open [:where(&:not(.is-open))]:[display:none] [:where(&.is-open)]:[display:block]" id="productReviews-content" aria-hidden="false">
-                        <ul className="productReviews-list -mx-(--sass-spacing-gutter-half) my-0 w-auto max-w-none flow-root text-[0px] [list-style-type:none]" id="productReviews-list">
+                        <ul className="productReviews-list -mx-[0.75rem] my-0 w-auto max-w-none flow-root text-[0px] [list-style-type:none]" id="productReviews-list">
                             <$Each
                                 list={$pointer<Review[]>("reviews.list")}
                                 $then={(review) => (
-                                    <li className="productReview inline-block w-full px-(--sass-spacing-gutter-half) align-top text-[length:16px] medium:w-6/12 large:w-4/12 small:[[class~=tab-content]_&]:w-1/2">
+                                    <li className="productReview inline-block w-full px-[0.75rem] align-top text-[length:16px] medium:w-6/12 large:w-4/12 small:[[class~=tab-content]_&]:w-1/2">
                                         <article>
                                             <header>
                                                 <span className="productReview-rating rating--small inline-block [&_.icon]:-mt-[3px] [&_.icon]:size-[14px] mb-[0.35714rem]">

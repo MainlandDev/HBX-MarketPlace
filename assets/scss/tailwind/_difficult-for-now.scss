@@ -163,7 +163,7 @@
     }
 
     .tab-title {
-        @apply py-(--sass-spacing-half-quarter) px-0 text-center small:text-left medium:py-[0.78571rem] medium:px-[1.5rem] large:py-[0.78571rem] large:px-[1.28571rem] no-underline;
+        @apply py-[1.14285rem] px-0 text-center small:text-left medium:py-[0.78571rem] medium:px-[1.5rem] large:py-[0.78571rem] large:px-[1.28571rem] no-underline;
     }
 
     /* .form-inlineMessage (created by nod.js): converted, no rule here; it is a descendant-variant bundle on <body> in layout/base.tsx because nod.js can add only one class */

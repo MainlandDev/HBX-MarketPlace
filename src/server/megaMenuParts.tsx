@@ -24,7 +24,7 @@ type MenuProps = {
 
 const li = "navPages-item medium:float-left medium:m-0 medium:p-0 medium:[display:block]";
 const trigger =
-    "navPages-action [display:none] medium:[display:flex] cursor-pointer appearance-none border-0 bg-transparent text-2xl items-center gap-[4px] py-(--sass-spacing-half-quarter) px-(--sass-spacing-half-quarter) text-(--config-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
+    "navPages-action [display:none] medium:[display:flex] cursor-pointer appearance-none border-0 bg-transparent text-2xl items-center gap-[4px] py-[1.14285rem] px-[1.14285rem] text-(--config-navPages-color) font-bold uppercase no-underline medium:h-[41px]";
 const panel =
     "navPage-mega z-[50] bg-(--config-container-fill-base) text-(length:--config-fontSize-h4) text-(--config-color-textBase) [outline:0] [display:none] peer-checked:[display:block] absolute inset-0 top-[55px] overflow-y-auto medium:inset-auto medium:max-h-[calc(100dvh-var(--sass-nav-panel-top,113px))] medium:overflow-y-auto medium:overscroll-contain scroll-pb-40 medium:[display:none] medium:fixed medium:inset-x-0 medium:bottom-auto medium:top-(--sass-nav-panel-top,113px) medium:[scrollbar-width:thin] medium:text-left medium:[box-shadow:0_1px_2px_rgba(255,_255,_255,_0.13)] medium:group-hover/nav:[display:block] medium:group-has-[:focus-visible]/nav:[display:block] medium:group-[.is-touch-open]/nav:[display:block]";
 const mobileTrigger =
@@ -138,7 +138,7 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
                 {promo ? (
                     <aside className={railAside}>
                         <h3 className={heading}>Featured</h3>
-                        <a className="mb-[0.78571rem] [display:block] rounded-(--sass-radius-card) bg-[#DDDDDD] p-[1.5rem] text-(--config-color-textBase) no-underline hover:text-(--config-color-primary)"
+                        <a className="mb-[0.78571rem] [display:block] rounded-[12px] bg-[#DDDDDD] p-[1.5rem] text-(--config-color-textBase) no-underline hover:text-(--config-color-primary)"
                            href={promo.href}>
                             <strong className="[display:block]">{promo.title}</strong>
                             <span className="text-(--config-color-textSecondary)">{promo.text}</span>
@@ -184,7 +184,7 @@ const placeholder = (w: number, h: number, text: string) =>
 
 const CardImage = ({card, w, h, from = "medium"}: {card: Card; w: number; h: number; from?: "small" | "medium"}) => (
     <img
-        className={`[display:none] w-full rounded-(--sass-radius-card) object-cover ${from === "small" ? "small:[display:block]" : "medium:[display:block]"}`}
+        className={`[display:none] w-full rounded-[12px] object-cover ${from === "small" ? "small:[display:block]" : "medium:[display:block]"}`}
         style={{aspectRatio: `${w} / ${h}`}}
         src={card.image ?? placeholder(w, h, card.title)}
         width={w}

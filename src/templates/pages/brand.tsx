@@ -47,11 +47,11 @@ export default () => {
                     ),
                     page: () => (
                         <>
-                            <div className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
-                                <aside className="page-sidebar relative float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/5" id="faceted-search-container">
+                            <div className="page -mx-[0.75rem] w-auto max-w-none flow-root">
+                                <aside className="page-sidebar relative float-left w-full px-[0.75rem] medium:w-1/5" id="faceted-search-container">
                                     <BrandSidebar />
                                 </aside>
-                                <main className="page-content float-left w-full px-(--sass-spacing-gutter-half) medium:[.page-sidebar+&]:w-4/5">
+                                <main className="page-content float-left w-full px-[0.75rem] medium:[.page-sidebar+&]:w-4/5">
                                     <div className="[&_.breadcrumbs]:text-left [&_.breadcrumbs]:mb-[0.78571rem]">
                                         <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
                                     </div>

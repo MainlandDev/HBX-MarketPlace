@@ -65,7 +65,7 @@ const assignBranch = (key: string, test: Parameters<typeof $All>[0]["values"]) =
 );
 
 export default (_props: PartialProps) => (
-    <table className="cart mb-[1.5rem] w-full overflow-hidden rounded-(--sass-radius-card) border-[0.8px] border-[#DDDDDD] bg-(--config-color-white) p-[0.78571rem] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] [display:block] medium:[display:table]" data-cart-quantity={$pointer("cart.quantity")}>
+    <table className="cart mb-[1.5rem] w-full overflow-hidden rounded-[12px] border-[0.8px] border-[#DDDDDD] bg-(--config-color-white) p-[0.78571rem] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] [display:block] medium:[display:table]" data-cart-quantity={$pointer("cart.quantity")}>
         <thead className="cart-header [display:none] medium:text-left medium:[display:table-header-group]">
             <tr>
                 <th className="cart-header-item pb-[1rem] medium:p-[1.5rem] last:text-right" colSpan={2}>

@@ -57,7 +57,7 @@ export default (_props: PartialProps) => {
                                             </figure>
                                         )}
                                     />
-                                    <div className="productOptions-list-item-content pl-(--sass-spacing-base-sixth) align-middle [display:table-cell]">
+                                    <div className="productOptions-list-item-content pl-[1.28571rem] align-middle [display:table-cell]">
                                         <FormCheck
                                             kind="radio" className="[&+.form-label]:before:top-[0.21429rem] [&+.form-label]:after:top-[0.28571rem] [&+.form-label:last-child]:-mb-[0.28571rem] [&+.form-label:last-child]:[display:block]"
                                             type="radio"

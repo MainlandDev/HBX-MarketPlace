@@ -135,7 +135,7 @@ export default (_props: PartialProps) => (
                                         )}
                                     />
                                 </figure>
-                                <div className="account-product-body relative overflow-hidden pb-(--sass-spacing-double-third) pl-[2rem] [display:table-cell] align-top small:pb-0 large:pl-0 [&_.definitionList]:mb-0 [&_.definitionList]:text-(length:--config-fontSize-h5)">
+                                <div className="account-product-body relative overflow-hidden pb-[3.5rem] pl-[2rem] [display:table-cell] align-top small:pb-0 large:pl-0 [&_.definitionList]:mb-0 [&_.definitionList]:text-(length:--config-fontSize-h5)">
                                     <span className="float-right text-(length:--config-fontSize-h5)">{item.price.formatted}</span>
                                     <h5 className="account-product-title m-0 mb-[0.21429rem] [text-transform:inherit] [&>a]:no-underline [&+.definitionList]:mt-[0.78571rem]">
                                         {item.quantity} {$raw("&#215;")} {item.name}
@@ -149,7 +149,7 @@ export default (_props: PartialProps) => (
                                     <$If
                                         test={item.quantity_ready_to_ship}
                                         $then={() => (
-                                            <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
+                                            <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-[#757575] [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
                                                 <$Lang keyName={$string("products.quantity_on_hand")} quantity={item.quantity_ready_to_ship} />
                                             </p>
                                         )}
@@ -157,14 +157,14 @@ export default (_props: PartialProps) => (
                                     <$If
                                         test={item.quantity_backordered}
                                         $then={() => (
-                                            <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
+                                            <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-[#757575] [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
                                                 <$Lang keyName={$string("products.quantity_backordered")} quantity={item.quantity_backordered} />
                                             </p>
                                         )}
                                     />
                                     <$If
                                         test={item.backorder_message}
-                                        $then={() => <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">{item.backorder_message}</p>}
+                                        $then={() => <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-[#757575] [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">{item.backorder_message}</p>}
                                     />
                                     <$If
                                         test={item.options}
@@ -179,7 +179,7 @@ export default (_props: PartialProps) => (
                                                             <$If
                                                                 test={option.linked_bundled_item.quantity_ready_to_ship}
                                                                 $then={() => (
-                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
+                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-[#757575] [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
                                                                         <$Lang
                                                                             keyName={$string("products.quantity_on_hand")}
                                                                             quantity={option.linked_bundled_item.quantity_ready_to_ship}
@@ -190,7 +190,7 @@ export default (_props: PartialProps) => (
                                                             <$If
                                                                 test={option.linked_bundled_item.quantity_backordered}
                                                                 $then={() => (
-                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
+                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-[#757575] [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
                                                                         <$Lang
                                                                             keyName={$string("products.quantity_backordered")}
                                                                             quantity={option.linked_bundled_item.quantity_backordered}
@@ -201,7 +201,7 @@ export default (_props: PartialProps) => (
                                                             <$If
                                                                 test={option.linked_bundled_item.backorder_message}
                                                                 $then={() => (
-                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
+                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-h6) text-[#757575] [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
                                                                         {option.linked_bundled_item.backorder_message}
                                                                     </dd>
                                                                 )}

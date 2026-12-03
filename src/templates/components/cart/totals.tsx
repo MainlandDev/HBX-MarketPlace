@@ -87,7 +87,7 @@ export default (_props: PartialProps) => {
     const cart = $pointer<Cart>("cart");
     const multi = cart.multi_coupon_ui_enabled;
     return (
-        <ul className="cart-totals mb-[1.5rem] ml-0 w-full rounded-(--sass-radius-card) border-[0.8px] border-[#DDDDDD] bg-(--config-color-white) p-[1.5rem] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] text-right [list-style-type:none] small:clear-both small:float-right small:w-9/12 medium:mb-[1rem] medium:w-7/12 large:w-5/12" dangerouslyInlineAttributes={{attributes: `${$If({test: multi, $then: () => 'data-enhanced=""'})}`}}>
+        <ul className="cart-totals mb-[1.5rem] ml-0 w-full rounded-[12px] border-[0.8px] border-[#DDDDDD] bg-(--config-color-white) p-[1.5rem] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] text-right [list-style-type:none] small:clear-both small:float-right small:w-9/12 medium:mb-[1rem] medium:w-7/12 large:w-5/12" dangerouslyInlineAttributes={{attributes: `${$If({test: multi, $then: () => 'data-enhanced=""'})}`}}>
             <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
                 <div className="cart-total-label float-left w-4/12 py-[0.5rem] pr-0 pl-[1.5rem] text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-[0.5rem] [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                     <strong>

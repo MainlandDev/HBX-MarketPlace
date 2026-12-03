@@ -10,7 +10,7 @@ interface Facet {
 }
 
 export default (_props: PartialProps) => (
-    <div id="facetedSearch" className="facetedSearch sidebarBlock [[class~=sidebarBlock]+&]:mt-(--sass-spacing-single-third) [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--config-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-(--sass-spacing-single-third)" role="region" aria-label={$lang($string("search.faceted.label"))}>
+    <div id="facetedSearch" className="facetedSearch sidebarBlock [[class~=sidebarBlock]+&]:mt-[2rem] [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--config-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-[2rem]" role="region" aria-label={$lang($string("search.faceted.label"))}>
         <FacetedSearchSelectedFacets $positionalHash={$pointer("selected")} />
 
         <a href="#facetedSearch-navList" role="button" className="facetedSearch-toggle toggleLink mx-auto mb-[2rem] w-full max-w-[85.71429rem] flow-root rounded-[4px] border-[length:1px] border-solid border-(--config-container-border-global-color-base) p-[1rem] [display:block] is-open:mb-0 is-open:rounded-b-none medium:[display:none] text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover)" data-collapsible={""}>

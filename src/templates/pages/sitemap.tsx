@@ -14,7 +14,7 @@ export default () => (
     <$Page
         blocks={{
             page: () => (
-                <main className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root px-(--sass-spacing-gutter-half)">
+                <main className="page -mx-[0.75rem] w-auto max-w-none flow-root px-[0.75rem]">
                     <h1 className="page-heading mx-0 mt-[14px] mb-[12px] text-center text-[25px] font-normal text-black">
                         <$Lang keyName={$string("sitemap.page_title")} />
                     </h1>

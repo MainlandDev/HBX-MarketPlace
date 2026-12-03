@@ -14,7 +14,7 @@ export default () => (
                         <$Lang keyName={$string("account.returns.heading")} />
                     </h1>
                     <AccountNavigation account_page={$string("returns")} />
-                    <div className="account-row rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                    <div className="account-row rounded-[12px] border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                         <p>
                             <$Lang keyName={$string("account.returns.successful")} />
                         </p>

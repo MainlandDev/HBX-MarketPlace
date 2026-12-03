@@ -36,7 +36,7 @@ export default () => {
                     <>
                         <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
 
-                        <main className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
+                        <main className="page -mx-[0.75rem] w-auto max-w-none flow-root">
                             <$Unless
                                 test={settings.hide_page_heading}
                                 $then={() => <h1 className="page-heading mx-0 mt-0 mb-[12px] text-left text-[25px] font-normal text-black">{$pointer("page.title")}</h1>}
@@ -63,7 +63,7 @@ export default () => {
 
                             {region("page_builder_content")}
 
-                            <div className="page-content float-none w-full px-(--sass-spacing-gutter-half) text-[16px] [&_p]:text-[18px]">
+                            <div className="page-content float-none w-full px-[0.75rem] text-[16px] [&_p]:text-[18px]">
                                 <$Replace
                                     needle={$string("%%Syndicate%%")}
                                     haystack={$pointer<string>("page.content")}

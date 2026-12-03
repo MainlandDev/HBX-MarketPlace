@@ -108,13 +108,13 @@ export default () => {
                         </h1>
                         <AccountNavigation account_page={$string("orders")} />
 
-                        <div className="account mb-[1.5rem] rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
-                            <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
+                        <div className="account mb-[1.5rem] rounded-[12px] border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                            <div className="account-body -mx-[0.75rem] flow-root w-auto max-w-none">
                                 <$Each
                                     list={order.status_messages}
                                     $then={(status) => <AlertAlertInfo $positionalHash={status.message} />}
                                 />
-                                <div className="account-content account-content--fixedSmall float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/2">
+                                <div className="account-content account-content--fixedSmall float-left w-full px-[0.75rem] medium:w-1/2">
                                     <AccountOrderContents order={order} />
 
                                     <dl className="float-right -mt-[1.5rem] w-2/3 text-(length:--config-fontSize-h5)">
@@ -146,7 +146,7 @@ export default () => {
                                     </dl>
                                 </div>
 
-                                <aside className="account-sidebar float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/3 medium:[.account-content--fixedSmall+&]:float-right">
+                                <aside className="account-sidebar float-left w-full px-[0.75rem] medium:w-1/3 medium:[.account-content--fixedSmall+&]:float-right">
                                     <section className="account-sidebar-block text-(length:--config-fontSize-h5) [&+&]:mt-[3rem]">
                                         <h3 className="account-heading m-0 mb-[1.5rem] border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                             <$Lang keyName={$string("account.orders.details.order_details")} />
@@ -209,7 +209,7 @@ export default () => {
                                                 <ul className="account-order-address ml-0 list-none [&_ul]:mb-0 [&_ul]:list-none [&_ol]:mb-0 [&_ol]:list-none">{addressLines(order.shipping_address)}</ul>
                                                 <$If
                                                     test={order.backorder_shipping_expectation_message}
-                                                    $then={() => <p className="account-order-backorder-expectation mt-[1rem] mb-0 text-(length:--config-fontSize-h5) text-(--sass-color-backorder)">{order.backorder_shipping_expectation_message}</p>}
+                                                    $then={() => <p className="account-order-backorder-expectation mt-[1rem] mb-0 text-(length:--config-fontSize-h5) text-[#757575]">{order.backorder_shipping_expectation_message}</p>}
                                                 />
                                             </section>
                                         )}
@@ -294,7 +294,7 @@ export default () => {
                                                         </div>
                                                         <$If
                                                             test={order.backorder_shipping_expectation_message}
-                                                            $then={() => <p className="account-order-backorder-expectation mt-[1rem] mb-0 text-(length:--config-fontSize-h5) text-(--sass-color-backorder)">{order.backorder_shipping_expectation_message}</p>}
+                                                            $then={() => <p className="account-order-backorder-expectation mt-[1rem] mb-0 text-(length:--config-fontSize-h5) text-[#757575]">{order.backorder_shipping_expectation_message}</p>}
                                                         />
                                                     </section>
                                                 )}

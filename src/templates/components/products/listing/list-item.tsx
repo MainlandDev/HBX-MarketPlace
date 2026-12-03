@@ -44,7 +44,7 @@ export default (_props: PartialProps) => {
     const showCartAction = $pointer<boolean>("show_cart_action");
     return (
         <article
-            className="listItem small:-mx-(--sass-spacing-gutter-half) small:w-full small:max-w-none small:[display:table] large:[&:focus-within_.listItem-figureBody]:opacity-100 large:[&.focus-within_.listItem-figureBody]:opacity-100"
+            className="listItem small:-mx-[0.75rem] small:w-full small:max-w-none small:[display:table] large:[&:focus-within_.listItem-figureBody]:opacity-100 large:[&.focus-within_.listItem-figureBody]:opacity-100"
             data-event-type={$pointer("event")}
             data-entity-id={id}
             data-position={$pointer("position")}
@@ -107,7 +107,7 @@ export default (_props: PartialProps) => {
                     )}
                 />
             </figure>
-            <div className="listItem-body small:w-9/12 small:pr-[0.78571rem] small:pl-(--sass-spacing-base-sixth) small:align-top small:[display:table-cell] large:align-middle">
+            <div className="listItem-body small:w-9/12 small:pr-[0.78571rem] small:pl-[1.28571rem] small:align-top small:[display:table-cell] large:align-middle">
                 <div className="listItem-content large:[display:table]">
                     <div className="listItem-details large:pr-[calc(3rem*2)] large:align-top large:[display:table-cell] large:[&>:last-child]:mb-0 large:[[class~=page-sidebar]+[class~=page-content]_&]:pr-[3rem]">
                         <$If

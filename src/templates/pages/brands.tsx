@@ -22,16 +22,16 @@ export default () => (
             page: () => (
                 <>
                     <div className="[&_.breadcrumbs]:text-left"><Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} /></div>
-                    <main className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
+                    <main className="page -mx-[0.75rem] w-auto max-w-none flow-root">
                         <h1 className="page-heading ml-[10px] mr-0 mt-0 mb-[1.5rem] text-left text-[25px] font-normal">
                             <$Lang keyName={$string("brand.label")} />
                         </h1>
                         {region("brands_below_header")}
-                        <ul className="brandGrid mt-0 mb-[1.5rem] w-auto max-w-none flow-root list-none rounded-(--sass-radius-card) bg-(--config-color-white) p-[1.5rem] text-[0px] text-(--config-color-textBase) [&_.card]:border-0 [&_.card]:bg-transparent [&_.card]:shadow-none [&_.card-body]:bg-transparent [&_.card-title>a]:text-(--config-color-textBase)">
+                        <ul className="brandGrid mt-0 mb-[1.5rem] w-auto max-w-none flow-root list-none rounded-[12px] bg-(--config-color-white) p-[1.5rem] text-[0px] text-(--config-color-textBase) [&_.card]:border-0 [&_.card]:bg-transparent [&_.card]:shadow-none [&_.card-body]:bg-transparent [&_.card-title>a]:text-(--config-color-textBase)">
                             <$Each
                                 list={$pointer<Brand[]>("brands")}
                                 $then={(brand) => (
-                                    <li className="brand w-1/2 px-(--sass-spacing-gutter-half) align-top text-[length:16px] [display:inline-block] float-none small:w-1/3 medium:w-1/4">
+                                    <li className="brand w-1/2 px-[0.75rem] align-top text-[length:16px] [display:inline-block] float-none small:w-1/3 medium:w-1/4">
                                         <$If
                                             test={brand.alternate}
                                             $then={() => (

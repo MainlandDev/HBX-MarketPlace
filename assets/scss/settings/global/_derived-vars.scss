@@ -15,19 +15,3 @@
     --sass-derived-swatch-height: #{get-height(stencilString("swatch_option_size"))};
     --sass-derived-loadingOverlay-bg: #{rgba(stencilColor("loadingOverlay-backgroundColor"), 0.9)};
 }
-// Calculated from the --sass-spacing-* scale (and single values with no setting behind them), called as p-(--sass-spacing-single-third), rounded-(--sass-radius-card).
-:root {
-    --sass-spacing-single-third: calc(1.5rem + 0.5rem);
-    --sass-spacing-base-sixth: calc(1rem + 0.28571rem);
-    --sass-spacing-double-third: calc(3rem + 0.5rem);
-    --sass-spacing-single-double: calc(1.5rem + 3rem);
-    // half of the Foundation grid gutter (the gutter is spacing("single")): grid-column padding and nested grid-row margin
-    --sass-spacing-gutter-half: calc(1.5rem / 2);
-    --sass-spacing-single-half: calc(1.5rem + 0.78571rem);
-    --sass-spacing-single-quarter: calc(1.5rem + 0.35714rem);
-    --sass-spacing-half-quarter: calc(0.78571rem + 0.35714rem);
-    // backorder copy colour (BACK-699), the design-specified hex of the former $account-backorder-textColor
-    --sass-color-backorder: #757575;
-    // the variant selector cards
-    --sass-radius-card: 12px;
-}

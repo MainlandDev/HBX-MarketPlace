@@ -89,7 +89,7 @@ export default (_props: PartialProps) => {
                                 rvalue={$string("bottom_left")}
                                 $then={() => (
                                     <article
-                                        className="footer-info-col footer-info-col--social w-full px-(--sass-spacing-gutter-half) [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-[length:16px] text-center small:text-left footer-info-col--left small:p-0"
+                                        className="footer-info-col footer-info-col--social w-full px-[0.75rem] [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-[length:16px] text-center small:text-left footer-info-col--left small:p-0"
                                         data-section-type="footer-webPages"
                                     >
                                         <h3 className="footer-info-heading text-[length:16px] font-bold text-(--config-color-textBase) [text-transform:inherit]">
@@ -100,7 +100,7 @@ export default (_props: PartialProps) => {
                                 )}
                                 $else={() => (
                                     <article
-                                        className="footer-info-col footer-info-col--social w-full px-(--sass-spacing-gutter-half) [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-[length:16px] text-center small:text-left footer-info-col--right small:left-1/2 small:[position:inherit] small:w-1/2 medium:left-0 medium:p-0 medium:text-right medium:w-full"
+                                        className="footer-info-col footer-info-col--social w-full px-[0.75rem] [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-[length:16px] text-center small:text-left footer-info-col--right small:left-1/2 small:[position:inherit] small:w-1/2 medium:left-0 medium:p-0 medium:text-right medium:w-full"
                                         data-section-type="footer-webPages"
                                     >
                                         <h3 className="footer-info-heading text-[length:16px] font-bold text-(--config-color-textBase) [text-transform:inherit]">
@@ -113,8 +113,8 @@ export default (_props: PartialProps) => {
                         )}
                     />
 
-                    <section className="footer-info -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root text-[0px]">
-                        <article className="footer-info-col footer-info-col--small w-full px-(--sass-spacing-gutter-half) [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-[length:16px] text-center small:text-left small:w-1/2 medium:w-1/6" data-section-type="footer-webPages">
+                    <section className="footer-info -mx-[0.75rem] w-auto max-w-none flow-root text-[0px]">
+                        <article className="footer-info-col footer-info-col--small w-full px-[0.75rem] [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-[length:16px] text-center small:text-left small:w-1/2 medium:w-1/6" data-section-type="footer-webPages">
                             <h3 className="footer-info-heading text-[length:16px] font-bold text-(--config-color-textBase) [text-transform:inherit]">
                                 <$Lang keyName={$string("footer.navigate")} />
                             </h3>
@@ -135,7 +135,7 @@ export default (_props: PartialProps) => {
                             </ul>
                         </article>
 
-                        <article className="footer-info-col footer-info-col--small w-full px-(--sass-spacing-gutter-half) [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-[length:16px] text-center small:text-left small:w-1/2 medium:w-1/6" data-section-type="footer-categories">
+                        <article className="footer-info-col footer-info-col--small w-full px-[0.75rem] [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-[length:16px] text-center small:text-left small:w-1/2 medium:w-1/6" data-section-type="footer-categories">
                             <h3 className="footer-info-heading text-[length:16px] font-bold text-(--config-color-textBase) [text-transform:inherit]">
                                 <$Lang keyName={$string("footer.categories")} />
                             </h3>
@@ -155,7 +155,7 @@ export default (_props: PartialProps) => {
                             a={theme.shop_by_brand_show_footer}
                             b={$pointer("shop_by_brand.length")}
                             $then={() => (
-                                <article className="footer-info-col footer-info-col--small w-full px-(--sass-spacing-gutter-half) [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-[length:16px] text-center small:text-left small:w-1/2 medium:w-1/3" data-section-type="footer-brands">
+                                <article className="footer-info-col footer-info-col--small w-full px-[0.75rem] [&>:first-child]:mt-0 [&>:last-child]:mb-0 inline-block float-none align-top break-words text-(--config-color-textSecondary) text-[length:16px] text-center small:text-left small:w-1/2 medium:w-1/3" data-section-type="footer-brands">
                                     <h3 className="footer-info-heading text-[length:16px] font-bold text-(--config-color-textBase) [text-transform:inherit]">
                                         <$Lang keyName={$string("footer.brands")} />
                                     </h3>

@@ -126,7 +126,7 @@ export default (_props: PartialProps) => {
                 </li>
                 <li className="navUser-item navUser-item--cart [display:block] small:float-left [&.navUser-item--cart__hidden-s]:max-[551px]:[display:none]">
                     <a
-                        className="navUser-action font-bold uppercase no-underline px-[0.78571rem] py-[1rem] [display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) medium:rounded-(--sass-radius-card) medium:bg-(--config-button--primary-backgroundColorHover) medium:text-(--config-color-white)"
+                        className="navUser-action font-bold uppercase no-underline px-[0.78571rem] py-[1rem] [display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) medium:rounded-[12px] medium:bg-(--config-button--primary-backgroundColorHover) medium:text-(--config-color-white)"
                         data-cart-preview={""}
                         data-dropdown="cart-preview-dropdown"
                         data-options="align:right"
