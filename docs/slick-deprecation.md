@@ -13,6 +13,11 @@ Spec: `docs/superpowers/specs/2026-12-03-slick-deprecation-design.md`.
 
 `SLICK_HOST` (`src/server/carouselParts.ts`) and the `.slick-*` utility classes are untouched; they do nothing without the plugin.
 
+## Visible effects until the replacement lands
+
+- Hero: `.heroCarousel-slide:not(.heroCarousel-slide--first)` is `display:none` without `.slick-initialized`, so only the first slide shows, with no arrows, dots or autoplay.
+- Product thumbnails with more than 5 images: `data-slick` is still emitted and the host carries `[&[data-slick]]:opacity-0`, which only `.slick-initialized` reverses, so the strip is invisible (PDP and quick view). With 5 or fewer images there is no `data-slick` and the strip shows.
+
 ## Commented out (not deleted)
 
 - `assets/js/theme/common/carousel/**` (index and `utils/*`): aria labelling of arrows and dots, dot setup, focus tooltip, play/pause, live-region announcement, hero image aspect ratio and load handling.
