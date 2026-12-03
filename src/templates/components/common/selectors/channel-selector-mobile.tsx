@@ -38,7 +38,7 @@ export default (_props: PartialProps) => (
                     </>,
                 )}
                 <div className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-(--sass-spacing-single) medium:pt-(--sass-spacing-single) medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:left-0 medium:is-open:w-full" id="navPages-channel" aria-hidden="true" tabIndex={-1}>
-                    <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-(--sass-layout-widthMax) medium:flow-root medium:p-0">
+                    <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
                         <$Each
                             list={$pointer<Channel[]>("theme_settings.channels")}
                             $then={(channel) => (

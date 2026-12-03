@@ -33,7 +33,7 @@ interface CartItem {
 
 export default (_props: PartialProps) => (
     <div className="previewCartWrapper max-h-[calc(100vh-6rem)] overflow-auto">
-        <div className="previewCart mx-auto w-full max-w-(--sass-layout-widthMax) flow-root">
+        <div className="previewCart mx-auto w-full max-w-[85.71429rem] flow-root">
             <$If
                 test={$pointer("cart.items.length")}
                 $then={() => (
@@ -42,7 +42,7 @@ export default (_props: PartialProps) => (
                             <$Each
                                 list={$limit($pointer<CartItem[]>("cart.items"), $number(4))}
                                 $then={(item) => (
-                                    <li className="previewCartItem mx-auto w-full max-w-(--sass-layout-widthMax) border-(--config-container-border-global-color-base) leading-[19px] [.previewCartItem+&]:border-t">
+                                    <li className="previewCartItem mx-auto w-full max-w-[85.71429rem] border-(--config-container-border-global-color-base) leading-[19px] [.previewCartItem+&]:border-t">
                                         <div className="previewCartItem-image relative w-4/12 p-0 text-center align-middle [display:table-cell] after:h-0 after:w-full after:pb-[100%] after:content-[''] after:[display:block] xxsmall:after:pb-[75%] xsmall:after:pb-[100%] [&_img]:absolute [&_img]:inset-0 [&_img]:m-auto [&_img]:max-h-[90%]">
                                             <$If
                                                 test={$pointer("type")}
@@ -96,7 +96,7 @@ export default (_props: PartialProps) => (
                             />
                         </ul>
                         {$unescaped($pointer("cart.preview_payment_widget"))}
-                        <div className="previewCartAction mx-auto w-full max-w-(--sass-layout-widthMax) flow-root border-t border-(--config-container-border-global-color-base) xxsmall:px-(--sass-spacing-quarter) xxsmall:py-(--sass-spacing-half) xsmall:px-(--sass-spacing-half) xsmall:py-(--sass-spacing-single) [display:block] [&_.button]:m-0 [&_.button]:w-full [&_.button]:px-(--sass-spacing-half) [&_.previewCartAction-viewCart:not(.previewCartAction-viewCart--sole)]:float-left [&_.previewCartAction-viewCart:not(.previewCartAction-viewCart--sole)]:w-6/12 [&_.previewCartAction-viewCart]:pr-(--sass-spacing-gutter-half) [&_.previewCartAction-viewCart]:pl-(--sass-spacing-quarter) [&_.previewCartAction-viewCart--sole]:float-none [&_.previewCartAction-viewCart--sole]:mx-auto [&_.previewCartAction-viewCart--sole]:w-6/12">
+                        <div className="previewCartAction mx-auto w-full max-w-[85.71429rem] flow-root border-t border-(--config-container-border-global-color-base) xxsmall:px-(--sass-spacing-quarter) xxsmall:py-(--sass-spacing-half) xsmall:px-(--sass-spacing-half) xsmall:py-(--sass-spacing-single) [display:block] [&_.button]:m-0 [&_.button]:w-full [&_.button]:px-(--sass-spacing-half) [&_.previewCartAction-viewCart:not(.previewCartAction-viewCart--sole)]:float-left [&_.previewCartAction-viewCart:not(.previewCartAction-viewCart--sole)]:w-6/12 [&_.previewCartAction-viewCart]:pr-(--sass-spacing-gutter-half) [&_.previewCartAction-viewCart]:pl-(--sass-spacing-quarter) [&_.previewCartAction-viewCart--sole]:float-none [&_.previewCartAction-viewCart--sole]:mx-auto [&_.previewCartAction-viewCart--sole]:w-6/12">
                             <$If
                                 test={$pointer("cart.show_primary_checkout_button")}
                                 $then={() => (

@@ -81,7 +81,7 @@ const MenuShell = ({id, label, icon, children}: MenuProps & {children: unknown})
                 <ArrowLeft aria-hidden="true" size={16} />
                 Back
             </label>
-            {/*<div className="mx-auto w-full max-w-(--sass-layout-widthMax) px-(--sass-spacing-double) pt-(--sass-spacing-single) medium:pt-(--sass-spacing-double)">*/}
+            {/*<div className="mx-auto w-full max-w-[85.71429rem] px-(--sass-spacing-double) pt-(--sass-spacing-single) medium:pt-(--sass-spacing-double)">*/}
             {/*    <a className={viewAll} href={href}>*/}
             {/*        All {label}*/}
             {/*        <ArrowRight aria-hidden="true" size={16} />*/}
@@ -123,7 +123,7 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
     footerPromo?: FooterItem;
 }) => (
     <MenuShell {...menu}>
-        <div className="mx-auto w-full max-w-(--sass-layout-widthMax) px-(--sass-spacing-double) pt-(--sass-spacing-double)">
+        <div className="mx-auto w-full max-w-[85.71429rem] px-(--sass-spacing-double) pt-(--sass-spacing-double)">
             <div className={gridCols}>
                 <div
                     className={`[display:grid] gap-x-(--sass-spacing-double) medium:grid-cols-3 ${promo ? "large:col-span-3" : "large:col-span-4"}`}>
@@ -157,7 +157,7 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
         </div>
         {footer ? (
             <div className="sticky bottom-0 border-t border-(--config-container-border-global-color-base) bg-(--config-container-fill-base)">
-                <div className="mx-auto w-full max-w-(--sass-layout-widthMax) px-(--sass-spacing-double) py-(--sass-spacing-single)">
+                <div className="mx-auto w-full max-w-[85.71429rem] px-(--sass-spacing-double) py-(--sass-spacing-single)">
                     <div className={gridCols}>
                         <div className={`[display:grid] grid-cols-2 gap-x-(--sass-spacing-double) medium:grid-flow-col medium:auto-cols-fr ${footerPromo ? "large:col-span-3" : "large:col-span-4"}`}>
                             {footer.map((item, index) => (
@@ -217,7 +217,7 @@ export const CardMenu = ({cards, railTitle, rail, ...menu}: MenuProps & {
     rail: Array<Card>
 }) => (
     <MenuShell {...menu}>
-        <div className="mx-auto w-full max-w-(--sass-layout-widthMax) px-(--sass-spacing-double) py-(--sass-spacing-double)">
+        <div className="mx-auto w-full max-w-[85.71429rem] px-(--sass-spacing-double) py-(--sass-spacing-double)">
             <div className={`${gridCols} gap-y-(--sass-spacing-single)`}>
                 <div
                     className="[display:grid] content-start gap-x-(--sass-spacing-double) gap-y-(--sass-spacing-single) medium:grid-cols-3 large:col-span-3">

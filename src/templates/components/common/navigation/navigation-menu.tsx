@@ -50,7 +50,7 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
         </>
     );
     return (
-        <nav className="navPages h-full overflow-y-auto bg-(--config-navPages-subMenu-backgroundColor) p-(--sass-spacing-single) [&_ul]:list-none medium:mx-auto medium:w-full medium:max-w-(--sass-layout-widthMax) medium:flow-root medium:overflow-y-visible medium:[background:none] medium:p-0 medium:text-center medium:text-[0px]">
+        <nav className="navPages h-full overflow-y-auto bg-(--config-navPages-subMenu-backgroundColor) p-(--sass-spacing-single) [&_ul]:list-none medium:mx-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:overflow-y-visible medium:[background:none] medium:p-0 medium:text-center medium:text-[0px]">
             <div className="navPages-quickSearch mb-(--sass-spacing-half) border-b border-(--config-container-border-global-color-base) medium:[display:none] [&>[class~=container]]:p-0 [&_[class~=form]]:m-0 [&_[class~=form-field]]:mb-0"><QuickSearch name={$string("nav-menu-quick-search")} /></div>
             <$If
                 test={$pointer("theme_settings.navigation_design")}
@@ -83,7 +83,7 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
                         </>,
                     )}
                     <div className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-(--sass-spacing-single) medium:pt-(--sass-spacing-single) medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:left-0 medium:is-open:w-full" id="navPages-currency" aria-hidden="true" tabIndex={-1}>
-                        <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-(--sass-layout-widthMax) medium:flow-root medium:p-0">
+                        <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
                             <$Each
                                 list={$pointer<Currency[]>("currency_selector.currencies")}
                                 $then={(currency) => (
@@ -155,7 +155,7 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
                                     </>,
                                 )}
                                 <div className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-(--sass-spacing-single) medium:pt-(--sass-spacing-single) medium:pb-(--sass-spacing-single-half) medium:text-left medium:is-open:left-0 medium:is-open:w-full" id="navPages-account" aria-hidden="true" tabIndex={-1}>
-                                    <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-(--sass-layout-widthMax) medium:flow-root medium:p-0">
+                                    <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
                                         {accountLink("urls.account.orders.all", "account.nav.orders")}
                                         <$If test={$pointer("settings.returns_enabled")} $then={() => accountLink("urls.account.returns", "account.nav.returns")} />
                                         {accountLink("urls.account.inbox", "account.mobile_nav.messages")}

@@ -27,7 +27,6 @@ $form-margin: 0 0 spacing("single");
 
 $input-horizontalPadding: 30px;
 $input-verticalPadding: 12.5px;
-$input-padding: $input-verticalPadding $input-horizontalPadding;
 
 $select-padding: $input-verticalPadding (spacing("double")) $input-verticalPadding $input-horizontalPadding;
 $select-arrow-color: rgba(stencilColor("select-arrow-color"), 0.999);
@@ -56,8 +55,6 @@ $tab-active-border: 1px solid stencilColor("container-border-global-color-base")
 $checkRadio-borderWidth: 1px;
 $checkRadio-baseDimension: 16px;
 $checkRadio-pip-scale: $checkRadio-borderWidth * 2;
-$checkRadio-outerSize: remCalc($checkRadio-baseDimension);
-$checkRadio-pip-size: remCalc($checkRadio-baseDimension - $checkRadio-pip-scale);
 
 $check-pip-color: rgba(stencilColor("checkRadio-color"), 0.999);
 

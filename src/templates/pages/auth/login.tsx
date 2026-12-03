@@ -22,7 +22,7 @@ export default () => (
                         test={$pointer("forms.login.success")}
                         $then={() => <AlertAlertSuccess $positionalHash={$pointer("forms.login.success")} />}
                     />
-                    <div className="login-row mx-auto w-full max-w-(--sass-layout-widthMax) medium:flex medium:items-start medium:gap-[45px]">
+                    <div className="login-row mx-auto w-full max-w-[85.71429rem] medium:flex medium:items-start medium:gap-[45px]">
                         <form className="login-form form w-full medium:w-[450px] medium:shrink-0 mb-[1rem] rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.auth.check_login")} method="post">
                             <$Inject keyName={$string("useValidEmail")} value={$lang($string("forms.validate.common.email_address"))} />{" "}
                             <$Inject keyName={$string("enterPass")} value={$lang($string("forms.validate.common.password"))} />
@@ -38,7 +38,7 @@ export default () => (
                                 </FormLabel>
                                 <FormInput id="login_pass" type="password" name="login_pass" autoComplete="off" />
                             </FormField>
-                            <div className="form-actions mx-auto w-full max-w-(--sass-layout-widthMax) flow-root text-left [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+                            <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-left [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                                 <Button type="submit" tag="input" variant="primary" className="font-bold uppercase" value={$lang($string("login.submit_value"))} />{" "}
                                 <a className="forgot-password text-(--config-color-primary) underline" href={$pointer("urls.auth.forgot_password")}>
                                     <$Lang keyName={$string("login.forgot_password")} />

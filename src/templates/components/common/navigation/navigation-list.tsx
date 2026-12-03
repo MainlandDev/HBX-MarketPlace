@@ -46,7 +46,7 @@ export default (_props: PartialProps) => (
                     aria-hidden="true"
                     tabIndex={-1}
                 >
-                    <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-(--sass-layout-widthMax) medium:flow-root medium:p-0">
+                    <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-0 pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
                         <li className="navPage-subMenu-item py-(--sass-spacing-half) medium:float-left medium:m-0 medium:w-1/4 medium:px-[0.75rem] medium:py-0 medium:[&>a]:mb-(--sass-spacing-half-quarter) medium:[&>a]:border-b medium:[&>a]:border-(--config-navPages-subMenu-separatorColor) medium:[&_a]:w-full medium:[&_a]:normal-case">
                             {navLink("sub", false, {href: $pointer("url"), "aria-label": $lang($string("category.view_all.name"), {category: $pointer("name")})}, (
                                 <$Lang keyName={$string("category.view_all.name")} category={$pointer("name")} />
