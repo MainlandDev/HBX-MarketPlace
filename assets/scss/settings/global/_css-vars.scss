@@ -14,8 +14,6 @@
     @include bridge("config", "fontSize-small", $fontSize-small);
     @include bridge("config", "fontSize-smaller", $fontSize-smaller);
     @include bridge("config", "fontSize-smallest", $fontSize-smallest);
-    @include bridge("sass", "fontSize-logo-small", $fontSize-logo-small);
-    @include bridge("sass", "layout-widthMax", $layout-widthMax);
     @include bridge("sass", "spacing-single", $spacing-single);
     @include bridge("sass", "spacing-double", $spacing-double);
     @include bridge("sass", "spacing-half", $spacing-half);
@@ -34,7 +32,6 @@
     @include bridge("sass", "buttonSize-default-horizontalPadding", $buttonSize-default-horizontalPadding);
     @include bridge("sass", "buttonSize-small-verticalPadding", $buttonSize-small-verticalPadding);
     @include bridge("sass", "form-margin", $form-margin);
-    @include bridge("sass", "input-padding", $input-padding);
     @include bridge("sass", "select-padding", $select-padding);
     @include bridge("sass", "select-backgroundImage", $select-backgroundImage);
     @include bridge("sass", "select-backgroundPosition", $select-backgroundPosition);
@@ -47,8 +44,6 @@
     @include bridge("sass", "tab-title-border", $tab-title-border);
     @include bridge("sass", "tabs-content-padding", $tabs-content-padding);
     @include bridge("sass", "tab-active-border", $tab-active-border);
-    @include bridge("sass", "checkRadio-outerSize", $checkRadio-outerSize);
-    @include bridge("sass", "checkRadio-pip-size", $checkRadio-pip-size);
     @include bridge("sass", "check-pip-color", $check-pip-color);
     @include bridge("sass", "form-success-icon", $form-success-icon);
     @include bridge("sass", "form-success-icon-right", $form-success-icon-right);

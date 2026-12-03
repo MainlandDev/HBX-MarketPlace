@@ -47,7 +47,7 @@ export default (_props: PartialProps) => {
                             list={$limit($pointer<Banner[]>("banners.bottom_metadata"), $number(1))}
                             $then={(banner) => (
                                 <div
-                                    className="banner mx-auto w-full max-w-(--sass-layout-widthMax) flow-root [.banner+&]:mt-(--sass-spacing-single)"
+                                    className="banner mx-auto w-full max-w-[85.71429rem] flow-root [.banner+&]:mt-(--sass-spacing-single)"
                                     dangerouslyInlineAttributes={{
                                         attributes: `data-event-type="promotion" data-entity-id="${banner.id}" data-name="${banner["banner-name"]}" data-position="${banner.location}" data-name="${banner["banner-name"]}"`,
                                     }}

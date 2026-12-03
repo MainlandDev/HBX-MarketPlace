@@ -18,13 +18,11 @@ $fontSize-small:                stencilNumber("fontSize-h4");
 $fontSize-smaller:              stencilNumber("fontSize-h5");
 $fontSize-smallest:             stencilNumber("fontSize-h6");
 $fontSize-logo-medium:          2.5vw;
-$fontSize-logo-small:           $fontSize-logo-medium - 0.25vw;
 
 $lineHeight-base:               1.5;
 
 // Layout and spacing
 // Page widths (max and fixed) and the spacing scale (half / single / double ...) that every margin and padding token resolves to.
-$layout-widthMax:               remCalc(1200px);
 
 
 $spacingRhythm:                 stencilNumber("fontSize-root") * $lineHeight-base;

@@ -18,7 +18,7 @@ export default (_props: PartialProps) => (
         aria-hidden="true"
         tabIndex={-1}
     >
-        <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-(--sass-spacing-half) pl-0 medium:m-auto medium:w-full medium:max-w-(--sass-layout-widthMax) medium:flow-root medium:p-0">
+        <ul className="navPage-subMenu-list my-(--sass-spacing-quarter) ml-0 mr-(--sass-spacing-half) pl-0 medium:m-auto medium:w-full medium:max-w-[85.71429rem] medium:flow-root medium:p-0">
             <li className="navPage-subMenu-item-parent w-full medium:m-0 medium:p-0">
                 {navLink("maxLeaf", false, {href: $pointer("url")}, <$Lang keyName={$string("category.view_all.name")} category={$pointer("name")} />)}
             </li>

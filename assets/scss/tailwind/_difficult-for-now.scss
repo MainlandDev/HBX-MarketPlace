@@ -191,7 +191,7 @@
 
     /* stays: the merchant injects a div.container on the account page (a bare class that cannot take utilities); as utilities it measured 1284px wide, not 663px (round 5, reverted); the theme's own columns use the Container helper (componentParts.tsx) */
     .container {
-        @apply relative mx-auto w-[100%] max-w-[calc(var(--sass-layout-widthMax)+var(--sass-spacing-single)*4)] py-0 px-(--sass-spacing-single) large:px-[calc(var(--sass-spacing-single)*4)];
+        @apply relative mx-auto w-[100%] max-w-[calc(85.71429rem+var(--sass-spacing-single)*4)] py-0 px-(--sass-spacing-single) large:px-[calc(var(--sass-spacing-single)*4)];
     }
 
     /* stays: brand image box. Its position and ::after ratio spacer are utilities in pages/brand.tsx; the width cap stays here because the store injects a non-important

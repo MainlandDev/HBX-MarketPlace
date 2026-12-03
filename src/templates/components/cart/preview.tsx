@@ -25,7 +25,7 @@ export default (_props: PartialProps) => (
         </ModalHeader>
 
         <ModalBody className="overflow-auto p-(--sass-reveal-modal-padding) [-webkit-overflow-scrolling:touch]">
-            <div className="previewCart mx-auto w-full max-w-(--sass-layout-widthMax) flow-root">
+            <div className="previewCart mx-auto w-full max-w-[85.71429rem] flow-root">
                 <section className="previewCartCheckout bg-(--config-container-fill-dark) p-[1rem] text-center medium:float-right medium:w-3/12 medium:p-(--sass-spacing-single) [&_.button]:m-0 [&_.button]:w-full [&_.button]:[display:block] [&_.button+p]:mt-(--sass-spacing-half) [&_.button:not(:last-child)]:mb-(--sass-spacing-half)">
                     <$If
                         test={$pointer("cart.show_primary_checkout_button")}

@@ -52,7 +52,7 @@ export default () => (
                                             />
                                         )}
                                         $else={() => (
-                                            <span className="header-logo-text [display:block] mx-auto overflow-hidden text-ellipsis whitespace-nowrap uppercase tracking-[2px] [font-family:var(--sass-fontFamily-headings)] text-[length:var(--sass-fontSize-logo-small)] font-normal small:text-[length:2.5vw] medium:[display:inline] medium:max-w-none medium:overflow-auto medium:whitespace-normal medium:px-[10px] medium:text-[length:var(--config-logo_fontSize)]">{$pointer("settings.store_logo.title")}</span>
+                                            <span className="header-logo-text [display:block] mx-auto overflow-hidden text-ellipsis whitespace-nowrap uppercase tracking-[2px] [font-family:var(--sass-fontFamily-headings)] text-[length:2.25vw] font-normal small:text-[length:2.5vw] medium:[display:inline] medium:max-w-none medium:overflow-auto medium:whitespace-normal medium:px-[10px] medium:text-[length:var(--config-logo_fontSize)]">{$pointer("settings.store_logo.title")}</span>
                                         )}
                                     />
                                 </a>
