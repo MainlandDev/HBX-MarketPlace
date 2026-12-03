@@ -4,6 +4,7 @@
 // or an ancestor beats it, exactly as the old non-important compat CSS lost to important utilities. Class names (`modal`, `alertBox` ...) stay
 // on the elements as hooks: JS and the live store's injected CSS select them.
 import type {ReactNode} from "react";
+import {Check} from "lucide-react";
 
 type Attrs = Record<string, unknown>;
 // className: strings, or HBX pointers (joined into the attribute like a template literal would)
@@ -171,12 +172,14 @@ export const Container = ({className, children, ...rest}: Props) => (
 );
 
 // The checked box of a facet row follows `is-selected`, which faceted-search.js toggles on the link at runtime: the two states are disjoint :where() selectors.
-const NAV_LIST_CHECKBOX = "[:where(&)]:[display:inline-block] [:where(&)]:text-[1rem] [:where(&)]:font-normal [:where(&)]:mb-[0.35714rem] [:where(&)]:pl-[1.85714rem] [:where(&)]:relative [:where(&)]:align-baseline [:where(&)]:w-full [:where(&)]:before:content-[''] [:where(&)]:before:[display:block] [:where(&)]:before:absolute [:where(&)]:before:[transition:all_50ms_ease-out] [:where(&)]:before:top-1/2 [:where(&)]:before:left-0 [:where(&)]:before:bg-(--config-checkRadio-backgroundColor) [:where(&)]:before:border-(--config-checkRadio-borderColor) [:where(&)]:before:[border-style:solid] [:where(&)]:before:[border-width:1px] [:where(&)]:before:rounded-[4px] [:where(&)]:before:size-[1.14286rem] [:where(&)]:before:mt-[calc(1.14286rem/-2)] [:where(&)]:after:content-[''] [:where(&)]:after:[display:block] [:where(&)]:after:absolute [:where(&)]:after:[transition:all_50ms_ease-out] [:where(&)]:after:top-1/2 [:where(&)]:after:left-px [:where(&)]:after:[background-image:var(--sass-derived-checkmark)] [:where(&)]:after:[background-position:50%] [:where(&)]:after:bg-no-repeat [:where(&)]:after:bg-[length:100%] [:where(&)]:after:text-[rgba(51,_51,_51,_0.999)] [:where(&)]:after:text-[1rem] [:where(&)]:after:leading-none [:where(&)]:after:text-center [:where(&)]:after:size-[1rem] [:where(&)]:after:mt-[-0.5rem] [:where(&:not(.is-selected))]:after:opacity-0 [:where(&:not(.is-selected))]:after:[transform:scale(0)] [:where(&.is-selected)]:after:opacity-100 [:where(&.is-selected)]:after:[transform:scale(1)]";
+const NAV_LIST_CHECK_ICON = "absolute left-px top-1/2 -mt-2 size-4 text-[rgba(51,_51,_51,_0.999)] [transition:all_50ms_ease-out] [:where(:not(.is-selected)>&)]:opacity-0 [:where(:not(.is-selected)>&)]:[transform:scale(0)] [:where(.is-selected>&)]:opacity-100 [:where(.is-selected>&)]:[transform:scale(1)]";
+const NAV_LIST_CHECKBOX = "[:where(&)]:[display:inline-block] [:where(&)]:text-[1rem] [:where(&)]:font-normal [:where(&)]:mb-[0.35714rem] [:where(&)]:pl-[1.85714rem] [:where(&)]:relative [:where(&)]:align-baseline [:where(&)]:w-full [:where(&)]:before:content-[''] [:where(&)]:before:[display:block] [:where(&)]:before:absolute [:where(&)]:before:[transition:all_50ms_ease-out] [:where(&)]:before:top-1/2 [:where(&)]:before:left-0 [:where(&)]:before:bg-(--config-checkRadio-backgroundColor) [:where(&)]:before:border-(--config-checkRadio-borderColor) [:where(&)]:before:[border-style:solid] [:where(&)]:before:[border-width:1px] [:where(&)]:before:rounded-[4px] [:where(&)]:before:size-[1.14286rem] [:where(&)]:before:mt-[calc(1.14286rem/-2)]";
 
 /** `navList-action navList-action--checkbox`: a facet row with a checkbox. The caller adds `is-selected` (and `has-children`) through className. */
 export const NavListCheckbox = ({className, children, ...rest}: Props) => (
     <a className={withClass(cx("navList-action navList-action--checkbox", NAV_LIST_CHECKBOX), className)} {...rest}>
         {children as ReactNode}
+        <Check className={NAV_LIST_CHECK_ICON} />
     </a>
 );
 
