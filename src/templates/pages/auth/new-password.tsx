@@ -11,7 +11,7 @@ export default () => (
                 page: () => (
                     <div className="account account--fixedSmall mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-1/2">
                         <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                        <h2 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
+                        <h2 className="page-heading mxt-0 mb-[3rem] text-center">
                             <$Lang keyName={$string("forms.new_password.heading")} />
                         </h2>
                         <p>{$pointer("forms.new_password.requirements")}</p>

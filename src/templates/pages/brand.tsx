@@ -63,7 +63,7 @@ export default () => {
                                             </div>
                                         )}
                                     />
-                                    <h1 className="page-heading mx-0 mt-0 mb-[1.5rem] text-left text-[25px] font-normal">{$pointer("brand.name")}</h1>
+                                    <h1 className="page-heading mxt-0 mb-[1.5rem] text-left text-[25px] font-normal">{$pointer("brand.name")}</h1>
                                     {region("brand_below_header")}
                                     <div id="product-listing-container">
                                     <$If

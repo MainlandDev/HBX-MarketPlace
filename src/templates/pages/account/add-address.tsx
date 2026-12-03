@@ -13,12 +13,12 @@ export default () => (
                     <$If
                         test={$pointer("forms.address.address_id")}
                         $then={() => (
-                            <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
+                            <h1 className="page-heading mxt-0 mb-[3rem] text-center">
                                 <$Lang keyName={$string("forms.address.edit.heading")} />
                             </h1>
                         )}
                         $else={() => (
-                            <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
+                            <h1 className="page-heading mxt-0 mb-[3rem] text-center">
                                 <$Lang keyName={$string("forms.address.add.heading")} />
                             </h1>
                         )}

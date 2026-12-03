@@ -34,7 +34,7 @@ export default (_props: PartialProps) => (
                             required={true}
                         />
                         <Button
-                            tag="input" variant="primary" className="form-prefixPostfix-button--postfix rounded-full bg-(--config-color-primary) text-(--config-color-white) font-bold uppercase h-[50px] min-w-[162px] order-1 mx-0 mt-[0.78571rem] mb-0 large:order-0 large:m-0 large:ml-[0.78571rem]"
+                            tag="input" variant="primary" className="form-prefixPostfix-button--postfix rounded-full bg-(--config-color-primary) text-(--config-color-white) font-bold uppercase h-[50px] min-w-[162px] order-1 mxb-0 mt-[0.78571rem] large:order-0 large:m-0 large:ml-[0.78571rem]"
                             type="submit"
                             value={$lang($string("newsletter.subscribe_submit"))}
                         />

@@ -12,7 +12,7 @@ export default () => (
                     $then={() => (
                         <div className="account account--fixedLarge mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-3/4">
                             <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                            <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
+                            <h1 className="page-heading mxt-0 mb-[3rem] text-center">
                                 <$Lang keyName={$string("account.wishlists.heading")} />
                             </h1>
                             <AccountNavigation account_page={$string("wishlists")} />

@@ -26,7 +26,7 @@ const content = (
                         $then: () => `${$pointer("alt_text")}`,
                         $else: () => `${$lang($string("carousel.slide_number"), {slide_number: $add($pointer<number>("@index"), $number(1))})}`,
                     })}, ${$pointer("button_text")}`}
-                    tag="a" variant="primary" size="large" className="heroCarousel-action mt-[1.5rem] mr-0 mb-0 ml-0"
+                    tag="a" variant="primary" size="large" className="heroCarousel-action mt-[1.5rem] mxb-0"
                 >
                     {$unescaped($pointer("button_text"))}
                 </Button>

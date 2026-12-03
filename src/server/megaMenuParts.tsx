@@ -123,7 +123,7 @@ export const MegaMenu = ({columns, promo, footer, footerPromo, ...menu}: MenuPro
     footerPromo?: FooterItem;
 }) => (
     <MenuShell {...menu}>
-        <div className="mx-auto w-full max-w-[85.71429rem] px-[3rem] pt-[3rem]">
+        <div className="mx-auto w-full max-w-[85.71429rem] pxt-[3rem]">
             <div className={gridCols}>
                 <div
                     className={`[display:grid] gap-x-[3rem] medium:grid-cols-3 ${promo ? "large:col-span-3" : "large:col-span-4"}`}>

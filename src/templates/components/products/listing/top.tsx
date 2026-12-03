@@ -5,7 +5,7 @@ import {$add, $Each, $Lang, $number, $pointer, $string} from "@mainlanddev/hbx-b
 
 export default (_props: PartialProps) => (
     <>
-        <h2 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
+        <h2 className="page-heading mxt-0 mb-[3rem] text-center">
             <$Lang keyName={$string("products.top")} />
         </h2>
 

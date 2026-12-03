@@ -302,7 +302,7 @@ export default (_props: PartialProps) => (
                                                 <div className="paymentMethod-row p-[1.5rem] first:bg-[#fff] last:mt-auto only:h-full">
                                                     <a className="newPaymentMethod flex h-full min-h-[186px] flex-col items-center justify-items-center no-underline" href={method.add_url}>
                                                         <div className="newPaymentMethod-icon m-0 mt-auto mb-[0.78571rem] text-[50px] leading-none">{$raw("&plus;")}</div>
-                                                        <h5 className="newPaymentMethod-title m-0 mx-auto mb-auto text-center">
+                                                        <h5 className="newPaymentMethod-title m-0 mxb-auto text-center">
                                                             <$Lang keyName={$string("account.payment_methods.new_payment_method")} />
                                                         </h5>
                                                     </a>

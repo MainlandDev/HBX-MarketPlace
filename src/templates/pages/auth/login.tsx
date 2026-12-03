@@ -11,7 +11,7 @@ export default () => (
             page: () => (
                 <div className="mx-auto mt-[3rem] mb-[calc(3rem*2)] max-w-[900px] text-[16px] [&_.breadcrumbs]:text-center">
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-[1rem] text-center text-[25px] font-normal text-(--config-color-textBase)">
+                    <h1 className="page-heading mxt-0 mb-[1rem] text-center text-[25px] font-normal text-(--config-color-textBase)">
                         <$Lang keyName={$string("login.heading")} />
                     </h1>
                     <$If

@@ -83,7 +83,7 @@ export default (_props: PartialProps) => (
                                 </figure>
 
                                 <div className="productView-details float-left w-full px-[1rem] pb-[2rem] medium:clear-right medium:w-5/12 medium:px-[0.75rem]">
-                                    <h2 className="productView-title mt-0 mr-0 mb-[0.35714rem] ml-0 text-(length:--config-fontSize-h4) large:text-(length:--config-fontSize-h1)">{$pointer("name")}</h2>
+                                    <h2 className="productView-title mxt-0 mb-[0.35714rem] text-(length:--config-fontSize-h4) large:text-(length:--config-fontSize-h1)">{$pointer("name")}</h2>
 
                                     <div className="productView-brand m-0 mb-[0.78571rem] text-(length:--config-fontSize-h5) text-(--config-color-textSecondary) large:-mt-[0.21429rem] large:mb-[1rem] large:text-(length:--config-fontSize-h4) [&_a]:text-(--config-color-textSecondary) [&_a]:hover:text-(--config-color-textSecondary--hover)">{$pointer("brand.name")}</div>
 

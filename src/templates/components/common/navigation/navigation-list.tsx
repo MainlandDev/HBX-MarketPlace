@@ -41,7 +41,7 @@ export default (_props: PartialProps) => (
                     }
                 />
                 <div
-                    className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:px-[1.5rem] medium:pt-[1.5rem] medium:pb-[2.28571rem] medium:text-left medium:is-open:left-0 medium:is-open:w-full"
+                    className="navPage-subMenu [display:none] [outline:0] is-open:[display:block] medium:absolute medium:bg-(--config-navPages-subMenu-backgroundColor) medium:pxt-[1.5rem] medium:pb-[2.28571rem] medium:text-left medium:is-open:left-0 medium:is-open:w-full"
                     id={`navPages-${$pointer("id")}`}
                     aria-hidden="true"
                     tabIndex={-1}
