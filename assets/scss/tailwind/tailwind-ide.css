@@ -9,3 +9,105 @@
 @source "../../../src/server";
 @source "../../../assets/js/theme/common/form-classes.js";
 @source "../../../assets/js/theme/common/runtime-classes.js";
+
+/*
+ * Three-sided spacing: one value on an axis plus one extra side, the fourth side untouched.
+ *   {m|p}x{t|b}-*       left + right + top|bottom      (mxt-4 = margin-inline + margin-top, no bottom)
+ *   {m|p}y{l|r|s|e}-*   top + bottom + left|right|start|end   (s/e are logical, so they flip in RTL)
+ * Values: the spacing scale (pxt-4), an arbitrary length (pxt-[10px]), and `auto` for margins.
+ */
+@utility mxt-* {
+    margin-inline: calc(var(--spacing) * --value(number));
+    margin-top: calc(var(--spacing) * --value(number));
+    margin-inline: --value([length]);
+    margin-top: --value([length]);
+    margin-inline: --value('auto');
+    margin-top: --value('auto');
+}
+
+@utility mxb-* {
+    margin-inline: calc(var(--spacing) * --value(number));
+    margin-bottom: calc(var(--spacing) * --value(number));
+    margin-inline: --value([length]);
+    margin-bottom: --value([length]);
+    margin-inline: --value('auto');
+    margin-bottom: --value('auto');
+}
+
+@utility myl-* {
+    margin-block: calc(var(--spacing) * --value(number));
+    margin-left: calc(var(--spacing) * --value(number));
+    margin-block: --value([length]);
+    margin-left: --value([length]);
+    margin-block: --value('auto');
+    margin-left: --value('auto');
+}
+
+@utility myr-* {
+    margin-block: calc(var(--spacing) * --value(number));
+    margin-right: calc(var(--spacing) * --value(number));
+    margin-block: --value([length]);
+    margin-right: --value([length]);
+    margin-block: --value('auto');
+    margin-right: --value('auto');
+}
+
+@utility mys-* {
+    margin-block: calc(var(--spacing) * --value(number));
+    margin-inline-start: calc(var(--spacing) * --value(number));
+    margin-block: --value([length]);
+    margin-inline-start: --value([length]);
+    margin-block: --value('auto');
+    margin-inline-start: --value('auto');
+}
+
+@utility mye-* {
+    margin-block: calc(var(--spacing) * --value(number));
+    margin-inline-end: calc(var(--spacing) * --value(number));
+    margin-block: --value([length]);
+    margin-inline-end: --value([length]);
+    margin-block: --value('auto');
+    margin-inline-end: --value('auto');
+}
+
+@utility pxt-* {
+    padding-inline: calc(var(--spacing) * --value(number));
+    padding-top: calc(var(--spacing) * --value(number));
+    padding-inline: --value([length]);
+    padding-top: --value([length]);
+}
+
+@utility pxb-* {
+    padding-inline: calc(var(--spacing) * --value(number));
+    padding-bottom: calc(var(--spacing) * --value(number));
+    padding-inline: --value([length]);
+    padding-bottom: --value([length]);
+}
+
+@utility pyl-* {
+    padding-block: calc(var(--spacing) * --value(number));
+    padding-left: calc(var(--spacing) * --value(number));
+    padding-block: --value([length]);
+    padding-left: --value([length]);
+}
+
+@utility pyr-* {
+    padding-block: calc(var(--spacing) * --value(number));
+    padding-right: calc(var(--spacing) * --value(number));
+    padding-block: --value([length]);
+    padding-right: --value([length]);
+}
+
+@utility pys-* {
+    padding-block: calc(var(--spacing) * --value(number));
+    padding-inline-start: calc(var(--spacing) * --value(number));
+    padding-block: --value([length]);
+    padding-inline-start: --value([length]);
+}
+
+@utility pye-* {
+    padding-block: calc(var(--spacing) * --value(number));
+    padding-inline-end: calc(var(--spacing) * --value(number));
+    padding-block: --value([length]);
+    padding-inline-end: --value([length]);
+}
