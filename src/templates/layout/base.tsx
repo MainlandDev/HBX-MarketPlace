@@ -5,9 +5,16 @@ import PolyfillScript from "../components/common/layout/polyfill-script.tsx";
 import Header from "../components/common/layout/header.tsx";
 import Body from "../components/common/layout/body.tsx";
 import Footer from "../components/common/layout/footer.tsx";
+import noJsClassSwap from "./no-js-class-swap.js?raw";
+import consentManagerTranslations from "./consent-manager-translations.js?raw";
+import lazysizesConfig from "./lazysizes-config.js?raw";
+import webpackPublicPath from "./webpack-public-path.js?raw";
+import themeBundleMainInit from "./theme-bundle-main-init.js?raw";
+import themeBundleMainBootstrap from "./theme-bundle-main-bootstrap.js?raw";
 import {
     $cdn,
     $getFontsCollection,
+    $encodeHtmlEntities,
     $jsContext,
     $langJson,
     $lang,
@@ -43,31 +50,18 @@ export default () => {
                     {$raw('<meta name="viewport" content="width=device-width, initial-scale=1">')}
                     {$raw('{{!-- Change document class from no-js to js so we can detect this in css --}}')}
 
-                    <script
-                        nonce={$nonce()}
-                        dangerouslySetInnerHTML={{
-                            __html: `document.documentElement.className = document.documentElement.className.replace('no-js', 'js');`,
-                        }}
-                    />
+                    <script nonce={$nonce()} dangerouslySetInnerHTML={{__html: noJsClassSwap}} />
 
                     <PolyfillScript />
                     <script
                         nonce={$nonce()}
-                        dangerouslySetInnerHTML={{
-                            __html: `window.consentManagerTranslations = \`${$unescaped($langJson($string("consent_manager")))}\`;`,
-                        }}
+                        data-context-consent-manager={$langJson($string("consent_manager"))}
+                        dangerouslySetInnerHTML={{__html: consentManagerTranslations}}
                     />
                     {/* Load Lazysizes script ASAP so images will appear */}
 
                     {/* Only load visible elements until the onload event fires, after which preload nearby elements. */}
-                    <script
-                        nonce={$nonce()}
-                        dangerouslySetInnerHTML={{
-                            __html: `
-            window.lazySizesConfig = window.lazySizesConfig || {};
-            window.lazySizesConfig.loadMode = 1;`,
-                        }}
-                    />
+                    <script nonce={$nonce()} dangerouslySetInnerHTML={{__html: lazysizesConfig}} />
                     <script type="module" nonce={$nonce()} async src={$cdn($string("assets/dist/theme-bundle.head_async.js"), {resourceHint: $string("preload"), as: $string("script")})} />
 
                     {$unescaped($stylesheet($string("/assets/css/theme.css")))}
@@ -100,36 +94,16 @@ export default () => {
 
                     <script
                         nonce={$nonce()}
-                        dangerouslySetInnerHTML={{
-                            __html: `window.__webpack_public_path__ = "${$cdn($string("assets/dist/"))}";`,
-                        }}
+                        data-context-public-path={$cdn($string("assets/dist/"))}
+                        dangerouslySetInnerHTML={{__html: webpackPublicPath}}
                     />
                     {/* Exported in app.js */}
                     <script
                         nonce={$nonce()}
-                        dangerouslySetInnerHTML={{
-                            __html: `
-            function onThemeBundleMain() {
-                window.stencilBootstrap("${$pointer("page_type")}", ${$jsContext()}).load();
-
-                function browserSupportsFormData() {
-                    return typeof FormData !== 'undefined'
-                        && !!FormData.prototype.keys;
-                }
-                function loadFormDataPolyfillScript(src) {
-                    var formDataPolyfillScript = document.createElement('script');
-                    formDataPolyfillScript.src = src;
-                    formDataPolyfillScript.onerror = function () {
-                        console.error('Failed to load formData polyfill script ' + src);
-                    };
-                    document.body.appendChild(formDataPolyfillScript);
-                }
-
-                if (!browserSupportsFormData()) {
-                    loadFormDataPolyfillScript('${$cdn($string("assets/dist/theme-bundle.polyfill_form_data.js"))}');
-                }
-            }`,
-                        }}
+                        data-context-page-type={$pointer("page_type")}
+                        data-context-js={$encodeHtmlEntities($jsContext())}
+                        data-context-form-data-polyfill-src={$cdn($string("assets/dist/theme-bundle.polyfill_form_data.js"))}
+                        dangerouslySetInnerHTML={{__html: themeBundleMainInit}}
                     />
                     <script
                         id="theme-bundle-main"
@@ -140,22 +114,7 @@ export default () => {
                         src={$cdn($string("assets/dist/theme-bundle.main.js"), {resourceHint: $string("preload"), as: $string("script")})}
                     />
                     <script type="module" nonce={$nonce()} src={$cdn($string("assets/dist/theme-bundle.islands.js"))} />
-                    <script
-                        nonce={$nonce()}
-                        dangerouslySetInnerHTML={{
-                            __html: `const scriptElement = document.getElementById('theme-bundle-main');
-
-            if (scriptElement) {
-                if (typeof window.stencilBootstrap === 'function') {
-                    onThemeBundleMain();
-                } else {
-                    scriptElement.addEventListener('load', onThemeBundleMain, { once: true });
-                }
-            } else {
-                console.error('Could not find script element with id "theme-bundle-main"');
-            }`,
-                        }}
-                    />
+                    <script nonce={$nonce()} dangerouslySetInnerHTML={{__html: themeBundleMainBootstrap}} />
 
                     {$unescaped($pointer("footer.scripts"))}
                 </body>
