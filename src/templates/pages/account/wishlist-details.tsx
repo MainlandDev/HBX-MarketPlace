@@ -15,7 +15,7 @@ export default () => (
                         test={$pointer("wishlist.is_editable")}
                         $then={() => <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />}
                     />
-                    <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
+                    <h1 className="page-heading mxt-0 mb-[3rem] text-center">
                         <$Lang keyName={$string("account.wishlists.view_heading")} name={$pointer("wishlist.name")} />
                     </h1>
                     <$If

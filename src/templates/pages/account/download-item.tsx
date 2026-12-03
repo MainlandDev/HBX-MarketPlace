@@ -9,7 +9,7 @@ export default () => (
             page: () => (
                 <>
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
+                    <h1 className="page-heading mxt-0 mb-[3rem] text-center">
                         <$Lang keyName={$string("account.orders.downloads.heading")} number={$pointer("downloads.order_id")} />
                     </h1>
                     <AccountNavigation account_page={$string("orders")} />

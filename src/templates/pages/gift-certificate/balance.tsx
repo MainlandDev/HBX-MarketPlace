@@ -10,7 +10,7 @@ export default () => (
             page: () => (
                 <>
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-[12px] text-center text-[25px] font-normal text-black">
+                    <h1 className="page-heading mxt-0 mb-[12px] text-center text-[25px] font-normal text-black">
                         <$Lang keyName={$string("gift_certificate.heading")} />
                     </h1>
                     <GiftCertificateNavigation gift_page={$string("balance")} />
@@ -51,7 +51,7 @@ export default () => (
                                     <FormInput id="giftcertificatecode" name="giftcertificatecode" />{" "}
                                     <Button
                                         type="submit"
-                                        tag="input" variant="primary" className="form-prefixPostfix-button--postfix order-1 mx-0 mt-[0.78571rem] mb-0 large:order-0 large:m-0 large:ml-[0.78571rem]"
+                                        tag="input" variant="primary" className="form-prefixPostfix-button--postfix order-1 mxb-0 mt-[0.78571rem] large:order-0 large:m-0 large:ml-[0.78571rem]"
                                         value={$lang($string("forms.gift_certificate.balance.submit_value"))}
                                     />
                                 </div>

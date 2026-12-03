@@ -39,7 +39,7 @@ export default () => {
                         <main className="page -mx-[0.75rem] w-auto max-w-none flow-root">
                             <$Unless
                                 test={settings.hide_page_heading}
-                                $then={() => <h1 className="page-heading mx-0 mt-0 mb-[12px] text-left text-[25px] font-normal text-black">{$pointer("page.title")}</h1>}
+                                $then={() => <h1 className="page-heading mxt-0 mb-[12px] text-left text-[25px] font-normal text-black">{$pointer("page.title")}</h1>}
                             />
                             <$If
                                 test={$pointer("page.sub_pages")}

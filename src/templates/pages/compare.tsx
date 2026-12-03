@@ -46,7 +46,7 @@ export default () => (
                     <$Inject keyName={$string("comparisons")} value={$pointer("comparisons")} />{" "}
                     <$Inject keyName={$string("compareRemoveMessage")} value={$lang($string("compare.no_remove"))} />
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
+                    <h1 className="page-heading mxt-0 mb-[3rem] text-center">
                         <$Lang keyName={$string("compare.header")} products={$pointer<number>("comparisons.length")} />
                     </h1>
                     <main className="page -mx-[0.75rem] w-auto max-w-none flow-root">
@@ -112,7 +112,7 @@ export default () => (
                                     <$Each
                                         list={$pointer<Comparison[]>("comparisons")}
                                         $then={(product) => (
-                                            <td className="compareTable-action px-[1rem] pt-0 pb-[1rem]">
+                                            <td className="compareTable-action pxb-[1rem] pt-0">
                                                 <$If
                                                     test={product.show_cart_action}
                                                     $then={() => (

@@ -21,7 +21,7 @@ export default (_props: PartialProps) => {
     const isAjax = $pointer<boolean>("is_ajax");
     return (
         <>
-            <h1 className="productView-title mt-0 mr-0 mb-[0.78571rem] ml-0 text-[1.75rem] leading-tight font-bold text-(--config-color-textBase) medium:text-[2.5rem]">{product.title}</h1>
+            <h1 className="productView-title mxt-0 mb-[0.78571rem] text-[1.75rem] leading-tight font-bold text-(--config-color-textBase) medium:text-[2.5rem]">{product.title}</h1>
             <ProductsFeaturePills />
             <$If
                 test={product.brand}

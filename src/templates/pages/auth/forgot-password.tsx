@@ -12,7 +12,7 @@ export default () => (
                 page: () => (
                     <div className="account account--fixedSmall mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-1/2">
                         <div className="[&_.breadcrumbs]:text-center"><Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} /></div>
-                        <h1 className="page-heading mx-0 mt-0 mb-[1rem] text-center text-[25px] font-normal text-(--config-color-textBase)">
+                        <h1 className="page-heading mxt-0 mb-[1rem] text-center text-[25px] font-normal text-(--config-color-textBase)">
                             <$Lang keyName={$string("reset_password.heading")} />
                         </h1>
                         <div className="rounded-[12px] border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
@@ -33,7 +33,7 @@ export default () => (
                                 {$unescaped($pointer("forms.forgot_password.recaptcha.markup"))}
                                 <Button
                                     type="submit"
-                                    tag="input" variant="primary" className="font-bold uppercase form-prefixPostfix-button--postfix order-1 mx-0 mt-[0.78571rem] mb-0 large:order-0 large:m-0 large:ml-[0.78571rem]"
+                                    tag="input" variant="primary" className="font-bold uppercase form-prefixPostfix-button--postfix order-1 mxb-0 mt-[0.78571rem] large:order-0 large:m-0 large:ml-[0.78571rem]"
                                     value={$lang($string("reset_password.heading"))}
                                 />
                             </div>
