@@ -10,7 +10,6 @@
     @include bridge("sass", "zIndex-lower", $zIndex-lower);
     @include bridge("sass", "zIndex-low", $zIndex-low);
     @include bridge("sass", "zIndex-high", $zIndex-high);
-    @include bridge("sass", "zIndex-higher", $zIndex-higher);
     @include bridge("sass", "zIndex-highest", $zIndex-highest);
     @include bridge("sass", "fontFamily-sans", $fontFamily-sans);
     @include bridge("sass", "fontFamily-headings", $fontFamily-headings);
@@ -26,9 +25,7 @@
     @include bridge("sass", "fontSize-logo-medium", $fontSize-logo-medium);
     @include bridge("sass", "fontSize-logo-small", $fontSize-logo-small);
     @include bridge("sass", "lineHeight-base", $lineHeight-base);
-    @include bridge("sass", "lineHeight-large", $lineHeight-large);
     @include bridge("sass", "lineHeight-small", $lineHeight-small);
-    @include bridge("sass", "lineHeight-smaller", $lineHeight-smaller);
     @include bridge("sass", "lineHeight-smallest", $lineHeight-smallest);
     @include bridge("sass", "layout-widthMax", $layout-widthMax);
     @include bridge("sass", "layout-widthFixed", $layout-widthFixed);
