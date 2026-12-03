@@ -6,7 +6,13 @@
  * Each menu takes an optional `icon` that prefixes its label.
  */
 import {Shirt} from "lucide-react";
-import {$number, $StartsWith, $string, $strReplace} from "@mainlanddev/hbx-bigcommerce";
+import {
+    $last,
+    $split,
+    $StartsWith,
+    $string,
+    $uppercase,
+} from "@mainlanddev/hbx-bigcommerce";
 import type {$hb} from "@mainlanddev/hbx-bigcommerce/grammar";
 import {BubbleCard, CardMenu, MegaMenu, type Group} from "../../../../../server/megaMenuParts.tsx";
 
@@ -69,13 +75,13 @@ export default (props: {readonly customerGroupName: $hb<string>}) => {
     // The test is a Handlebars block, so it runs per visitor at render time. The "apply" href and text are placeholders.
     const portalCard = (
         <$StartsWith
-            prefix={$string("PORTAL")}
-            testString={groupName}
+            prefix={$string("PORTAL - ")}
+            testString={$uppercase(groupName)}
             $then={() => (
                 <BubbleCard
-                    title={<>{$strReplace(groupName, $string("PORTAL"), $string(""), $number(1))} Portal</>}
+                    title={<>{$last($split(groupName, $string(" - ")))} Portal</>}
                     text="Your Branded Catalogue"
-                    href="/help/size-guides/"
+                    href="/portal/"
                 />
             )}
             $else={() => <BubbleCard title="Apply For Portal" text="Get your own branded catalogue" href="/contact-support/" />}
