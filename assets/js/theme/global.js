@@ -12,7 +12,8 @@ import megaMenu from './global/mega-menu';
 import foundation from './global/foundation';
 import quickView from './global/quick-view';
 import cartPreview from './global/cart-preview';
-import carousel from './common/carousel';
+// SLICK REMOVED: restore when the React carousel lands
+// import carousel from './common/carousel';
 import svgInjector from './global/svg-injector';
 
 export default class Global extends PageManager {
@@ -24,7 +25,7 @@ export default class Global extends PageManager {
         languageSelector();
         foundation($(document));
         quickView(this.context);
-        carousel(this.context);
+        // carousel(this.context); // SLICK REMOVED
         menu();
         mobileMenuToggle();
         megaMenu();
