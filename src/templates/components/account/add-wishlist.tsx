@@ -33,7 +33,7 @@ export default (_props: PartialProps) => (
                 />
             </header>
             <form
-                className="form wishlist-form mx-auto flow-root w-full max-w-[550px] [&_.form-field]:float-left [&_.form-field]:w-full [&_.form-field]:px-(--sass-spacing-gutter-half) [:where(&)]:[margin:0_0_1.5rem]"
+                className="form wishlist-form mx-auto flow-root w-full max-w-[550px] [&_.form-field]:float-left [&_.form-field]:w-full [&_.form-field]:px-[0.75rem] [:where(&)]:[margin:0_0_1.5rem]"
                 method="post"
                 dangerouslyInlineAttributes={{
                     attributes: `action="${$If({

@@ -10,7 +10,7 @@ export default (_props: PartialProps) => {
         <$If
             test={settings.shop_by_price_visibility}
             $then={() => (
-                <div className="sidebarBlock [[class~=sidebarBlock]+&]:mt-(--sass-spacing-single-third) [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--config-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-(--sass-spacing-single-third)">
+                <div className="sidebarBlock [[class~=sidebarBlock]+&]:mt-[2rem] [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--config-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-[2rem]">
                     <h2 className="sidebarBlock-heading heading-price mt-0 text-[15px] [text-transform:inherit] medium:-mt-[12px]" data-shop-by-price={""}>
                         <$Lang keyName={$string("category.shop_by_price")} />
                     </h2>

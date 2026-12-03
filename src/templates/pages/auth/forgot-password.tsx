@@ -15,7 +15,7 @@ export default () => (
                         <h1 className="page-heading mx-0 mt-0 mb-[1rem] text-center text-[25px] font-normal text-(--config-color-textBase)">
                             <$Lang keyName={$string("reset_password.heading")} />
                         </h1>
-                        <div className="rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                        <div className="rounded-[12px] border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                         <p>
                             <$Lang keyName={$string("reset_password.intro")} />
                         </p>

@@ -16,9 +16,9 @@ export default () => (
                     </h1>
                     <AccountNavigation account_page={$string("returns")} />
 
-                    <main className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 account--addReturn rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
-                        <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
-                            <section className="account-content float-left w-full px-(--sass-spacing-gutter-half)">
+                    <main className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 account--addReturn rounded-[12px] border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                        <div className="account-body -mx-[0.75rem] flow-root w-auto max-w-none">
+                            <section className="account-content float-left w-full px-[0.75rem]">
                                 <h3 className="account-heading m-0 border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                     <$Lang keyName={$string("account.returns.from_order")} id={$pointer("forms.return.order_id")} />
                                 </h3>

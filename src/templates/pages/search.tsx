@@ -77,7 +77,7 @@ export default () => {
                     page: () => (
                         <>
                             {$unescaped($stylesheet($string("/assets/scss/vendor/jstree/style.css")))}
-                            <section className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
+                            <section className="page -mx-[0.75rem] w-auto max-w-none flow-root">
                                 <$If
                                     test={$pointer("product_results.faceted_search_enabled")}
                                     $then={() => (
@@ -86,19 +86,19 @@ export default () => {
                                             operator={$string("!=")}
                                             rvalue={$string("product")}
                                             $then={() => (
-                                        <aside className="page-sidebar sr-only relative float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/5" id="faceted-search-container">
-                                            <div className="rounded-(--sass-radius-card) bg-(--config-color-white) p-[1.5rem] text-(--config-color-textBase)"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
+                                        <aside className="page-sidebar sr-only relative float-left w-full px-[0.75rem] medium:w-1/5" id="faceted-search-container">
+                                            <div className="rounded-[12px] bg-(--config-color-white) p-[1.5rem] text-(--config-color-textBase)"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
                                         </aside>
                                             )}
                                             $else={() => (
-                                        <aside className="page-sidebar relative float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/5" id="faceted-search-container">
-                                            <div className="rounded-(--sass-radius-card) bg-(--config-color-white) p-[1.5rem] text-(--config-color-textBase)"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
+                                        <aside className="page-sidebar relative float-left w-full px-[0.75rem] medium:w-1/5" id="faceted-search-container">
+                                            <div className="rounded-[12px] bg-(--config-color-white) p-[1.5rem] text-(--config-color-textBase)"><FacetedSearchIndex $positionalHash={$pointer("product_results")} /></div>
                                         </aside>
                                             )}
                                         />
                                     )}
                                 />
-                                <main className="page-content float-left w-full px-(--sass-spacing-gutter-half) medium:[.page-sidebar+&]:w-4/5">
+                                <main className="page-content float-left w-full px-[0.75rem] medium:[.page-sidebar+&]:w-4/5">
                             <div className="[&_.breadcrumbs]:text-left"><Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} /></div>
                             <div className="nav text-left [&_.navBar-section]:text-left [&_.navBar-item]:float-left">
                                 <$If
@@ -170,12 +170,12 @@ export default () => {
                                         test={$pointer("forms.search.has_suggestions")}
                                         $then={() => (
                                             <Panel className="panel--large">
-                                                <PanelBody className="mb-(--sass-spacing-single-third) bg-transparent p-0 [&_a]:text-[#BE0600]">
+                                                <PanelBody className="mb-[2rem] bg-transparent p-0 [&_a]:text-[#BE0600]">
                                                     <$If
                                                         test={$pointer("forms.search.suggested_query")}
                                                         $then={() => (
                                                             <>
-                                                                <div className="search-suggestion mb-(--sass-spacing-single-third) last:mb-0 [&>:last-child]:mb-0">
+                                                                <div className="search-suggestion mb-[2rem] last:mb-0 [&>:last-child]:mb-0">
                                                                     <$Lang keyName={$string("forms.search.did_you_mean")} />{" "}
                                                                     <strong>{$pointer("forms.search.suggested_query.query")}</strong>{" "}
                                                                     <a href={$pointer("forms.search.suggested_query.url")} className="search-refine ml-[1.5rem]">
@@ -187,7 +187,7 @@ export default () => {
                                                                     operator={$string("===")}
                                                                     rvalue={$number(0)}
                                                                     $then={() => (
-                                                                        <div className="search-suggestion mb-(--sass-spacing-single-third) last:mb-0 [&>:last-child]:mb-0">
+                                                                        <div className="search-suggestion mb-[2rem] last:mb-0 [&>:last-child]:mb-0">
                                                                             <p>
                                                                                 <$Lang keyName={$string("forms.search.your_search_for")} />{" "}
                                                                                 {$raw('"')}
@@ -204,15 +204,15 @@ export default () => {
                                                     <$If
                                                         test={$pointer("category_results.length")}
                                                         $then={() => (
-                                                            <div className="search-suggestion [display:none] mb-(--sass-spacing-single-third) last:mb-0 [&>:last-child]:mb-0">
+                                                            <div className="search-suggestion [display:none] mb-[2rem] last:mb-0 [&>:last-child]:mb-0">
                                                                 <h5 className="suggestion-title mt-0 [text-transform:inherit]">
                                                                     <$Lang keyName={$string("forms.search.categories")} />
                                                                 </h5>
-                                                                <ul className="category-suggestion-list -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root list-none">
+                                                                <ul className="category-suggestion-list -mx-[0.75rem] w-auto max-w-none flow-root list-none">
                                                                     <$Each
                                                                         list={$pointer<Crumb[][]>("category_results")}
                                                                         $then={() => (
-                                                                            <li className="category-suggestion float-left w-1/3 px-(--sass-spacing-gutter-half) text-(length:--config-fontSize-h5)">
+                                                                            <li className="category-suggestion float-left w-1/3 px-[0.75rem] text-(length:--config-fontSize-h5)">
                                                                                 <$Each
                                                                                     list={$this<Crumb[]>()}
                                                                                     $then={(crumb, loop) => (
@@ -235,7 +235,7 @@ export default () => {
                                                     <$If
                                                         test={$pointer("brand_results.length")}
                                                         $then={() => (
-                                                            <div className="search-suggestion mb-(--sass-spacing-single-third) last:mb-0 [&>:last-child]:mb-0">
+                                                            <div className="search-suggestion mb-[2rem] last:mb-0 [&>:last-child]:mb-0">
                                                                 <h5 className="suggestion-title mt-0 [text-transform:inherit]">
                                                                     <$Lang keyName={$string("forms.search.brand")} />
                                                                 </h5>
@@ -257,7 +257,7 @@ export default () => {
                                                         operator={$string("===")}
                                                         rvalue={$number(0)}
                                                         $then={() => (
-                                                            <div className="search-suggestion mb-(--sass-spacing-single-third) last:mb-0 [&>:last-child]:mb-0">
+                                                            <div className="search-suggestion mb-[2rem] last:mb-0 [&>:last-child]:mb-0">
                                                                 <h5 className="suggestion-title mt-0 [text-transform:inherit]">
                                                                     <$Lang keyName={$string("forms.search.suggestions.title")} />
                                                                 </h5>

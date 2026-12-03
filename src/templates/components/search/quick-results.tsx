@@ -10,11 +10,11 @@ export default (_props: PartialProps) => (
         $then={() => (
             <>
                 <ModalModalCloseBtn additional_attr={$string("data-drop-down-close")} />
-                <ul className="productGrid -mx-(--sass-spacing-gutter-half) mb-[1.5rem] w-auto max-w-none flow-root text-[0px] [list-style-type:none]" data-list-name="Quick Search Results">
+                <ul className="productGrid -mx-[0.75rem] mb-[1.5rem] w-auto max-w-none flow-root text-[0px] [list-style-type:none]" data-list-name="Quick Search Results">
                     <$Each
                         list={$pointer<unknown[]>("product_results.products")}
                         $then={() => (
-                            <li className="product inline-block w-6/12 overflow-hidden px-(--sass-spacing-gutter-half) align-top text-[length:16px] small:w-4/12 medium:w-3/12 small:[[class~=page-sidebar]+[class~=page-content]_&]:w-4/12">
+                            <li className="product inline-block w-6/12 overflow-hidden px-[0.75rem] align-top text-[length:16px] small:w-4/12 medium:w-3/12 small:[[class~=page-sidebar]+[class~=page-content]_&]:w-4/12">
                                 <ProductsCard settings={$pointer("../settings")} alternate={$boolean(true)} show_compare={$pointer("../show_compare")} theme_settings={$pointer("../theme_settings")} customer={$pointer("../customer")} event={$string("list")} position={$add($pointer<number>("@index"), $number(1))} />
                             </li>
                         )}

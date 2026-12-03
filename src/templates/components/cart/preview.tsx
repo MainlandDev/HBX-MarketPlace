@@ -71,18 +71,18 @@ export default (_props: PartialProps) => (
                     </Button>
                 </section>
 
-                <section className="productView flex w-auto max-w-none flex-col justify-start -mx-[1rem] py-0 medium:float-left medium:m-0 medium:w-9/12 medium:px-(--sass-spacing-gutter-half)">
+                <section className="productView flex w-auto max-w-none flex-col justify-start -mx-[1rem] py-0 medium:float-left medium:m-0 medium:w-9/12 medium:px-[0.75rem]">
                     <$With
                         context={$pointer<AddedItem>("cart.added_item")}
                         $then={() => (
                             <>
-                                <figure className="productView-image relative m-auto flex items-center justify-center min-[320px]:max-[801px]:pointer-events-none medium:float-left medium:min-h-[366px] medium:w-7/12 medium:flex-col medium:px-(--sass-spacing-gutter-half) medium:[min-width:inherit] medium:[&_.productView-image--cart]:mx-auto medium:[&_.productView-image--cart]:my-0 medium:[&_.productView-image--cart]:w-full medium:[&_.productView-image--cart]:self-start">
+                                <figure className="productView-image relative m-auto flex items-center justify-center min-[320px]:max-[801px]:pointer-events-none medium:float-left medium:min-h-[366px] medium:w-7/12 medium:flex-col medium:px-[0.75rem] medium:[min-width:inherit] medium:[&_.productView-image--cart]:mx-auto medium:[&_.productView-image--cart]:my-0 medium:[&_.productView-image--cart]:w-full medium:[&_.productView-image--cart]:self-start">
                                     <div className="productView-img-container relative m-auto w-full max-w-[500px] after:block after:h-0 after:w-full after:pb-[131.8%] after:content-[''] [&_img]:absolute [&_img]:inset-0 [&_img]:m-auto [&_img]:h-full [&_img]:w-full [&_img]:object-contain [&_img]:[font-family:'object-fit:_contain;']">
                                         <ResponsiveImg image={$pointer("image")} class={$string("productView-image--cart")} fallback_size={$pointer("../theme_settings.product_size")} lazyload={$pointer("../theme_settings.lazyload_mode")} default_image={$pointer("../theme_settings.default_image_product")} />
                                     </div>
                                 </figure>
 
-                                <div className="productView-details float-left w-full px-[1rem] pb-(--sass-spacing-single-third) medium:clear-right medium:w-5/12 medium:px-(--sass-spacing-gutter-half)">
+                                <div className="productView-details float-left w-full px-[1rem] pb-[2rem] medium:clear-right medium:w-5/12 medium:px-[0.75rem]">
                                     <h2 className="productView-title mt-0 mr-0 mb-[0.35714rem] ml-0 text-(length:--config-fontSize-h4) large:text-(length:--config-fontSize-h1)">{$pointer("name")}</h2>
 
                                     <div className="productView-brand m-0 mb-[0.78571rem] text-(length:--config-fontSize-h5) text-(--config-color-textSecondary) large:-mt-[0.21429rem] large:mb-[1rem] large:text-(length:--config-fontSize-h4) [&_a]:text-(--config-color-textSecondary) [&_a]:hover:text-(--config-color-textSecondary--hover)">{$pointer("brand.name")}</div>
@@ -116,11 +116,11 @@ export default (_props: PartialProps) => (
                             {$raw("&hellip;")}
                         </h2>
 
-                        <ul className="productGrid -mx-(--sass-spacing-gutter-half) mb-[1.5rem] w-auto max-w-none flow-root text-[0px] [list-style-type:none]">
+                        <ul className="productGrid -mx-[0.75rem] mb-[1.5rem] w-auto max-w-none flow-root text-[0px] [list-style-type:none]">
                             <$Each
                                 list={$pointer<unknown[]>("cart.suggested_products")}
                                 $then={() => (
-                                    <li className="product inline-block w-6/12 overflow-hidden px-(--sass-spacing-gutter-half) align-top text-[length:16px] small:w-4/12 medium:w-3/12 small:[[class~=page-sidebar]+[class~=page-content]_&]:w-4/12">
+                                    <li className="product inline-block w-6/12 overflow-hidden px-[0.75rem] align-top text-[length:16px] small:w-4/12 medium:w-3/12 small:[[class~=page-sidebar]+[class~=page-content]_&]:w-4/12">
                                         <ProductsCard settings={$pointer("../settings")} hide_product_quick_view={$boolean(true)} theme_settings={$pointer("../theme_settings")} />
                                     </li>
                                 )}

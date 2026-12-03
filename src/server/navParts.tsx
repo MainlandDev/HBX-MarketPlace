@@ -67,44 +67,44 @@ export const navLink = (
 ) => {
     if (kind === "plain") {
         return active ? (
-            <a className="navPages-action activePage [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline medium:inline-block medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" {...attrs}>
+            <a className="navPages-action activePage [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline medium:inline-block medium:px-[1.14285rem] medium:pt-[0.78571rem] medium:pb-[1.14285rem]" {...attrs}>
                 {children as ReactNode}
             </a>
         ) : (
-            <a className="navPages-action [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:inline-block medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" {...attrs}>
+            <a className="navPages-action [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:inline-block medium:px-[1.14285rem] medium:pt-[0.78571rem] medium:pb-[1.14285rem]" {...attrs}>
                 {children as ReactNode}
             </a>
         );
     }
     if (kind === "top") {
         return active ? (
-            <a className="group navPages-action has-subMenu activePage [display:flex] items-center justify-between py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter) medium:is-open:bg-(--config-navPages-subMenu-backgroundColor)" {...attrs}>
+            <a className="group navPages-action has-subMenu activePage [display:flex] items-center justify-between py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline medium:px-[1.14285rem] medium:pt-[0.78571rem] medium:pb-[1.14285rem] medium:is-open:bg-(--config-navPages-subMenu-backgroundColor)" {...attrs}>
                 {children as ReactNode}
             </a>
         ) : (
-            <a className="group navPages-action has-subMenu [display:flex] items-center justify-between py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter) medium:is-open:bg-(--config-navPages-subMenu-backgroundColor)" {...attrs}>
+            <a className="group navPages-action has-subMenu [display:flex] items-center justify-between py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:px-[1.14285rem] medium:pt-[0.78571rem] medium:pb-[1.14285rem] medium:is-open:bg-(--config-navPages-subMenu-backgroundColor)" {...attrs}>
                 {children as ReactNode}
             </a>
         );
     }
     if (kind === "sub") {
         return active ? (
-            <a className="group navPage-subMenu-action navPages-action activePage [display:block] py-0 pr-0 pl-[1.5rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline medium:inline-block medium:px-0 medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" {...attrs}>
+            <a className="group navPage-subMenu-action navPages-action activePage [display:block] py-0 pr-0 pl-[1.5rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline medium:inline-block medium:px-0 medium:pt-[0.78571rem] medium:pb-[1.14285rem]" {...attrs}>
                 {children as ReactNode}
             </a>
         ) : (
-            <a className="group navPage-subMenu-action navPages-action [display:block] py-0 pr-0 pl-[1.5rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:inline-block medium:px-0 medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" {...attrs}>
+            <a className="group navPage-subMenu-action navPages-action [display:block] py-0 pr-0 pl-[1.5rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:inline-block medium:px-0 medium:pt-[0.78571rem] medium:pb-[1.14285rem]" {...attrs}>
                 {children as ReactNode}
             </a>
         );
     }
     if (kind === "subParent") {
         return active ? (
-            <a className="group navPage-subMenu-action navPages-action has-subMenu activePage [display:flex] items-center justify-between py-0 pr-0 pl-[1.5rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline medium:px-0 medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" {...attrs}>
+            <a className="group navPage-subMenu-action navPages-action has-subMenu activePage [display:flex] items-center justify-between py-0 pr-0 pl-[1.5rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline medium:px-0 medium:pt-[0.78571rem] medium:pb-[1.14285rem]" {...attrs}>
                 {children as ReactNode}
             </a>
         ) : (
-            <a className="group navPage-subMenu-action navPages-action has-subMenu [display:flex] items-center justify-between py-0 pr-0 pl-[1.5rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:px-0 medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" {...attrs}>
+            <a className="group navPage-subMenu-action navPages-action has-subMenu [display:flex] items-center justify-between py-0 pr-0 pl-[1.5rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:px-0 medium:pt-[0.78571rem] medium:pb-[1.14285rem]" {...attrs}>
                 {children as ReactNode}
             </a>
         );
@@ -122,11 +122,11 @@ export const navLink = (
     }
     if (kind === "maxLeaf") {
         return active ? (
-            <a className="navPage-subMenu-action navPages-action activePage [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline medium:inline-block medium:w-full medium:px-[1.5rem] medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" {...attrs}>
+            <a className="navPage-subMenu-action navPages-action activePage [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline medium:inline-block medium:w-full medium:px-[1.5rem] medium:pt-[0.78571rem] medium:pb-[1.14285rem]" {...attrs}>
                 {children as ReactNode}
             </a>
         ) : (
-            <a className="navPage-subMenu-action navPages-action [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:inline-block medium:w-full medium:px-[1.5rem] medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter)" {...attrs}>
+            <a className="navPage-subMenu-action navPages-action [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) medium:inline-block medium:w-full medium:px-[1.5rem] medium:pt-[0.78571rem] medium:pb-[1.14285rem]" {...attrs}>
                 {children as ReactNode}
             </a>
         );
@@ -134,21 +134,21 @@ export const navLink = (
     // maxParent and maxRoot: `navPages-action-depth-max has-subMenu` actions, restyled while open (border, centred text, bordered chevron).
     if (kind === "maxParent") {
         return active ? (
-            <a className="group navPage-subMenu-action navPages-action navPages-action-depth-max has-subMenu activePage [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline is-open:border-b is-open:border-(--config-navPages-subMenu-separatorColor) is-open:text-center medium:inline-block medium:w-full medium:px-[1.5rem] medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter) medium:is-open:border-b-0 medium:is-open:text-left medium:is-open:bg-(--config-navPages-subMenu-backgroundColor)" {...attrs}>
+            <a className="group navPage-subMenu-action navPages-action navPages-action-depth-max has-subMenu activePage [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline is-open:border-b is-open:border-(--config-navPages-subMenu-separatorColor) is-open:text-center medium:inline-block medium:w-full medium:px-[1.5rem] medium:pt-[0.78571rem] medium:pb-[1.14285rem] medium:is-open:border-b-0 medium:is-open:text-left medium:is-open:bg-(--config-navPages-subMenu-backgroundColor)" {...attrs}>
                 {children as ReactNode}
             </a>
         ) : (
-            <a className="group navPage-subMenu-action navPages-action navPages-action-depth-max has-subMenu [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) is-open:border-b is-open:border-(--config-navPages-subMenu-separatorColor) is-open:text-center medium:inline-block medium:w-full medium:px-[1.5rem] medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter) medium:is-open:border-b-0 medium:is-open:text-left medium:is-open:bg-(--config-navPages-subMenu-backgroundColor)" {...attrs}>
+            <a className="group navPage-subMenu-action navPages-action navPages-action-depth-max has-subMenu [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) is-open:border-b is-open:border-(--config-navPages-subMenu-separatorColor) is-open:text-center medium:inline-block medium:w-full medium:px-[1.5rem] medium:pt-[0.78571rem] medium:pb-[1.14285rem] medium:is-open:border-b-0 medium:is-open:text-left medium:is-open:bg-(--config-navPages-subMenu-backgroundColor)" {...attrs}>
                 {children as ReactNode}
             </a>
         );
     }
     return active ? (
-        <a className="group navPages-action navPages-action-depth-max has-subMenu is-root activePage [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline [[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:none] is-open:border-b is-open:border-(--config-navPages-subMenu-separatorColor) is-open:text-center medium:inline-block medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter) medium:is-open:border-b-0 medium:is-open:text-left medium:is-open:bg-(--config-navPages-subMenu-backgroundColor) medium:[[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:inline-block]" {...attrs}>
+        <a className="group navPages-action navPages-action-depth-max has-subMenu is-root activePage [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color-hover) uppercase no-underline [[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:none] is-open:border-b is-open:border-(--config-navPages-subMenu-separatorColor) is-open:text-center medium:inline-block medium:px-[1.14285rem] medium:pt-[0.78571rem] medium:pb-[1.14285rem] medium:is-open:border-b-0 medium:is-open:text-left medium:is-open:bg-(--config-navPages-subMenu-backgroundColor) medium:[[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:inline-block]" {...attrs}>
             {children as ReactNode}
         </a>
     ) : (
-        <a className="group navPages-action navPages-action-depth-max has-subMenu is-root [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) [[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:none] is-open:border-b is-open:border-(--config-navPages-subMenu-separatorColor) is-open:text-center medium:inline-block medium:px-(--sass-spacing-half-quarter) medium:pt-[0.78571rem] medium:pb-(--sass-spacing-half-quarter) medium:is-open:border-b-0 medium:is-open:text-left medium:is-open:bg-(--config-navPages-subMenu-backgroundColor) medium:[[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:inline-block]" {...attrs}>
+        <a className="group navPages-action navPages-action-depth-max has-subMenu is-root [display:block] py-[0.78571rem] text-(length:--config-fontSize-h5) font-bold text-(--config-navPages-color) uppercase no-underline hover:text-(--config-navPages-color-hover) [[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:none] is-open:border-b is-open:border-(--config-navPages-subMenu-separatorColor) is-open:text-center medium:inline-block medium:px-[1.14285rem] medium:pt-[0.78571rem] medium:pb-[1.14285rem] medium:is-open:border-b-0 medium:is-open:text-left medium:is-open:bg-(--config-navPages-subMenu-backgroundColor) medium:[[class~=navPages-list-depth-max][class~=subMenu-is-open]_&[class~=is-hidden]]:[display:inline-block]" {...attrs}>
             {children as ReactNode}
         </a>
     );

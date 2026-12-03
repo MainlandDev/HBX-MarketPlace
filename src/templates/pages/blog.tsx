@@ -39,7 +39,7 @@ export default () => {
                 page: () => (
                     <>
                         <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                        <main className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
+                        <main className="page -mx-[0.75rem] w-auto max-w-none flow-root">
                             <$Unless
                                 test={settings.hide_blog_page_heading}
                                 $then={() => <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">{$pointer("blog.name")}</h1>}

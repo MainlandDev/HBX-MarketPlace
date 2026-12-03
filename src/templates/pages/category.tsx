@@ -29,7 +29,7 @@ const region = (name: string) => $unescaped($region({name: $string(name)}));
 export default () => {
     const settings = $pointer<ThemeSettingsObject>("theme_settings");
     const sidebar = () => (
-        <aside className="page-sidebar relative float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/5" id="faceted-search-container">
+        <aside className="page-sidebar relative float-left w-full px-[0.75rem] medium:w-1/5" id="faceted-search-container">
             <CategorySidebar />
         </aside>
     );
@@ -62,7 +62,7 @@ export default () => {
                                     <ResponsiveImg image={$pointer("category.image")} fallback_size={settings.zoom_size} lazyload={settings.lazyload_mode} class={$string("category-header-image w-full")} />
                                 }
                             />
-                            <div className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
+                            <div className="page -mx-[0.75rem] w-auto max-w-none flow-root">
                                 <$If
                                     test={$pointer("category.faceted_search_enabled")}
                                     $then={sidebar}
@@ -70,7 +70,7 @@ export default () => {
                                         {test: settings.shop_by_price_visibility, $then: sidebar},
                                     ]}
                                 />
-                                <main className="page-content float-left w-full px-(--sass-spacing-gutter-half) medium:[.page-sidebar+&]:w-4/5">
+                                <main className="page-content float-left w-full px-[0.75rem] medium:[.page-sidebar+&]:w-4/5">
                                     <div className="[&_.breadcrumbs]:text-left [&_.breadcrumbs]:mb-[0.78571rem]">
                                         <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
                                     </div>
@@ -93,7 +93,7 @@ export default () => {
                                                         list={$pointer<{url: string; name: string}[]>("category.subcategories")}
                                                         $then={(subcategory) => (
                                                             <li className="m-0 shrink-0">
-                                                                <a className="[display:block] rounded-(--sass-radius-card) bg-(--config-color-white) px-[3rem] py-[1.5rem] text-center text-[13px] font-bold text-(--config-color-textBase) no-underline shadow-[0_3px_5px_#DDDDDD] hover:text-(--config-color-primary)" href={subcategory.url}>
+                                                                <a className="[display:block] rounded-[12px] bg-(--config-color-white) px-[3rem] py-[1.5rem] text-center text-[13px] font-bold text-(--config-color-textBase) no-underline shadow-[0_3px_5px_#DDDDDD] hover:text-(--config-color-primary)" href={subcategory.url}>
                                                                     {subcategory.name}
                                                                 </a>
                                                             </li>
@@ -127,7 +127,7 @@ export default () => {
                                         <CategoryProductListing />
                                     </div>
                                 </main>
-                                <div className="page-region float-right w-full px-(--sass-spacing-gutter-half) medium:w-4/5">{region("category_below_content")}</div>
+                                <div className="page-region float-right w-full px-[0.75rem] medium:w-4/5">{region("category_below_content")}</div>
                             </div>
                         </>
                     ),

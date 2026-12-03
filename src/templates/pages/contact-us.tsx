@@ -17,7 +17,7 @@ export default () => {
                     <>
                         <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
 
-                        <main className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
+                        <main className="page -mx-[0.75rem] w-auto max-w-none flow-root">
                             <$Unless
                                 test={settings.hide_contact_us_page_heading}
                                 $then={() => <h1 className="page-heading mx-0 mt-0 mb-[12px] text-left text-[25px] font-normal text-black">{$pointer("page.title")}</h1>}
@@ -41,7 +41,7 @@ export default () => {
                                     </nav>
                                 )}
                             />
-                            <div id="contact-us-page" className="page-content float-none mx-0 w-full max-w-[680px] px-(--sass-spacing-gutter-half) text-[16px]">
+                            <div id="contact-us-page" className="page-content float-none mx-0 w-full max-w-[680px] px-[0.75rem] text-[16px]">
                                 <$If
                                     test={$pointer("forms.contact.success")}
                                     $then={() => (

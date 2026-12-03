@@ -42,7 +42,7 @@ export default (_props: PartialProps) => {
 
                 <ProductsDetailGallery />
 
-                <section className="productView-details product-data float-left w-full px-[1rem] pb-(--sass-spacing-single-third) order-[-1] medium:clear-right medium:float-right medium:w-6/12 [[class~=productView--quickView]_&]:relative">
+                <section className="productView-details product-data float-left w-full px-[1rem] pb-[2rem] order-[-1] medium:clear-right medium:float-right medium:w-6/12 [[class~=productView--quickView]_&]:relative">
                     <div className="productView-product flex flex-col medium:border-b medium:border-(--config-container-border-global-color-base) medium:pb-[calc(1.5rem+0.5rem)] [&>:last-child]:mb-0">
                         <ProductsDetailSummary />
                         <ProductsDetailInfoList />

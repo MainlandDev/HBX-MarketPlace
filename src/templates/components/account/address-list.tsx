@@ -32,7 +32,7 @@ export default (_props: PartialProps) => (
                 $then={(address) => (
                     <li className="inline-block w-full px-[0.78571rem] align-top small:w-1/2 large:w-1/3">
                         <Panel className="panel--address relative text-[length:16px]">
-                            <PanelBody className="min-h-[250px] p-[1.5rem] small:pb-(--sass-spacing-single-double)">
+                            <PanelBody className="min-h-[250px] p-[1.5rem] small:pb-[4.5rem]">
                                 <h5 className="m-0 mb-[0.78571rem] [text-transform:none]">
                                     {address.first_name} {address.last_name}
                                 </h5>
@@ -83,7 +83,7 @@ export default (_props: PartialProps) => (
             />
             <li className="inline-block w-full px-[0.78571rem] align-top small:w-1/2 large:w-1/3">
                 <a className="group panel panel--address panel--newAddress relative [display:block] text-center text-[length:16px] no-underline" href={$pointer("urls.account.add_address")}>
-                    <PanelBody className="min-h-[250px] border border-(--config-container-border-global-color-base) bg-transparent p-[1.5rem] [display:block] small:pb-(--sass-spacing-single-double)" tag="span">
+                    <PanelBody className="min-h-[250px] border border-(--config-container-border-global-color-base) bg-transparent p-[1.5rem] [display:block] small:pb-[4.5rem]" tag="span">
                         <span className="absolute top-1/2 left-1/2 [transform:translateX(-50%)_translateY(-55%)]">
                             <span className="text-[length:50px] leading-none">{$raw("&plus;")}</span>
                             <h5 className="m-0 [text-transform:none] [transition:all_0.15s_ease] group-hover:text-(--config-color-textLink--hover)">

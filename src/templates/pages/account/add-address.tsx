@@ -25,14 +25,14 @@ export default () => (
                     />
                     <AccountNavigation account_page={$string("addresses")} />
 
-                    <div className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                    <div className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3 rounded-[12px] border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                         <$If
                             test={$pointer("forms.address.error")}
                             $then={() => <AlertAlertError $positionalHash={$pointer("forms.address.error")} />}
                         />
 
-                        <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
-                            <section className="account-content float-left w-full px-(--sass-spacing-gutter-half)">
+                        <div className="account-body -mx-[0.75rem] flow-root w-auto max-w-none">
+                            <section className="account-content float-left w-full px-[0.75rem]">
                                 <form action={$pointer("forms.address.action")} data-address-form={""} className="form [:where(&)]:[margin:0_0_1.5rem]" method="post">
                                     <$If
                                         test={$pointer("forms.address.address_id")}

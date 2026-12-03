@@ -9,8 +9,8 @@ interface SelectedFacet {
 }
 
 export default (_props: PartialProps) => (
-    <div className="facetedSearch-refineFilters sidebarBlock [display:none] medium:[display:block] [[class~=sidebarBlock]+&]:mt-(--sass-spacing-single-third) [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--config-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-(--sass-spacing-single-third)" role="region" aria-label={$lang($string("search.faceted.selected.facet-label"))}>
-        <h2 className="sidebarBlock-heading -mx-[1.5rem] -mt-[1.5rem] mb-[1.5rem] rounded-t-(--sass-radius-card) bg-[#DDDDDD] px-[1.5rem] py-[0.78571rem] text-[13px] font-bold uppercase text-(--config-color-textBase)">
+    <div className="facetedSearch-refineFilters sidebarBlock [display:none] medium:[display:block] [[class~=sidebarBlock]+&]:mt-[2rem] [[class~=sidebarBlock]+&]:border-t [[class~=sidebarBlock]+&]:border-(--config-container-border-global-color-base) [[class~=sidebarBlock]+&]:pt-[2rem]" role="region" aria-label={$lang($string("search.faceted.selected.facet-label"))}>
+        <h2 className="sidebarBlock-heading -mx-[1.5rem] -mt-[1.5rem] mb-[1.5rem] rounded-t-[12px] bg-[#DDDDDD] px-[1.5rem] py-[0.78571rem] text-[13px] font-bold uppercase text-(--config-color-textBase)">
             <$Lang keyName={$string("search.faceted.selected.title")} />
         </h2>
 

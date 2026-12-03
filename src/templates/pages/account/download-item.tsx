@@ -14,9 +14,9 @@ export default () => (
                     </h1>
                     <AccountNavigation account_page={$string("orders")} />
 
-                    <div className="account account--fixedLarge mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-3/4 rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
-                        <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
-                            <figure className="account-sidebar float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/3 medium:[.account-content--fixedSmall+&]:float-right">
+                    <div className="account account--fixedLarge mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-3/4 rounded-[12px] border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
+                        <div className="account-body -mx-[0.75rem] flow-root w-auto max-w-none">
+                            <figure className="account-sidebar float-left w-full px-[0.75rem] medium:w-1/3 medium:[.account-content--fixedSmall+&]:float-right">
                                 <$Each
                                     list={$pointer<unknown[]>("downloads.images")}
                                     $then={() => (
@@ -32,7 +32,7 @@ export default () => (
                                 />
                             </figure>
 
-                            <section className="account-content account-content--fixed float-left w-full px-(--sass-spacing-gutter-half) medium:w-2/3">
+                            <section className="account-content account-content--fixed float-left w-full px-[0.75rem] medium:w-2/3">
                                 <p className="account-downloads-summary border-b border-(--config-container-border-global-color-base) pb-[1.5rem] text-(length:--config-fontSize-h5)">
                                     <$Lang keyName={$string("account.orders.downloads.download_files_below")} />{" "}
                                     <strong>{$pointer("downloads.product_name")}</strong>
