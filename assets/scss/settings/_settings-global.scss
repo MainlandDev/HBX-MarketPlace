@@ -1,18 +1,7 @@
 // =============================================================================
 // GLOBAL SETTINGS
 // =============================================================================
-// Breakpoints, z-index layers, type, spacing and container values. Colours are not declared here: markup reads them as --config-<key>. Loaded first; _settings-maps.scss and _settings.scss read these.
-
-// Screens
-// Breakpoint widths. Keep in step with --breakpoint-* in tailwind/_tailwind.scss (scripts/tailwind/scales.test.mjs fails on drift).
-$screen-xxxlarge:               1920px;
-$screen-xxlarge:                1681px;
-$screen-xlarge:                 1441px;
-$screen-large:                  1261px;
-$screen-medium:                 801px;
-$screen-small:                  551px;
-$screen-xsmall:                 481px;
-$screen-xxsmall:                320px;
+// z-index layers, type, spacing and container values. Colours are not declared here: markup reads them as --config-<key>. Loaded first; _settings-maps.scss and _settings.scss read these.
 
 // Stacking
 // Named z-index layers (lowest to highest) used for dropdowns, nav, modals and overlays.

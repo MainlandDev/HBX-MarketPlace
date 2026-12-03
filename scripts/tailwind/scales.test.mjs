@@ -5,33 +5,22 @@ import tailwind from "@tailwindcss/postcss";
 import {describe, expect, it} from "vitest";
 
 const entry = fileURLToPath(new URL("../../assets/scss/tailwind/_tailwind.scss", import.meta.url));
-const themeScreens = fileURLToPath(new URL("../../assets/scss/settings/_settings-global.scss", import.meta.url));
 
 const compile = async (candidates) =>
     (await postcss([tailwind()]).process(`${readFileSync(entry, "utf8")}\n@source inline("${candidates.join(" ")}");`, {from: entry})).css;
 
-const screens = (path) => Object.fromEntries([...readFileSync(path, "utf8").matchAll(/^\$screen-(\w+):\s*(\d+)px/gm)].map((m) => [m[1], Number(m[2])]));
-
 describe("breakpoints", () => {
     it("generates the theme's breakpoint names at the theme's widths", async () => {
-        const css = await compile(["small:flex", "medium:flex", "large:flex"]);
-        expect(css).toMatch(/width >= 551px|min-width: 551px/);
-        expect(css).toMatch(/width >= 801px|min-width: 801px/);
-        expect(css).toMatch(/width >= 1261px|min-width: 1261px/);
+        const widths = {xxsmall: 320, xsmall: 481, small: 551, medium: 801, large: 1261, xlarge: 1441, xxlarge: 1681, xxxlarge: 1920};
+        const css = await compile(Object.keys(widths).map((name) => `${name}:flex`));
+        for (const [name, width] of Object.entries(widths)) {
+            expect(css, `breakpoint ${name}`).toMatch(new RegExp(`(width >= ${width}px|min-width: ${width}px)[\\s\\S]*?\\.${name}\\\\:flex`));
+        }
     });
 
     it("does not generate Tailwind's own default breakpoint names", async () => {
         const css = await compile(["md:flex", "sm:flex", "lg:flex"]);
         expect(css).not.toMatch(/\.(md|sm|lg)\\:flex/);
-    });
-
-    it("matches the $screen-* values the SCSS declares", async () => {
-        const expected = screens(themeScreens);
-        expect(Object.keys(expected).length, "no $screen-* found in _settings-global.scss").toBeGreaterThan(0);
-        const css = await compile(Object.keys(expected).map((name) => `${name}:flex`));
-        for (const [name, width] of Object.entries(expected)) {
-            expect(css, `breakpoint ${name}`).toMatch(new RegExp(`(width >= ${width}px|min-width: ${width}px)[\\s\\S]*?\\.${name}\\\\:flex`));
-        }
     });
 });
 
