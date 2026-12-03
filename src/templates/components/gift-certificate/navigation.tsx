@@ -16,7 +16,7 @@ export default (_props: PartialProps) => (
                 )}
                 $else={() => (
                     <li className="navBar-item">
-                        <a className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-color-textSecondary--hover)" href={$pointer("urls.gift_certificate.purchase")}>
+                        <a className="navBar-action p-0 text-(--config-color-textSecondary) text-[length:16px] no-underline hover:text-(--config-color-textSecondary--hover)" href={$pointer("urls.gift_certificate.purchase")}>
                             <$Lang keyName={$string("gift_certificate.purchase.heading")} />
                         </a>
                     </li>
@@ -33,7 +33,7 @@ export default (_props: PartialProps) => (
                 )}
                 $else={() => (
                     <li className="navBar-item">
-                        <a className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-color-textSecondary--hover)" href={$pointer("urls.gift_certificate.redeem")}>
+                        <a className="navBar-action p-0 text-(--config-color-textSecondary) text-[length:16px] no-underline hover:text-(--config-color-textSecondary--hover)" href={$pointer("urls.gift_certificate.redeem")}>
                             <$Lang keyName={$string("gift_certificate.redeem.heading")} />
                         </a>
                     </li>
@@ -50,7 +50,7 @@ export default (_props: PartialProps) => (
                 )}
                 $else={() => (
                     <li className="navBar-item">
-                        <a className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-color-textSecondary--hover)" href={$pointer("urls.gift_certificate.balance")}>
+                        <a className="navBar-action p-0 text-(--config-color-textSecondary) text-[length:16px] no-underline hover:text-(--config-color-textSecondary--hover)" href={$pointer("urls.gift_certificate.balance")}>
                             <$Lang keyName={$string("gift_certificate.balance.heading")} />
                         </a>
                     </li>

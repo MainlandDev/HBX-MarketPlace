@@ -39,7 +39,7 @@ export default (_props: PartialProps) => {
                             <$Each
                                 list={$pointer<Review[]>("reviews.list")}
                                 $then={(review) => (
-                                    <li className="productReview inline-block w-full px-(--sass-spacing-gutter-half) align-top text-(length:--sass-fontSize-base) medium:w-6/12 large:w-4/12 small:[[class~=tab-content]_&]:w-1/2">
+                                    <li className="productReview inline-block w-full px-(--sass-spacing-gutter-half) align-top text-[length:16px] medium:w-6/12 large:w-4/12 small:[[class~=tab-content]_&]:w-1/2">
                                         <article>
                                             <header>
                                                 <span className="productReview-rating rating--small inline-block [&_.icon]:-mt-[3px] [&_.icon]:size-[14px] mb-(--sass-spacing-quarter)">
@@ -50,7 +50,7 @@ export default (_props: PartialProps) => {
                                                 <$If
                                                     test={review.name}
                                                     $then={() => (
-                                                        <p className="productReview-author mb-(--sass-spacing-base) text-(--config-color-textSecondary)">
+                                                        <p className="productReview-author mb-[1rem] text-(--config-color-textSecondary)">
                                                             {$unescaped(
                                                                 $lang($string("products.reviews.post_on_by"), {
                                                                     date: review.date,
@@ -60,7 +60,7 @@ export default (_props: PartialProps) => {
                                                         </p>
                                                     )}
                                                     $else={() => (
-                                                        <p className="productReview-author mb-(--sass-spacing-base) text-(--config-color-textSecondary)">
+                                                        <p className="productReview-author mb-[1rem] text-(--config-color-textSecondary)">
                                                             <$Lang
                                                                 keyName={$string("products.reviews.post_on_by")}
                                                                 date={review.date}

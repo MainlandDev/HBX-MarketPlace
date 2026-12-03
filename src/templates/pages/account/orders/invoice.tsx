@@ -129,7 +129,7 @@ export default () => {
                                                 $then={() => (
                                                     <>
                                                         <img
-                                                            className="header-logo-image-unknown-size max-h-[calc(var(--sass-header-height)-var(--sass-spacing-half)*2)] medium:max-h-none"
+                                                            className="header-logo-image-unknown-size max-h-[calc(55px-var(--sass-spacing-half)*2)] medium:max-h-none"
                                                             src={$raw("{{getImage settings.store_logo.image 'logo_size'}}")}
                                                             alt={logoTitle}
                                                             title={logoTitle}
@@ -140,7 +140,7 @@ export default () => {
                                                     <>
                                                         <div className="header-logo-image-container relative w-full medium:min-h-[100px] after:content-[''] after:[display:block]">
                                                             <img
-                                                                className="header-logo-image mx-auto [display:block] max-h-[calc(var(--sass-header-height)-var(--sass-spacing-half)*2)] medium:max-h-none"
+                                                                className="header-logo-image mx-auto [display:block] max-h-[calc(55px-var(--sass-spacing-half)*2)] medium:max-h-none"
                                                                 data-sizes="auto"
                                                                 src={$raw("{{getImage settings.store_logo.image 'logo_size'}}")}
                                                                 alt={logoTitle}
@@ -152,7 +152,7 @@ export default () => {
                                             />
                                         </>
                                     )}
-                                    $else={() => <span className="header-logo-text [display:block] mx-auto overflow-hidden text-ellipsis whitespace-nowrap uppercase tracking-[2px] [font-family:var(--sass-fontFamily-headings)] text-[length:var(--sass-fontSize-logo-small)] font-normal small:text-[length:var(--sass-fontSize-logo-medium)] medium:[display:inline] medium:max-w-none medium:overflow-auto medium:whitespace-normal medium:px-[10px] medium:text-[length:var(--config-logo_fontSize)]">{logoTitle}</span>}
+                                    $else={() => <span className="header-logo-text [display:block] mx-auto overflow-hidden text-ellipsis whitespace-nowrap uppercase tracking-[2px] [font-family:var(--sass-fontFamily-headings)] text-[length:var(--sass-fontSize-logo-small)] font-normal small:text-[length:2.5vw] medium:[display:inline] medium:max-w-none medium:overflow-auto medium:whitespace-normal medium:px-[10px] medium:text-[length:var(--config-logo_fontSize)]">{logoTitle}</span>}
                                 />
                             </h1>
                             <div className="InvoiceTitle">

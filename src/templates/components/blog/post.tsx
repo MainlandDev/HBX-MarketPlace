@@ -18,7 +18,7 @@ export default (_props: PartialProps) => {
                 <$If
                     test={$pointer("post.thumbnail")}
                     $then={() => (
-                        <figure className="blog-thumbnail relative mx-auto mt-0 mb-[calc(var(--sass-spacing-base)*2)] max-w-(--sass-derived-blog-thumb-width) [&_img]:w-full">
+                        <figure className="blog-thumbnail relative mx-auto mt-0 mb-[calc(1rem*2)] max-w-(--sass-derived-blog-thumb-width) [&_img]:w-full">
                             <a href={$pointer("post.url")}>
                                 <ResponsiveImg image={$pointer("post.thumbnail")} fallback_size={settings.blog_size} lazyload={settings.lazyload_mode} />
                             </a>
@@ -92,7 +92,7 @@ export default (_props: PartialProps) => {
                                     <$Each
                                         list={$pointer<Tag[]>("post.tags")}
                                         $then={(tag) => (
-                                            <li className="tag inline-block text-(length:--sass-fontSize-base) [&_a]:inline-block [&_a]:p-[0.35714rem_0.5rem] [&_a]:text-(--config-color-textSecondary) [&_a]:no-underline [&_a]:hover:text-(--config-color-textSecondary--hover)">
+                                            <li className="tag inline-block text-[length:16px] [&_a]:inline-block [&_a]:p-[0.35714rem_0.5rem] [&_a]:text-(--config-color-textSecondary) [&_a]:no-underline [&_a]:hover:text-(--config-color-textSecondary--hover)">
                                                 <a href={tag.url}>#{tag.name}</a>
                                             </li>
                                         )}

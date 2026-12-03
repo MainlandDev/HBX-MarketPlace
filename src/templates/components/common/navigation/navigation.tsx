@@ -11,7 +11,7 @@ import {$If, $Lang, $lang, $number, $pointer, $string, $unescaped, $And, $unless
 export default (_props: PartialProps) => {
     const theme = $pointer<ThemeSettingsObject>("theme_settings");
     return (
-        <nav className="navUser absolute top-[26px] right-0 z-(--sass-zIndex-lowest) w-full flow-root [transform:translateY(-50%)] medium:contents medium:top-auto medium:right-auto medium:z-(--sass-zIndex-high) medium:px-(--sass-spacing-single) medium:[transform:none] [&_ul]:m-0 [&_ul]:list-none [&_ul]:p-0 [&_:where(.dropdown-menu)]:absolute [&_:where(.dropdown-menu)]:z-(--sass-zIndex-lowest) [&_.dropdown-menu.is-open]:[display:block] [&_.dropdown-menu_.button:focus]:z-(--sass-zIndex-lowest) [&_.dropdown-menu.is-loading_.loadingOverlay]:[background:none] [&_.dropdown-menu.is-loading_.loadingOverlay]:relative [&_.dropdown-menu.is-loading_.loadingOverlay]:px-0 [&_.dropdown-menu.is-loading_.loadingOverlay]:py-[calc(var(--sass-spacing-double)+var(--sass-spacing-single))] [&_:where(.dropdown-menu)]:border [&_:where(.dropdown-menu)]:border-(--config-navUser-dropdown-borderColor) [&_:where(.dropdown-menu)]:bg-(--config-navUser-dropdown-backgroundColor) [&_:where(.dropdown-menu)]:[box-shadow:var(--sass-container-drop-shadow-base)] [&_:where(.dropdown-menu.is-open)]:before:absolute [&_:where(.dropdown-menu.is-open)]:before:bottom-full [&_:where(.dropdown-menu.is-open)]:before:left-(--sass-spacing-half) [&_:where(.dropdown-menu.is-open)]:before:content-[''] [&_:where(.dropdown-menu.is-open)]:before:[display:block] [&_:where(.dropdown-menu.is-open)]:before:size-0 [&_:where(.dropdown-menu.is-open)]:before:[border-width:10px] [&_:where(.dropdown-menu.is-open)]:before:[border-style:inset_inset_solid_inset] [&_:where(.dropdown-menu.is-open)]:before:[border-color:transparent_transparent_var(--config-navUser-dropdown-borderColor)_transparent] [&_:where(.dropdown-menu.is-open)]:after:absolute [&_:where(.dropdown-menu.is-open)]:after:bottom-full [&_:where(.dropdown-menu.is-open)]:after:left-[calc(var(--sass-spacing-half)+2px)] [&_:where(.dropdown-menu.is-open)]:after:content-[''] [&_:where(.dropdown-menu.is-open)]:after:[display:block] [&_:where(.dropdown-menu.is-open)]:after:size-0 [&_:where(.dropdown-menu.is-open)]:after:[border-width:8px] [&_:where(.dropdown-menu.is-open)]:after:[border-style:inset_inset_solid_inset] [&_:where(.dropdown-menu.is-open)]:after:[border-color:transparent_transparent_var(--config-navUser-dropdown-backgroundColor)_transparent]">
+        <nav className="navUser absolute top-[26px] right-0 z-[5] w-full flow-root [transform:translateY(-50%)] medium:contents medium:top-auto medium:right-auto medium:z-[50] medium:px-(--sass-spacing-single) medium:[transform:none] [&_ul]:m-0 [&_ul]:list-none [&_ul]:p-0 [&_:where(.dropdown-menu)]:absolute [&_:where(.dropdown-menu)]:z-[5] [&_.dropdown-menu.is-open]:[display:block] [&_.dropdown-menu_.button:focus]:z-[5] [&_.dropdown-menu.is-loading_.loadingOverlay]:[background:none] [&_.dropdown-menu.is-loading_.loadingOverlay]:relative [&_.dropdown-menu.is-loading_.loadingOverlay]:px-0 [&_.dropdown-menu.is-loading_.loadingOverlay]:py-[calc(var(--sass-spacing-double)+var(--sass-spacing-single))] [&_:where(.dropdown-menu)]:border [&_:where(.dropdown-menu)]:border-(--config-navUser-dropdown-borderColor) [&_:where(.dropdown-menu)]:bg-(--config-navUser-dropdown-backgroundColor) [&_:where(.dropdown-menu)]:[box-shadow:var(--sass-container-drop-shadow-base)] [&_:where(.dropdown-menu.is-open)]:before:absolute [&_:where(.dropdown-menu.is-open)]:before:bottom-full [&_:where(.dropdown-menu.is-open)]:before:left-(--sass-spacing-half) [&_:where(.dropdown-menu.is-open)]:before:content-[''] [&_:where(.dropdown-menu.is-open)]:before:[display:block] [&_:where(.dropdown-menu.is-open)]:before:size-0 [&_:where(.dropdown-menu.is-open)]:before:[border-width:10px] [&_:where(.dropdown-menu.is-open)]:before:[border-style:inset_inset_solid_inset] [&_:where(.dropdown-menu.is-open)]:before:[border-color:transparent_transparent_var(--config-navUser-dropdown-borderColor)_transparent] [&_:where(.dropdown-menu.is-open)]:after:absolute [&_:where(.dropdown-menu.is-open)]:after:bottom-full [&_:where(.dropdown-menu.is-open)]:after:left-[calc(var(--sass-spacing-half)+2px)] [&_:where(.dropdown-menu.is-open)]:after:content-[''] [&_:where(.dropdown-menu.is-open)]:after:[display:block] [&_:where(.dropdown-menu.is-open)]:after:size-0 [&_:where(.dropdown-menu.is-open)]:after:[border-width:8px] [&_:where(.dropdown-menu.is-open)]:after:[border-style:inset_inset_solid_inset] [&_:where(.dropdown-menu.is-open)]:after:[border-color:transparent_transparent_var(--config-navUser-dropdown-backgroundColor)_transparent]">
             <$And a={$pointer("language_selector")} b={$pointer("language_selector.languages.length")} rest={[$string(">"), $number(1)]} $then={() => (<><LanguageSelector /></>)} />
 
             <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<><CurrencySelector /></>)} />
@@ -26,7 +26,7 @@ export default (_props: PartialProps) => {
                     $then={() => (
                 <li className="navUser-item [display:none] small:float-left medium:[display:block]">
                     <a
-                        className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) [display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) navUser-action--storeCredit"
+                        className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-[1rem] [display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) navUser-action--storeCredit"
                         data-dropdown="storeCredit-dropdown"
                         data-options="align:bottom"
                         href={$pointer("urls.cart")}
@@ -36,7 +36,7 @@ export default (_props: PartialProps) => {
                             <$Lang keyName={$string("common.store_credit_overview")} credit={$pointer("customer.store_credit.formatted")} />
                         </span>
                     </a>
-                    <div className="dropdown-menu max-w-[300px] p-(--sass-spacing-single) is-open:before:left-[140px] is-open:after:left-[142px] [:where(&)]:[list-style:none] [:where(&)]:ml-0 [:where(&)]:absolute [:where(&)]:[background:var(--config-color-greyLightest)] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:h-[auto] [:where(&)]:w-full [:where(&)]:z-[89] [:where(&)]:max-w-[200px] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=left]))]:-left-[9999px] [&.open]:[display:block] [:where(&>*:first-child)]:mt-0 [:where(&>*:last-child)]:mb-0" id="storeCredit-dropdown" data-dropdown-content={""} aria-hidden="true">
+                    <div className="dropdown-menu max-w-[300px] p-(--sass-spacing-single) is-open:before:left-[140px] is-open:after:left-[142px] [:where(&)]:[list-style:none] [:where(&)]:ml-0 [:where(&)]:absolute [:where(&)]:[background:var(--config-color-greyLightest)] [:where(&)]:text-[length:16px] [:where(&)]:h-[auto] [:where(&)]:w-full [:where(&)]:z-[89] [:where(&)]:max-w-[200px] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=left]))]:-left-[9999px] [&.open]:[display:block] [:where(&>*:first-child)]:mt-0 [:where(&>*:last-child)]:mb-0" id="storeCredit-dropdown" data-dropdown-content={""} aria-hidden="true">
                         {$unescaped($lang($string("common.store_credit"), {store_credit: $pointer("customer.store_credit.formatted")}))}
                     </div>
                 </li>
@@ -45,12 +45,12 @@ export default (_props: PartialProps) => {
 
                 <li className="navUser-item [display:none] small:float-left medium:[display:block]">
                     <a
-                        className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) [display:none] [&.show]:[display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) navUser-item--compare"
+                        className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-[1rem] [display:none] [&.show]:[display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) navUser-item--compare"
                         href={$pointer("urls.compare")}
                         data-compare-nav={""}
                         aria-label={$lang($string("common.compare"))}
                     >
-                        <$Lang keyName={$string("common.compare")} /> <span className="countPill countPill--positive countPill--alt ml-(--sass-spacing-eighth) inline-block size-[20px] rounded-[50%] bg-(--config-color-greyLighter) text-center text-(length:--sass-fontSize-tiny) leading-[20px] font-bold text-(--config-color-greyDarker)"></span>
+                        <$Lang keyName={$string("common.compare")} /> <span className="countPill countPill--positive countPill--alt ml-(--sass-spacing-eighth) inline-block size-[20px] rounded-[50%] bg-(--config-color-greyLighter) text-center text-[length:12px] leading-[20px] font-bold text-(--config-color-greyDarker)"></span>
                     </a>
                 </li>
                 <$If
@@ -64,7 +64,7 @@ export default (_props: PartialProps) => {
                 />
                 <li className="navUser-item [display:none] small:float-left medium:[display:block]">
                     <button
-                        className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) [display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) navUser-action--quickSearch is-open:relative is-open:before:absolute is-open:before:bottom-0 is-open:before:left-1/2 is-open:before:content-[''] is-open:before:[display:block] is-open:before:size-0 is-open:before:[border-width:10px] is-open:before:[border-style:inset_inset_solid_inset] is-open:before:[border-color:transparent_transparent_var(--color-grey-lightest)_transparent] is-open:before:[transform:translateX(-50%)] medium:[display:none]"
+                        className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-[1rem] [display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) navUser-action--quickSearch is-open:relative is-open:before:absolute is-open:before:bottom-0 is-open:before:left-1/2 is-open:before:content-[''] is-open:before:[display:block] is-open:before:size-0 is-open:before:[border-width:10px] is-open:before:[border-style:inset_inset_solid_inset] is-open:before:[border-color:transparent_transparent_var(--color-grey-lightest)_transparent] is-open:before:[transform:translateX(-50%)] medium:[display:none]"
                         type="button"
                         id="quick-search-expand"
                         data-search="quickSearch"
@@ -78,7 +78,7 @@ export default (_props: PartialProps) => {
                     test={$pointer("settings.gift_certificates_enabled")}
                     $then={() => (
                         <li className="navUser-item [display:none] small:float-left medium:[display:block]">
-                            <a className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) [display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover)" href={$pointer("urls.gift_certificate.purchase")} aria-label={$lang($string("common.gift_cert"))}>
+                            <a className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-[1rem] [display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover)" href={$pointer("urls.gift_certificate.purchase")} aria-label={$lang($string("common.gift_cert"))}>
                                 <$Lang keyName={$string("common.gift_cert")} />
                             </a>
                         </li>
@@ -90,17 +90,17 @@ export default (_props: PartialProps) => {
                         test={$pointer("customer")}
                         $then={() => (
                             <>
-                                <a className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) inline-block text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover)" href={$pointer("urls.account.index")} aria-label={$lang($string("common.account"))}>
+                                <a className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-[1rem] inline-block text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover)" href={$pointer("urls.account.index")} aria-label={$lang($string("common.account"))}>
                                     <$Lang keyName={$string("common.account")} />
                                 </a>
-                                <a className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) inline-block text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover)" href={$pointer("urls.auth.logout")} aria-label={$lang($string("common.logout"))}>
+                                <a className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-[1rem] inline-block text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover)" href={$pointer("urls.auth.logout")} aria-label={$lang($string("common.logout"))}>
                                     <$Lang keyName={$string("common.logout")} />
                                 </a>
                             </>
                         )}
                         $else={() => (
                             <>
-                                <a className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) inline-block text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover)" href={$pointer("urls.auth.login")} aria-label={$lang($string("common.login"))}>
+                                <a className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-[1rem] inline-block text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover)" href={$pointer("urls.auth.login")} aria-label={$lang($string("common.login"))}>
                                     <$Lang keyName={$string("common.login")} />
                                 </a>
                                 <$If
@@ -111,7 +111,7 @@ export default (_props: PartialProps) => {
                                                 <$Lang keyName={$string("common.or")} />
                                             </span>
                                             <a
-                                                className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) inline-block text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) [.navUser-or+&]:-mr-[0.5rem]"
+                                                className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-[1rem] inline-block text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) [.navUser-or+&]:-mr-[0.5rem]"
                                                 href={$pointer("urls.auth.create_account")}
                                                 aria-label={$lang($string("common.sign_up"))}
                                             >
@@ -126,7 +126,7 @@ export default (_props: PartialProps) => {
                 </li>
                 <li className="navUser-item navUser-item--cart [display:block] small:float-left [&.navUser-item--cart__hidden-s]:max-[551px]:[display:none]">
                     <a
-                        className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) [display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) medium:rounded-(--sass-radius-card) medium:bg-(--config-button--primary-backgroundColorHover) medium:text-(--config-color-white)"
+                        className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-[1rem] [display:block] text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) medium:rounded-(--sass-radius-card) medium:bg-(--config-button--primary-backgroundColorHover) medium:text-(--config-color-white)"
                         data-cart-preview={""}
                         data-dropdown="cart-preview-dropdown"
                         data-options="align:right"
@@ -137,13 +137,13 @@ export default (_props: PartialProps) => {
                         <span className="navUser-item-cartLabel [display:none] small:inline">
                             <$Lang keyName={$string("common.cart")} />
                         </span>
-                        <span className="countPill cart-quantity medium:bg-[#FBBE24] medium:text-(--config-color-greyDarkest) ml-(--sass-spacing-eighth) [display:none] size-[20px] rounded-[50%] bg-(--config-navUser-indicator-backgroundColor) text-center text-(length:--sass-fontSize-tiny) leading-[20px] font-bold text-(--config-color-white) [&.countPill--positive]:inline-block"></span>
+                        <span className="countPill cart-quantity medium:bg-[#FBBE24] medium:text-(--config-color-greyDarkest) ml-(--sass-spacing-eighth) [display:none] size-[20px] rounded-[50%] bg-(--config-navUser-indicator-backgroundColor) text-center text-[length:12px] leading-[20px] font-bold text-(--config-color-white) [&.countPill--positive]:inline-block"></span>
                     </a>
 
-                    <div className="dropdown-menu [&:not([style*=max-width])]:max-w-[320px] is-open:top-auto is-open:right-[5px] is-open:left-auto medium:is-open:right-0 is-open:before:left-auto is-open:before:right-[calc(var(--sass-spacing-half)-5px)] medium:is-open:before:right-(--sass-spacing-half) is-open:after:left-auto is-open:after:right-[calc(var(--sass-spacing-half)-3px)] medium:is-open:after:right-[calc(var(--sass-spacing-half)+2px)] [:where(&)]:[list-style:none] [:where(&)]:ml-0 [:where(&)]:absolute [:where(&)]:[background:var(--config-color-greyLightest)] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:h-[auto] [:where(&)]:w-full [:where(&)]:z-[89] [:where(&)]:max-w-[200px] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=left]))]:-left-[9999px] [&.open]:[display:block] [:where(&>*:first-child)]:mt-0 [:where(&>*:last-child)]:mb-0" id="cart-preview-dropdown" data-dropdown-content={""} aria-hidden="true"></div>
+                    <div className="dropdown-menu [&:not([style*=max-width])]:max-w-[320px] is-open:top-auto is-open:right-[5px] is-open:left-auto medium:is-open:right-0 is-open:before:left-auto is-open:before:right-[calc(var(--sass-spacing-half)-5px)] medium:is-open:before:right-(--sass-spacing-half) is-open:after:left-auto is-open:after:right-[calc(var(--sass-spacing-half)-3px)] medium:is-open:after:right-[calc(var(--sass-spacing-half)+2px)] [:where(&)]:[list-style:none] [:where(&)]:ml-0 [:where(&)]:absolute [:where(&)]:[background:var(--config-color-greyLightest)] [:where(&)]:text-[length:16px] [:where(&)]:h-[auto] [:where(&)]:w-full [:where(&)]:z-[89] [:where(&)]:max-w-[200px] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=left]))]:-left-[9999px] [&.open]:[display:block] [:where(&>*:first-child)]:mt-0 [:where(&>*:last-child)]:mb-0" id="cart-preview-dropdown" data-dropdown-content={""} aria-hidden="true"></div>
                 </li>
             </ul>
-            <div className="dropdown dropdown--quickSearch absolute -left-[9999px] [display:none] bg-(--config-dropdown--quickSearch-backgroundColor) py-(--sass-spacing-single) outline-none small:p-(--sass-spacing-double) is-open:left-0 is-open:right-0 is-open:z-(--sass-zIndex-high) is-open:w-full is-open:[display:block] medium:static medium:col-start-2 medium:row-start-1 medium:[display:block] medium:w-full medium:bg-transparent medium:p-0 medium:[&_.container]:px-0 medium:[&_.form]:max-w-none [&_.form]:mx-auto [&_.form]:max-w-[30rem] [&_.form]:mb-0 [&_.form-field]:mb-0 [&_.form-input]:h-[unset] [&_.form-input]:text-(length:--config-fontSize-small) medium:[&_.form-input]:rounded-r-none [&_.productGrid]:pt-(--sass-spacing-single) [&_.productGrid]:px-0 [&_.productGrid]:pb-0 small:[&_.productGrid]:pt-(--sass-spacing-double)" id="quickSearch" data-prevent-quick-search-close={""}>
+            <div className="dropdown dropdown--quickSearch absolute -left-[9999px] [display:none] bg-(--config-dropdown--quickSearch-backgroundColor) py-(--sass-spacing-single) outline-none small:p-(--sass-spacing-double) is-open:left-0 is-open:right-0 is-open:z-[50] is-open:w-full is-open:[display:block] medium:static medium:col-start-2 medium:row-start-1 medium:[display:block] medium:w-full medium:bg-transparent medium:p-0 medium:[&_.container]:px-0 medium:[&_.form]:max-w-none [&_.form]:mx-auto [&_.form]:max-w-[30rem] [&_.form]:mb-0 [&_.form-field]:mb-0 [&_.form-input]:h-[unset] [&_.form-input]:text-(length:--config-fontSize-small) medium:[&_.form-input]:rounded-r-none [&_.productGrid]:pt-(--sass-spacing-single) [&_.productGrid]:px-0 [&_.productGrid]:pb-0 small:[&_.productGrid]:pt-(--sass-spacing-double)" id="quickSearch" data-prevent-quick-search-close={""}>
                 <QuickSearch name={$string("nav-quick-search")} />
             </div>
         </nav>

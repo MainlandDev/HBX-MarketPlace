@@ -5,7 +5,7 @@ import {Button, FormField, FormInput, FormLabel} from "../../../../server/formPa
 
 export default (_props: PartialProps) => (
     <form className="form [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.search")}>
-        <fieldset className="form-fieldset [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+        <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
             <FormField>
                 <FormLabel className="absolute h-px w-px overflow-hidden [border:0] p-0 [clip:rect(1px,1px,1px,1px)] [&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="search_query_adv">
                     <$Lang keyName={$string("search.results.form_label")} />

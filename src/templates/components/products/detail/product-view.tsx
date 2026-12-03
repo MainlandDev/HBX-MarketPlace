@@ -22,7 +22,7 @@ export default (_props: PartialProps) => {
             <ProductsDetailRuntimeConfig />
 
             <div
-                className="productView flex w-auto max-w-none flex-col justify-start mx-0 pt-(--sass-spacing-base) pb-(--sass-spacing-base) bg-(--config-color-white) text-(--config-color-textBase) rounded-[12px] shadow-[0_3px_5px_#DDDDDD] medium:flow-root [[class~=modal]_&]:py-0"
+                className="productView flex w-auto max-w-none flex-col justify-start mx-0 pt-[1rem] pb-[1rem] bg-(--config-color-white) text-(--config-color-textBase) rounded-[12px] shadow-[0_3px_5px_#DDDDDD] medium:flow-root [[class~=modal]_&]:py-0"
                 data-event-type="product"
                 data-entity-id={product.id}
                 data-name={product.title}
@@ -42,7 +42,7 @@ export default (_props: PartialProps) => {
 
                 <ProductsDetailGallery />
 
-                <section className="productView-details product-data float-left w-full px-(--sass-spacing-base) pb-(--sass-spacing-single-third) order-[-1] medium:clear-right medium:float-right medium:w-6/12 [[class~=productView--quickView]_&]:relative">
+                <section className="productView-details product-data float-left w-full px-[1rem] pb-(--sass-spacing-single-third) order-[-1] medium:clear-right medium:float-right medium:w-6/12 [[class~=productView--quickView]_&]:relative">
                     <div className="productView-product flex flex-col medium:border-b medium:border-(--config-container-border-global-color-base) medium:pb-[calc(var(--sass-spacing-single)+var(--sass-spacing-third))] [&>:last-child]:mb-0">
                         <ProductsDetailSummary />
                         <ProductsDetailInfoList />
@@ -51,7 +51,7 @@ export default (_props: PartialProps) => {
 
                 <ProductsDetailPurchaseForm />
 
-                <article className="productView-description relative z-[1] float-left w-full px-(--sass-spacing-base)">
+                <article className="productView-description relative z-[1] float-left w-full px-[1rem]">
                     <$If
                         test={theme.show_product_details_tabs}
                         $then={() => <ProductsDescriptionTabs />}

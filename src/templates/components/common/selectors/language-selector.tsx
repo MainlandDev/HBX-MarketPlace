@@ -13,7 +13,7 @@ export default (_props: PartialProps) => (
     <ul className="navUser-section float-left flow-root [.navUser-section+&]:ml-(--sass-spacing-single) medium:relative">
         <li className="navUser-item [display:none] small:float-left medium:[display:block]">
             <a
-                className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-(--sass-spacing-base) [display:inline-flex] items-center flex-nowrap whitespace-nowrap text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) navUser-action--languageSelector has-dropdown"
+                className="navUser-action font-bold uppercase no-underline px-(--sass-spacing-half) py-[1rem] [display:inline-flex] items-center flex-nowrap whitespace-nowrap text-(--config-navUser-color) hover:text-(--config-navUser-color-hover) is-open:text-(--config-navUser-color-hover) navUser-action--languageSelector has-dropdown"
                 href="#"
                 data-locale-code={$pointer("language_selector.active_language_code")}
                 data-dropdown="languageSelection"
@@ -30,11 +30,11 @@ export default (_props: PartialProps) => (
                     </svg>
                 </Icon>
             </a>
-            <ul className="dropdown-menu is-open:before:left-auto is-open:before:right-(--sass-spacing-half) is-open:after:left-auto is-open:after:right-[calc(var(--sass-spacing-half)+2px)] [&_[data-locale-code]]:capitalize [:where(&)]:[list-style:none] [:where(&)]:ml-0 [:where(&)]:absolute [:where(&)]:[background:var(--config-color-greyLightest)] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:h-[auto] [:where(&)]:w-full [:where(&)]:z-[89] [:where(&)]:max-w-[200px] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=left]))]:-left-[9999px] [&.open]:[display:block] [:where(&>*:first-child)]:mt-0 [:where(&>*:last-child)]:mb-0" id="languageSelection" data-dropdown-content={""} aria-hidden="true" tabIndex={-1}>
+            <ul className="dropdown-menu is-open:before:left-auto is-open:before:right-(--sass-spacing-half) is-open:after:left-auto is-open:after:right-[calc(var(--sass-spacing-half)+2px)] [&_[data-locale-code]]:capitalize [:where(&)]:[list-style:none] [:where(&)]:ml-0 [:where(&)]:absolute [:where(&)]:[background:var(--config-color-greyLightest)] [:where(&)]:text-[length:16px] [:where(&)]:h-[auto] [:where(&)]:w-full [:where(&)]:z-[89] [:where(&)]:max-w-[200px] [:where(&:not([style*=display]))]:[display:none] [:where(&:not([style*=left]))]:-left-[9999px] [&.open]:[display:block] [:where(&>*:first-child)]:mt-0 [:where(&>*:last-child)]:mb-0" id="languageSelection" data-dropdown-content={""} aria-hidden="true" tabIndex={-1}>
                 <$Each
                     list={$pointer<Language[]>("language_selector.languages")}
                     $then={(language) => (
-                        <li className="dropdown-menu-item text-left [&:first-child>a]:pt-(--sass-spacing-half) [&:last-child>a]:pb-(--sass-spacing-base) [&>a]:m-0 [&>a]:px-[calc(var(--sass-spacing-half)+var(--sass-spacing-quarter))] [&>a]:py-(--sass-spacing-sixth) [&>a]:no-underline [:where(&)]:cursor-pointer [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:leading-(--sass-lineHeight-base) [:where(&)]:m-0 [:where(&)]:px-[calc(var(--sass-spacing-quarter)*2)] [:where(&)]:py-(--sass-spacing-quarter) [:where(&_a)]:[display:block] [:where(&_a)]:p-(--sass-spacing-quarter) [:where(&_a)]:m-[calc(var(--sass-spacing-quarter)*-1)]">
+                        <li className="dropdown-menu-item text-left [&:first-child>a]:pt-(--sass-spacing-half) [&:last-child>a]:pb-[1rem] [&>a]:m-0 [&>a]:px-[calc(var(--sass-spacing-half)+var(--sass-spacing-quarter))] [&>a]:py-(--sass-spacing-sixth) [&>a]:no-underline [:where(&)]:cursor-pointer [:where(&)]:text-[length:16px] [:where(&)]:leading-[1.5] [:where(&)]:m-0 [:where(&)]:px-[calc(var(--sass-spacing-quarter)*2)] [:where(&)]:py-(--sass-spacing-quarter) [:where(&_a)]:[display:block] [:where(&_a)]:p-(--sass-spacing-quarter) [:where(&_a)]:m-[calc(var(--sass-spacing-quarter)*-1)]">
                             <a
                                 href={language.switch_url}
                                 data-locale-code={language.code}

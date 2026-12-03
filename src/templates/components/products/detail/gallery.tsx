@@ -13,7 +13,7 @@ export default (_props: PartialProps) => {
     const zoomSizes = {"1x": $pointer<SrcsetSize>("theme_settings.zoom_size")};
     return (
         <>
-            <section className="productView-images float-left mb-(--sass-spacing-double) w-full px-(--sass-spacing-base) medium:w-6/12" data-image-gallery={""}>
+            <section className="productView-images float-left mb-(--sass-spacing-double) w-full px-[1rem] medium:w-6/12" data-image-gallery={""}>
                 {/*
         Note that these image sizes are coupled to image sizes used in /assets/js/theme/common/product-details.js
         for variant/rule image replacement

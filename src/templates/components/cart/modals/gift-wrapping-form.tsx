@@ -37,7 +37,7 @@ export default (_props: PartialProps) => (
             <form className="form giftWrapping-form last:mb-0 [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.cart")} method="post">
                 <input type="hidden" name="action" value="save_giftwrapping" />
                 <input type="hidden" name="item_id" value={$pointer("item_id")} />
-                <fieldset className="form-fieldset [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                     <FormField dangerouslyInlineAttributes={{attributes: `${$If({test: $pointer("quantity"), operator: $string("==="), rvalue: $number(1), $then: () => $raw('style="display:none"')})}`}}>
                         <FormCheck kind="radio" className="[&+.form-label]:before:top-[0.21429rem] [&+.form-label]:after:top-[0.28571rem] [&+.form-label:last-child]:-mb-[0.28571rem] [&+.form-label:last-child]:[display:block]"
                             type="radio"

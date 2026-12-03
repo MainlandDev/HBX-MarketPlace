@@ -47,7 +47,7 @@ interface OrderItem {
 
 export default (_props: PartialProps) => (
     <>
-        <h3 className="account-heading m-0 border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+        <h3 className="account-heading m-0 border-b border-(--config-container-border-global-color-base) pb-[1rem]">
             <$Lang keyName={$string("account.orders.details.order_contents")} />
         </h3>
 

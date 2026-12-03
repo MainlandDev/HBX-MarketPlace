@@ -17,26 +17,26 @@
      */
     /* stays: merchant page content (/contact-support/, account banner) has bare `<a class="button">` that cannot take utilities; the radius cannot be an important utility because the store's `:not(#pseudoID)` radius must keep winning */
     .button {
-        @apply relative cursor-pointer appearance-none no-underline transition-all duration-150 ease-[ease] leading-[16px] m-0 mb-(--sass-spacing-base)
-            rounded-(--sass-global-radius) border-(length:--sass-button-border-width) border-(color:--config-button--default-borderColor)
-            bg-(--sass-buttonStyle-default-backgroundColor) text-(color:--config-button--default-color) text-(length:--sass-fontSize-base)
-            font-(family-name:--sass-fontFamily-headings) font-bold align-(--sass-button-vAlign)
-            py-(--sass-buttonSize-default-verticalPadding) px-(--sass-buttonSize-default-horizontalPadding);
+        @apply relative cursor-pointer appearance-none no-underline transition-all duration-150 ease-[ease] leading-[16px] m-0 mb-[1rem]
+            rounded-[4px] border-[length:1px] border-(color:--config-button--default-borderColor)
+            bg-[transparent] text-(color:--config-button--default-color) text-[length:16px]
+            font-(family-name:--sass-fontFamily-headings) font-bold align-[middle]
+            py-[16px] px-(--sass-buttonSize-default-horizontalPadding);
         /* no utility takes a variable for these */
-        border-style: var(--sass-button-border-style);
-        display: var(--sass-button-display);
-        text-align: var(--sass-button-font-align);
+        border-style: solid;
+        display: inline-block;
+        text-align: center;
     }
 
     .button:hover,
     .button:focus,
     .button.is-active,
     .button.active {
-        @apply bg-(--sass-buttonStyle-default-backgroundColorHover) border-(color:--config-button--default-borderColorHover) text-(color:--config-button--default-colorHover);
+        @apply bg-[transparent] border-(color:--config-button--default-borderColorHover) text-(color:--config-button--default-colorHover);
     }
 
     .button:active {
-        @apply bg-(--sass-buttonStyle-default-backgroundColorActive) border-(color:--config-button--default-borderColorActive) text-(color:--config-button--default-colorActive);
+        @apply bg-[transparent] border-(color:--config-button--default-borderColorActive) text-(color:--config-button--default-colorActive);
     }
 
     .button--primary {
@@ -67,7 +67,7 @@
     }
 
     .button--icon {
-        @apply text-(length:--sass-fontSize-base) py-(--sass-spacing-half) px-(--sass-spacing-half);
+        @apply text-[length:16px] py-(--sass-spacing-half) px-(--sass-spacing-half);
     }
 
     .button + .button {
@@ -76,7 +76,7 @@
 
     /* stays: the store injects a non-important `:not(#pseudoID)` radius on the search and newsletter inputs that an important utility would beat; error pages carry none, so this shows there */
     .form-input {
-        @apply rounded-(--sass-input-border-radius);
+        @apply rounded-[4px];
     }
 
     /* stays: the store sets its own padding on the footer newsletter fieldset (non-important, must keep winning); error pages do not carry it */
@@ -86,7 +86,7 @@
 
     /* Tabs. Stays: the merchant inline-tabs widget on the home page is injected markup, and the store styles it as well; as body-variant utilities it measured 188px wide, not 147px (round 5, reverted) */
     .tabs {
-        @apply m-(--sass-tabs-margin);
+        @apply m-[0];
         /* no utility takes a variable for this */
         border-bottom: var(--sass-tabs-bottom-border);
     }
@@ -103,12 +103,12 @@
     .tab {
         @apply relative list-none m-[0] p-[0];
         border-bottom: var(--config-body-bg);
-        display: var(--sass-tab-display);
+        display: block;
     }
 
     .tab-title {
         @apply text-(color:--config-color-textSecondary) text-(length:--config-fontSize-smaller) py-(--sass-spacing-half) px-[calc(var(--sass-spacing-half)*2)];
-        display: var(--sass-tab-navigation-display);
+        display: block;
     }
 
     .tab-title:hover {
@@ -191,7 +191,7 @@
 
     /* stays: the merchant injects a div.container on the account page (a bare class that cannot take utilities); as utilities it measured 1284px wide, not 663px (round 5, reverted); the theme's own columns use the Container helper (componentParts.tsx) */
     .container {
-        @apply relative mx-auto w-(--sass-layout-widthFixed) max-w-[calc(var(--sass-layout-widthMax)+var(--sass-spacing-single)*4)] py-0 px-(--sass-spacing-single) large:px-[calc(var(--sass-spacing-single)*4)];
+        @apply relative mx-auto w-[100%] max-w-[calc(var(--sass-layout-widthMax)+var(--sass-spacing-single)*4)] py-0 px-(--sass-spacing-single) large:px-[calc(var(--sass-spacing-single)*4)];
     }
 
     /* stays: brand image box. Its position and ::after ratio spacer are utilities in pages/brand.tsx; the width cap stays here because the store injects a non-important

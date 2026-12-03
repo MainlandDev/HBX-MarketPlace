@@ -34,7 +34,7 @@ export default (_props: PartialProps) => {
                             }}
                         />{" "}
                         <label className="form-option mr-(--sass-spacing-third) mb-(--sass-spacing-third) cursor-pointer border border-(--config-input-border-color) p-px text-[0px] text-(--config-form-label-font-color) [display:inline-block] [transition:all_0.15s_ease] hover:border-(--config-input-border-color-active) [[class~=form-radio]:checked+&]:border-(--config-checkRadio-color) [[class~=form-radio]:checked+&]:[box-shadow:0_0_0_1px_var(--config-checkRadio-color)] [[data-product-attribute]_&]:relative [[data-product-attribute]_&]:overflow-hidden [&.unavailable]:bg-[#ddd] [&.unavailable]:opacity-[0.3] [&.unavailable]:before:absolute [&.unavailable]:before:top-[11px] [&.unavailable]:before:-left-[5px] [&.unavailable]:before:h-[2px] [&.unavailable]:before:w-[141%] [&.unavailable]:before:bg-[#000] [&.unavailable]:before:[transform:rotate(-45deg)] [&.unavailable]:before:content-['']" htmlFor={`attribute_rectangle__${id}_none`}>
-                            <span className="form-option-variant min-w-[2.71429rem] text-center text-(length:--sass-fontSize-base) [pointer-events:none] [display:inline-block]">
+                            <span className="form-option-variant min-w-[2.71429rem] text-center text-[length:16px] [pointer-events:none] [display:inline-block]">
                                 <$Lang keyName={$string("products.none")} />
                             </span>
                         </label>{" "}
@@ -54,7 +54,7 @@ export default (_props: PartialProps) => {
                             }}
                         />{" "}
                         <label className="form-option mr-(--sass-spacing-third) mb-(--sass-spacing-third) cursor-pointer border border-(--config-input-border-color) p-px text-[0px] text-(--config-form-label-font-color) [display:inline-block] [transition:all_0.15s_ease] hover:border-(--config-input-border-color-active) [[class~=form-radio]:checked+&]:border-(--config-checkRadio-color) [[class~=form-radio]:checked+&]:[box-shadow:0_0_0_1px_var(--config-checkRadio-color)] [[data-product-attribute]_&]:relative [[data-product-attribute]_&]:overflow-hidden [&.unavailable]:bg-[#ddd] [&.unavailable]:opacity-[0.3] [&.unavailable]:before:absolute [&.unavailable]:before:top-[11px] [&.unavailable]:before:-left-[5px] [&.unavailable]:before:h-[2px] [&.unavailable]:before:w-[141%] [&.unavailable]:before:bg-[#000] [&.unavailable]:before:[transform:rotate(-45deg)] [&.unavailable]:before:content-['']" htmlFor={`attribute_rectangle__${id}_${item.id}`} data-product-attribute-value={item.id}>
-                            <span className="form-option-variant min-w-[2.71429rem] text-center text-(length:--sass-fontSize-base) [pointer-events:none] [display:inline-block]">{item.label}</span>
+                            <span className="form-option-variant min-w-[2.71429rem] text-center text-[length:16px] [pointer-events:none] [display:inline-block]">{item.label}</span>
                         </label>{" "}
                     </div>
                 )}

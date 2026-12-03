@@ -28,7 +28,7 @@ export default (_props: PartialProps) => {
                             </dt>
                         )}
                     />
-                    <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)">
+                    <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-[1rem]">
                         <a
                             href={`${product.url}#bulk_pricing`}
                             dangerouslyInlineAttributes={{

@@ -19,7 +19,7 @@ export default () => (
                     <main className="account account--fixed mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-2/3 account--addReturn rounded-(--sass-radius-card) border-[0.8px] border-solid border-[#DDDDDD] bg-(--config-color-white) p-[12px] text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD]">
                         <div className="account-body -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
                             <section className="account-content float-left w-full px-(--sass-spacing-gutter-half)">
-                                <h3 className="account-heading m-0 border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+                                <h3 className="account-heading m-0 border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                     <$Lang keyName={$string("account.returns.from_order")} id={$pointer("forms.return.order_id")} />
                                 </h3>
 
@@ -33,9 +33,9 @@ export default () => (
                                             data-account-return-form-error={$lang($string("account.returns.error_no_qty"))}
                                             data-account-return-form={""}
                                         >
-                                            <fieldset className="form-fieldset [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                                            <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                                 <input type="hidden" name="order_id" value={$pointer("forms.return.order_id")} />
-                                                <table className="table table--line [:where(&)]:w-(--sass-table-width) [:where(&)]:mb-(--sass-table-margin-bottom) [:where(&)]:[table-layout:var(--sass-table-layout)] [:where(&_tr_th,&_tr_td)]:py-(--sass-spacing-half) [:where(&_tr_th,&_tr_td)]:px-(--sass-spacing-single) [:where(&_tr_th,&_tr_td)]:[text-align:left] [:where(&_thead_tr_th,&_thead_tr_td)]:text-(length:--sass-fontSize-base) [:where(&_thead_tr_th)]:font-bold [:where(&_tr_th,&_tr_td)]:[display:var(--sass-table-display)] [:where(&_th.table-header--numericData,&_td.table-cell--numericData)]:[text-align:var(--sass-table-numericData-textAlign)] mt-[2rem] border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) [display:block] mb-(--sass-spacing-double) small:[display:table] small:mb-[calc(var(--sass-spacing-double)*2)]">
+                                                <table className="table table--line [:where(&)]:w-[100%] [:where(&)]:mb-(--sass-table-margin-bottom) [:where(&)]:[table-layout:auto] [:where(&_tr_th,&_tr_td)]:py-(--sass-spacing-half) [:where(&_tr_th,&_tr_td)]:px-(--sass-spacing-single) [:where(&_tr_th,&_tr_td)]:[text-align:left] [:where(&_thead_tr_th,&_thead_tr_td)]:text-[length:16px] [:where(&_thead_tr_th)]:font-bold [:where(&_tr_th,&_tr_td)]:[display:table-cell] [:where(&_th.table-header--numericData,&_td.table-cell--numericData)]:[text-align:right] mt-[2rem] border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) [display:block] mb-(--sass-spacing-double) small:[display:table] small:mb-[calc(var(--sass-spacing-double)*2)]">
                                                     <thead className="table-thead border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) bg-(--config-body-bg) [display:none] small:[display:table-header-group]">
                                                         <tr className="py-(--sass-spacing-single) small:p-0 [display:block] small:[display:table-row]">
                                                             <th className="return-itemName w-[60%] p-0 text-(length:--config-fontSize-smaller) font-bold [display:block] small:[display:table-cell] small:py-(--sass-spacing-half) small:font-normal">
@@ -99,8 +99,8 @@ export default () => (
                                                     </tbody>
                                                 </table>
                                             </fieldset>
-                                            <div className="account--addReturn-row -mx-(--sass-spacing-base) flow-root w-auto max-w-none">
-                                                <fieldset className="form-fieldset account--addReturn-column float-left w-full px-(--sass-spacing-base) small:w-1/2 [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                                            <div className="account--addReturn-row -mx-[1rem] flow-root w-auto max-w-none">
+                                                <fieldset className="form-fieldset account--addReturn-column float-left w-full px-[1rem] small:w-1/2 [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                                     <FormField>
                                                         <FormLabel htmlFor="return_reason" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)">
                                                             <$Lang keyName={$string("account.orders.return.reason")} />{" "}
@@ -131,7 +131,7 @@ export default () => (
                                                         </FormSelect>
                                                     </FormField>
                                                 </fieldset>
-                                                <fieldset className="form-fieldset account--addReturn-column float-left w-full px-(--sass-spacing-base) small:w-1/2 [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                                                <fieldset className="form-fieldset account--addReturn-column float-left w-full px-[1rem] small:w-1/2 [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                                     <FormField>
                                                         <FormLabel htmlFor="return_comments" className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)">
                                                             <$Lang keyName={$string("account.orders.return.comments")} />

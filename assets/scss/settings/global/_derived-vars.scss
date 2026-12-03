@@ -15,7 +15,7 @@
 // Calculated from the --sass-spacing-* scale (and single values with no setting behind them), called as p-(--sass-spacing-single-third), rounded-(--sass-radius-card).
 :root {
     --sass-spacing-single-third: calc(var(--sass-spacing-single) + var(--sass-spacing-third));
-    --sass-spacing-base-sixth: calc(var(--sass-spacing-base) + var(--sass-spacing-sixth));
+    --sass-spacing-base-sixth: calc(1rem + var(--sass-spacing-sixth));
     --sass-spacing-double-third: calc(var(--sass-spacing-double) + var(--sass-spacing-third));
     --sass-spacing-single-double: calc(var(--sass-spacing-single) + var(--sass-spacing-double));
     // half of the Foundation grid gutter (the gutter is spacing("single")): grid-column padding and nested grid-row margin
