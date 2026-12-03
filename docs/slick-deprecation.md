@@ -28,7 +28,7 @@ Spec: `docs/superpowers/specs/2026-12-03-slick-deprecation-design.md`.
 ## Left in place on purpose
 
 - `slick-carousel` in `package.json`, and its aliases in `vite.config.ts` and `jest.config.cjs`: remove after the conversion.
-- `CAROUSEL_TOOLTIP_CLASS` (`runtime-classes.js`), `--sass-derived-slick-arrow-*` (`_derived-vars.scss`), `carousel-*` colour settings (`config.json`, `_css-vars.scss`), aria strings in `base.tsx`, `carousel-play-pause-button.tsx`, `carousel-content*.tsx`.
+- `CAROUSEL_TOOLTIP_CLASS` (`runtime-classes.js`), `carousel-*` colour settings (`config.json`, `_css-vars.scss`), aria strings in `base.tsx`, `carousel-play-pause-button.tsx`, `carousel-content*.tsx`.
 - `templates/**/*.html` are hand-written Cornerstone references; they still carry `data-slick`.
 
 ## Patch checklist for the replacement
@@ -38,3 +38,7 @@ Spec: `docs/superpowers/specs/2026-12-03-slick-deprecation-design.md`.
 - [ ] Products carousel: responsive slide counts; announcement element when more than 1 product.
 - [ ] Quick view modal: initialise after the modal opens.
 - [ ] Re-enable the commented JS and spec, or delete once superseded; remove the `slick-carousel` dep, aliases, `SLICK_HOST` and `.slick-*` classes.
+
+## Removed SCSS
+
+`--sass-derived-slick-arrow-next` and `--sass-derived-slick-arrow-prev` (`assets/scss/settings/global/_derived-vars.scss`) are deleted. `SLICK_HOST` still references them through `var()` in its arrow `mask-image` rules, which now resolve to nothing. The arrow icons were 24x42 black chevrons: next `M1.45679 1.00746147l21 20.02482143L1.50885 41.0074615`, prev `M22.4572074 1.00746147l-21 20.02482143 20.9479397 19.9751786` (stroke 2, round caps and joins, no fill).
