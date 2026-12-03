@@ -83,7 +83,7 @@ export default (_props: PartialProps) => (
                                                                                         />
                                                                                     )}
                                                                                 />{" "}
-                                                                                <span className="methodHeader-brand text-(length:--config-fontSize-smallest) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
+                                                                                <span className="methodHeader-brand text-(length:--config-fontSize-h6) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
                                                                                     <$Lang keyName={$concat($string("account.payment_methods.card_types."), inst.brand)} />{" "}
                                                                                     <$Lang keyName={$string("account.payment_methods.card_ending_in")} last_four={inst.last_4} />
                                                                                 </span>
@@ -97,7 +97,7 @@ export default (_props: PartialProps) => (
                                                                                     alt={$lang($string("account.payment_methods.card_types.credit_card"))}
                                                                                     title={$lang($string("account.payment_methods.card_types.credit_card"))}
                                                                                 />{" "}
-                                                                                <span className="methodHeader-brand text-(length:--config-fontSize-smallest) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
+                                                                                <span className="methodHeader-brand text-(length:--config-fontSize-h6) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
                                                                                     <$Lang keyName={$string("account.payment_methods.card_types.credit_card")} />{" "}
                                                                                     <$Lang keyName={$string("account.payment_methods.card_ending_in")} last_four={inst.last_4} />
                                                                                 </span>
@@ -128,7 +128,7 @@ export default (_props: PartialProps) => (
                                                                                     alt={$lang($string("account.payment_methods.ach"))}
                                                                                     title={$lang($string("account.payment_methods.ach"))}
                                                                                 />{" "}
-                                                                                <span className="methodHeader-brand text-(length:--config-fontSize-smallest) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
+                                                                                <span className="methodHeader-brand text-(length:--config-fontSize-h6) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
                                                                                     <$Lang keyName={$string("account.payment_methods.bank_account")} />{" "}
                                                                                     <$Lang
                                                                                         keyName={$string("account.payment_methods.card_ending_in")}
@@ -150,7 +150,7 @@ export default (_props: PartialProps) => (
                                                                                             alt={$lang($string("account.payment_methods.ach"))}
                                                                                             title={$lang($string("account.payment_methods.ach"))}
                                                                                         />{" "}
-                                                                                        <span className="methodHeader-brand text-(length:--config-fontSize-smallest) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
+                                                                                        <span className="methodHeader-brand text-(length:--config-fontSize-h6) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
                                                                                             <$Lang keyName={$string("account.payment_methods.bank_account")} />{" "}
                                                                                             <$Lang
                                                                                                 keyName={$string("account.payment_methods.card_ending_in")}
@@ -172,7 +172,7 @@ export default (_props: PartialProps) => (
                                                                                             alt={$lang($string("account.payment_methods.sepa_direct_debit"))}
                                                                                             title={$lang($string("account.payment_methods.sepa_direct_debit"))}
                                                                                         />{" "}
-                                                                                        <span className="methodHeader-brand text-(length:--config-fontSize-smallest) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
+                                                                                        <span className="methodHeader-brand text-(length:--config-fontSize-h6) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
                                                                                             <$Lang keyName={$string("account.payment_methods.bank_account")} />{" "}
                                                                                             {inst.masked_account_number}
                                                                                         </span>
@@ -188,7 +188,7 @@ export default (_props: PartialProps) => (
                                                                                     alt={$lang($string("account.payment_methods.card_types.credit_card"))}
                                                                                     title={$lang($string("account.payment_methods.card_types.credit_card"))}
                                                                                 />{" "}
-                                                                                <span className="methodHeader-brand text-(length:--config-fontSize-smallest) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
+                                                                                <span className="methodHeader-brand text-(length:--config-fontSize-h6) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">
                                                                                     <$Lang keyName={$string("account.payment_methods.payment_method")} />
                                                                                 </span>
                                                                             </>
@@ -212,7 +212,7 @@ export default (_props: PartialProps) => (
                                                                         alt={$lang($string("account.payment_methods.paypal"))}
                                                                         title={$lang($string("account.payment_methods.paypal"))}
                                                                     />{" "}
-                                                                    <span className="methodHeader-brand text-(length:--config-fontSize-smallest) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">{inst.email}</span>
+                                                                    <span className="methodHeader-brand text-(length:--config-fontSize-h6) font-semibold text-(--config-color-greyDark) large:text-[length:16px]">{inst.email}</span>
                                                                     {/* If paypal ENDS */}
                                                                 </>
                                                             )}
@@ -221,7 +221,7 @@ export default (_props: PartialProps) => (
                                                             <$If
                                                                 test={inst.expiry_year}
                                                                 $then={() => (
-                                                                    <span className="methodHeader-expiry text-(length:--config-fontSize-smaller) capitalize">
+                                                                    <span className="methodHeader-expiry text-(length:--config-fontSize-h5) capitalize">
                                                                         <$Lang
                                                                             keyName={$string("account.payment_methods.card_expiry")}
                                                                             month={inst.expiry_month}
@@ -250,7 +250,7 @@ export default (_props: PartialProps) => (
                                                                 <span className="methodDetails-label flex-1 font-semibold">
                                                                     <$Lang keyName={$string("account.payment_methods.billing_address")} />:
                                                                 </span>{" "}
-                                                                <span className="methodDetails-description flex-2 text-(length:--config-fontSize-smallest)">
+                                                                <span className="methodDetails-description flex-2 text-(length:--config-fontSize-h6)">
                                                                     <span>{inst.billing_address.address1}, </span>
                                                                     <$If
                                                                         test={inst.billing_address.address2}

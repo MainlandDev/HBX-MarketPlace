@@ -23,7 +23,7 @@ export default (_props: PartialProps) => {
                     <$If
                         test={$pointer("product")}
                         $then={() => (
-                            <dt className="productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
+                            <dt className="productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-h6) small:font-normal">
                                 <$Lang keyName={$string("products.bulk_pricing.title")} />
                             </dt>
                         )}
@@ -43,7 +43,7 @@ export default (_props: PartialProps) => {
                     </dd>
                     <Modal id={`modal-bulk-pricing${$If({test: id, $then: () => `-${id}`})}`} className="modal--small left-1/2 top-1/2 m-0 max-h-[90%] min-h-[240px] max-w-[95%] overflow-hidden p-0 outline-none [transform:translate(-50%,-50%)] [&_.form-field]:relative" data-reveal={""}>
                         <ModalHeader className="pl-[2.25rem] pr-[calc(32px+0.75rem)]">
-                            <ModalTitle className="text-center text-(length:--config-fontSize-large) medium:text-(length:--config-fontSize-larger)">
+                            <ModalTitle className="text-center text-(length:--config-fontSize-h3) medium:text-(length:--config-fontSize-h2)">
                                 <$Lang keyName={$string("products.bulk_pricing.modal_title")} />
                             </ModalTitle>
                             <ModalModalCloseBtn />

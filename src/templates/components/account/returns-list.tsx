@@ -39,7 +39,7 @@ export default (_props: PartialProps) => (
                             <div className="account-product-figure relative float-left m-0 mr-(--sass-spacing-single-third) flex w-[70px] flex-col items-center [&>img]:block after:block after:h-0 after:w-full after:pb-[100%] after:content-['']">
                                 <ResponsiveImg image={ret.product.image} fallback_size={$pointer("../theme_settings.productthumb_size")} lazyload={$pointer("../theme_settings.lazyload_mode")} />
                             </div>
-                            <div className="account-product-body relative overflow-hidden pb-(--sass-spacing-double-third) small:pb-0 [&_.definitionList]:mb-0 [&_.definitionList]:text-(length:--config-fontSize-smaller)">
+                            <div className="account-product-body relative overflow-hidden pb-(--sass-spacing-double-third) small:pb-0 [&_.definitionList]:mb-0 [&_.definitionList]:text-(length:--config-fontSize-h5)">
                                 <div className="account-orderStatus absolute bottom-0 left-0 small:float-right small:text-right small:[position:inherit]">
                                     <$If
                                         test={$pointer("status")}

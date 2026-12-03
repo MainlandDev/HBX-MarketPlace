@@ -149,10 +149,10 @@ export default () => {
                                                         aria-controls="advanced-search-content"
                                                         aria-expanded="false"
                                                     >
-                                                        <span className="toggleLink-text toggleLink-text--on text-(length:--config-fontSize-smallest) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
+                                                        <span className="toggleLink-text toggleLink-text--on text-(length:--config-fontSize-h6) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
                                                             <$Lang keyName={$string("forms.search.hide")} />
                                                         </span>
-                                                        <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
+                                                        <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-h6) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
                                                             <$Lang keyName={$string("forms.search.show")} />
                                                         </span>
                                                     </a>
@@ -212,7 +212,7 @@ export default () => {
                                                                     <$Each
                                                                         list={$pointer<Crumb[][]>("category_results")}
                                                                         $then={() => (
-                                                                            <li className="category-suggestion float-left w-1/3 px-(--sass-spacing-gutter-half) text-(length:--config-fontSize-smaller)">
+                                                                            <li className="category-suggestion float-left w-1/3 px-(--sass-spacing-gutter-half) text-(length:--config-fontSize-h5)">
                                                                                 <$Each
                                                                                     list={$this<Crumb[]>()}
                                                                                     $then={(crumb, loop) => (

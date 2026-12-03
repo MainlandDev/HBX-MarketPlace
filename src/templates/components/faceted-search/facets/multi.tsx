@@ -60,7 +60,7 @@ export default (_props: PartialProps) => (
                         test={$pointer("show_more_toggle")}
                         $then={() => (
                             <a href={`#facetedSearch-navList--${$dashcase($pointer("facet"))}`} role="button" className="toggleLink text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover)">
-                                <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
+                                <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-h6) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
                                     <$Lang keyName={$string("search.faceted.show-more")} />
                                 </span>
                             </a>

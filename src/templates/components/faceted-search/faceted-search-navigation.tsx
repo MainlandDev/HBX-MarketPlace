@@ -17,10 +17,10 @@ export default (_props: PartialProps) => (
                     <span className="accordion-title [:where(&)]:[line-height:24px] m-0 p-[1rem] text-[13px] font-bold text-(--config-color-textBase) [font-family:inherit] [text-decoration:none] [text-transform:uppercase] medium:p-0">{$pointer("title")}</span>{" "}
 
                     <span>
-                        <Icon tag="svg" className="accordion-indicator fill-(--config-color-greyLight) toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
+                        <Icon tag="svg" className="accordion-indicator fill-(--config-color-greyLight) toggleLink-text toggleLink-text--off text-(length:--config-fontSize-h6) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
                             <use href="#icon-add" />
                         </Icon>{" "}
-                        <Icon tag="svg" className="accordion-indicator fill-(--config-color-greyLight) toggleLink-text toggleLink-text--on text-(length:--config-fontSize-smallest) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
+                        <Icon tag="svg" className="accordion-indicator fill-(--config-color-greyLight) toggleLink-text toggleLink-text--on text-(length:--config-fontSize-h6) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
                             <use href="#icon-remove" />
                         </Icon>
                     </span>
@@ -36,10 +36,10 @@ export default (_props: PartialProps) => (
                     <span className="accordion-title [:where(&)]:[line-height:24px] m-0 p-[1rem] text-[13px] font-bold text-(--config-color-textBase) [font-family:inherit] [text-decoration:none] [text-transform:uppercase] medium:p-0">{$pointer("title")}</span>{" "}
 
                     <span>
-                        <Icon tag="svg" className="accordion-indicator fill-(--config-color-greyLight) toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
+                        <Icon tag="svg" className="accordion-indicator fill-(--config-color-greyLight) toggleLink-text toggleLink-text--off text-(length:--config-fontSize-h6) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
                             <use href="#icon-add" />
                         </Icon>{" "}
-                        <Icon tag="svg" className="accordion-indicator fill-(--config-color-greyLight) toggleLink-text toggleLink-text--on text-(length:--config-fontSize-smallest) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
+                        <Icon tag="svg" className="accordion-indicator fill-(--config-color-greyLight) toggleLink-text toggleLink-text--on text-(length:--config-fontSize-h6) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
                             <use href="#icon-remove" />
                         </Icon>
                     </span>

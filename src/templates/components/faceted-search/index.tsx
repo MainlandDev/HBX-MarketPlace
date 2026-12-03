@@ -37,7 +37,7 @@ export default (_props: PartialProps) => (
             </span>{" "}
 
             <span className="facetedSearch-toggle-indicator float-left w-5/12 p-0 text-right font-bold [display:block]">
-                <span className="toggleLink-text toggleLink-text--on text-(length:--config-fontSize-smallest) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
+                <span className="toggleLink-text toggleLink-text--on text-(length:--config-fontSize-h6) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
                     <$Lang keyName={$string("search.faceted.hide-filters")} />{" "}
 
                     <Icon aria-hidden="true">
@@ -47,7 +47,7 @@ export default (_props: PartialProps) => (
                     </Icon>
                 </span>{" "}
 
-                <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
+                <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-h6) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
                     <$Lang keyName={$string("search.faceted.show-filters")} />{" "}
 
                     <Icon aria-hidden="true">

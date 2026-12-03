@@ -12,7 +12,7 @@ interface Value {
 
 export default (_props: PartialProps) => (
     <FormField data-product-attribute="set-select">
-        <FormLabel className="form-label--alternate form-label--inlineSmall mb-[0.78571rem] text-(length:--config-fontSize-smallest) font-(family-name:--sass-fontFamily-headings) [&_small]:float-none [&_small]:mt-[0.35714rem] [&_small]:ml-[0.35714rem] [&_small]:text-(--config-color-textSecondary) [&_small]:font-normal [&_small]:normal-case [&_small]:[font-size:inherit]" htmlFor={`attribute_select_${$pointer("id")}`}>
+        <FormLabel className="form-label--alternate form-label--inlineSmall mb-[0.78571rem] text-(length:--config-fontSize-h6) font-(family-name:--sass-fontFamily-headings) [&_small]:float-none [&_small]:mt-[0.35714rem] [&_small]:ml-[0.35714rem] [&_small]:text-(--config-color-textSecondary) [&_small]:font-normal [&_small]:normal-case [&_small]:[font-size:inherit]" htmlFor={`attribute_select_${$pointer("id")}`}>
             {$pointer("display_name")}:{" "}
             <RequirenessMsg />
         </FormLabel>

@@ -16,7 +16,7 @@ export default (_props: PartialProps) => (
         <$Inject keyName={$string("reviewComment")} value={$lang($string("forms.validate.reviews.comment"))} />{" "}
         <$Inject keyName={$string("reviewEmail")} value={$lang($string("forms.validate.common.email_address"))} />
         <ModalHeader className="pl-[2.25rem] pr-[calc(32px+0.75rem)]">
-            <ModalTitle className="text-center text-(length:--config-fontSize-large) medium:text-(length:--config-fontSize-larger)">
+            <ModalTitle className="text-center text-(length:--config-fontSize-h3) medium:text-(length:--config-fontSize-h2)">
                 <$Lang keyName={$string("products.reviews.write_a_review")} />
             </ModalTitle>
             <ModalModalCloseBtn />

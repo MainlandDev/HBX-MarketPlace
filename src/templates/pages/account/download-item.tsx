@@ -33,7 +33,7 @@ export default () => (
                             </figure>
 
                             <section className="account-content account-content--fixed float-left w-full px-(--sass-spacing-gutter-half) medium:w-2/3">
-                                <p className="account-downloads-summary border-b border-(--config-container-border-global-color-base) pb-[1.5rem] text-(length:--config-fontSize-smaller)">
+                                <p className="account-downloads-summary border-b border-(--config-container-border-global-color-base) pb-[1.5rem] text-(length:--config-fontSize-h5)">
                                     <$Lang keyName={$string("account.orders.downloads.download_files_below")} />{" "}
                                     <strong>{$pointer("downloads.product_name")}</strong>
                                 </p>
@@ -47,7 +47,7 @@ export default () => (
                                                     test={item.expired}
                                                     $then={() => (
                                                         <>
-                                                            <h5 className="account-downloadsItem-title mb-[0.21429rem] text-(length:--config-fontSize-smaller) text-(--config-color-textSecondary) [text-transform:inherit]">
+                                                            <h5 className="account-downloadsItem-title mb-[0.21429rem] text-(length:--config-fontSize-h5) text-(--config-color-textSecondary) [text-transform:inherit]">
                                                                 {item.name} <span className="account-downloadsItem-accent">({item.size})</span>
                                                             </h5>
                                                             <p className="account-downloadsItem-availability text-(--config-color-textSecondary)">
@@ -57,7 +57,7 @@ export default () => (
                                                     )}
                                                     $else={() => (
                                                         <>
-                                                            <h5 className="account-downloadsItem-title mb-[0.21429rem] text-(length:--config-fontSize-smaller) text-(--config-color-textSecondary) [text-transform:inherit]">
+                                                            <h5 className="account-downloadsItem-title mb-[0.21429rem] text-(length:--config-fontSize-h5) text-(--config-color-textSecondary) [text-transform:inherit]">
                                                                 <a href={item.url}>{item.name}</a> ({item.size})
                                                             </h5>
 

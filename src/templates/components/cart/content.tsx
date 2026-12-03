@@ -111,7 +111,7 @@ export default (_props: PartialProps) => (
                         </td>
                         <td className="cart-item-block cart-item-title h-[100px] pl-[1.5rem] [display:table-cell] small:mb-[1.5rem] small:h-auto small:overflow-hidden small:[display:block] medium:p-[1.5rem] medium:align-top medium:[display:table-cell]">
                             <$If test={item.brand.name} $then={() => <p className="mb-[0.21429rem] text-(--config-color-textSecondary)">{item.brand.name}</p>} />
-                            <h2 className="cart-item-name inline-block m-0 text-(length:--config-fontSize-smaller) [&+.definitionList]:mt-[0.35714rem]">
+                            <h2 className="cart-item-name inline-block m-0 text-(length:--config-fontSize-h5) [&+.definitionList]:mt-[0.35714rem]">
                                 <a className="inline-block" href={item.url}>
                                     {item.name}
                                 </a>
@@ -216,7 +216,7 @@ export default (_props: PartialProps) => (
                                     )}
                                 />
                                 <FormInput
-                                    className="form-input--incrementTotal cart-item-qty-input inline-block h-auto w-[2.5rem] border-0 p-0 text-center align-middle text-(length:--config-fontSize-smaller) font-bold [[class~=form-field--success]_&]:float-none"
+                                    className="form-input--incrementTotal cart-item-qty-input inline-block h-auto w-[2.5rem] border-0 p-0 text-center align-middle text-(length:--config-fontSize-h5) font-bold [[class~=form-field--success]_&]:float-none"
                                     id={`qty-${item.id}`}
                                     type="tel"
                                     data-quantity-min={item.min_purchase_quantity}

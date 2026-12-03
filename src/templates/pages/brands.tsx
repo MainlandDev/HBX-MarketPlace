@@ -44,7 +44,7 @@ export default () => (
                                                     </a>
                                                 </CardFigure>
                                                 <CardBody className="text-center small:text-left">
-                                                    <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) m-0 text-(length:--config-fontSize-smaller) text-center">
+                                                    <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) m-0 text-(length:--config-fontSize-h5) text-center">
                                                         <a href={brand.url}>{brand.name}</a>
                                                     </h3>
                                                 </CardBody>
@@ -60,7 +60,7 @@ export default () => (
                                                     </a>
                                                 </CardFigure>
                                                 <CardBody className="text-center small:text-left">
-                                                    <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) m-0 text-(length:--config-fontSize-smaller) text-center">
+                                                    <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) m-0 text-(length:--config-fontSize-h5) text-center">
                                                         <a href={brand.url}>{brand.name}</a>
                                                     </h3>
                                                 </CardBody>

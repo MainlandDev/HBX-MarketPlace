@@ -120,9 +120,9 @@ export default (_props: PartialProps) => {
                         />
                         <$If
                             test={brand.name}
-                            $then={() => <p className="listItem-brand m-0 mb-[0.21429rem] text-[length:16px] text-(--config-color-greyLight) medium:mb-0 medium:text-(length:--config-fontSize-smaller)">{brand.name}</p>}
+                            $then={() => <p className="listItem-brand m-0 mb-[0.21429rem] text-[length:16px] text-(--config-color-greyLight) medium:mb-0 medium:text-(length:--config-fontSize-h5)">{brand.name}</p>}
                         />
-                        <h4 className="listItem-title m-0 mb-[0.21429rem] text-(length:--config-fontSize-smaller) medium:text-(length:--config-fontSize-small) [&>a]:no-underline">
+                        <h4 className="listItem-title m-0 mb-[0.21429rem] text-(length:--config-fontSize-h5) medium:text-(length:--config-fontSize-h4) [&>a]:no-underline">
                             <a href={url} aria-label={ProductInfo({})} data-event-type="product-click">
                                 {name}
                             </a>
@@ -134,7 +134,7 @@ export default (_props: PartialProps) => {
                             test={$pointer("price")}
                             $then={() => (
                                 <>
-                                    <div className="listItem-price mb-[1rem] medium:text-(length:--config-fontSize-small)">
+                                    <div className="listItem-price mb-[1rem] medium:text-(length:--config-fontSize-h4)">
                                         <ProductsPrice price={$pointer("price")} />
                                     </div>
                                     {region("product_item_below_price")}

@@ -18,7 +18,7 @@ export default (_props: PartialProps) => {
     const required = $pointer("required");
     return (
         <FormField className="[&_.unavailable]:opacity-[calc(0.3*2)] [&_.unavailable]:line-through" data-product-attribute="product-list" role="radiogroup" aria-labelledby="product-list-label">
-            <FormLabel className="form-label--alternate form-label--inlineSmall mb-[0.78571rem] text-(length:--config-fontSize-smallest) font-(family-name:--sass-fontFamily-headings) [&_small]:float-none [&_small]:mt-[0.35714rem] [&_small]:ml-[0.35714rem] [&_small]:text-(--config-color-textSecondary) [&_small]:font-normal [&_small]:normal-case [&_small]:[font-size:inherit]" id="product-list-label">
+            <FormLabel className="form-label--alternate form-label--inlineSmall mb-[0.78571rem] text-(length:--config-fontSize-h6) font-(family-name:--sass-fontFamily-headings) [&_small]:float-none [&_small]:mt-[0.35714rem] [&_small]:ml-[0.35714rem] [&_small]:text-(--config-color-textSecondary) [&_small]:font-normal [&_small]:normal-case [&_small]:[font-size:inherit]" id="product-list-label">
                 {$pointer("display_name")}:{" "}
                 <span data-option-value={""} />{" "}
                 <RequirenessMsg />

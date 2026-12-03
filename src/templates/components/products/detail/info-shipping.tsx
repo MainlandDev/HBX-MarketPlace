@@ -14,7 +14,7 @@ export default (_props: PartialProps) => {
                         test={product.shipping.calculated}
                         $then={() => (
                             <>
-                                <dt className="productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
+                                <dt className="productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-h6) small:font-normal">
                                     <$Lang keyName={$string("products.shipping")} />
                                 </dt>
                                 <dd className="productView-info-value float-left mb-[0.35714rem] small:float-none small:mb-[1rem]">
@@ -30,7 +30,7 @@ export default (_props: PartialProps) => {
                                     rvalue={$number(0)}
                                     $then={() => (
                                         <>
-                                            <dt className="productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
+                                            <dt className="productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-h6) small:font-normal">
                                                 <$Lang keyName={$string("products.shipping")} />
                                             </dt>
                                             <dd className="productView-info-value float-left mb-[0.35714rem] small:float-none small:mb-[1rem]">
@@ -40,7 +40,7 @@ export default (_props: PartialProps) => {
                                     )}
                                     $else={() => (
                                         <>
-                                            <dt className="productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
+                                            <dt className="productView-info-name clear-both float-left mr-[0.35714rem] mb-[0.21429rem] small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-h6) small:font-normal">
                                                 <$Lang keyName={$string("products.shipping")} />
                                             </dt>
                                             <dd className="productView-info-value float-left mb-[0.35714rem] small:float-none small:mb-[1rem]">

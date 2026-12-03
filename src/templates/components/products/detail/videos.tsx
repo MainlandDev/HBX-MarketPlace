@@ -13,10 +13,10 @@ export default (_props: PartialProps) => (
         <h4 className="toggle-title mb-(--sass-spacing-single-half)">
             <$Lang keyName={$string("products.videos.header")} />
             <a href="#videoGallery-content" className="toggleLink is-open float-right leading-[24px] text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover)" data-collapsible={""}>
-                <span className="toggleLink-text toggleLink-text--on text-(length:--config-fontSize-smallest) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
+                <span className="toggleLink-text toggleLink-text--on text-(length:--config-fontSize-h6) font-normal [display:none] [[class~=toggleLink][class~=is-open]_&]:[display:inline-block]">
                     <$Lang keyName={$string("products.videos.hide")} />
                 </span>
-                <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
+                <span className="toggleLink-text toggleLink-text--off text-(length:--config-fontSize-h6) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
                     <$Lang keyName={$string("products.videos.show")} />
                 </span>
             </a>

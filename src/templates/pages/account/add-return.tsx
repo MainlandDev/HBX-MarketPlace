@@ -38,13 +38,13 @@ export default () => (
                                                 <table className="table table--line [:where(&)]:w-[100%] [:where(&)]:mb-[2rem] [:where(&)]:[table-layout:auto] [:where(&_tr_th,&_tr_td)]:py-[0.78571rem] [:where(&_tr_th,&_tr_td)]:px-[1.5rem] [:where(&_tr_th,&_tr_td)]:[text-align:left] [:where(&_thead_tr_th,&_thead_tr_td)]:text-[length:16px] [:where(&_thead_tr_th)]:font-bold [:where(&_tr_th,&_tr_td)]:[display:table-cell] [:where(&_th.table-header--numericData,&_td.table-cell--numericData)]:[text-align:right] mt-[2rem] border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) [display:block] mb-[3rem] small:[display:table] small:mb-[calc(3rem*2)]">
                                                     <thead className="table-thead border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) bg-(--config-body-bg) [display:none] small:[display:table-header-group]">
                                                         <tr className="py-[1.5rem] small:p-0 [display:block] small:[display:table-row]">
-                                                            <th className="return-itemName w-[60%] p-0 text-(length:--config-fontSize-smaller) font-bold [display:block] small:[display:table-cell] small:py-[0.78571rem] small:font-normal">
+                                                            <th className="return-itemName w-[60%] p-0 text-(length:--config-fontSize-h5) font-bold [display:block] small:[display:table-cell] small:py-[0.78571rem] small:font-normal">
                                                                 <$Lang keyName={$string("account.orders.return.order_item")} />
                                                             </th>
-                                                            <th className="return-itemPrice mb-[0.35714rem] p-0 pl-0 text-(length:--config-fontSize-smaller) text-(--config-color-greyLight) [display:block] small:[display:table-cell] small:mb-0 small:py-[0.78571rem] small:pl-[1.5rem] small:text-center small:text-inherit">
+                                                            <th className="return-itemPrice mb-[0.35714rem] p-0 pl-0 text-(length:--config-fontSize-h5) text-(--config-color-greyLight) [display:block] small:[display:table-cell] small:mb-0 small:py-[0.78571rem] small:pl-[1.5rem] small:text-center small:text-inherit">
                                                                 <$Lang keyName={$string("account.orders.return.item_price")} />
                                                             </th>
-                                                            <th className="return-itemQuantity p-0 pl-0 text-(length:--config-fontSize-smaller) [display:block] small:[display:table-cell] small:py-[0.78571rem] small:pl-[1.5rem] small:text-right">
+                                                            <th className="return-itemQuantity p-0 pl-0 text-(length:--config-fontSize-h5) [display:block] small:[display:table-cell] small:py-[0.78571rem] small:pl-[1.5rem] small:text-right">
                                                                 <$Lang keyName={$string("account.orders.return.quantity")} />
                                                             </th>
                                                         </tr>
@@ -54,7 +54,7 @@ export default () => (
                                                             list={$pointer<ReturnProduct[]>("forms.return.order_products")}
                                                             $then={(product) => (
                                                                 <tr className="py-[1.5rem] small:p-0 [display:block] small:[display:table-row]">
-                                                                    <td className="return-itemName p-0 text-(length:--config-fontSize-smaller) font-bold [display:block] small:[display:table-cell] small:py-[0.78571rem] small:text-base small:font-normal">
+                                                                    <td className="return-itemName p-0 text-(length:--config-fontSize-h5) font-bold [display:block] small:[display:table-cell] small:py-[0.78571rem] small:text-base small:font-normal">
                                                                         <span className="return-itemTitle">{product.name}</span>
                                                                         <$If
                                                                             test={product.options}

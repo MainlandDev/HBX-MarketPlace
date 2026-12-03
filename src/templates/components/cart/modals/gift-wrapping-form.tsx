@@ -16,7 +16,7 @@ interface GiftWrapping {
 export default (_props: PartialProps) => (
     <>
         <ModalHeader className="pl-[2.25rem] pr-[calc(32px+0.75rem)]">
-            <ModalTitle className="text-center text-(length:--config-fontSize-large) medium:text-(length:--config-fontSize-larger)">
+            <ModalTitle className="text-center text-(length:--config-fontSize-h3) medium:text-(length:--config-fontSize-h2)">
                 <$Lang keyName={$string("cart.gift_wrapping.title")} />
             </ModalTitle>
         </ModalHeader>

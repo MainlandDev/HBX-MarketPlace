@@ -36,7 +36,7 @@ export default (_props: PartialProps) => (
                                 <h5 className="m-0 mb-[0.78571rem] [text-transform:none]">
                                     {address.first_name} {address.last_name}
                                 </h5>
-                                <ul className="m-0 mb-[0.78571rem] list-none text-(length:--config-fontSize-smaller)">
+                                <ul className="m-0 mb-[0.78571rem] list-none text-(length:--config-fontSize-h5)">
                                     <li>{address.company}</li>
                                     <li>{address.address1}</li>
                                     <li>{address.address2}</li>

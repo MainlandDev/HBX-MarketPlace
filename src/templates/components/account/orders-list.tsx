@@ -38,7 +38,7 @@ export default (_props: PartialProps) => (
                                     }
                                 />
                             </div>
-                            <div className="account-product-body relative overflow-hidden pb-(--sass-spacing-double-third) small:pb-0 [&_.definitionList]:mb-0 [&_.definitionList]:text-(length:--config-fontSize-smaller)">
+                            <div className="account-product-body relative overflow-hidden pb-(--sass-spacing-double-third) small:pb-0 [&_.definitionList]:mb-0 [&_.definitionList]:text-(length:--config-fontSize-h5)">
                                 <div className="account-orderStatus absolute bottom-0 left-0 small:float-right small:text-right small:[position:inherit]">
                                     <h6 className="account-orderStatus-label m-0 mb-[0.35714rem] inline-block bg-(--config-label-backgroundColor) px-[0.5rem] py-[0.21429rem] text-[length:12px] leading-[15px] text-(--config-label-color)">{order.status}</h6>
                                     <$If
