@@ -1,5 +1,6 @@
 import PageManager from './page-manager';
-import { bind, debounce } from 'lodash';
+import bind from 'lodash/bind';
+import debounce from 'lodash/debounce';
 import checkIsGiftCertValid from './common/gift-certificate-validator';
 import { createTranslationDictionary } from './common/utils/translations-utils';
 import utils from '@bigcommerce/stencil-utils';

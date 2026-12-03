@@ -1,4 +1,4 @@
-import _ from 'lodash';
+import lodashExtend from 'lodash/extend';
 import mediaQueryListFactory from './media-query-list';
 
 const PLUGIN_KEY = 'collapsible';
@@ -238,7 +238,7 @@ export default function collapsibleFactory(selector = `[data-${PLUGIN_KEY}]`, ov
         const targetId = prependHash($toggle.data(PLUGIN_KEY)
             || $toggle.data(`${PLUGIN_KEY}Target`)
             || $toggle.attr('href'));
-        const options = _.extend(optionsFromData($toggle), overrideOptions);
+        const options = lodashExtend(optionsFromData($toggle), overrideOptions);
         const collapsible = new Collapsible($toggle, $(targetId, overrideOptions.$context), options);
 
         $toggle.data(instanceKey, collapsible);

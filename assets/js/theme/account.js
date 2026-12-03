@@ -1,5 +1,6 @@
 import PageManager from './page-manager';
-import _ from 'lodash';
+import lodashFind from 'lodash/find';
+import lodashReduce from 'lodash/reduce';
 import nod from './common/nod';
 import Wishlist from './wishlist';
 import validation from './common/form-validation';
@@ -385,15 +386,15 @@ export default class Account extends PageManager {
             paymentMethodValidator.performCheck();
             if (paymentMethodValidator.areAll('valid')) {
                 // Serialize form data and reduce it to object
-                const data = _.reduce($paymentMethodForm.serializeArray(), (obj, item) => {
+                const data = lodashReduce($paymentMethodForm.serializeArray(), (obj, item) => {
                     const refObj = obj;
                     refObj[item.name] = item.value;
                     return refObj;
                 }, {});
 
                 // Assign country and state code
-                const country = _.find(this.context.countries, ({ value }) => value === data.country);
-                const state = country && _.find(country.states, ({ value }) => value === data.state);
+                const country = lodashFind(this.context.countries, ({ value }) => value === data.country);
+                const state = country && lodashFind(country.states, ({ value }) => value === data.state);
                 data.country_code = country ? country.code : data.country;
                 data.state_or_province_code = state ? state.code : data.state;
 

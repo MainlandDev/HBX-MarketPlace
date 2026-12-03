@@ -38,9 +38,9 @@ export default defineConfig({
             },
             system: {
                 variantIndex: 0,
-                bundleMode: "flat",
+                bundleMode: "both",
                 alwaysBuildLike: "bundle",
-                // Mirrors webpack.common.js `entry`; keys are the output names (assets/dist/<key>.js), matching the
+                // Keys are the output names (assets/dist/<key>.js), matching the
                 // theme-bundle.* files the templates request. Bare names are packages loaded straight from node_modules.
                 jsEntry: {
                     "theme-bundle.main": "./app.js",
@@ -80,7 +80,7 @@ export default defineConfig({
     resolve: {
         // The linked islands package has its own react; the theme and the islands runtime must share one copy.
         dedupe: ['react', 'react-dom'],
-        // Mirrors webpack.common.js `resolve.alias`
+        // Pins these packages to their prebuilt minified files
         alias: {
             '@': path.resolve(import.meta.dirname, 'src'),
 

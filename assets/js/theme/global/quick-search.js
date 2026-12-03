@@ -1,4 +1,4 @@
-import _ from 'lodash';
+import lodashDebounce from 'lodash/debounce';
 import utils from '@bigcommerce/stencil-utils';
 import StencilDropDown from './stencil-dropdown';
 import { HIDDEN_CLASS } from '../common/runtime-classes';
@@ -44,7 +44,7 @@ export default function () {
 
     // stagger searching for 1200ms after last input
     const debounceWaitTime = 1200;
-    const doSearch = _.debounce((searchQuery) => {
+    const doSearch = lodashDebounce((searchQuery) => {
         utils.api.search.search(searchQuery, { template: 'search/quick-results' }, (err, response) => {
             if (err) {
                 return false;

@@ -132,7 +132,7 @@ module.exports = {
 
     // The paths to modules that run some code to configure or set up the testing environment before each test
     setupFiles: [
-        path.resolve(__dirname, 'jest.setup.js'),
+        path.resolve(__dirname, 'jest.setup.cjs'),
     ],
 
     // A list of paths to modules that run some code to configure or set up the testing framework before each test
@@ -161,6 +161,14 @@ module.exports = {
     //   "/node_modules/"
     // ],
 
+    // Vitest owns *.test.ts / *.test.mjs (npm run test:unit); Jest only runs the legacy theme specs.
+    testPathIgnorePatterns: [
+        "/node_modules/",
+        "/src/",
+        "/scripts/",
+        "/dist/",
+    ],
+
     // The regexp pattern or array of patterns that Jest uses to detect test files
     // testRegex: [],
 
@@ -178,7 +186,7 @@ module.exports = {
 
     // A map from regular expressions to paths to transformers
     transform: {
-        'eventemitter2\\.js$': [path.resolve(__dirname, 'jest-eventemitter2-transformer.js'), {}],
+        'eventemitter2\\.js$': [path.resolve(__dirname, 'jest-eventemitter2-transformer.cjs'), {}],
         '\\.js$': ['babel-jest', {}],
     },
 

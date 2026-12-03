@@ -1,4 +1,4 @@
-import _ from 'lodash';
+import lodashForOwn from 'lodash/forOwn';
 
 export default class TextTruncate {
     constructor($element) {
@@ -76,7 +76,7 @@ export default class TextTruncate {
 
     parseDataAttributes() {
         // override default css options
-        _.forOwn(this.defaultCssOptions, (value, key) => {
+        lodashForOwn(this.defaultCssOptions, (value, key) => {
             this.$element.css(key, value);
         });
     }

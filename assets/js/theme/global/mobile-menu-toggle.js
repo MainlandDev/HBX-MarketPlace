@@ -1,5 +1,5 @@
 import * as focusTrap from 'focus-trap';
-import _ from 'lodash';
+import lodashExtend from 'lodash/extend';
 import mediaQueryListFactory from '../common/media-query-list';
 import { CartPreviewEvents } from './cart-preview';
 
@@ -214,7 +214,7 @@ export default function mobileMenuToggleFactory(selector = `[data-${PLUGIN_KEY.S
         return cachedMobileMenu;
     }
 
-    const options = _.extend(optionsFromData($toggle), overrideOptions);
+    const options = lodashExtend(optionsFromData($toggle), overrideOptions);
     const mobileMenu = new MobileMenuToggle($toggle, options);
 
     $toggle.data(instanceKey, mobileMenu);
