@@ -399,7 +399,7 @@
 
     /*
      * Foundation's JavaScript reads these (foundation.js: Foundation.media_queries and the data-attribute namespace), through
-     * `meta.foundation-mq-*` elements in <head>. The breakpoint values are the theme's $screen-* sizes. Do not remove.
+     * `meta.foundation-mq-*` elements in <head>. The breakpoint values are the --breakpoint-* sizes below. Do not remove.
      */
     meta.foundation-version {
         font-family: "/5.5.3/";
@@ -491,8 +491,7 @@
  * Both families are written by scripts/generate-bridge.mjs, plus the hand-written
  * assets/scss/settings/global/_derived-vars.scss.
  *
- * Breakpoints must be literals (a media query cannot read a custom property): scripts/tailwind/scales.test.mjs fails when they
- * drift from $screen-* in the SCSS settings. Tailwind's own sm/md/lg/xl/2xl are removed so there is one set of names.
+ * Breakpoints must be literals (a media query cannot read a custom property): scripts/tailwind/scales.test.mjs pins them. Tailwind's own sm/md/lg/xl/2xl are removed so there is one set of names.
  */
 @theme inline reference {
     --breakpoint-*: initial;
