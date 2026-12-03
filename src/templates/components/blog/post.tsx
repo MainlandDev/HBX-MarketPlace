@@ -13,7 +13,7 @@ interface Tag {
 export default (_props: PartialProps) => {
     const settings = $pointer<ThemeSettingsObject>("theme_settings");
     return (
-        <article className="blog mb-(--sass-spacing-single) medium:m-auto medium:w-full [[class~=blog]+&]:mt-(--sass-spacing-double) [[class~=blog]+&]:border-t [[class~=blog]+&]:border-(--config-container-border-global-color-base) [[class~=blog]+&]:pt-(--sass-spacing-double) [&_[class~=socialLinks]]:text-center [&_[class~=addthis_toolbox]]:mt-(--sass-spacing-double)">
+        <article className="blog mb-[1.5rem] medium:m-auto medium:w-full [[class~=blog]+&]:mt-[3rem] [[class~=blog]+&]:border-t [[class~=blog]+&]:border-(--config-container-border-global-color-base) [[class~=blog]+&]:pt-[3rem] [&_[class~=socialLinks]]:text-center [&_[class~=addthis_toolbox]]:mt-[3rem]">
             <div className="blog-post-figure m-auto text-center medium:w-8/12">
                 <$If
                     test={$pointer("post.thumbnail")}
@@ -32,12 +32,12 @@ export default (_props: PartialProps) => {
                     <$If
                         test={$pointer("is_blog_post")}
                         $then={() => (
-                            <h1 className="blog-title mx-(--sass-spacing-single) mt-0 mb-(--sass-spacing-quarter) text-(length:--config-fontSize-large)">
+                            <h1 className="blog-title mx-[1.5rem] mt-0 mb-[0.35714rem] text-(length:--config-fontSize-large)">
                                 <a className="no-underline" href={$pointer("post.url")}>{$pointer("post.title")}</a>
                             </h1>
                         )}
                         $else={() => (
-                            <h2 className="blog-title mx-(--sass-spacing-single) mt-0 mb-(--sass-spacing-quarter) text-(length:--config-fontSize-large)">
+                            <h2 className="blog-title mx-[1.5rem] mt-0 mb-[0.35714rem] text-(length:--config-fontSize-large)">
                                 <a className="no-underline" href={$pointer("post.url")}>{$pointer("post.title")}</a>
                             </h2>
                         )}
@@ -88,7 +88,7 @@ export default (_props: PartialProps) => {
                         <$If
                             test={$pointer("post.tags")}
                             $then={() => (
-                                <ul className="tags mt-(--sass-spacing-double) text-center text-[0px] [list-style-type:none]">
+                                <ul className="tags mt-[3rem] text-center text-[0px] [list-style-type:none]">
                                     <$Each
                                         list={$pointer<Tag[]>("post.tags")}
                                         $then={(tag) => (

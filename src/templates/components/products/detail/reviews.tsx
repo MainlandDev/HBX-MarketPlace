@@ -17,7 +17,7 @@ export default (_props: PartialProps) => {
         <$If
             test={$pointer("reviews.total")}
             $then={() => (
-                <section className="toggle productReviews mb-(--sass-spacing-single-half) border-t border-(--config-container-border-global-color-base) [[class~=tab-content]_&]:border-t-0 last-of-type:mb-[calc(calc(var(--sass-spacing-single)+var(--sass-spacing-half))*2)]" id="product-reviews" data-product-reviews={""}>
+                <section className="toggle productReviews mb-(--sass-spacing-single-half) border-t border-(--config-container-border-global-color-base) [[class~=tab-content]_&]:border-t-0 last-of-type:mb-[calc(calc(1.5rem+0.78571rem)*2)]" id="product-reviews" data-product-reviews={""}>
                     <h4 className="toggle-title mb-(--sass-spacing-single-half)">
                         <$Lang keyName={$string("products.reviews.header")} total={$pointer<number>("reviews.total")} />
                         <$If
@@ -42,7 +42,7 @@ export default (_props: PartialProps) => {
                                     <li className="productReview inline-block w-full px-(--sass-spacing-gutter-half) align-top text-[length:16px] medium:w-6/12 large:w-4/12 small:[[class~=tab-content]_&]:w-1/2">
                                         <article>
                                             <header>
-                                                <span className="productReview-rating rating--small inline-block [&_.icon]:-mt-[3px] [&_.icon]:size-[14px] mb-(--sass-spacing-quarter)">
+                                                <span className="productReview-rating rating--small inline-block [&_.icon]:-mt-[3px] [&_.icon]:size-[14px] mb-[0.35714rem]">
                                                     <ProductsRatings rating={review.rating} />
                                                     <span className="productReview-ratingNumber absolute size-px overflow-hidden border-0 p-0 [clip:rect(1px,1px,1px,1px)]">{review.rating}</span>
                                                 </span>

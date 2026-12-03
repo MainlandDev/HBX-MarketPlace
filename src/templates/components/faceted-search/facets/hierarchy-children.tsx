@@ -15,7 +15,7 @@ interface ChildFacet {
 }
 
 export default (_props: PartialProps) => (
-    <NavList className="navList--inner ml-(--sass-spacing-single)">
+    <NavList className="navList--inner ml-[1.5rem]">
         <$Each
             list={$this<ChildFacet[]>()}
             $then={(item) => (

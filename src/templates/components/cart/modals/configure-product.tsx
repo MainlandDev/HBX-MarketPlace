@@ -7,12 +7,12 @@ import {ModalBody, ModalHeader, ModalTitle} from "../../../../server/componentPa
 
 export default (_props: PartialProps) => (
     <>
-        <ModalHeader className="pl-(--sass-reveal-modal-paddingHorizontal) pr-[calc(32px+var(--sass-reveal-close-side))]">
+        <ModalHeader className="pl-[2.25rem] pr-[calc(32px+0.75rem)]">
             <ModalTitle className="text-center text-(length:--config-fontSize-large) medium:text-(length:--config-fontSize-larger)" data-product-variant={""} data-name={$pointer("product_name")}>
                 <$Lang keyName={$string("cart.reconfigure_product")} name={$pointer("product_name")} />
             </ModalTitle>
         </ModalHeader>
-        <ModalBody className="[:where(.js_&:not([style*=display]))]:[display:none] overflow-auto p-(--sass-reveal-modal-padding) [-webkit-overflow-scrolling:touch]" data-product-option-change={""}>
+        <ModalBody className="[:where(.js_&:not([style*=display]))]:[display:none] overflow-auto p-[2.25rem_2.25rem] [-webkit-overflow-scrolling:touch]" data-product-option-change={""}>
             <div className="alertMessageBox" hidden={true}>
                 <AlertAlertInfo />
             </div>
@@ -26,7 +26,7 @@ export default (_props: PartialProps) => (
                         $then={() => $unescaped($dynamicComponent($string("components/products/options")))}
                     />
                 </div>
-                <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+                <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-[1.5rem] [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-[0.78571rem] small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-[0.78571rem] [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                     <Button tag="input" variant="primary" type="submit" value={$lang($string("common.save"))} />
                 </div>
             </form>

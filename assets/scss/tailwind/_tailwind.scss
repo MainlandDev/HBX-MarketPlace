@@ -250,7 +250,7 @@
 
     figcaption {
         color: var(--config-color-greyLight);
-        margin-top: var(--sass-spacing-half);
+        margin-top: 0.78571rem;
     }
 
     img {
@@ -275,7 +275,7 @@
     }
 
     p {
-        margin-bottom: var(--sass-spacing-single);
+        margin-bottom: 1.5rem;
     }
 
     h1, h2, h3, h4, h5, h6 {
@@ -284,7 +284,7 @@
         font-family: var(--sass-fontFamily-headings);
         font-weight: var(--config-weight-headings-font);
         letter-spacing: 0.25px;
-        margin-bottom: var(--sass-spacing-half);
+        margin-bottom: 0.78571rem;
         margin-top: 2.28571rem;
     }
 
@@ -347,7 +347,7 @@
 
     ul, ol, dl {
         list-style-position: outside;
-        margin-bottom: var(--sass-spacing-single);
+        margin-bottom: 1.5rem;
     }
 
     ul ul, ul ol, ol ul, ol ol {
@@ -365,15 +365,15 @@
 
     dl dt {
         font-weight: 700;
-        margin-bottom: var(--sass-spacing-quarter);
+        margin-bottom: 0.35714rem;
     }
 
     dl dd {
-        margin-bottom: var(--sass-spacing-single);
+        margin-bottom: 1.5rem;
     }
 
     abbr, abbr[title], acronym {
-        border-bottom: var(--sass-acronym-underline);
+        border-bottom: 1px dotted #cccccc;
         color: var(--config-color-textBase);
         cursor: help;
         font-size: 90%;

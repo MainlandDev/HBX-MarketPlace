@@ -26,7 +26,7 @@ const content = (
                         $then: () => `${$pointer("alt_text")}`,
                         $else: () => `${$lang($string("carousel.slide_number"), {slide_number: $add($pointer<number>("@index"), $number(1))})}`,
                     })}, ${$pointer("button_text")}`}
-                    tag="a" variant="primary" size="large" className="heroCarousel-action mt-(--sass-spacing-single) mr-0 mb-0 ml-0"
+                    tag="a" variant="primary" size="large" className="heroCarousel-action mt-[1.5rem] mr-0 mb-0 ml-0"
                 >
                     {$unescaped($pointer("button_text"))}
                 </Button>
@@ -39,7 +39,7 @@ export default (_props: PartialProps) => (
     <$And
         a={$ifExpression($pointer("heading"), $string("=="), $boolean(false))}
         b={$ifExpression($pointer("text"), $string("=="), $boolean(false))}
-        $then={() => <div className="heroCarousel-content bg-(--config-carousel-bgColor) px-(--sass-spacing-single) pt-(--sass-spacing-half) pb-(--sass-spacing-double) text-center heroCarousel-content--empty small:absolute small:top-1/2 small:right-auto small:left-1/2 small:m-0 small:w-auto small:max-h-[80%] small:overflow-visible small:bg-transparent small:p-0 small:[transform:translateX(-50%)_translateY(-50%)]">{content}</div>}
-        $else={() => <div className="heroCarousel-content bg-(--config-carousel-bgColor) px-(--sass-spacing-single) pt-(--sass-spacing-half) pb-(--sass-spacing-double) text-center small:absolute small:top-1/2 small:right-0 small:left-0 small:mx-auto small:my-0 small:w-[70%] small:max-h-[80%] small:overflow-auto small:bg-(--config-carousel-bgColor)/90 small:p-(--sass-spacing-single) small:[transform:translateY(-50%)]">{content}</div>}
+        $then={() => <div className="heroCarousel-content bg-(--config-carousel-bgColor) px-[1.5rem] pt-[0.78571rem] pb-[3rem] text-center heroCarousel-content--empty small:absolute small:top-1/2 small:right-auto small:left-1/2 small:m-0 small:w-auto small:max-h-[80%] small:overflow-visible small:bg-transparent small:p-0 small:[transform:translateX(-50%)_translateY(-50%)]">{content}</div>}
+        $else={() => <div className="heroCarousel-content bg-(--config-carousel-bgColor) px-[1.5rem] pt-[0.78571rem] pb-[3rem] text-center small:absolute small:top-1/2 small:right-0 small:left-0 small:mx-auto small:my-0 small:w-[70%] small:max-h-[80%] small:overflow-auto small:bg-(--config-carousel-bgColor)/90 small:p-[1.5rem] small:[transform:translateY(-50%)]">{content}</div>}
     />
 );

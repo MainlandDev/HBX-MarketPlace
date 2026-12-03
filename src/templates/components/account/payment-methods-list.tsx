@@ -50,15 +50,15 @@ export default (_props: PartialProps) => (
                     value={method.type}
                     $then={() => (
                         <>
-                            <h4 className="paymentMethodsTitle m-0 mb-(--sass-spacing-half) w-full p-0 [text-transform:none]">{method.display_name}</h4>
+                            <h4 className="paymentMethodsTitle m-0 mb-[0.78571rem] w-full p-0 [text-transform:none]">{method.display_name}</h4>
                             <$If test={method.description} $then={() => <p>{method.description}</p>} />
-                            <div className="paymentMethodsGrid -m-(--sass-spacing-half) mb-(--sass-spacing-single) flex flex-wrap">
+                            <div className="paymentMethodsGrid -m-[0.78571rem] mb-[1.5rem] flex flex-wrap">
                                 <$Each
                                     list={method.stored_instruments}
                                     $then={(inst) => (
-                                        <div className="paymentMethodsGrid-item min-h-[250px] w-full p-(--sass-spacing-half) small:w-1/2">
+                                        <div className="paymentMethodsGrid-item min-h-[250px] w-full p-[0.78571rem] small:w-1/2">
                                             <div className="paymentMethod flex h-full flex-col flex-nowrap rounded-[3px] border border-(--config-container-border-global-color-base) bg-[#e5e5e5] [&_.button]:mb-0">
-                                                <div className="paymentMethod-row p-(--sass-spacing-single) first:bg-[#fff] last:mt-auto only:h-full">
+                                                <div className="paymentMethod-row p-[1.5rem] first:bg-[#fff] last:mt-auto only:h-full">
                                                     <div className="methodHeader flex flex-row items-center justify-between">
                                                         <$If
                                                             test={$pointer("type")}
@@ -76,7 +76,7 @@ export default (_props: PartialProps) => (
                                                                                     value={inst.brand}
                                                                                     $then={() => (
                                                                                         <img
-                                                                                            className="methodHeader-icon mr-(--sass-spacing-half) w-[28px] large:w-[42px]"
+                                                                                            className="methodHeader-icon mr-[0.78571rem] w-[28px] large:w-[42px]"
                                                                                             src={$cdn($concat($concat($string("img/payment-methods/"), inst.brand), $string(".svg")))}
                                                                                             alt={$lang($concat($string("account.payment_methods.card_types."), inst.brand))}
                                                                                             title={$lang($concat($string("account.payment_methods.card_types."), inst.brand))}
@@ -92,7 +92,7 @@ export default (_props: PartialProps) => (
                                                                         $else={() => (
                                                                             <>
                                                                                 <img
-                                                                                    className="methodHeader-icon mr-(--sass-spacing-half) w-[28px] large:w-[42px]"
+                                                                                    className="methodHeader-icon mr-[0.78571rem] w-[28px] large:w-[42px]"
                                                                                     src={$cdn($string("img/payment-methods/card.svg"))}
                                                                                     alt={$lang($string("account.payment_methods.card_types.credit_card"))}
                                                                                     title={$lang($string("account.payment_methods.card_types.credit_card"))}
@@ -123,7 +123,7 @@ export default (_props: PartialProps) => (
                                                                         $then={() => (
                                                                             <>
                                                                                 <img
-                                                                                    className="methodHeader-icon mr-(--sass-spacing-half) w-[28px] large:w-[42px]"
+                                                                                    className="methodHeader-icon mr-[0.78571rem] w-[28px] large:w-[42px]"
                                                                                     src={$cdn($string("img/payment-methods/ach.svg"))}
                                                                                     alt={$lang($string("account.payment_methods.ach"))}
                                                                                     title={$lang($string("account.payment_methods.ach"))}
@@ -145,7 +145,7 @@ export default (_props: PartialProps) => (
                                                                                 $then: () => (
                                                                                     <>
                                                                                         <img
-                                                                                            className="methodHeader-icon mr-(--sass-spacing-half) w-[28px] large:w-[42px]"
+                                                                                            className="methodHeader-icon mr-[0.78571rem] w-[28px] large:w-[42px]"
                                                                                             src={$cdn($string("img/payment-methods/ach.svg"))}
                                                                                             alt={$lang($string("account.payment_methods.ach"))}
                                                                                             title={$lang($string("account.payment_methods.ach"))}
@@ -167,7 +167,7 @@ export default (_props: PartialProps) => (
                                                                                 $then: () => (
                                                                                     <>
                                                                                         <img
-                                                                                            className="methodHeader-icon mr-(--sass-spacing-half) w-[28px] large:w-[42px]"
+                                                                                            className="methodHeader-icon mr-[0.78571rem] w-[28px] large:w-[42px]"
                                                                                             src={$cdn($string("img/payment-methods/sepa.svg"))}
                                                                                             alt={$lang($string("account.payment_methods.sepa_direct_debit"))}
                                                                                             title={$lang($string("account.payment_methods.sepa_direct_debit"))}
@@ -183,7 +183,7 @@ export default (_props: PartialProps) => (
                                                                         $else={() => (
                                                                             <>
                                                                                 <img
-                                                                                    className="methodHeader-icon mr-(--sass-spacing-half) w-[28px] large:w-[42px]"
+                                                                                    className="methodHeader-icon mr-[0.78571rem] w-[28px] large:w-[42px]"
                                                                                     src={$cdn($string("img/payment-methods/card.svg"))}
                                                                                     alt={$lang($string("account.payment_methods.card_types.credit_card"))}
                                                                                     title={$lang($string("account.payment_methods.card_types.credit_card"))}
@@ -207,7 +207,7 @@ export default (_props: PartialProps) => (
                                                                 <>
                                                                     {/* If paypal STARTS */}
                                                                     <img
-                                                                        className="methodHeader-icon mr-(--sass-spacing-half) w-[28px] large:w-[42px]"
+                                                                        className="methodHeader-icon mr-[0.78571rem] w-[28px] large:w-[42px]"
                                                                         src={$cdn($string("img/payment-methods/paypal.svg"))}
                                                                         alt={$lang($string("account.payment_methods.paypal"))}
                                                                         title={$lang($string("account.payment_methods.paypal"))}
@@ -217,7 +217,7 @@ export default (_props: PartialProps) => (
                                                                 </>
                                                             )}
                                                         />
-                                                        <div className="methodHeader-meta ml-auto flex flex-nowrap pl-(--sass-spacing-half)">
+                                                        <div className="methodHeader-meta ml-auto flex flex-nowrap pl-[0.78571rem]">
                                                             <$If
                                                                 test={inst.expiry_year}
                                                                 $then={() => (
@@ -233,7 +233,7 @@ export default (_props: PartialProps) => (
                                                             <$If
                                                                 test={inst.is_default}
                                                                 $then={() => (
-                                                                    <svg className="methodHeader-default ml-(--sass-spacing-half) h-[18px] w-[18px] fill-(--config-color-greyDark) large:h-[20px] large:w-[20px]">
+                                                                    <svg className="methodHeader-default ml-[0.78571rem] h-[18px] w-[18px] fill-(--config-color-greyDark) large:h-[20px] large:w-[20px]">
                                                                         <use href="#icon-star" />
                                                                     </svg>
                                                                 )}
@@ -244,7 +244,7 @@ export default (_props: PartialProps) => (
                                                 <$If
                                                     test={inst.billing_address}
                                                     $then={() => (
-                                                        <div className="paymentMethod-row p-(--sass-spacing-single) first:bg-[#fff] last:mt-auto only:h-full">
+                                                        <div className="paymentMethod-row p-[1.5rem] first:bg-[#fff] last:mt-auto only:h-full">
                                                             {/* If there is an address STARTS */}
                                                             <p className="methodDetails m-0 flex">
                                                                 <span className="methodDetails-label flex-1 font-semibold">
@@ -266,7 +266,7 @@ export default (_props: PartialProps) => (
                                                         </div>
                                                     )}
                                                 />
-                                                <div className="paymentMethod-row p-(--sass-spacing-single) first:bg-[#fff] last:mt-auto only:h-full">
+                                                <div className="paymentMethod-row p-[1.5rem] first:bg-[#fff] last:mt-auto only:h-full">
                                                     <form
                                                         action={inst.delete_url}
                                                         method="post"
@@ -297,11 +297,11 @@ export default (_props: PartialProps) => (
                                 <$If
                                     test={method.add_url}
                                     $then={() => (
-                                        <div className="paymentMethodsGrid-item min-h-[250px] w-full p-(--sass-spacing-half) small:w-1/2">
+                                        <div className="paymentMethodsGrid-item min-h-[250px] w-full p-[0.78571rem] small:w-1/2">
                                             <div className="paymentMethod flex h-full flex-col flex-nowrap rounded-[3px] border border-(--config-container-border-global-color-base) bg-[#e5e5e5] [&_.button]:mb-0">
-                                                <div className="paymentMethod-row p-(--sass-spacing-single) first:bg-[#fff] last:mt-auto only:h-full">
+                                                <div className="paymentMethod-row p-[1.5rem] first:bg-[#fff] last:mt-auto only:h-full">
                                                     <a className="newPaymentMethod flex h-full min-h-[186px] flex-col items-center justify-items-center no-underline" href={method.add_url}>
-                                                        <div className="newPaymentMethod-icon m-0 mt-auto mb-(--sass-spacing-half) text-[50px] leading-none">{$raw("&plus;")}</div>
+                                                        <div className="newPaymentMethod-icon m-0 mt-auto mb-[0.78571rem] text-[50px] leading-none">{$raw("&plus;")}</div>
                                                         <h5 className="newPaymentMethod-title m-0 mx-auto mb-auto text-center">
                                                             <$Lang keyName={$string("account.payment_methods.new_payment_method")} />
                                                         </h5>

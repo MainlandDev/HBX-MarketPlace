@@ -18,7 +18,7 @@ export default (_props: PartialProps) => {
                     <FacetedSearchRangeForm shop_by_price={settings.shop_by_price_visibility} />
 
                     <div className="reset-filters [&:not([style*=block])]:[display:none]">
-                        <a href={$pointer("category.url")} className="navList-action reset-btn no-underline [:where(&)]:text-(--config-color-textLink) [:where(&)]:text-(length:--config-fontSize-smaller) [:where(&)]:py-(--sass-spacing-eighth) [:where(&)]:px-0 [:where(&)]:[display:block] [:where(&:is(:hover,:focus))]:text-(--config-color-textLink--hover)">
+                        <a href={$pointer("category.url")} className="navList-action reset-btn no-underline [:where(&)]:text-(--config-color-textLink) [:where(&)]:text-(length:--config-fontSize-smaller) [:where(&)]:py-[0.21429rem] [:where(&)]:px-0 [:where(&)]:[display:block] [:where(&:is(:hover,:focus))]:text-(--config-color-textLink--hover)">
                             <$Lang keyName={$string("category.reset")} />
                         </a>{" "}
                         <span className="reset-message aria-description--hidden absolute top-0 left-0 -ml-[10000px] size-px overflow-hidden">

@@ -13,7 +13,7 @@ export default (_props: PartialProps) => (
                     rvalue={$string("original")}
                     $then={() => (
                         <img
-                            className="header-logo-image-unknown-size max-h-[calc(55px-var(--sass-spacing-half)*2)] medium:max-h-none"
+                            className="header-logo-image-unknown-size max-h-[calc(55px-0.78571rem*2)] medium:max-h-none"
                             src={$raw("{{getImage settings.store_logo.image 'logo_size'}}")}
                             alt={$pointer("settings.store_logo.title")}
                             title={$pointer("settings.store_logo.title")}
@@ -22,7 +22,7 @@ export default (_props: PartialProps) => (
                     $else={() => (
                         <div className="header-logo-image-container relative w-full medium:min-h-[100px] after:content-[''] after:[display:block]">
                             <img
-                                className="header-logo-image mx-auto [display:block] max-h-[calc(55px-var(--sass-spacing-half)*2)] medium:max-h-none"
+                                className="header-logo-image mx-auto [display:block] max-h-[calc(55px-0.78571rem*2)] medium:max-h-none"
                                 src={$raw("{{getImage settings.store_logo.image 'logo_size'}}")}
                                 srcSet={$getImageSrcset1x2x($pointer<{data: string}>("settings.store_logo.image"), $pointer("theme_settings.logo_size"))}
                                 alt={$pointer("settings.store_logo.title")}

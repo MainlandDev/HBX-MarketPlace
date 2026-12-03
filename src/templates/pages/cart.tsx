@@ -78,7 +78,7 @@ export default () => (
                                                         <$If
                                                             test={$pointer("cart.show_multiple_address_shipping")}
                                                             $then={() => (
-                                                                <a className="checkoutMultiple clear-right float-right pt-(--sass-spacing-quarter) [display:block]" href={$pointer("urls.checkout.multiple_address")}>
+                                                                <a className="checkoutMultiple clear-right float-right pt-[0.35714rem] [display:block]" href={$pointer("urls.checkout.multiple_address")}>
                                                                     {" "}<$Lang keyName={$string("cart.preview.checkout_multiple")} />{" "}
                                                                 </a>
                                                             )}
@@ -102,7 +102,7 @@ export default () => (
                                                 $then={() => (
                                                     <div
                                                         data-cart-additional-checkout-buttons={""}
-                                                        className="cart-additionalCheckoutButtons pr-[4px] [&_.FloatRight]:flow-root [&_.FloatRight_p]:float-none [&_.FloatRight_p]:my-(--sass-spacing-third) [&_.FloatRight_p]:text-right [&_.FloatRight_div]:float-right"
+                                                        className="cart-additionalCheckoutButtons pr-[4px] [&_.FloatRight]:flow-root [&_.FloatRight_p]:float-none [&_.FloatRight_p]:my-[0.5rem] [&_.FloatRight_p]:text-right [&_.FloatRight_div]:float-right"
                                                     >
                                                         <CartAdditionalCheckoutButtons />
                                                     </div>
@@ -120,7 +120,7 @@ export default () => (
                                     )}
                                     $else={() => (
                                         <>
-                                            <h3 tabIndex={0} className="my-(--sass-spacing-double) text-center font-bold">
+                                            <h3 tabIndex={0} className="my-[3rem] text-center font-bold">
                                                 <$Lang keyName={$string("cart.checkout.empty_cart")} />
                                             </h3>
                                             {region("cart_below_content")}

@@ -17,41 +17,41 @@ interface Wishlist {
 
 export default (_props: PartialProps) => (
     <>
-        <table className="table table--line [:where(&)]:w-[100%] [:where(&)]:mb-(--sass-table-margin-bottom) [:where(&)]:[table-layout:auto] [:where(&_tr_th,&_tr_td)]:py-(--sass-spacing-half) [:where(&_tr_th,&_tr_td)]:px-(--sass-spacing-single) [:where(&_tr_th,&_tr_td)]:[text-align:left] [:where(&_thead_tr_th,&_thead_tr_td)]:text-[length:16px] [:where(&_thead_tr_th)]:font-bold [:where(&_tr_th,&_tr_td)]:[display:table-cell] [:where(&_th.table-header--numericData,&_td.table-cell--numericData)]:[text-align:right] mx-auto mt-[2rem] max-w-[85.71429rem] border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base)">
+        <table className="table table--line [:where(&)]:w-[100%] [:where(&)]:mb-[2rem] [:where(&)]:[table-layout:auto] [:where(&_tr_th,&_tr_td)]:py-[0.78571rem] [:where(&_tr_th,&_tr_td)]:px-[1.5rem] [:where(&_tr_th,&_tr_td)]:[text-align:left] [:where(&_thead_tr_th,&_thead_tr_td)]:text-[length:16px] [:where(&_thead_tr_th)]:font-bold [:where(&_tr_th,&_tr_td)]:[display:table-cell] [:where(&_th.table-header--numericData,&_td.table-cell--numericData)]:[text-align:right] mx-auto mt-[2rem] max-w-[85.71429rem] border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base)">
             <thead className="table-thead border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) bg-(--config-body-bg)">
                 <tr>
-                    <th className="px-0 small:text-center small:first:text-left small:last:text-right [th+&]:pl-(--sass-spacing-single)">
+                    <th className="px-0 small:text-center small:first:text-left small:last:text-right [th+&]:pl-[1.5rem]">
                         <$Lang keyName={$string("account.wishlists.name")} />
                     </th>
-                    <th className="px-0 small:text-center small:first:text-left small:last:text-right [th+&]:pl-(--sass-spacing-single)">
+                    <th className="px-0 small:text-center small:first:text-left small:last:text-right [th+&]:pl-[1.5rem]">
                         <$Lang keyName={$string("account.wishlists.num_items")} />
                     </th>
-                    <th className="px-0 small:text-center small:first:text-left small:last:text-right [th+&]:pl-(--sass-spacing-single)">
+                    <th className="px-0 small:text-center small:first:text-left small:last:text-right [th+&]:pl-[1.5rem]">
                         <$Lang keyName={$string("account.wishlists.shared")} />
                     </th>
-                    <th className="px-0 small:text-center small:first:text-left small:last:text-right [th+&]:pl-(--sass-spacing-single)">
+                    <th className="px-0 small:text-center small:first:text-left small:last:text-right [th+&]:pl-[1.5rem]">
                         <$Lang keyName={$string("account.wishlists.action")} />
                     </th>
                 </tr>
             </thead>
-            <tbody className="table-tbody [:where(&>tr)]:[border-bottom:var(--sass-container-border-global-base)] [:where(&>tr:last-child)]:[border-bottom:0]">
+            <tbody className="table-tbody [:where(&>tr)]:[border-bottom:1px_solid_#e5e5e5] [:where(&>tr:last-child)]:[border-bottom:0]">
                 <$Each
                     list={$pointer<Wishlist[]>("customer.wishlists")}
                     $then={(wishlist) => (
                         <tr>
-                            <td className="px-0 [display:block] small:text-center small:first:text-left small:last:text-right [td+&]:pl-(--sass-spacing-single)">
+                            <td className="px-0 [display:block] small:text-center small:first:text-left small:last:text-right [td+&]:pl-[1.5rem]">
                                 <a href={wishlist.view_url}>{wishlist.name}</a>
                             </td>
-                            <td className="px-0 [display:block] small:text-center small:first:text-left small:last:text-right [td+&]:pl-(--sass-spacing-single)">{wishlist.num_items}</td>
-                            <td className="px-0 [display:block] small:text-center small:first:text-left small:last:text-right [td+&]:pl-(--sass-spacing-single)">
+                            <td className="px-0 [display:block] small:text-center small:first:text-left small:last:text-right [td+&]:pl-[1.5rem]">{wishlist.num_items}</td>
+                            <td className="px-0 [display:block] small:text-center small:first:text-left small:last:text-right [td+&]:pl-[1.5rem]">
                                 <$If
                                     test={wishlist.is_public}
                                     $then={() => <$Lang keyName={$string("common.yes")} />}
                                     $else={() => <$Lang keyName={$string("common.no")} />}
                                 />
                             </td>
-                            <td className="table-actions m-(--sass-spacing-single) px-0 text-center [display:block] small:last:text-right [td+&]:pl-(--sass-spacing-single) [&_.form]:mb-0 [&_.button]:mx-0 [&_.button]:w-full [&_.button]:[display:block] small:[&_.button]:mb-0 small:[&_.button]:w-auto small:[&_.button]:[display:inline-block] small:[&_.button+.button]:ml-(--sass-spacing-quarter)">
-                                <form method="post" action={wishlist.delete_url} className="form [:where(&)]:[margin:var(--sass-form-margin)]">
+                            <td className="table-actions m-[1.5rem] px-0 text-center [display:block] small:last:text-right [td+&]:pl-[1.5rem] [&_.form]:mb-0 [&_.button]:mx-0 [&_.button]:w-full [&_.button]:[display:block] small:[&_.button]:mb-0 small:[&_.button]:w-auto small:[&_.button]:[display:inline-block] small:[&_.button+.button]:ml-[0.35714rem]">
+                                <form method="post" action={wishlist.delete_url} className="form [:where(&)]:[margin:0_0_1.5rem]">
                                     <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                         <$If
                                             test={wishlist.is_public}
@@ -73,16 +73,16 @@ export default (_props: PartialProps) => (
                 />
             </tbody>
         </table>
-        <form method="post" action={$pointer("urls.account.wishlists.delete")} className="form [:where(&)]:[margin:var(--sass-form-margin)]">
+        <form method="post" action={$pointer("urls.account.wishlists.delete")} className="form [:where(&)]:[margin:0_0_1.5rem]">
             <$Unless
                 test={$pointer("customer.wishlists")}
                 $then={() => (
-                    <p className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+                    <p className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-[1.5rem] [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-[0.78571rem] small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-[0.78571rem] [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                         <AlertAlertInfo $positionalHash={$lang($string("account.wishlists.you_have_none"))} />
                     </p>
                 )}
             />
-            <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+            <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-[1.5rem] [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-[0.78571rem] small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-[0.78571rem] [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
                 <Button href={$pointer("urls.account.wishlists.add")} tag="a" variant="primary" role="button" data-wishlist={""}>
                     <$Lang keyName={$string("account.wishlists.new")} />
                 </Button>{" "}

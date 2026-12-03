@@ -15,13 +15,13 @@ export default (_props: PartialProps) => (
         <$Inject keyName={$string("reviewName")} value={$lang($string("forms.validate.reviews.name"))} />{" "}
         <$Inject keyName={$string("reviewComment")} value={$lang($string("forms.validate.reviews.comment"))} />{" "}
         <$Inject keyName={$string("reviewEmail")} value={$lang($string("forms.validate.common.email_address"))} />
-        <ModalHeader className="pl-(--sass-reveal-modal-paddingHorizontal) pr-[calc(32px+var(--sass-reveal-close-side))]">
+        <ModalHeader className="pl-[2.25rem] pr-[calc(32px+0.75rem)]">
             <ModalTitle className="text-center text-(length:--config-fontSize-large) medium:text-(length:--config-fontSize-larger)">
                 <$Lang keyName={$string("products.reviews.write_a_review")} />
             </ModalTitle>
             <ModalModalCloseBtn />
         </ModalHeader>
-        <ModalBody className="overflow-auto p-(--sass-reveal-modal-padding) [-webkit-overflow-scrolling:touch]">
+        <ModalBody className="overflow-auto p-[2.25rem_2.25rem] [-webkit-overflow-scrolling:touch]">
             <div className="writeReview-productDetails medium:float-left medium:w-6/12 medium:px-(--sass-spacing-gutter-half)">
                 <div className="writeReview-productImage-container relative after:block after:h-0 after:w-full after:pb-[131.8%] after:content-[''] [&_img]:absolute [&_img]:inset-0 [&_img]:m-auto [&_img]:h-full [&_img]:object-contain [&_img]:[font-family:'object-fit:_contain;']">
                     <ResponsiveImg image={$pointer("product.main_image")} fallback_size={$pointer("theme_settings.product_size")} lazyload={$pointer("theme_settings.lazyload_mode")} default_image={$pointer("theme_settings.default_image_product")} />
@@ -29,10 +29,10 @@ export default (_props: PartialProps) => (
                 <h6 className="product-brand m-0 text-(--config-color-greyLight)">{$pointer("product.brand.name")}</h6>
                 <h5 className="product-title mt-0">{$pointer("product.title")}</h5>
             </div>
-            <form className="form writeReview-form medium:float-left medium:w-6/12 medium:px-(--sass-spacing-gutter-half) last:mb-0 [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.product.post_review")} method="post">
+            <form className="form writeReview-form medium:float-left medium:w-6/12 medium:px-(--sass-spacing-gutter-half) last:mb-0 [:where(&)]:[margin:0_0_1.5rem]" action={$pointer("urls.product.post_review")} method="post">
                 <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                     <FormField>
-                        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="rating-rate">
+                        <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="rating-rate">
                             <$Lang keyName={$string("products.reviews.rating_label")} />{" "}
                             <small>
                                 <$Lang keyName={$string("common.required")} />

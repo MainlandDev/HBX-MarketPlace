@@ -22,14 +22,14 @@ export default (_props: PartialProps) => (
                 <$Or
                     values={methods.map(([flag]) => $pointer(flag))}
                     $then={() => (
-                        <ul className="footer-payment-icons mt-(--sass-spacing-single) ml-0 flex list-none flex-wrap justify-center small:justify-normal medium:mt-(--sass-spacing-double)" aria-label={$lang($string("account.payment_methods.payment_icons_label"))}>
+                        <ul className="footer-payment-icons mt-[1.5rem] ml-0 flex list-none flex-wrap justify-center small:justify-normal medium:mt-[3rem]" aria-label={$lang($string("account.payment_methods.payment_icons_label"))}>
                             {methods.map(([flag, label, icon]) => (
                                 <$If
                                     key={flag}
                                     test={$pointer(flag)}
                                     $then={() => (
                                         <li>
-                                            <svg className="footer-payment-icon m-(--sass-spacing-quarter) h-[40px] w-[50px] fill-(--config-icon-color) align-middle" role="img">
+                                            <svg className="footer-payment-icon m-[0.35714rem] h-[40px] w-[50px] fill-(--config-icon-color) align-middle" role="img">
                                                 <title>{label}</title>
                                                 <use href={`#${icon}`}></use>
                                             </svg>

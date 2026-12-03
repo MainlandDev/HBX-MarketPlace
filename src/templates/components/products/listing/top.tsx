@@ -5,11 +5,11 @@ import {$add, $Each, $Lang, $number, $pointer, $string} from "@mainlanddev/hbx-b
 
 export default (_props: PartialProps) => (
     <>
-        <h2 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
+        <h2 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
             <$Lang keyName={$string("products.top")} />
         </h2>
 
-        <ul className="productGrid -mx-(--sass-spacing-gutter-half) mb-(--sass-spacing-single) w-auto max-w-none flow-root text-[0px] [list-style-type:none]" data-product-type="top_sellers" data-list-name="Most Popular Products">
+        <ul className="productGrid -mx-(--sass-spacing-gutter-half) mb-[1.5rem] w-auto max-w-none flow-root text-[0px] [list-style-type:none]" data-product-type="top_sellers" data-list-name="Most Popular Products">
             <$Each
                 list={$pointer<unknown[]>("products")}
                 $then={() => (

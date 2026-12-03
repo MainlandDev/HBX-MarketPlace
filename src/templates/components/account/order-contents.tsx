@@ -62,7 +62,7 @@ export default (_props: PartialProps) => (
                                 <$If
                                     test={row.is_shipping}
                                     $then={() => (
-                                        <li className="border-b border-(--config-container-border-global-color-base) py-[calc(var(--sass-spacing-single)+var(--sass-spacing-third))] font-bold">
+                                        <li className="border-b border-(--config-container-border-global-color-base) py-[calc(1.5rem+0.5rem)] font-bold">
                                             <h5 className="m-0 [text-transform:inherit]">
                                                 <$Lang
                                                     keyName={$string("account.orders.details.ship_to_multi")}
@@ -78,9 +78,9 @@ export default (_props: PartialProps) => (
                                 />
                             )}
                         />
-                        <li className="account-listItem relative border-b border-(--config-container-border-global-color-base) py-(--sass-spacing-single) [&_img]:w-full [&_.account-product-image]:relative [&_.account-product-image]:inset-0 [&_.account-product-image]:m-auto">
+                        <li className="account-listItem relative border-b border-(--config-container-border-global-color-base) py-[1.5rem] [&_img]:w-full [&_.account-product-image]:relative [&_.account-product-image]:inset-0 [&_.account-product-image]:m-auto">
                             <div className="account-product account-product--alignMiddle w-full [display:table]">
-                                <div className="account-product-checkItem relative w-[2rem] align-top large:-left-[2.5rem] [&_.form-label]:m-0 [&_.form-label]:size-(--sass-spacing-single) [&_.form-label]:p-0">
+                                <div className="account-product-checkItem relative w-[2rem] align-top large:-left-[2.5rem] [&_.form-label]:m-0 [&_.form-label]:size-[1.5rem] [&_.form-label]:p-0">
                                     <$If
                                         test={item.show_reorder}
                                         $then={() => (
@@ -91,7 +91,7 @@ export default (_props: PartialProps) => (
                                                     id={`account-product-id-${item.order_product_id}`}
                                                     value={item.order_product_id}
                                                 />{" "}
-                                                <FormLabel check="checkbox" htmlFor={`account-product-id-${item.order_product_id}`} className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)">
+                                                <FormLabel check="checkbox" htmlFor={`account-product-id-${item.order_product_id}`} className="[&_small]:float-right [&_small]:mt-[0.35714rem]">
                                                     <span className="absolute h-px w-px overflow-hidden [border:0] p-0 [clip:rect(1px,1px,1px,1px)]">Checkbox {item.order_product_id} label</span>
                                                 </FormLabel>
                                             </>
@@ -120,7 +120,7 @@ export default (_props: PartialProps) => (
                                             <$If
                                                 test={item.download_url}
                                                 $then={() => (
-                                                    <Button href={item.download_url} tag="a" variant="primary" className="account-product-download absolute -top-(--sass-spacing-half) -right-(--sass-spacing-half) z-[1] size-[33px] rounded-[50%] p-0 [&_.icon]:mt-(--sass-spacing-quarter) [&_.icon]:size-(--sass-spacing-single) [&_svg]:fill-(--config-color-white)">
+                                                    <Button href={item.download_url} tag="a" variant="primary" className="account-product-download absolute -top-[0.78571rem] -right-[0.78571rem] z-[1] size-[33px] rounded-[50%] p-0 [&_.icon]:mt-[0.35714rem] [&_.icon]:size-[1.5rem] [&_svg]:fill-(--config-color-white)">
                                                         <span className="absolute h-px w-px overflow-hidden [border:0] p-0 [clip:rect(1px,1px,1px,1px)]">
                                                             <$Lang keyName={$string("account.orders.details.download_items")} />
                                                         </span>
@@ -137,7 +137,7 @@ export default (_props: PartialProps) => (
                                 </figure>
                                 <div className="account-product-body relative overflow-hidden pb-(--sass-spacing-double-third) pl-[2rem] [display:table-cell] align-top small:pb-0 large:pl-0 [&_.definitionList]:mb-0 [&_.definitionList]:text-(length:--config-fontSize-smaller)">
                                     <span className="float-right text-(length:--config-fontSize-smaller)">{item.price.formatted}</span>
-                                    <h5 className="account-product-title m-0 mb-(--sass-spacing-eighth) [text-transform:inherit] [&>a]:no-underline [&+.definitionList]:mt-(--sass-spacing-half)">
+                                    <h5 className="account-product-title m-0 mb-[0.21429rem] [text-transform:inherit] [&>a]:no-underline [&+.definitionList]:mt-[0.78571rem]">
                                         {item.quantity} {$raw("&#215;")} {item.name}
                                     </h5>
                                     <$If
@@ -149,7 +149,7 @@ export default (_props: PartialProps) => (
                                     <$If
                                         test={item.quantity_ready_to_ship}
                                         $then={() => (
-                                            <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-(--sass-spacing-half) [&+dt]:mt-(--sass-spacing-half) [&+dt+dd]:mt-(--sass-spacing-half)">
+                                            <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
                                                 <$Lang keyName={$string("products.quantity_on_hand")} quantity={item.quantity_ready_to_ship} />
                                             </p>
                                         )}
@@ -157,14 +157,14 @@ export default (_props: PartialProps) => (
                                     <$If
                                         test={item.quantity_backordered}
                                         $then={() => (
-                                            <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-(--sass-spacing-half) [&+dt]:mt-(--sass-spacing-half) [&+dt+dd]:mt-(--sass-spacing-half)">
+                                            <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
                                                 <$Lang keyName={$string("products.quantity_backordered")} quantity={item.quantity_backordered} />
                                             </p>
                                         )}
                                     />
                                     <$If
                                         test={item.backorder_message}
-                                        $then={() => <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-(--sass-spacing-half) [&+dt]:mt-(--sass-spacing-half) [&+dt+dd]:mt-(--sass-spacing-half)">{item.backorder_message}</p>}
+                                        $then={() => <p className="account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">{item.backorder_message}</p>}
                                     />
                                     <$If
                                         test={item.options}
@@ -174,12 +174,12 @@ export default (_props: PartialProps) => (
                                                     list={item.options}
                                                     $then={(option) => (
                                                         <>
-                                                            <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">{option.name}:</dt>
+                                                            <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">{option.name}:</dt>
                                                             <dd className="definitionList-value m-0"><ProductOptions /></dd>
                                                             <$If
                                                                 test={option.linked_bundled_item.quantity_ready_to_ship}
                                                                 $then={() => (
-                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-(--sass-spacing-half) [&+dt]:mt-(--sass-spacing-half) [&+dt+dd]:mt-(--sass-spacing-half)">
+                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
                                                                         <$Lang
                                                                             keyName={$string("products.quantity_on_hand")}
                                                                             quantity={option.linked_bundled_item.quantity_ready_to_ship}
@@ -190,7 +190,7 @@ export default (_props: PartialProps) => (
                                                             <$If
                                                                 test={option.linked_bundled_item.quantity_backordered}
                                                                 $then={() => (
-                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-(--sass-spacing-half) [&+dt]:mt-(--sass-spacing-half) [&+dt+dd]:mt-(--sass-spacing-half)">
+                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
                                                                         <$Lang
                                                                             keyName={$string("products.quantity_backordered")}
                                                                             quantity={option.linked_bundled_item.quantity_backordered}
@@ -201,7 +201,7 @@ export default (_props: PartialProps) => (
                                                             <$If
                                                                 test={option.linked_bundled_item.backorder_message}
                                                                 $then={() => (
-                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-(--sass-spacing-half) [&+dt]:mt-(--sass-spacing-half) [&+dt+dd]:mt-(--sass-spacing-half)">
+                                                                    <dd className="definitionList-value m-0 account-product-backorder-prompts mb-0 text-(length:--config-fontSize-smallest) text-(--sass-color-backorder) [&+.definitionList]:mt-[0.78571rem] [&+dt]:mt-[0.78571rem] [&+dt+dd]:mt-[0.78571rem]">
                                                                         {option.linked_bundled_item.backorder_message}
                                                                     </dd>
                                                                 )}
@@ -216,7 +216,7 @@ export default (_props: PartialProps) => (
                                         test={item.gift_wrapping_name}
                                         $then={() => (
                                             <dl className="definitionList flow-root">
-                                                <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">
+                                                <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">
                                                     <$Lang keyName={$string("account.orders.gift_wrapping")} />
                                                 </dt>
                                                 <dd className="definitionList-value m-0">{item.gift_wrapping_name}</dd>
@@ -227,7 +227,7 @@ export default (_props: PartialProps) => (
                                         test={item.event_date}
                                         $then={() => (
                                             <dl className="definitionList flow-root">
-                                                <dt className="definitionList-key float-left m-0 mr-(--sass-spacing-quarter) font-normal text-(--config-color-textSecondary)">{item.event_date.name}:</dt>
+                                                <dt className="definitionList-key float-left m-0 mr-[0.35714rem] font-normal text-(--config-color-textSecondary)">{item.event_date.name}:</dt>
 
                                                 <dd className="definitionList-value m-0">{item.event_date.date}</dd>
                                             </dl>

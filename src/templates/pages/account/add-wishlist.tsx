@@ -7,13 +7,13 @@ export default () => (
     <$Page
         blocks={{
             page: () => (
-                <div className="account mb-(--sass-spacing-single)">
+                <div className="account mb-[1.5rem]">
                     <$If
                         test={$pointer("settings.show_wishlist")}
                         $then={() => (
                             <>
                                 <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                                <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
+                                <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
                                     <$If
                                         test={$pointer("forms.wishlist.id")}
                                         $then={() => <$Lang keyName={$string("account.wishlists.edit")} />}

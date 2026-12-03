@@ -46,7 +46,7 @@ export default () => (
                     <$Inject keyName={$string("comparisons")} value={$pointer("comparisons")} />{" "}
                     <$Inject keyName={$string("compareRemoveMessage")} value={$lang($string("compare.no_remove"))} />
                     <Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} />
-                    <h1 className="page-heading mx-0 mt-0 mb-(--sass-spacing-double) text-center">
+                    <h1 className="page-heading mx-0 mt-0 mb-[3rem] text-center">
                         <$Lang keyName={$string("compare.header")} products={$pointer<number>("comparisons.length")} />
                     </h1>
                     <main className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
@@ -57,7 +57,7 @@ export default () => (
                                     <$Each
                                         list={$pointer<Comparison[]>("comparisons")}
                                         $then={(product) => (
-                                            <th className="compareTable-product px-[1rem] pt-[calc(var(--sass-spacing-single)+var(--sass-spacing-third))] pb-(--sass-spacing-base-sixth) font-normal">
+                                            <th className="compareTable-product px-[1rem] pt-[calc(1.5rem+0.5rem)] pb-(--sass-spacing-base-sixth) font-normal">
                                                 <Card className="mb-0">
                                                     <CardFigure className="group/fig relative mt-0 overflow-visible p-[3px]">
                                                         <a
@@ -71,7 +71,7 @@ export default () => (
                                                             </div>
                                                         </a>
                                                         <a
-                                                            className="compareTable-removeProduct absolute -top-[1rem] -right-[1rem] size-[calc(var(--sass-spacing-single)+1rem)] rounded-[50%] bg-(--config-container-fill-dark) [transition:background-color_0.15s_ease]"
+                                                            className="compareTable-removeProduct absolute -top-[1rem] -right-[1rem] size-[calc(1.5rem+1rem)] rounded-[50%] bg-(--config-container-fill-dark) [transition:background-color_0.15s_ease]"
                                                             data-comparison-remove={""}
                                                             href={`${$If({
                                                                 test: product.remove_url,
@@ -79,21 +79,21 @@ export default () => (
                                                                 $else: () => "#",
                                                             })}`}
                                                         >
-                                                            <Icon tag="svg" className="mt-(--sass-spacing-third) size-(--sass-spacing-single) fill-(--config-icon-color)">
+                                                            <Icon tag="svg" className="mt-[0.5rem] size-[1.5rem] fill-(--config-icon-color)">
                                                                 <use href="#icon-close"></use>
                                                             </Icon>
                                                         </a>
                                                     </CardFigure>
-                                                    <CardBody className="min-h-[calc(var(--sass-spacing-single)*4)] pt-[1rem] text-center small:text-left">
+                                                    <CardBody className="min-h-[calc(1.5rem*4)] pt-[1rem] text-center small:text-left">
                                                         <$If
                                                             test={product.brand.name}
                                                             $then={() => (
-                                                                <p className="card-text [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit] mb-(--sass-spacing-eighth)">
+                                                                <p className="card-text [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit] mb-[0.21429rem]">
                                                                     <a href={product.brand.url}>{product.brand.name}</a>
                                                                 </p>
                                                             )}
                                                         />
-                                                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-(--sass-spacing-sixth) text-(length:--config-fontSize-smaller) mt-0">
+                                                        <h3 className="card-title [&>a]:text-(--config-card-title-color) [&>a]:no-underline [&>a]:[display:block] [&>a:hover]:text-(--config-card-title-color-hover) mb-[0.28571rem] text-(length:--config-fontSize-smaller) mt-0">
                                                             <a href={product.url}>{product.name}</a>
                                                         </h3>
                                                         <$Or values={[$pointer("../customer"), $unlessExpression($pointer("../settings.hide_price_from_guests"))]} $then={() => (<><$If
@@ -123,7 +123,7 @@ export default () => (
                                                                     <Button
                                                                         href={product.url}
                                                                         data-event-type="product-click"
-                                                                        tag="a" variant="primary" className="[display:block] w-full px-(--sass-spacing-half)"
+                                                                        tag="a" variant="primary" className="[display:block] w-full px-[0.78571rem]"
                                                                         data-product-id={product.id}
                                                                     >
                                                                         <$Lang keyName={$string("products.choose_options")} />
@@ -136,7 +136,7 @@ export default () => (
                                                                     <Button
                                                                         href={product.url}
                                                                         data-event-type="product-click"
-                                                                        tag="a" variant="primary" className="[display:block] w-full px-(--sass-spacing-half)"
+                                                                        tag="a" variant="primary" className="[display:block] w-full px-[0.78571rem]"
                                                                         data-product-id={product.id}
                                                                     >
                                                                         <$Lang keyName={$string("products.pre_order")} />
@@ -149,7 +149,7 @@ export default () => (
                                                                     <Button
                                                                         href={product.add_to_cart_url}
                                                                         data-event-type="product-click"
-                                                                        tag="a" variant="primary" className="[display:block] w-full px-(--sass-spacing-half)"
+                                                                        tag="a" variant="primary" className="[display:block] w-full px-[0.78571rem]"
                                                                         data-product-id={product.id}
                                                                     >
                                                                         <$Lang keyName={$string("products.add_to_cart")} />
@@ -159,7 +159,7 @@ export default () => (
                                                             <$If
                                                                 test={product.out_of_stock_message}
                                                                 $then={() => (
-                                                                    <Button href={product.url} tag="a" variant="primary" className="[display:block] w-full px-(--sass-spacing-half)" data-product-id={product.id}>
+                                                                    <Button href={product.url} tag="a" variant="primary" className="[display:block] w-full px-[0.78571rem]" data-product-id={product.id}>
                                                                         {product.out_of_stock_message}
                                                                     </Button>
                                                                 )}
@@ -180,7 +180,7 @@ export default () => (
                                     <$Each
                                         list={$pointer<Comparison[]>("comparisons")}
                                         $then={(product) => (
-                                            <td className="compareTable-item pt-[calc(var(--sass-spacing-double)+var(--sass-spacing-sixth))] px-[1rem] pb-(--sass-spacing-base-sixth) medium:pt-(--sass-spacing-base-sixth) border-t border-(--config-container-border-global-color-base)">{$unescaped(product.summary)}</td>
+                                            <td className="compareTable-item pt-[calc(3rem+0.28571rem)] px-[1rem] pb-(--sass-spacing-base-sixth) medium:pt-(--sass-spacing-base-sixth) border-t border-(--config-container-border-global-color-base)">{$unescaped(product.summary)}</td>
                                         )}
                                     />
                                 </tr>
@@ -196,7 +196,7 @@ export default () => (
                                             <$Each
                                                 list={$pointer<Comparison[]>("comparisons")}
                                                 $then={(product) => (
-                                                    <td className="compareTable-item pt-[calc(var(--sass-spacing-double)+var(--sass-spacing-sixth))] px-[1rem] pb-(--sass-spacing-base-sixth) medium:pt-(--sass-spacing-base-sixth) border-t border-(--config-container-border-global-color-base)">
+                                                    <td className="compareTable-item pt-[calc(3rem+0.28571rem)] px-[1rem] pb-(--sass-spacing-base-sixth) medium:pt-(--sass-spacing-base-sixth) border-t border-(--config-container-border-global-color-base)">
                                                         <$If
                                                             test={product.rating}
                                                             $then={() => <ProductsRatings rating={product.rating} />}
@@ -217,7 +217,7 @@ export default () => (
                                     <$Each
                                         list={$pointer<Comparison[]>("comparisons")}
                                         $then={(product) => (
-                                            <td className="compareTable-item pt-[calc(var(--sass-spacing-double)+var(--sass-spacing-sixth))] px-[1rem] pb-(--sass-spacing-base-sixth) medium:pt-(--sass-spacing-base-sixth) border-t border-(--config-container-border-global-color-base)">
+                                            <td className="compareTable-item pt-[calc(3rem+0.28571rem)] px-[1rem] pb-(--sass-spacing-base-sixth) medium:pt-(--sass-spacing-base-sixth) border-t border-(--config-container-border-global-color-base)">
                                                 <$If
                                                     test={product.availability}
                                                     $then={() => <>{product.availability}</>}
@@ -236,7 +236,7 @@ export default () => (
                                     <$Each
                                         list={$pointer<Comparison[]>("comparisons")}
                                         $then={(product) => (
-                                            <td className="compareTable-item pt-[calc(var(--sass-spacing-double)+var(--sass-spacing-sixth))] px-[1rem] pb-(--sass-spacing-base-sixth) medium:pt-(--sass-spacing-base-sixth) border-t border-(--config-container-border-global-color-base)">
+                                            <td className="compareTable-item pt-[calc(3rem+0.28571rem)] px-[1rem] pb-(--sass-spacing-base-sixth) medium:pt-(--sass-spacing-base-sixth) border-t border-(--config-container-border-global-color-base)">
                                                 <$If
                                                     test={product.custom_fields}
                                                     $then={() => (

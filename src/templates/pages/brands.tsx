@@ -23,11 +23,11 @@ export default () => (
                 <>
                     <div className="[&_.breadcrumbs]:text-left"><Breadcrumbs breadcrumbs={$pointer("breadcrumbs")} /></div>
                     <main className="page -mx-(--sass-spacing-gutter-half) w-auto max-w-none flow-root">
-                        <h1 className="page-heading ml-[10px] mr-0 mt-0 mb-(--sass-spacing-single) text-left text-[25px] font-normal">
+                        <h1 className="page-heading ml-[10px] mr-0 mt-0 mb-[1.5rem] text-left text-[25px] font-normal">
                             <$Lang keyName={$string("brand.label")} />
                         </h1>
                         {region("brands_below_header")}
-                        <ul className="brandGrid mt-0 mb-(--sass-spacing-single) w-auto max-w-none flow-root list-none rounded-(--sass-radius-card) bg-(--config-color-white) p-(--sass-spacing-single) text-[0px] text-(--config-color-textBase) [&_.card]:border-0 [&_.card]:bg-transparent [&_.card]:shadow-none [&_.card-body]:bg-transparent [&_.card-title>a]:text-(--config-color-textBase)">
+                        <ul className="brandGrid mt-0 mb-[1.5rem] w-auto max-w-none flow-root list-none rounded-(--sass-radius-card) bg-(--config-color-white) p-[1.5rem] text-[0px] text-(--config-color-textBase) [&_.card]:border-0 [&_.card]:bg-transparent [&_.card]:shadow-none [&_.card-body]:bg-transparent [&_.card-title>a]:text-(--config-color-textBase)">
                             <$Each
                                 list={$pointer<Brand[]>("brands")}
                                 $then={(brand) => (
@@ -35,7 +35,7 @@ export default () => (
                                         <$If
                                             test={brand.alternate}
                                             $then={() => (
-                                                <Card className="group/card card--alternate border-[3px] border-solid border-(--config-card--alternate-borderColor) [transition:all_0.15s_ease] hover:border-(--config-color-primary) [&_.card-body]:bg-(--config-card--alternate-backgroundColor) [&_.card-body]:p-(--sass-spacing-half) small:[&_.card-body]:p-(--sass-spacing-single) [&_.card-body]:[transition:all_0.15s_ease] hover:[&_.card-body]:bg-(--config-color-primary) hover:[&_.card-body_.card-text]:text-(--config-card--alternate-color--hover) hover:[&_.card-title>a]:text-(--config-card--alternate-color--hover)">
+                                                <Card className="group/card card--alternate border-[3px] border-solid border-(--config-card--alternate-borderColor) [transition:all_0.15s_ease] hover:border-(--config-color-primary) [&_.card-body]:bg-(--config-card--alternate-backgroundColor) [&_.card-body]:p-[0.78571rem] small:[&_.card-body]:p-[1.5rem] [&_.card-body]:[transition:all_0.15s_ease] hover:[&_.card-body]:bg-(--config-color-primary) hover:[&_.card-body_.card-text]:text-(--config-card--alternate-color--hover) hover:[&_.card-title>a]:text-(--config-card--alternate-color--hover)">
                                                 <CardFigure className="group/fig relative mt-0 overflow-hidden p-[3px]">
                                                     <a className="card-figure__link relative [display:block]" aria-label={brand.name} href={brand.url}>
                                                         <div className="card-img-container max-w-none after:block after:h-0 after:w-full after:pb-[50%] after:content-[''] [&_.card-image]:absolute [&_.card-image]:inset-0 [&_.card-image]:m-auto [&_.card-image]:max-h-full [&_.card-image]:w-full [&_.card-image]:border-0 [&_.card-image]:object-contain [&_.card-image]:[font-family:'object-fit:_contain;']">

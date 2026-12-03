@@ -15,7 +15,7 @@ export default () => (
                     </h1>
                     <GiftCertificateNavigation gift_page={$string("balance")} />
 
-                    <main className="account account--fixed mb-(--sass-spacing-single) medium:mx-auto medium:mb-0 medium:w-2/3">
+                    <main className="account account--fixed mb-[1.5rem] medium:mx-auto medium:mb-0 medium:w-2/3">
                         <h3>
                             <$Lang keyName={$string("gift_certificate.balance.heading")} />
                         </h3>
@@ -41,17 +41,17 @@ export default () => (
                             )}
                         />
 
-                        <form className="form form--oneField [:where(&)]:[margin:var(--sass-form-margin)]" id="gift-certificate-balance" method="get">
+                        <form className="form form--oneField [:where(&)]:[margin:0_0_1.5rem]" id="gift-certificate-balance" method="get">
                             <input type="hidden" name="action" value="balance" />
                             <FormField>
-                                <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="giftcertificatecode">
+                                <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="giftcertificatecode">
                                     <$Lang keyName={$string("forms.gift_certificate.balance.code")} />
                                 </FormLabel>
-                                <div className="form-prefixPostfix wrap flex-wrap [&_.form-input]:block [&_.form-input]:w-full large:[&_.form-input]:w-auto [&_.form-input::placeholder]:text-(--config-input-font-color) [&_.button]:w-full [&_.button]:[display:block] large:[&_.button]:w-auto [&_.form-inlineMessage]:mb-(--sass-spacing-quarter) large:[&_.form-inlineMessage]:mb-0 [:where(&)]:flex [:where(&)]:flex-row [:where(&)]:flex-nowrap [:where(&_.form-input)]:flex-1 [:where(&_.button)]:h-[3rem]">
+                                <div className="form-prefixPostfix wrap flex-wrap [&_.form-input]:block [&_.form-input]:w-full large:[&_.form-input]:w-auto [&_.form-input::placeholder]:text-(--config-input-font-color) [&_.button]:w-full [&_.button]:[display:block] large:[&_.button]:w-auto [&_.form-inlineMessage]:mb-[0.35714rem] large:[&_.form-inlineMessage]:mb-0 [:where(&)]:flex [:where(&)]:flex-row [:where(&)]:flex-nowrap [:where(&_.form-input)]:flex-1 [:where(&_.button)]:h-[3rem]">
                                     <FormInput id="giftcertificatecode" name="giftcertificatecode" />{" "}
                                     <Button
                                         type="submit"
-                                        tag="input" variant="primary" className="form-prefixPostfix-button--postfix order-1 mx-0 mt-(--sass-spacing-half) mb-0 large:order-0 large:m-0 large:ml-(--sass-spacing-half)"
+                                        tag="input" variant="primary" className="form-prefixPostfix-button--postfix order-1 mx-0 mt-[0.78571rem] mb-0 large:order-0 large:m-0 large:ml-[0.78571rem]"
                                         value={$lang($string("forms.gift_certificate.balance.submit_value"))}
                                     />
                                 </div>

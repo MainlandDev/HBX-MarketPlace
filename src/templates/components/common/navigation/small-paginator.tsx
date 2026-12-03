@@ -11,7 +11,7 @@ interface PageLink {
 
 export default (_props: PartialProps) => (
     <div className="pagination" role="region" aria-label={$lang($string("common.pagination"))}>
-        <PaginationList className="pagination-list--small relative flow-root text-[0px] mb-(--sass-spacing-single) text-center">
+        <PaginationList className="pagination-list--small relative flow-root text-[0px] mb-[1.5rem] text-center">
             <$If
                 test={$pointer("previous")}
                 $then={() => (

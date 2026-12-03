@@ -21,12 +21,12 @@ export default (_props: PartialProps) => {
     const isAjax = $pointer<boolean>("is_ajax");
     return (
         <>
-            <h1 className="productView-title mt-0 mr-0 mb-(--sass-spacing-half) ml-0 text-[1.75rem] leading-tight font-bold text-(--config-color-textBase) medium:text-[2.5rem]">{product.title}</h1>
+            <h1 className="productView-title mt-0 mr-0 mb-[0.78571rem] ml-0 text-[1.75rem] leading-tight font-bold text-(--config-color-textBase) medium:text-[2.5rem]">{product.title}</h1>
             <ProductsFeaturePills />
             <$If
                 test={product.brand}
                 $then={() => (
-                    <h2 className="productView-brand order-first m-0 mb-(--sass-spacing-quarter) text-[16px] font-bold uppercase [&_a]:text-(--config-color-textSecondary) [&_a]:no-underline [&_a]:hover:text-(--config-color-textBase)">
+                    <h2 className="productView-brand order-first m-0 mb-[0.35714rem] text-[16px] font-bold uppercase [&_a]:text-(--config-color-textSecondary) [&_a]:no-underline [&_a]:hover:text-(--config-color-textBase)">
                         <a href={product.brand.url}>
                             <span>{product.brand.name}</span>
                         </a>
@@ -36,12 +36,12 @@ export default (_props: PartialProps) => {
             <$If
                 test={product.call_for_price}
                 $then={() => (
-                    <p className="productView-price mb-(--sass-spacing-third) text-(length:--config-fontSize-smaller) medium:mb-[1rem] medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit]">
+                    <p className="productView-price mb-[0.5rem] text-(length:--config-fontSize-smaller) medium:mb-[1rem] medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit]">
                         <span>{product.call_for_price}</span>
                     </p>
                 )}
             />
-            <div className="productView-price mb-(--sass-spacing-third) text-(length:--config-fontSize-smaller) medium:mb-[1rem] medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:1rem] [&_.price--withTax_.price]:text-[2.5rem] [&_.price--withTax_.price]:text-(--config-color-textBase) [&_.price--rrp]:text-[1.4rem] [&_.price--rrp]:text-(--config-color-textSecondary) [&_.price-section--saving]:font-bold [&_.price-section--saving]:text-(--config-color-textBase)">
+            <div className="productView-price mb-[0.5rem] text-(length:--config-fontSize-smaller) medium:mb-[1rem] medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:1rem] [&_.price--withTax_.price]:text-[2.5rem] [&_.price--withTax_.price]:text-(--config-color-textBase) [&_.price--rrp]:text-[1.4rem] [&_.price--rrp]:text-(--config-color-textSecondary) [&_.price-section--saving]:font-bold [&_.price-section--saving]:text-(--config-color-textBase)">
                 <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<><ProductsPrice price={$pointer("product.price")} /></>)} $else={() => (<><LoginForPricing /></>)} />
             </div>
             {region("product_below_price--global")}
@@ -82,7 +82,7 @@ export default (_props: PartialProps) => {
                         <>
                             <a
                                 href={`${product.url}${$If({test: isAjax, $then: () => "#write_review"})}`}
-                                className="productView-reviewLink productView-reviewLink--new ml-(--sass-spacing-quarter) inline-block p-0 align-middle text-(--config-button--primary-backgroundColorHover) underline hover:text-(--config-color-textBase)"
+                                className="productView-reviewLink productView-reviewLink--new ml-[0.35714rem] inline-block p-0 align-middle text-(--config-button--primary-backgroundColorHover) underline hover:text-(--config-color-textBase)"
                                 dangerouslyInlineAttributes={{
                                     attributes: `${$Unless({test: isAjax, $then: () => $raw('data-reveal-id="modal-review-form"')})}`,
                                 }}

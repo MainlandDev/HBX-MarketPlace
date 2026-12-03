@@ -10,7 +10,7 @@ export default (_props: PartialProps) => (
         data-validation={$pointer("validation")}
         dangerouslyInlineAttributes={{attributes: `${$ifAttribute("data-type", "private_id")}`}}
     >
-        <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor={`${$pointer("id")}_input`}>
+        <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor={`${$pointer("id")}_input`}>
             {$pointer("label")}
             <$If test={$pointer("required")} $then={() => <small><$Lang keyName={$string("common.required")} /></small>} />
         </FormLabel>

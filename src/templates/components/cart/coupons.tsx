@@ -18,9 +18,9 @@ export default (_props: PartialProps) => (
         </div>
 
         <div className="cart-form coupon-code-form" data-coupon-form={""} style={{display: "none"}}>
-            <form className="form form--hiddenLabels [&_.form-label]:absolute [&_.form-label]:size-px [&_.form-label]:overflow-hidden [&_.form-label]:border-0 [&_.form-label]:p-0 [&_.form-label]:[clip:rect(1px,1px,1px,1px)] coupon-form flow-root text-[0px] mb-[1rem] mt-[1rem] [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.cart")} method="post">
+            <form className="form form--hiddenLabels [&_.form-label]:absolute [&_.form-label]:size-px [&_.form-label]:overflow-hidden [&_.form-label]:border-0 [&_.form-label]:p-0 [&_.form-label]:[clip:rect(1px,1px,1px,1px)] coupon-form flow-root text-[0px] mb-[1rem] mt-[1rem] [:where(&)]:[margin:0_0_1.5rem]" action={$pointer("urls.cart")} method="post">
                 <FormInput
-                    className="float-left inline-block h-[32px] w-[78%] p-(--sass-spacing-third) align-top"
+                    className="float-left inline-block h-[32px] w-[78%] p-[0.5rem] align-top"
                     data-error={$lang($string("cart.coupons.empty_error"))}
                     id="couponcode"
                     type="text"
@@ -29,7 +29,7 @@ export default (_props: PartialProps) => (
                     placeholder={$lang($string("cart.coupons.coupon_code"))}
                 />
                 <Button
-                    tag="input" variant="primary" size="small" className="float-left m-0 ml-[2%] w-[20%] px-(--sass-spacing-half) bg-(--config-container-fill-base) font-bold text-(--config-color-textBase)"
+                    tag="input" variant="primary" size="small" className="float-left m-0 ml-[2%] w-[20%] px-[0.78571rem] bg-(--config-container-fill-base) font-bold text-(--config-color-textBase)"
                     type="submit"
                     aria-label={$lang($string("cart.coupons.apply_coupon"))}
                     value={$lang($string("cart.coupons.button"))}
@@ -55,11 +55,11 @@ export default (_props: PartialProps) => (
                                     <$If
                                         test={coupon.display_name}
                                         $then={() => (
-                                            <span className="cart-coupon-name ml-(--sass-spacing-sixth) inline-flex flex-1 flex-col">
+                                            <span className="cart-coupon-name ml-[0.28571rem] inline-flex flex-1 flex-col">
                                                 {coupon.display_name} ({coupon.code})
                                             </span>
                                         )}
-                                        $else={() => <span className="cart-coupon-name ml-(--sass-spacing-sixth) inline-flex flex-1 flex-col">{coupon.code}</span>}
+                                        $else={() => <span className="cart-coupon-name ml-[0.28571rem] inline-flex flex-1 flex-col">{coupon.code}</span>}
                                     />
                                     <a className="cart-coupon-remove" aria-label={$lang($string("cart.coupons.remove"))} href={coupon.remove_url}>
                                         <Icon aria-hidden="true">

@@ -4,7 +4,7 @@ import {$dynamicComponent, $Each, $If, $Inject, $Lang, $lang, $pointer, $string,
 import {Button, FormField, FormInput, FormLabel} from "../../../server/formParts.tsx";
 
 export default (_props: PartialProps) => (
-    <form action={$pointer("urls.account.update_action")} data-edit-account-form={""} className="form [:where(&)]:[margin:var(--sass-form-margin)]" method="post">
+    <form action={$pointer("urls.account.update_action")} data-edit-account-form={""} className="form [:where(&)]:[margin:0_0_1.5rem]" method="post">
         <$Inject keyName={$string("firstName")} value={$lang($string("forms.validate.account.edit.first_name"))} />{" "}
         <$Inject keyName={$string("lastName")} value={$lang($string("forms.validate.account.edit.last_name"))} />{" "}
         <$Inject keyName={$string("phoneNumber")} value={$lang($string("forms.validate.account.edit.phone"))} />{" "}
@@ -12,7 +12,7 @@ export default (_props: PartialProps) => (
         <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
             <div className="form-row form-row--half small:[&>.form-field:nth-child(odd)]:clear-left [:where(&)]:-mx-[0.75rem] [:where(&)]:max-w-none [:where(&)]:w-auto [:where(&)]:[display:flow-root] [:where(&_.form-field)]:float-left [:where(&_.form-field)]:w-full [:where(&_.form-field)]:max-w-none [:where(&_.form-field)]:px-[0.75rem] small:[:where(&_.form-field)]:w-1/2">
                 <FormField id="account_firstname_id">
-                    <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="account_firstname">
+                    <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="account_firstname">
                         <$If
                             test={$lang($string("account.settings.first_name"))}
                             operator={$string("!==")}
@@ -35,7 +35,7 @@ export default (_props: PartialProps) => (
                     />
                 </FormField>
                 <FormField id="account_lastname_id">
-                    <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="account_lastname">
+                    <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="account_lastname">
                         <$If
                             test={$lang($string("account.settings.last_name"))}
                             operator={$string("!==")}
@@ -58,7 +58,7 @@ export default (_props: PartialProps) => (
                     />
                 </FormField>
                 <FormField id="account_companyname_id">
-                    <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="account_companyname">
+                    <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="account_companyname">
                         <$If
                             test={$lang($string("account.settings.company"))}
                             operator={$string("!==")}
@@ -78,7 +78,7 @@ export default (_props: PartialProps) => (
                     />
                 </FormField>
                 <FormField id="account_phone_id">
-                    <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="account_phone">
+                    <FormLabel className="[&_small]:float-right [&_small]:mt-[0.35714rem]" htmlFor="account_phone">
                         <$If
                             test={$lang($string("account.settings.phone"))}
                             operator={$string("!==")}
@@ -103,7 +103,7 @@ export default (_props: PartialProps) => (
                 />
             </div>
         </fieldset>
-        <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-(--sass-spacing-single) [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-(--sass-spacing-half) small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-(--sass-spacing-half) [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
+        <div className="form-actions mx-auto w-full max-w-[85.71429rem] flow-root text-center [display:block] small:mt-[1.5rem] [&_:is(.button,input,a)]:w-full [&_:is(.button,input,a)]:align-top small:[&_:is(.button,input,a)]:mb-0 small:[&_:is(.button,input,a)]:w-auto [&_:is(.button,input,a)+:is(.button,input,a)]:mt-[0.78571rem] small:[&_:is(.button,input,a)+:is(.button,input,a)]:m-0 small:[&_:is(.button,input,a)+:is(.button,input,a)]:ml-[0.78571rem] [:where(&)]:[background:none] [:where(&)]:[border:0] [:where(&)]:text-center xsmall:[:where(&)]:text-left [:where(&>*)]:[display:inline-block] [:where(&>*)]:mb-[1rem] [:where(&>*)]:w-full xsmall:[:where(&>*)]:align-baseline xsmall:[:where(&>*)]:w-auto">
             <Button variant="primary">
                 <$Lang keyName={$string("account.settings.update_details")} />
             </Button>

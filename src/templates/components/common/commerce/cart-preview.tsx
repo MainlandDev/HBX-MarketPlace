@@ -61,9 +61,9 @@ export default (_props: PartialProps) => (
                                             />
                                         </div>
                                         <div className="previewCartItem-content w-8/12 pr-(--sass-spacing-gutter-half) pl-0 align-middle [display:table-cell]">
-                                            <span className="previewCartItem-brand inline-block text-(length:--config-fontSize-smallest) text-(--config-color-textSecondary) mb-(--sass-spacing-eighth)">{item.brand.name}</span>
+                                            <span className="previewCartItem-brand inline-block text-(length:--config-fontSize-smallest) text-(--config-color-textSecondary) mb-[0.21429rem]">{item.brand.name}</span>
 
-                                            <h6 className="previewCartItem-name m-0 mb-(--sass-spacing-eighth) [text-transform:none] [&>a]:no-underline">
+                                            <h6 className="previewCartItem-name m-0 mb-[0.21429rem] [text-transform:none] [&>a]:no-underline">
                                                 <a href={item.url} alt={item.name} title={item.name}>
                                                     {item.name}
                                                 </a>
@@ -96,11 +96,11 @@ export default (_props: PartialProps) => (
                             />
                         </ul>
                         {$unescaped($pointer("cart.preview_payment_widget"))}
-                        <div className="previewCartAction mx-auto w-full max-w-[85.71429rem] flow-root border-t border-(--config-container-border-global-color-base) xxsmall:px-(--sass-spacing-quarter) xxsmall:py-(--sass-spacing-half) xsmall:px-(--sass-spacing-half) xsmall:py-(--sass-spacing-single) [display:block] [&_.button]:m-0 [&_.button]:w-full [&_.button]:px-(--sass-spacing-half) [&_.previewCartAction-viewCart:not(.previewCartAction-viewCart--sole)]:float-left [&_.previewCartAction-viewCart:not(.previewCartAction-viewCart--sole)]:w-6/12 [&_.previewCartAction-viewCart]:pr-(--sass-spacing-gutter-half) [&_.previewCartAction-viewCart]:pl-(--sass-spacing-quarter) [&_.previewCartAction-viewCart--sole]:float-none [&_.previewCartAction-viewCart--sole]:mx-auto [&_.previewCartAction-viewCart--sole]:w-6/12">
+                        <div className="previewCartAction mx-auto w-full max-w-[85.71429rem] flow-root border-t border-(--config-container-border-global-color-base) xxsmall:px-[0.35714rem] xxsmall:py-[0.78571rem] xsmall:px-[0.78571rem] xsmall:py-[1.5rem] [display:block] [&_.button]:m-0 [&_.button]:w-full [&_.button]:px-[0.78571rem] [&_.previewCartAction-viewCart:not(.previewCartAction-viewCart--sole)]:float-left [&_.previewCartAction-viewCart:not(.previewCartAction-viewCart--sole)]:w-6/12 [&_.previewCartAction-viewCart]:pr-(--sass-spacing-gutter-half) [&_.previewCartAction-viewCart]:pl-[0.35714rem] [&_.previewCartAction-viewCart--sole]:float-none [&_.previewCartAction-viewCart--sole]:mx-auto [&_.previewCartAction-viewCart--sole]:w-6/12">
                             <$If
                                 test={$pointer("cart.show_primary_checkout_button")}
                                 $then={() => (
-                                    <div className="previewCartAction-checkout float-left w-6/12 pr-(--sass-spacing-quarter) pl-(--sass-spacing-gutter-half)">
+                                    <div className="previewCartAction-checkout float-left w-6/12 pr-[0.35714rem] pl-(--sass-spacing-gutter-half)">
                                         <Button
                                             href={$pointer("urls.checkout.single_address")}
                                             tag="a" variant="primary" size="small"
@@ -121,7 +121,7 @@ export default (_props: PartialProps) => (
                             <$If
                                 test={$pointer("cart.show_multiple_address_shipping")}
                                 $then={() => (
-                                    <div className="previewCartAction-checkoutMultiple clear-both pt-(--sass-spacing-quarter) pl-(--sass-spacing-half)">
+                                    <div className="previewCartAction-checkoutMultiple clear-both pt-[0.35714rem] pl-[0.78571rem]">
                                         <a href={$pointer("urls.checkout.multiple_address")}>
                                             <$Lang keyName={$string("cart.preview.checkout_multiple")} />
                                         </a>
@@ -132,7 +132,7 @@ export default (_props: PartialProps) => (
                         <$If
                             test={$pointer("cart.additional_checkout_buttons")}
                             $then={() => (
-                                <div className="previewCart-additionalCheckoutButtons [&_.FloatRight]:flow-root [&_.FloatRight_p]:float-none [&_.FloatRight_p]:my-(--sass-spacing-third) [&_.FloatRight_p]:text-right [&_.FloatRight_div]:float-right">
+                                <div className="previewCart-additionalCheckoutButtons [&_.FloatRight]:flow-root [&_.FloatRight_p]:float-none [&_.FloatRight_p]:my-[0.5rem] [&_.FloatRight_p]:text-right [&_.FloatRight_div]:float-right">
                                     <$Each
                                         list={$pointer<string[]>("cart.additional_checkout_buttons")}
                                         $then={(button) => $unescaped(button)}
@@ -143,7 +143,7 @@ export default (_props: PartialProps) => (
                     </>
                 )}
                 $else={() => (
-                    <div role="alert" aria-live="polite" aria-atomic="false" className="previewCart-emptyBody p-(--sass-spacing-double) text-center">
+                    <div role="alert" aria-live="polite" aria-atomic="false" className="previewCart-emptyBody p-[3rem] text-center">
                         <$Lang keyName={$string("cart.checkout.empty_cart")} />
                     </div>
                 )}
