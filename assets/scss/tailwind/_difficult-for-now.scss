@@ -21,11 +21,7 @@
             rounded-[4px] border-[length:1px] border-(color:--config-button--default-borderColor)
             bg-[transparent] text-(color:--config-button--default-color) text-[length:16px]
             font-(family-name:--sass-fontFamily-headings) font-bold align-[middle]
-            py-[16px] px-[2.28571rem];
-        /* no utility takes a variable for these */
-        border-style: solid;
-        display: inline-block;
-        text-align: center;
+            py-[16px] px-[2.28571rem] border-solid inline-block text-center;
     }
 
     .button:hover,
@@ -86,9 +82,7 @@
 
     /* Tabs. Stays: the merchant inline-tabs widget on the home page is injected markup, and the store styles it as well; as body-variant utilities it measured 188px wide, not 147px (round 5, reverted) */
     .tabs {
-        @apply m-[0];
-        /* no utility takes a variable for this */
-        border-bottom: 1px solid #e5e5e5;
+        @apply m-[0] border-b border-b-[#e5e5e5];
     }
 
     .tabs::before,
@@ -101,14 +95,11 @@
     }
 
     .tab {
-        @apply relative list-none m-[0] p-[0];
-        border-bottom: var(--config-body-bg);
-        display: block;
+        @apply relative list-none m-[0] p-[0] border-b-(color:--config-body-bg) [display:block];
     }
 
     .tab-title {
-        @apply text-(color:--config-color-textSecondary) text-(length:--config-fontSize-h5) py-[0.78571rem] px-[calc(0.78571rem*2)];
-        display: block;
+        @apply text-(color:--config-color-textSecondary) text-(length:--config-fontSize-h5) py-[0.78571rem] px-[calc(0.78571rem*2)] [display:block];
     }
 
     .tab-title:hover {
@@ -147,44 +138,32 @@
 
     /* Element rules that carry a pseudo-class. Stay in components: they beat single-class rules by specificity, so they cannot sit in the base layer (components beat base whatever the specificity, which would let `.tab-title` colour win over `a:hover`) */
     a:hover {
-        cursor: pointer;
+        @apply cursor-pointer;
     }
 
     a:hover, a:focus {
-        color: var(--config-color-textLink--hover);
+        @apply text-(color:--config-color-textLink--hover);
     }
 
     button:active, button:focus {
-        box-shadow: none;
-        outline: none;
+        @apply shadow-none outline-none;
     }
 
     /* stays: second half of the merchant tabs widget rules above (.tab, .tab.is-active, .tab-title), kept after the element rules so the cascade order is unchanged */
     .tab {
-        @apply float-none medium:float-left;
-        border-top: 1px solid #e5e5e5;
-    }
-
-    @media (min-width: 801px) {
-        .tab {
-            border-top-color: var(--config-body-bg);
-        }
+        @apply float-none medium:float-left border-t border-t-[#e5e5e5] medium:border-t-(color:--config-body-bg);
     }
 
     .tab.is-active {
         @apply border-l-(color:--config-body-bg) border-r-(color:--config-body-bg) small:mb-[-1px];
     }
 
-    @media (min-width: 801px) {
-        .tab.is-active {
-            border: 1px solid #e5e5e5;
-            border-bottom: 1px solid #f2f2f2;
-        }
+    .tab.is-active {
+        @apply medium:border medium:border-[#e5e5e5] medium:border-b-[#f2f2f2];
     }
 
     .tab-title {
-        @apply py-(--sass-spacing-half-quarter) px-0 text-center small:text-left medium:py-[0.78571rem] medium:px-[1.5rem] large:py-[0.78571rem] large:px-[1.28571rem];
-        text-decoration: none;
+        @apply py-(--sass-spacing-half-quarter) px-0 text-center small:text-left medium:py-[0.78571rem] medium:px-[1.5rem] large:py-[0.78571rem] large:px-[1.28571rem] no-underline;
     }
 
     /* .form-inlineMessage (created by nod.js): converted, no rule here; it is a descendant-variant bundle on <body> in layout/base.tsx because nod.js can add only one class */
