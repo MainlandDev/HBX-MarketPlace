@@ -13,18 +13,13 @@
 
 
 
-$input-border-style: solid;
-$input-border-width: 1px;
 
 
 
-$input-horizontalPadding: 30px;
-$input-verticalPadding: 12.5px;
 
 $select-arrow-color: rgba(stencilColor("select-arrow-color"), 0.999);
 $select-backgroundImage: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z' fill='#{$select-arrow-color}' /%3E%3C/svg%3E");
 
-$reveal-modal-paddingVertical: spacing("single") * 1.5;
 
 
 
@@ -34,9 +29,6 @@ $reveal-modal-paddingVertical: spacing("single") * 1.5;
 
 // Checkbox and radio
 // Box and pip sizes and the pip colour of custom checkboxes and radios.
-$checkRadio-borderWidth: 1px;
-$checkRadio-baseDimension: 16px;
-$checkRadio-pip-scale: $checkRadio-borderWidth * 2;
 
 
 $form-success-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z' fill='#{rgba(stencilColor("color-success"), 0.999)}' /%3E%3C/svg%3E");
