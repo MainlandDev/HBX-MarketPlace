@@ -7,6 +7,7 @@ import Body from "../components/common/layout/body.tsx";
 import Footer from "../components/common/layout/footer.tsx";
 import {
     $cdn,
+    $getFontsCollection,
     $jsContext,
     $langJson,
     $lang,
@@ -35,6 +36,7 @@ export default () => {
                     {$unescaped($pointer("head.meta_tags"))}
                     {" "}
                     {$unescaped($pointer("head.config"))}
+                    {$getFontsCollection({"font-display": $string("swap")})}
                     <$StencilBlock name={$string("head")} $then={() => " "} />
 
                     <link href={$unescaped($pointer("head.favicon"))} rel="shortcut icon" />

@@ -10,7 +10,6 @@
 
 // Custom properties for the markup: the generated --config-* and --sass-* bridge (npm run generate-bridge) and the hand-written
 // --sass-derived-* values that need Sass functions.
-@import "settings/global/fonts";
 @import "settings/global/css-vars";
 @import "settings/global/derived-vars";
 @import "vendor/oww/oww-custom";
