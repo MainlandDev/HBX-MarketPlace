@@ -10,7 +10,7 @@ interface Coupon {
 }
 
 export default (_props: PartialProps) => (
-    <div className="cart-coupons w-full pb-(--sass-spacing-base) border-b border-(--config-container-border-global-color-base) small:float-right small:w-[75%] medium:w-[58.3333%] large:w-[41.6667%]">
+    <div className="cart-coupons w-full pb-[1rem] border-b border-(--config-container-border-global-color-base) small:float-right small:w-[75%] medium:w-[58.3333%] large:w-[41.6667%]">
         <div className="cart-coupon-trigger">
             <a href="#" className="cart-coupon-link inline-flex items-center font-normal no-underline text-(--config-optimizedCheckout-link-color) hover:underline hover:text-(--config-optimizedCheckout-link-color)" data-coupon-trigger={""}>
                 <$Lang keyName={$string("cart.coupons.apply_coupon_code")} />
@@ -18,7 +18,7 @@ export default (_props: PartialProps) => (
         </div>
 
         <div className="cart-form coupon-code-form" data-coupon-form={""} style={{display: "none"}}>
-            <form className="form form--hiddenLabels [&_.form-label]:absolute [&_.form-label]:size-px [&_.form-label]:overflow-hidden [&_.form-label]:border-0 [&_.form-label]:p-0 [&_.form-label]:[clip:rect(1px,1px,1px,1px)] coupon-form flow-root text-[0px] mb-(--sass-spacing-base) mt-(--sass-spacing-base) [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.cart")} method="post">
+            <form className="form form--hiddenLabels [&_.form-label]:absolute [&_.form-label]:size-px [&_.form-label]:overflow-hidden [&_.form-label]:border-0 [&_.form-label]:p-0 [&_.form-label]:[clip:rect(1px,1px,1px,1px)] coupon-form flow-root text-[0px] mb-[1rem] mt-[1rem] [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.cart")} method="post">
                 <FormInput
                     className="float-left inline-block h-[32px] w-[78%] p-(--sass-spacing-third) align-top"
                     data-error={$lang($string("cart.coupons.empty_error"))}
@@ -41,7 +41,7 @@ export default (_props: PartialProps) => (
         <$If
             test={$pointer("cart.coupons.length")}
             $then={() => (
-                <div className="cart-coupon-display mt-(--sass-spacing-base)">
+                <div className="cart-coupon-display mt-[1rem]">
                     <ul className="cart-coupon-list m-0 flex list-none flex-row flex-wrap items-start gap-[0.75rem] p-0">
                         <$Each
                             list={$pointer<Coupon[]>("cart.coupons")}

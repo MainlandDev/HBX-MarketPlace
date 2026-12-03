@@ -8,11 +8,11 @@ const content = (
     <>
         <$If
             test={$pointer("heading")}
-            $then={() => <p className="heroCarousel-title m-0 text-(length:--config-fontSize-small) text-(--config-carousel-title-color) medium:text-(length:--sass-fontSize-hero)">{$unescaped($pointer("heading"))}</p>}
+            $then={() => <p className="heroCarousel-title m-0 text-(length:--config-fontSize-small) text-(--config-carousel-title-color) medium:text-[length:50px]">{$unescaped($pointer("heading"))}</p>}
         />
         <$If
             test={$pointer("text")}
-            $then={() => <p className="heroCarousel-description m-0 text-(length:--sass-fontSize-tiny) text-(--config-carousel-description-color) small:text-(length:--config-fontSize-smallest) medium:text-(length:--config-fontSize-smaller)">{$unescaped($pointer("text"))}</p>}
+            $then={() => <p className="heroCarousel-description m-0 text-[length:12px] text-(--config-carousel-description-color) small:text-(length:--config-fontSize-smallest) medium:text-(length:--config-fontSize-smaller)">{$unescaped($pointer("text"))}</p>}
         />
         <$If
             test={$pointer("button_text")}

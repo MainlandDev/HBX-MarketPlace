@@ -17,7 +17,7 @@ interface Wishlist {
 
 export default (_props: PartialProps) => (
     <>
-        <table className="table table--line [:where(&)]:w-(--sass-table-width) [:where(&)]:mb-(--sass-table-margin-bottom) [:where(&)]:[table-layout:var(--sass-table-layout)] [:where(&_tr_th,&_tr_td)]:py-(--sass-spacing-half) [:where(&_tr_th,&_tr_td)]:px-(--sass-spacing-single) [:where(&_tr_th,&_tr_td)]:[text-align:left] [:where(&_thead_tr_th,&_thead_tr_td)]:text-(length:--sass-fontSize-base) [:where(&_thead_tr_th)]:font-bold [:where(&_tr_th,&_tr_td)]:[display:var(--sass-table-display)] [:where(&_th.table-header--numericData,&_td.table-cell--numericData)]:[text-align:var(--sass-table-numericData-textAlign)] mx-auto mt-[2rem] max-w-(--sass-layout-widthMax) border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base)">
+        <table className="table table--line [:where(&)]:w-[100%] [:where(&)]:mb-(--sass-table-margin-bottom) [:where(&)]:[table-layout:auto] [:where(&_tr_th,&_tr_td)]:py-(--sass-spacing-half) [:where(&_tr_th,&_tr_td)]:px-(--sass-spacing-single) [:where(&_tr_th,&_tr_td)]:[text-align:left] [:where(&_thead_tr_th,&_thead_tr_td)]:text-[length:16px] [:where(&_thead_tr_th)]:font-bold [:where(&_tr_th,&_tr_td)]:[display:table-cell] [:where(&_th.table-header--numericData,&_td.table-cell--numericData)]:[text-align:right] mx-auto mt-[2rem] max-w-(--sass-layout-widthMax) border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base)">
             <thead className="table-thead border-x-0 border-t-0 border-b border-(--config-container-border-global-color-base) bg-(--config-body-bg)">
                 <tr>
                     <th className="px-0 small:text-center small:first:text-left small:last:text-right [th+&]:pl-(--sass-spacing-single)">
@@ -52,7 +52,7 @@ export default (_props: PartialProps) => (
                             </td>
                             <td className="table-actions m-(--sass-spacing-single) px-0 text-center [display:block] small:last:text-right [td+&]:pl-(--sass-spacing-single) [&_.form]:mb-0 [&_.button]:mx-0 [&_.button]:w-full [&_.button]:[display:block] small:[&_.button]:mb-0 small:[&_.button]:w-auto small:[&_.button]:[display:inline-block] small:[&_.button+.button]:ml-(--sass-spacing-quarter)">
                                 <form method="post" action={wishlist.delete_url} className="form [:where(&)]:[margin:var(--sass-form-margin)]">
-                                    <fieldset className="form-fieldset [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                                    <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                         <$If
                                             test={wishlist.is_public}
                                             $then={() => (

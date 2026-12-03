@@ -118,7 +118,7 @@ export default () => {
                                                 role="tab"
                                                 aria-controls="product-listing-container"
                                                 id="search-results-product-count"
-                                                className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-color-textSecondary--hover)"
+                                                className="navBar-action p-0 text-(--config-color-textSecondary) text-[length:16px] no-underline hover:text-(--config-color-textSecondary--hover)"
                                                 href={$pointer("forms.search.product_url")}
                                                 data-product-results-toggle={""}
                                             >
@@ -131,7 +131,7 @@ export default () => {
                                                 role="tab"
                                                 aria-controls="search-results-content"
                                                 id="search-results-content-count"
-                                                className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-color-textSecondary--hover)"
+                                                className="navBar-action p-0 text-(--config-color-textSecondary) text-[length:16px] no-underline hover:text-(--config-color-textSecondary--hover)"
                                                 href={$pointer("forms.search.content_url")}
                                                 data-content-results-toggle={""}
                                             >
@@ -143,7 +143,7 @@ export default () => {
                                             $then={() => (
                                                 <li className="navBar-item navBar-item--separate">
                                                     <a
-                                                        className="navBar-action toggleLink p-0 text-(length:--sass-fontSize-base) no-underline text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover)"
+                                                        className="navBar-action toggleLink p-0 text-[length:16px] no-underline text-(--config-color-textSecondary) hover:text-(--config-color-textSecondary--hover)"
                                                         data-collapsible="advanced-search-content"
                                                         href="#"
                                                         aria-controls="advanced-search-content"

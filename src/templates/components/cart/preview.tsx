@@ -26,7 +26,7 @@ export default (_props: PartialProps) => (
 
         <ModalBody className="overflow-auto p-(--sass-reveal-modal-padding) [-webkit-overflow-scrolling:touch]">
             <div className="previewCart mx-auto w-full max-w-(--sass-layout-widthMax) flow-root">
-                <section className="previewCartCheckout bg-(--config-container-fill-dark) p-(--sass-spacing-base) text-center medium:float-right medium:w-3/12 medium:p-(--sass-spacing-single) [&_.button]:m-0 [&_.button]:w-full [&_.button]:[display:block] [&_.button+p]:mt-(--sass-spacing-half) [&_.button:not(:last-child)]:mb-(--sass-spacing-half)">
+                <section className="previewCartCheckout bg-(--config-container-fill-dark) p-[1rem] text-center medium:float-right medium:w-3/12 medium:p-(--sass-spacing-single) [&_.button]:m-0 [&_.button]:w-full [&_.button]:[display:block] [&_.button+p]:mt-(--sass-spacing-half) [&_.button:not(:last-child)]:mb-(--sass-spacing-half)">
                     <$If
                         test={$pointer("cart.show_primary_checkout_button")}
                         $then={() => (
@@ -36,7 +36,7 @@ export default (_props: PartialProps) => (
                         )}
                     />
 
-                    <div className="previewCartCheckout-additionalCheckoutButtons [&_p]:float-none [&_p]:my-(--sass-spacing-third) [&_.CheckoutButton]:mb-(--sass-spacing-base) [&_.CheckoutButton:first-child]:mt-(--sass-spacing-single) [&_.CheckoutButton:last-child]:mb-(--sass-spacing-single)">
+                    <div className="previewCartCheckout-additionalCheckoutButtons [&_p]:float-none [&_p]:my-(--sass-spacing-third) [&_.CheckoutButton]:mb-[1rem] [&_.CheckoutButton:first-child]:mt-(--sass-spacing-single) [&_.CheckoutButton:last-child]:mb-(--sass-spacing-single)">
                         <$Each list={$pointer<string[]>("cart.additional_checkout_buttons")} $then={(button) => $unescaped(button)} />
                     </div>
 
@@ -71,7 +71,7 @@ export default (_props: PartialProps) => (
                     </Button>
                 </section>
 
-                <section className="productView flex w-auto max-w-none flex-col justify-start -mx-(--sass-spacing-base) py-0 medium:float-left medium:m-0 medium:w-9/12 medium:px-(--sass-spacing-gutter-half)">
+                <section className="productView flex w-auto max-w-none flex-col justify-start -mx-[1rem] py-0 medium:float-left medium:m-0 medium:w-9/12 medium:px-(--sass-spacing-gutter-half)">
                     <$With
                         context={$pointer<AddedItem>("cart.added_item")}
                         $then={() => (
@@ -82,12 +82,12 @@ export default (_props: PartialProps) => (
                                     </div>
                                 </figure>
 
-                                <div className="productView-details float-left w-full px-(--sass-spacing-base) pb-(--sass-spacing-single-third) medium:clear-right medium:w-5/12 medium:px-(--sass-spacing-gutter-half)">
+                                <div className="productView-details float-left w-full px-[1rem] pb-(--sass-spacing-single-third) medium:clear-right medium:w-5/12 medium:px-(--sass-spacing-gutter-half)">
                                     <h2 className="productView-title mt-0 mr-0 mb-(--sass-spacing-quarter) ml-0 text-(length:--config-fontSize-small) large:text-(length:--config-fontSize-largest)">{$pointer("name")}</h2>
 
-                                    <div className="productView-brand m-0 mb-(--sass-spacing-half) text-(length:--config-fontSize-smaller) text-(--config-color-textSecondary) large:-mt-(--sass-spacing-eighth) large:mb-(--sass-spacing-base) large:text-(length:--config-fontSize-small) [&_a]:text-(--config-color-textSecondary) [&_a]:hover:text-(--config-color-textSecondary--hover)">{$pointer("brand.name")}</div>
+                                    <div className="productView-brand m-0 mb-(--sass-spacing-half) text-(length:--config-fontSize-smaller) text-(--config-color-textSecondary) large:-mt-(--sass-spacing-eighth) large:mb-[1rem] large:text-(length:--config-fontSize-small) [&_a]:text-(--config-color-textSecondary) [&_a]:hover:text-(--config-color-textSecondary--hover)">{$pointer("brand.name")}</div>
 
-                                    <div className="productView-price mb-(--sass-spacing-third) text-(length:--config-fontSize-smaller) medium:mb-(--sass-spacing-base) medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit]">
+                                    <div className="productView-price mb-(--sass-spacing-third) text-(length:--config-fontSize-smaller) medium:mb-[1rem] medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit]">
                                         <$Or values={[$pointer("../customer"), $unlessExpression($pointer("../settings.hide_price_from_guests"))]} $then={() => (<>{$pointer("quantity")} {$raw("&times;")} {$pointer("price.formatted")}</>)} $else={() => (<><LoginForPricing /></>)} />
                                     </div>
 
@@ -96,7 +96,7 @@ export default (_props: PartialProps) => (
                                         $then={() => (
                                             <dl className="productView-info mt-(--sass-spacing-half) flow-root small:mt-0 small:[&>:first-child]:mt-(--sass-spacing-single) [&>:last-child]:mb-0">
                                                 <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">{$pointer("name")}</dt>
-                                                <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)"><ProductOptions /></dd>
+                                                <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-[1rem]"><ProductOptions /></dd>
                                             </dl>
                                         )}
                                     />
@@ -120,7 +120,7 @@ export default (_props: PartialProps) => (
                             <$Each
                                 list={$pointer<unknown[]>("cart.suggested_products")}
                                 $then={() => (
-                                    <li className="product inline-block w-6/12 overflow-hidden px-(--sass-spacing-gutter-half) align-top text-(length:--sass-fontSize-base) small:w-4/12 medium:w-3/12 small:[[class~=page-sidebar]+[class~=page-content]_&]:w-4/12">
+                                    <li className="product inline-block w-6/12 overflow-hidden px-(--sass-spacing-gutter-half) align-top text-[length:16px] small:w-4/12 medium:w-3/12 small:[[class~=page-sidebar]+[class~=page-content]_&]:w-4/12">
                                         <ProductsCard settings={$pointer("../settings")} hide_product_quick_view={$boolean(true)} theme_settings={$pointer("../theme_settings")} />
                                     </li>
                                 )}

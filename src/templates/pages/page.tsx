@@ -50,7 +50,7 @@ export default () => {
                                                 list={$pointer<SubPage[]>("page.sub_pages")}
                                                 $then={(sub) => (
                                                     <li className="navBar-item">
-                                                        <a className="navBar-action p-0 text-(--config-color-textSecondary) text-(length:--sass-fontSize-base) no-underline hover:text-(--config-color-textSecondary--hover)" href={sub.url}>
+                                                        <a className="navBar-action p-0 text-(--config-color-textSecondary) text-[length:16px] no-underline hover:text-(--config-color-textSecondary--hover)" href={sub.url}>
                                                             {sub.title}
                                                         </a>
                                                     </li>

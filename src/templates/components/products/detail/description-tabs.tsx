@@ -14,7 +14,7 @@ export default (_props: PartialProps) => {
     const customFieldsTabId = $dashcase($lowercase($sanitize($pointer<string>("theme_settings.pdp-custom-fields-tab-label"))));
     return (
         <>
-            <Tabs data-tab={""} className="mb-(--sass-spacing-base) [border-bottom:0.8px_solid_#e5e5e5]">
+            <Tabs data-tab={""} className="mb-[1rem] [border-bottom:0.8px_solid_#e5e5e5]">
                 <$If
                     test={product.description}
                     $then={() => (

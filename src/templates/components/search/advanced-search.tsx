@@ -23,7 +23,7 @@ export default (_props: PartialProps) => (
                     <$Lang keyName={$string("forms.search.title")} />
                 </h5>
                 <div className="form-row -mb-(--sass-spacing-single) [:where(&)]:-mx-[0.75rem] [:where(&)]:max-w-none [:where(&)]:w-auto [:where(&)]:[display:flow-root] [:where(&_.form-field)]:float-left [:where(&_.form-field)]:w-full [:where(&_.form-field)]:max-w-none [:where(&_.form-field)]:px-[0.75rem]">
-                    <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                    <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                         <FormField>
                             <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="search_query_adv">
                                 <$Lang keyName={$string("forms.search.query")} />{" "}
@@ -64,7 +64,7 @@ export default (_props: PartialProps) => (
                             </FormSelect>
                         </FormField>
                     </fieldset>
-                    <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                    <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                         <FormField>
                             <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)">
                                 <$Lang keyName={$string("forms.search.categories")} />

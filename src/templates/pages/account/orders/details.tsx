@@ -148,7 +148,7 @@ export default () => {
 
                                 <aside className="account-sidebar float-left w-full px-(--sass-spacing-gutter-half) medium:w-1/3 medium:[.account-content--fixedSmall+&]:float-right">
                                     <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                             <$Lang keyName={$string("account.orders.details.order_details")} />
                                         </h3>
                                         <dl className="definitionList flow-root">
@@ -203,13 +203,13 @@ export default () => {
                                         test={order.shipping_address}
                                         $then={() => (
                                             <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                                     <$Lang keyName={$string("account.orders.details.ship_to")} />
                                                 </h3>
                                                 <ul className="account-order-address ml-0 list-none [&_ul]:mb-0 [&_ul]:list-none [&_ol]:mb-0 [&_ol]:list-none">{addressLines(order.shipping_address)}</ul>
                                                 <$If
                                                     test={order.backorder_shipping_expectation_message}
-                                                    $then={() => <p className="account-order-backorder-expectation mt-(--sass-spacing-base) mb-0 text-(length:--config-fontSize-smaller) text-(--sass-color-backorder)">{order.backorder_shipping_expectation_message}</p>}
+                                                    $then={() => <p className="account-order-backorder-expectation mt-[1rem] mb-0 text-(length:--config-fontSize-smaller) text-(--sass-color-backorder)">{order.backorder_shipping_expectation_message}</p>}
                                                 />
                                             </section>
                                         )}
@@ -218,7 +218,7 @@ export default () => {
                                         test={order.pickup_addresses}
                                         $then={() => (
                                             <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                                     <$Lang keyName={$string("account.orders.details.pickup")} />
                                                 </h3>
                                                 <$Each
@@ -286,7 +286,7 @@ export default () => {
                                                 test={order.has_multiple_shipping_addresses}
                                                 $then={() => (
                                                     <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+                                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                                             <$Lang keyName={$string("account.orders.details.ship_to")} />
                                                         </h3>
                                                         <div className="account-order-address ml-0 list-none [&_ul]:mb-0 [&_ul]:list-none [&_ol]:mb-0 [&_ol]:list-none">
@@ -294,7 +294,7 @@ export default () => {
                                                         </div>
                                                         <$If
                                                             test={order.backorder_shipping_expectation_message}
-                                                            $then={() => <p className="account-order-backorder-expectation mt-(--sass-spacing-base) mb-0 text-(length:--config-fontSize-smaller) text-(--sass-color-backorder)">{order.backorder_shipping_expectation_message}</p>}
+                                                            $then={() => <p className="account-order-backorder-expectation mt-[1rem] mb-0 text-(length:--config-fontSize-smaller) text-(--sass-color-backorder)">{order.backorder_shipping_expectation_message}</p>}
                                                         />
                                                     </section>
                                                 )}
@@ -303,7 +303,7 @@ export default () => {
                                     />
 
                                     <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                             <$Lang keyName={$string("account.orders.details.bill_to")} />
                                         </h3>
                                         <ul className="account-order-address ml-0 list-none [&_ul]:mb-0 [&_ul]:list-none [&_ol]:mb-0 [&_ol]:list-none">{addressLines(order.billing_address)}</ul>
@@ -313,7 +313,7 @@ export default () => {
                                         test={shipments}
                                         $then={() => (
                                             <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                                     <$Lang keyName={$string("account.orders.details.shipments.header")} />
                                                 </h3>
                                                 <$Each
@@ -364,7 +364,7 @@ export default () => {
                                         test={order.comments}
                                         $then={() => (
                                             <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+                                                <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                                     <$Lang keyName={$string("account.orders.details.comments")} />
                                                 </h3>
                                                 <p>{order.comments}</p>
@@ -373,7 +373,7 @@ export default () => {
                                     />
 
                                     <section className="account-sidebar-block text-(length:--config-fontSize-smaller) [&+&]:mt-(--sass-spacing-double)">
-                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+                                        <h3 className="account-heading m-0 mb-(--sass-spacing-single) border-b border-(--config-container-border-global-color-base) pb-[1rem]">
                                             <$Lang keyName={$string("account.orders.details.actions")} />
                                         </h3>
                                         <div className="order-details-info">

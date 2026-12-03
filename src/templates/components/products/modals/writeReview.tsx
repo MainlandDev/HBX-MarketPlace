@@ -30,7 +30,7 @@ export default (_props: PartialProps) => (
                 <h5 className="product-title mt-0">{$pointer("product.title")}</h5>
             </div>
             <form className="form writeReview-form medium:float-left medium:w-6/12 medium:px-(--sass-spacing-gutter-half) last:mb-0 [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.product.post_review")} method="post">
-                <fieldset className="form-fieldset [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                     <FormField>
                         <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="rating-rate">
                             <$Lang keyName={$string("products.reviews.rating_label")} />{" "}

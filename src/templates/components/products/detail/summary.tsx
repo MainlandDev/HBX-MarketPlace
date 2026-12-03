@@ -36,12 +36,12 @@ export default (_props: PartialProps) => {
             <$If
                 test={product.call_for_price}
                 $then={() => (
-                    <p className="productView-price mb-(--sass-spacing-third) text-(length:--config-fontSize-smaller) medium:mb-(--sass-spacing-base) medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit]">
+                    <p className="productView-price mb-(--sass-spacing-third) text-(length:--config-fontSize-smaller) medium:mb-[1rem] medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:inherit]">
                         <span>{product.call_for_price}</span>
                     </p>
                 )}
             />
-            <div className="productView-price mb-(--sass-spacing-third) text-(length:--config-fontSize-smaller) medium:mb-(--sass-spacing-base) medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:1rem] [&_.price--withTax_.price]:text-[2.5rem] [&_.price--withTax_.price]:text-(--config-color-textBase) [&_.price--rrp]:text-[1.4rem] [&_.price--rrp]:text-(--config-color-textSecondary) [&_.price-section--saving]:font-bold [&_.price-section--saving]:text-(--config-color-textBase)">
+            <div className="productView-price mb-(--sass-spacing-third) text-(length:--config-fontSize-smaller) medium:mb-[1rem] medium:text-(length:--config-fontSize-larger) [&_.price-section--saving]:text-(length:--config-fontSize-smaller) [&_abbr]:border-0 [&_abbr]:text-inherit [&_abbr]:[font-size:1rem] [&_.price--withTax_.price]:text-[2.5rem] [&_.price--withTax_.price]:text-(--config-color-textBase) [&_.price--rrp]:text-[1.4rem] [&_.price--rrp]:text-(--config-color-textSecondary) [&_.price-section--saving]:font-bold [&_.price-section--saving]:text-(--config-color-textBase)">
                 <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<><ProductsPrice price={$pointer("product.price")} /></>)} $else={() => (<><LoginForPricing /></>)} />
             </div>
             {region("product_below_price--global")}

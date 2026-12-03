@@ -45,7 +45,7 @@ export const ModalBody = ({className, children, ...rest}: Props) => (
     </div>
 );
 
-const ALERT_BASE = "[:where(&)]:relative [:where(&:not([style*=display]))]:[display:block] [:where(&)]:[border-style:none] [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:font-normal [:where(&)]:mb-(--sass-spacing-half) [:where(&)]:pt-(--sass-spacing-half) [:where(&)]:pr-[1.14286rem] [:where(&)]:pb-(--sass-spacing-half) [:where(&)]:pl-[1.14286rem] [:where(&)]:[transition:opacity_300ms_ease-out]";
+const ALERT_BASE = "[:where(&)]:relative [:where(&:not([style*=display]))]:[display:block] [:where(&)]:[border-style:none] [:where(&)]:text-[length:16px] [:where(&)]:font-normal [:where(&)]:mb-(--sass-spacing-half) [:where(&)]:pt-(--sass-spacing-half) [:where(&)]:pr-[1.14286rem] [:where(&)]:pb-(--sass-spacing-half) [:where(&)]:pl-[1.14286rem] [:where(&)]:[transition:opacity_300ms_ease-out]";
 const ALERT_COLORS = {
     generic: "[:where(&)]:bg-(--config-color-greyLightest) [:where(&)]:border-(--config-color-greyLightest)",
     info: "[:where(&)]:bg-(--config-color-info) [:where(&)]:border-(--config-color-info)",
@@ -88,7 +88,7 @@ export const PanelHeader = ({className, children, ...rest}: Props) => (
 export const PanelTitle = ({tag = "h2", className, children, ...rest}: Props & {tag?: "h1" | "h2" | "h3" | "h4"}) => {
     const Tag = tag as "h2";
     return (
-        <Tag className={withClass(cx("panel-title", "[:where(&)]:[line-height:var(--sass-lineHeight-base)] [:where(&)]:[margin:0]"), className)} {...rest}>
+        <Tag className={withClass(cx("panel-title", "[:where(&)]:[line-height:1.5] [:where(&)]:[margin:0]"), className)} {...rest}>
             {children as ReactNode}
         </Tag>
     );
@@ -141,9 +141,9 @@ export const PaginationList = ({className, children, ...rest}: Props) => (
     </ul>
 );
 
-const PAGINATION_ITEM = "[:where(&:not(:first-child))]:ml-(--sass-spacing-quarter) [:where(&:first-child)]:ml-0 [:where(&)]:text-(--config-color-textSecondary) [:where(&)]:text-(length:--sass-fontSize-base) [:where(&)]:cursor-pointer [:where(&_a,&_button)]:rounded-[4px] [:where(&_a,&_button)]:[transition:background-color_300ms_ease-out] [:where(&_a,&_button)]:[background:none] [:where(&_a,&_button)]:[display:block] [:where(&_a,&_button)]:text-[1em] [:where(&_a,&_button)]:font-normal [:where(&_a,&_button)]:leading-[inherit] [:where(&_a,&_button)]:p-[0.28571rem_0.5rem]";
+const PAGINATION_ITEM = "[:where(&:not(:first-child))]:ml-(--sass-spacing-quarter) [:where(&:first-child)]:ml-0 [:where(&)]:text-(--config-color-textSecondary) [:where(&)]:text-[length:16px] [:where(&)]:cursor-pointer [:where(&_a,&_button)]:rounded-[4px] [:where(&_a,&_button)]:[transition:background-color_300ms_ease-out] [:where(&_a,&_button)]:[background:none] [:where(&_a,&_button)]:[display:block] [:where(&_a,&_button)]:text-[1em] [:where(&_a,&_button)]:font-normal [:where(&_a,&_button)]:leading-[inherit] [:where(&_a,&_button)]:p-[0.28571rem_0.5rem]";
 const PAGINATION_LINK = "[:where(&_a,&_button)]:text-(--config-color-textSecondary)";
-const PAGINATION_LINK_CURRENT = "[:where(&_a,&_button)]:text-(--config-color-textLink) [:where(&_a,&_button)]:cursor-(--sass-cursor-default-value)";
+const PAGINATION_LINK_CURRENT = "[:where(&_a,&_button)]:text-(--config-color-textLink) [:where(&_a,&_button)]:cursor-[default]";
 
 /** `pagination-item`; `current` is the item of the page being shown. */
 export const PaginationItem = ({current, className, children, ...rest}: Props & {current?: boolean}) => (
@@ -161,7 +161,7 @@ export const NavList = ({className, children, ...rest}: Props) => (
     </ul>
 );
 
-const CONTAINER = "[:where(&)]:relative [:where(&)]:mx-auto [:where(&)]:w-(--sass-layout-widthFixed) [:where(&)]:max-w-[calc(var(--sass-layout-widthMax)+var(--sass-spacing-single)*4)] [:where(&)]:px-(--sass-spacing-single) large:[:where(&)]:px-[57px]";
+const CONTAINER = "[:where(&)]:relative [:where(&)]:mx-auto [:where(&)]:w-[100%] [:where(&)]:max-w-[calc(var(--sass-layout-widthMax)+var(--sass-spacing-single)*4)] [:where(&)]:px-(--sass-spacing-single) large:[:where(&)]:px-[57px]";
 
 /** `container`: the centred page column. The merchant's own `div.container` (account banner) cannot take utilities, so the class keeps a rule in _tailwind.scss. */
 export const Container = ({className, children, ...rest}: Props) => (
@@ -171,7 +171,7 @@ export const Container = ({className, children, ...rest}: Props) => (
 );
 
 // The checked box of a facet row follows `is-selected`, which faceted-search.js toggles on the link at runtime: the two states are disjoint :where() selectors.
-const NAV_LIST_CHECKBOX = "[:where(&)]:[display:inline-block] [:where(&)]:text-[1rem] [:where(&)]:font-normal [:where(&)]:mb-(--sass-spacing-quarter) [:where(&)]:pl-[1.85714rem] [:where(&)]:relative [:where(&)]:align-baseline [:where(&)]:w-full [:where(&)]:before:content-[''] [:where(&)]:before:[display:block] [:where(&)]:before:absolute [:where(&)]:before:[transition:all_50ms_ease-out] [:where(&)]:before:top-1/2 [:where(&)]:before:left-0 [:where(&)]:before:bg-(--config-checkRadio-backgroundColor) [:where(&)]:before:border-(--config-checkRadio-borderColor) [:where(&)]:before:[border-style:var(--sass-checkRadio-borderStyle)] [:where(&)]:before:[border-width:var(--sass-checkRadio-borderWidth)] [:where(&)]:before:rounded-(--sass-input-border-radius) [:where(&)]:before:size-(--sass-checkRadio-outerSize) [:where(&)]:before:mt-[calc(var(--sass-checkRadio-outerSize)/-2)] [:where(&)]:after:content-[''] [:where(&)]:after:[display:block] [:where(&)]:after:absolute [:where(&)]:after:[transition:all_50ms_ease-out] [:where(&)]:after:top-1/2 [:where(&)]:after:left-px [:where(&)]:after:[background-image:var(--sass-derived-checkmark)] [:where(&)]:after:[background-position:50%] [:where(&)]:after:bg-no-repeat [:where(&)]:after:bg-[length:100%] [:where(&)]:after:text-(--sass-check-pip-color) [:where(&)]:after:text-[1rem] [:where(&)]:after:leading-none [:where(&)]:after:text-center [:where(&)]:after:size-(--sass-checkRadio-pip-size) [:where(&)]:after:mt-[-0.5rem] [:where(&:not(.is-selected))]:after:opacity-0 [:where(&:not(.is-selected))]:after:[transform:var(--sass-checkRadio-pip-zoomStart)] [:where(&.is-selected)]:after:opacity-100 [:where(&.is-selected)]:after:[transform:var(--sass-checkRadio-pip-zoomEnd)]";
+const NAV_LIST_CHECKBOX = "[:where(&)]:[display:inline-block] [:where(&)]:text-[1rem] [:where(&)]:font-normal [:where(&)]:mb-(--sass-spacing-quarter) [:where(&)]:pl-[1.85714rem] [:where(&)]:relative [:where(&)]:align-baseline [:where(&)]:w-full [:where(&)]:before:content-[''] [:where(&)]:before:[display:block] [:where(&)]:before:absolute [:where(&)]:before:[transition:all_50ms_ease-out] [:where(&)]:before:top-1/2 [:where(&)]:before:left-0 [:where(&)]:before:bg-(--config-checkRadio-backgroundColor) [:where(&)]:before:border-(--config-checkRadio-borderColor) [:where(&)]:before:[border-style:solid] [:where(&)]:before:[border-width:1px] [:where(&)]:before:rounded-[4px] [:where(&)]:before:size-(--sass-checkRadio-outerSize) [:where(&)]:before:mt-[calc(var(--sass-checkRadio-outerSize)/-2)] [:where(&)]:after:content-[''] [:where(&)]:after:[display:block] [:where(&)]:after:absolute [:where(&)]:after:[transition:all_50ms_ease-out] [:where(&)]:after:top-1/2 [:where(&)]:after:left-px [:where(&)]:after:[background-image:var(--sass-derived-checkmark)] [:where(&)]:after:[background-position:50%] [:where(&)]:after:bg-no-repeat [:where(&)]:after:bg-[length:100%] [:where(&)]:after:text-(--sass-check-pip-color) [:where(&)]:after:text-[1rem] [:where(&)]:after:leading-none [:where(&)]:after:text-center [:where(&)]:after:size-(--sass-checkRadio-pip-size) [:where(&)]:after:mt-[-0.5rem] [:where(&:not(.is-selected))]:after:opacity-0 [:where(&:not(.is-selected))]:after:[transform:scale(0)] [:where(&.is-selected)]:after:opacity-100 [:where(&.is-selected)]:after:[transform:scale(1)]";
 
 /** `navList-action navList-action--checkbox`: a facet row with a checkbox. The caller adds `is-selected` (and `has-children`) through className. */
 export const NavListCheckbox = ({className, children, ...rest}: Props) => (
@@ -182,7 +182,7 @@ export const NavListCheckbox = ({className, children, ...rest}: Props) => (
 
 // The merchant tab widget on the home page is injected markup, so tabs/tab/tab-title/tabs-contents/tab-content keep a compat rule in
 // _tailwind.scss for it. Our own tabs get the same rules here, as utilities on the list and the wrapper of the panes (the items hold template literals).
-const TABS = "[:where(&)]:[border-bottom:var(--sass-tabs-bottom-border)] [:where(&)]:[margin:var(--sass-tabs-margin)] [:where(&)]:[display:flow-root] [:where(&>.tab)]:[display:var(--sass-tab-display)] [:where(&>.tab)]:list-none [:where(&>.tab)]:m-0 [:where(&>.tab)]:p-0 [:where(&>.tab)]:relative [:where(&>.tab)]:border-b-(color:--config-body-bg) [:where(&>.tab>.tab-title)]:[display:var(--sass-tab-navigation-display)] [:where(&>.tab>.tab-title)]:text-(length:--config-fontSize-smaller) [:where(&>.tab:not(.is-active)>.tab-title)]:text-(--config-color-textSecondary) [:where(&>.tab:not(.is-active)>.tab-title:hover)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:font-bold";
+const TABS = "[:where(&)]:[border-bottom:var(--sass-tabs-bottom-border)] [:where(&)]:[margin:0] [:where(&)]:[display:flow-root] [:where(&>.tab)]:[display:block] [:where(&>.tab)]:list-none [:where(&>.tab)]:m-0 [:where(&>.tab)]:p-0 [:where(&>.tab)]:relative [:where(&>.tab)]:border-b-(color:--config-body-bg) [:where(&>.tab>.tab-title)]:[display:block] [:where(&>.tab>.tab-title)]:text-(length:--config-fontSize-smaller) [:where(&>.tab:not(.is-active)>.tab-title)]:text-(--config-color-textSecondary) [:where(&>.tab:not(.is-active)>.tab-title:hover)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:text-(--config-color-textBase) [:where(&>.tab.is-active>.tab-title)]:font-bold";
 
 export const Tabs = ({className, children, ...rest}: Props) => (
     <ul className={withClass(cx("tabs", TABS), className)} {...rest}>

@@ -95,7 +95,7 @@ export default () => (
                                                 />
                                             </span>
                                         </p>
-                                        <fieldset className="form-fieldset [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                                        <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                             <div className="paymentMethodForm-column small:flex small:[&:first-child_.form-field]:mb-(--sass-spacing-half)">
                                                 <div className="paymentMethodForm-inputs relative small:first:w-[70%] small:last:w-[30%] small:last:pl-(--sass-spacing-single)">
                                                     <FormsText id={$string("credit_card_number")} name={$string("credit_card_number")} label={$lang($string("account.payment_methods.credit_card_number"))} />
@@ -137,7 +137,7 @@ export default () => (
                                         <$Lang keyName={$string("account.payment_methods.billing_address")} />
                                     </h3>
 
-                                    <fieldset className="form-fieldset [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                                    <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                         <div className="form-row form-row--half small:[&>.form-field:nth-child(odd)]:clear-left [:where(&)]:-mx-[0.75rem] [:where(&)]:max-w-none [:where(&)]:w-auto [:where(&)]:[display:flow-root] [:where(&_.form-field)]:float-left [:where(&_.form-field)]:w-full [:where(&_.form-field)]:max-w-none [:where(&_.form-field)]:px-[0.75rem] small:[:where(&_.form-field)]:w-1/2">
                                             <FormsText private_id={$string("FirstName")} required={$boolean(true)} id={$string("first_name")} name={$string("first_name")} label={$lang($string("forms.payment_methods.first_name"))} />
                                             <FormsText private_id={$string("LastName")} required={$boolean(true)} id={$string("last_name")} name={$string("last_name")} label={$lang($string("forms.payment_methods.last_name"))} />

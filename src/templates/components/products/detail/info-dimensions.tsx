@@ -16,7 +16,7 @@ export default (_props: PartialProps) => {
                         <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                             <$Lang keyName={$string("products.width")} />
                         </dt>
-                        <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)" data-product-width={""}>
+                        <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-[1rem]" data-product-width={""}>
                             {product.width}{" "}
                             <$If
                                 test={$pointer("settings.measurements.length")}
@@ -29,7 +29,7 @@ export default (_props: PartialProps) => {
                         <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                             <$Lang keyName={$string("products.height")} />
                         </dt>
-                        <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)" data-product-height={""}>
+                        <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-[1rem]" data-product-height={""}>
                             {product.height}{" "}
                             <$If
                                 test={$pointer("settings.measurements.length")}
@@ -42,7 +42,7 @@ export default (_props: PartialProps) => {
                         <dt className="productView-info-name clear-both float-left mr-(--sass-spacing-quarter) mb-(--sass-spacing-eighth) small:float-none small:font-(family-name:--sass-fontFamily-headings) small:text-(length:--config-fontSize-smallest) small:font-normal">
                             <$Lang keyName={$string("products.depth")} />
                         </dt>
-                        <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-(--sass-spacing-base)" data-product-depth={""}>
+                        <dd className="productView-info-value float-left mb-(--sass-spacing-quarter) small:float-none small:mb-[1rem]" data-product-depth={""}>
                             {product.depth}{" "}
                             <$If
                                 test={$pointer("settings.measurements.length")}

@@ -17,7 +17,7 @@ interface Order {
 
 export default (_props: PartialProps) => (
     <>
-        <h3 className="account-heading m-0 border-b border-(--config-container-border-global-color-base) pb-(--sass-spacing-base)">
+        <h3 className="account-heading m-0 border-b border-(--config-container-border-global-color-base) pb-[1rem]">
             <$Lang keyName={$string("account.orders.heading")} />
         </h3>
 
@@ -40,14 +40,14 @@ export default (_props: PartialProps) => (
                             </div>
                             <div className="account-product-body relative overflow-hidden pb-(--sass-spacing-double-third) small:pb-0 [&_.definitionList]:mb-0 [&_.definitionList]:text-(length:--config-fontSize-smaller)">
                                 <div className="account-orderStatus absolute bottom-0 left-0 small:float-right small:text-right small:[position:inherit]">
-                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-(length:--sass-fontSize-tiny) leading-(--sass-lineHeight-smallest) text-(--config-label-color)">{order.status}</h6>
+                                    <h6 className="account-orderStatus-label m-0 mb-(--sass-spacing-quarter) inline-block bg-(--config-label-backgroundColor) px-(--sass-spacing-third) py-(--sass-spacing-eighth) text-[length:12px] leading-[15px] text-(--config-label-color)">{order.status}</h6>
                                     <$If
                                         test={$pointer("../settings.returns_enabled")}
                                         $then={() => (
                                             <$If
                                                 test={order.return_url}
                                                 $then={() => (
-                                                    <a className="account-orderStatus-action ml-(--sass-spacing-half) inline-block align-top text-right text-(length:--sass-fontSize-tiny) tracking-[0.25px] text-(--config-color-textSecondary) italic underline hover:text-(--config-color-textSecondary--hover) small:ml-0 small:[display:block]" href={order.return_url}>
+                                                    <a className="account-orderStatus-action ml-(--sass-spacing-half) inline-block align-top text-right text-[length:12px] tracking-[0.25px] text-(--config-color-textSecondary) italic underline hover:text-(--config-color-textSecondary--hover) small:ml-0 small:[display:block]" href={order.return_url}>
                                                         <$Lang keyName={$string("account.orders.return_items")} />
                                                     </a>
                                                 )}
@@ -61,7 +61,7 @@ export default (_props: PartialProps) => (
                                         <$Lang keyName={$string("account.orders.list.order_number")} number={order.id} />
                                     </a>
                                 </h5>
-                                <p className="account-product-description [&+.definitionList]:mx-0 [&+.definitionList]:-mt-[calc(var(--sass-spacing-base)+var(--sass-spacing-quarter))] [&+.definitionList]:mb-(--sass-spacing-single)">
+                                <p className="account-product-description [&+.definitionList]:mx-0 [&+.definitionList]:-mt-[calc(1rem+var(--sass-spacing-quarter))] [&+.definitionList]:mb-(--sass-spacing-single)">
                                     <$Lang
                                         keyName={$string("account.orders.list.product_details")}
                                         num_products={order.total_quantity}
@@ -70,14 +70,14 @@ export default (_props: PartialProps) => (
                                 </p>
 
                                 <div className="account-product-details -mx-(--sass-spacing-gutter-half) flow-root w-auto max-w-none">
-                                    <div className="account-product-detail float-left w-full px-(--sass-spacing-gutter-half) small:w-1/3 large:w-1/4 [.account-product-detail+&]:mt-(--sass-spacing-base) small:[.account-product-detail+&]:mt-0">
-                                        <h6 className="account-product-detail-heading m-0 mb-(--sass-spacing-quarter) font-(family-name:--sass-fontFamily-sans) text-(length:--sass-fontSize-tiny) text-(--config-color-textSecondary)">
+                                    <div className="account-product-detail float-left w-full px-(--sass-spacing-gutter-half) small:w-1/3 large:w-1/4 [.account-product-detail+&]:mt-[1rem] small:[.account-product-detail+&]:mt-0">
+                                        <h6 className="account-product-detail-heading m-0 mb-(--sass-spacing-quarter) font-(family-name:--sass-fontFamily-sans) text-[length:12px] text-(--config-color-textSecondary)">
                                             <$Lang keyName={$string("account.orders.order_placed")} />
                                         </h6>
                                         <span>{order.date}</span>
                                     </div>
-                                    <div className="account-product-detail float-left w-full px-(--sass-spacing-gutter-half) small:w-1/3 large:w-1/4 [.account-product-detail+&]:mt-(--sass-spacing-base) small:[.account-product-detail+&]:mt-0">
-                                        <h6 className="account-product-detail-heading m-0 mb-(--sass-spacing-quarter) font-(family-name:--sass-fontFamily-sans) text-(length:--sass-fontSize-tiny) text-(--config-color-textSecondary)">
+                                    <div className="account-product-detail float-left w-full px-(--sass-spacing-gutter-half) small:w-1/3 large:w-1/4 [.account-product-detail+&]:mt-[1rem] small:[.account-product-detail+&]:mt-0">
+                                        <h6 className="account-product-detail-heading m-0 mb-(--sass-spacing-quarter) font-(family-name:--sass-fontFamily-sans) text-[length:12px] text-(--config-color-textSecondary)">
                                             <$Lang keyName={$string("account.orders.last_update")} />
                                         </h6>
                                         <span>{order.last_update_date}</span>

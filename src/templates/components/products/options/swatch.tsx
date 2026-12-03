@@ -23,7 +23,7 @@ const variants = () => (
             test={$pointer("image")}
             $then={() => (
                 <span
-                    className="form-option-variant text-center text-(length:--sass-fontSize-base) [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--pattern bg-center bg-no-repeat"
+                    className="form-option-variant text-center text-[length:16px] [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--pattern bg-center bg-no-repeat"
                     title={$pointer("label")}
                     dangerouslyInlineAttributes={{attributes: `style="background-image: url('${$raw('{{getImage image "swatch_option_size"}}')}'); --swatch-image-large: url('${$raw('{{getImage image "gallery_size"}}')}');"`}}
                 />
@@ -34,17 +34,17 @@ const variants = () => (
             $then={() => (
                 <>
                     <span
-                        className="form-option-variant text-center text-(length:--sass-fontSize-base) [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
+                        className="form-option-variant text-center text-[length:16px] [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
                         title={$pointer("label")}
                         dangerouslyInlineAttributes={{attributes: `style="background-color: #${$pointer("data.[0]")}"`}}
                     />{" "}
                     <span
-                        className="form-option-variant text-center text-(length:--sass-fontSize-base) [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
+                        className="form-option-variant text-center text-[length:16px] [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
                         title={$pointer("label")}
                         dangerouslyInlineAttributes={{attributes: `style="background-color: #${$pointer("data.[1]")}"`}}
                     />{" "}
                     <span
-                        className="form-option-variant text-center text-(length:--sass-fontSize-base) [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
+                        className="form-option-variant text-center text-[length:16px] [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
                         title={$pointer("label")}
                         dangerouslyInlineAttributes={{attributes: `style="background-color: #${$pointer("data.[2]")}"`}}
                     />
@@ -56,12 +56,12 @@ const variants = () => (
                     $then={() => (
                         <>
                             <span
-                                className="form-option-variant text-center text-(length:--sass-fontSize-base) [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
+                                className="form-option-variant text-center text-[length:16px] [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
                                 title={$pointer("label")}
                                 dangerouslyInlineAttributes={{attributes: `style="background-color: #${$pointer("data.[0]")}"`}}
                             />{" "}
                             <span
-                                className="form-option-variant text-center text-(length:--sass-fontSize-base) [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
+                                className="form-option-variant text-center text-[length:16px] [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
                                 title={$pointer("label")}
                                 dangerouslyInlineAttributes={{attributes: `style="background-color: #${$pointer("data.[1]")}"`}}
                             />
@@ -72,7 +72,7 @@ const variants = () => (
                             test={$pointer("data.[0]")}
                             $then={() => (
                                 <span
-                                    className="form-option-variant text-center text-(length:--sass-fontSize-base) [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
+                                    className="form-option-variant text-center text-[length:16px] [pointer-events:none] [display:inline-block] min-w-[initial] p-0 small:[pointer-events:inherit] form-option-variant--color"
                                     title={$pointer("label")}
                                     dangerouslyInlineAttributes={{attributes: `style="background-color: #${$pointer("data.[0]")}"`}}
                                 />
@@ -112,7 +112,7 @@ export default (_props: PartialProps) => {
                             }}
                         />{" "}
                         <label className="form-option mr-(--sass-spacing-third) mb-(--sass-spacing-third) cursor-pointer border border-(--config-input-border-color) p-px text-[0px] text-(--config-form-label-font-color) [display:inline-block] [transition:all_0.15s_ease] hover:border-(--config-input-border-color-active) [[class~=form-radio]:checked+&]:border-(--config-checkRadio-color) [[class~=form-radio]:checked+&]:[box-shadow:0_0_0_1px_var(--config-checkRadio-color)] [[data-product-attribute]_&]:relative [[data-product-attribute]_&]:overflow-hidden [&.unavailable]:bg-[#ddd] [&.unavailable]:opacity-[0.3] [&.unavailable]:before:absolute [&.unavailable]:before:top-[11px] [&.unavailable]:before:-left-[5px] [&.unavailable]:before:h-[2px] [&.unavailable]:before:w-[141%] [&.unavailable]:before:bg-[#000] [&.unavailable]:before:[transform:rotate(-45deg)] [&.unavailable]:before:content-[''] form-option-swatch" htmlFor={`attribute_swatch_${id}_none`}>
-                            <span className="form-option-variant min-w-[2.71429rem] px-(--sass-spacing-quarter) py-px text-center text-(length:--sass-fontSize-base) [pointer-events:none] [display:inline-block] form-option-variant--none h-[22px] overflow-hidden" title={$lang($string("products.none"))}>
+                            <span className="form-option-variant min-w-[2.71429rem] px-(--sass-spacing-quarter) py-px text-center text-[length:16px] [pointer-events:none] [display:inline-block] form-option-variant--none h-[22px] overflow-hidden" title={$lang($string("products.none"))}>
                                 <$Lang keyName={$string("products.none")} />
                             </span>
                         </label>{" "}

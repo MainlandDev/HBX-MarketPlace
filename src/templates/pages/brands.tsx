@@ -31,7 +31,7 @@ export default () => (
                             <$Each
                                 list={$pointer<Brand[]>("brands")}
                                 $then={(brand) => (
-                                    <li className="brand w-1/2 px-(--sass-spacing-gutter-half) align-top text-(length:--sass-fontSize-base) [display:inline-block] float-none small:w-1/3 medium:w-1/4">
+                                    <li className="brand w-1/2 px-(--sass-spacing-gutter-half) align-top text-[length:16px] [display:inline-block] float-none small:w-1/3 medium:w-1/4">
                                         <$If
                                             test={brand.alternate}
                                             $then={() => (

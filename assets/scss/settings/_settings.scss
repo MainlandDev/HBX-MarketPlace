@@ -10,46 +10,25 @@ $slick-arrow-bgColor: rgba(stencilColor("carousel-arrow-bgColor"), 0.9);
 $slick-play-pause-button-bgColor: rgba(stencilColor("carousel-play-pause-button-bgColor"), 0.9);
 $slick-dot-bgColor: rgba(stencilColor("carousel-dot-bgColor"), 0.9);
 
-$global-radius: 4px;
 
-$cursor-default-value: default;
 
 $acronym-underline: 1px dotted stencilColor("color-greyLighter");
 
-$buttonStyle-default-backgroundColor: transparent;
-$buttonStyle-default-backgroundColorHover: transparent;
-$buttonStyle-default-backgroundColorActive: transparent;
 
 $buttonSize-default-horizontalPadding: spacing("single") + spacing("half");
-$buttonSize-default-verticalPadding: 16px;
 $buttonSize-small-verticalPadding: spacing("quarter") + spacing("eighth");
 
-$button-vAlign: middle;
-$button-display: inline-block;
-$button-font-align: center;
-$button-border-width: 1px;
-$button-border-style: solid;
 
-$input-font-family: inherit;
 $input-border-style: solid;
 $input-border-width: 1px;
-$input-border-radius: 4px;
-$input-disabled-cursor: not-allowed;
 
-$fieldset-border-width: 0;
-$fieldset-margin: 0;
 
 $form-margin: 0 0 spacing("single");
 
-$input-height: 50px;
-$input-margin: 0;
 $input-horizontalPadding: 30px;
 $input-verticalPadding: 12.5px;
 $input-padding: $input-verticalPadding $input-horizontalPadding;
-$input-transition: border-color 100ms ease-out;
 
-$select-margin: 0;
-$select-outline: 0;
 $select-padding: $input-verticalPadding (spacing("double")) $input-verticalPadding $input-horizontalPadding;
 $select-arrow-color: rgba(stencilColor("select-arrow-color"), 0.999);
 $select-backgroundImage: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z' fill='#{$select-arrow-color}' /%3E%3C/svg%3E");
@@ -62,18 +41,11 @@ $reveal-close-side: $spacing-single * 0.5;
 
 $alert-modal-bgColor: stencilColor("alert-backgroundColor") !important;
 
-$table-width: 100%;
-$table-numericData-textAlign: right;
-$table-layout: auto;
-$table-display: table-cell;
 $table-margin-bottom: spacing("single") + spacing("third");
 
 $tabs-bottom-border: 1px solid stencilColor("container-border-global-color-base");
-$tabs-margin: 0;
 
-$tab-display: block;
 $tab-title-border: 1px solid stencilColor("body-bg");
-$tab-navigation-display: block;
 
 $tabs-content-padding: spacing("single") 0;
 
@@ -81,14 +53,11 @@ $tab-active-border: 1px solid stencilColor("container-border-global-color-base")
 
 // Checkbox and radio
 // Box and pip sizes and the pip colour of custom checkboxes and radios.
-$checkRadio-borderStyle: solid;
 $checkRadio-borderWidth: 1px;
 $checkRadio-baseDimension: 16px;
 $checkRadio-pip-scale: $checkRadio-borderWidth * 2;
 $checkRadio-outerSize: remCalc($checkRadio-baseDimension);
 $checkRadio-pip-size: remCalc($checkRadio-baseDimension - $checkRadio-pip-scale);
-$checkRadio-pip-zoomStart: scale(0);
-$checkRadio-pip-zoomEnd: scale(1);
 
 $check-pip-color: rgba(stencilColor("checkRadio-color"), 0.999);
 
@@ -115,4 +84,3 @@ $productOptions-list-border: 1px solid stencilColor("input-border-color");
 
 // Header
 // Header height.
-$header-height: 55px;

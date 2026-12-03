@@ -13,7 +13,7 @@ export default (_props: PartialProps) => (
         </p>
 
         <form className="form [&_fieldset]:bg-transparent [&_fieldset]:p-0 [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.subscribe.action")} method="post">
-            <fieldset className="form-fieldset [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+            <fieldset className="form-fieldset [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                 <input type="hidden" name="action" value="subscribe" />
                 <input type="hidden" name="nl_first_name" value="bc" />
                 <input type="hidden" name="check" value="1" />

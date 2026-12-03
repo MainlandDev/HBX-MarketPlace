@@ -4,7 +4,7 @@ import {$dashcase, $If, $Lang, $lang, $pointer, $string} from "@mainlanddev/hbx-
 import {Icon} from "../../../server/formParts.tsx";
 
 export default (_props: PartialProps) => (
-    <h2 className="accordion-heading accordion-nav-clear-holder relative m-0 text-(length:--sass-fontSize-base) leading-[19px]">
+    <h2 className="accordion-heading accordion-nav-clear-holder relative m-0 text-[length:16px] leading-[19px]">
         <$If
             test={$pointer("start_collapsed")}
             $then={() => (
@@ -14,7 +14,7 @@ export default (_props: PartialProps) => (
                     data-collapsible={`#facetedSearch-content--${$dashcase($pointer("facet"))}`}
                     aria-label={$lang($string("search.faceted.toggleSection"), {title: $pointer("title")})}
                 >
-                    <span className="accordion-title [:where(&)]:[line-height:var(--sass-lineHeight-small)] m-0 p-(--sass-spacing-base) text-[13px] font-bold text-(--config-color-textBase) [font-family:inherit] [text-decoration:none] [text-transform:uppercase] medium:p-0">{$pointer("title")}</span>{" "}
+                    <span className="accordion-title [:where(&)]:[line-height:24px] m-0 p-[1rem] text-[13px] font-bold text-(--config-color-textBase) [font-family:inherit] [text-decoration:none] [text-transform:uppercase] medium:p-0">{$pointer("title")}</span>{" "}
 
                     <span>
                         <Icon tag="svg" className="accordion-indicator fill-(--config-color-greyLight) toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">
@@ -33,7 +33,7 @@ export default (_props: PartialProps) => (
                     data-collapsible={`#facetedSearch-content--${$dashcase($pointer("facet"))}`}
                     aria-label={$lang($string("search.faceted.toggleSection"), {title: $pointer("title")})}
                 >
-                    <span className="accordion-title [:where(&)]:[line-height:var(--sass-lineHeight-small)] m-0 p-(--sass-spacing-base) text-[13px] font-bold text-(--config-color-textBase) [font-family:inherit] [text-decoration:none] [text-transform:uppercase] medium:p-0">{$pointer("title")}</span>{" "}
+                    <span className="accordion-title [:where(&)]:[line-height:24px] m-0 p-[1rem] text-[13px] font-bold text-(--config-color-textBase) [font-family:inherit] [text-decoration:none] [text-transform:uppercase] medium:p-0">{$pointer("title")}</span>{" "}
 
                     <span>
                         <Icon tag="svg" className="accordion-indicator fill-(--config-color-greyLight) toggleLink-text toggleLink-text--off text-(length:--config-fontSize-smallest) font-normal [display:inline-block] [[class~=toggleLink][class~=is-open]_&]:[display:none]">

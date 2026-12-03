@@ -87,15 +87,15 @@ export default (_props: PartialProps) => {
     const cart = $pointer<Cart>("cart");
     const multi = cart.multi_coupon_ui_enabled;
     return (
-        <ul className="cart-totals mb-(--sass-spacing-single) ml-0 w-full rounded-(--sass-radius-card) border-[0.8px] border-[#DDDDDD] bg-(--config-color-white) p-(--sass-spacing-single) text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] text-right [list-style-type:none] small:clear-both small:float-right small:w-9/12 medium:mb-(--sass-spacing-base) medium:w-7/12 large:w-5/12" dangerouslyInlineAttributes={{attributes: `${$If({test: multi, $then: () => 'data-enhanced=""'})}`}}>
+        <ul className="cart-totals mb-(--sass-spacing-single) ml-0 w-full rounded-(--sass-radius-card) border-[0.8px] border-[#DDDDDD] bg-(--config-color-white) p-(--sass-spacing-single) text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] text-right [list-style-type:none] small:clear-both small:float-right small:w-9/12 medium:mb-[1rem] medium:w-7/12 large:w-5/12" dangerouslyInlineAttributes={{attributes: `${$If({test: multi, $then: () => 'data-enhanced=""'})}`}}>
             <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                     <strong>
                         <$Lang keyName={$string("cart.checkout.subtotal")} />
                         {colon(multi)}
                     </strong>
                 </div>
-                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
+                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
                     <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<><span>{cart.sub_total.formatted}</span></>)} $else={() => (<><LoginForPricing /></>)} />
                 </div>
             </li>
@@ -106,7 +106,7 @@ export default (_props: PartialProps) => {
                         values={[cart.coupons, cart.display_discount_total.value]}
                         $then={() => (
                             <div className="cart-total cart-total-discounts flow-root border-b-0">
-                                <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase) [[data-enhanced]_&]:cursor-pointer" data-discount-toggle={""}>
+                                <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase) [[data-enhanced]_&]:cursor-pointer" data-discount-toggle={""}>
                                     <strong>
                                         <$Lang keyName={$string("cart.discounts")} />
                                     </strong>
@@ -116,7 +116,7 @@ export default (_props: PartialProps) => {
                                         </svg>
                                     </Icon>
                                 </div>
-                                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold" data-discount-toggle={""}>
+                                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold" data-discount-toggle={""}>
                                     <span>{cart.display_discount_total.formatted}</span>
                                 </div>
                                 <ul data-discount-details={""} className="cart-discount-list ml-0 w-full flex-col [&:not([style*=none])]:flex">
@@ -135,7 +135,7 @@ export default (_props: PartialProps) => {
                                                         <$If
                                                             test={cart.order_based_auto_discount_max_limit_reached}
                                                             $then={() => (
-                                                                <span className="cart-coupon-limit text-(length:--sass-fontSize-tiny) text-(--config-color-success)">
+                                                                <span className="cart-coupon-limit text-[length:12px] text-(--config-color-success)">
                                                                     <$Lang keyName={$string("cart.coupons.maximum_discount_applied")} />
                                                                 </span>
                                                             )}
@@ -187,7 +187,7 @@ export default (_props: PartialProps) => {
                                                         <$If
                                                             test={coupon.has_max_limit_reached}
                                                             $then={() => (
-                                                                <span className="cart-coupon-limit text-(length:--sass-fontSize-tiny) text-(--config-color-success)">
+                                                                <span className="cart-coupon-limit text-[length:12px] text-(--config-color-success)">
                                                                     <$Lang keyName={$string("cart.coupons.maximum_discount_applied")} />
                                                                 </span>
                                                             )}
@@ -216,13 +216,13 @@ export default (_props: PartialProps) => {
                 test={cart.gift_wrapping_cost.value}
                 $then={() => (
                     <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                        <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                        <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                             <strong>
                                 <$Lang keyName={$string("cart.checkout.gift_wrapping")} />
                                 {colon(multi)}
                             </strong>
                         </div>
-                        <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
+                        <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
                             <span>{cart.gift_wrapping_cost.formatted}</span>
                         </div>
                     </li>
@@ -235,13 +235,13 @@ export default (_props: PartialProps) => {
                         list={cart.fees}
                         $then={(fee) => (
                             <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                                <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                                <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                                     <strong>
                                         {fee.display_name}
                                         {colon($pointer<boolean>("../cart.multi_coupon_ui_enabled"))}
                                     </strong>
                                 </div>
-                                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
+                                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
                                     <span>{fee.cost.formatted}</span>
                                 </div>
                             </li>
@@ -275,7 +275,7 @@ export default (_props: PartialProps) => {
                             )}
                         />
                         <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                                 <strong>
                                     <$Lang keyName={$string("cart.checkout.shipping")} />
                                     {colon(multi)}
@@ -299,13 +299,13 @@ export default (_props: PartialProps) => {
                         test={tax.included}
                         $then={() => (
                             <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                                <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                                <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                                     <strong>
                                         {tax.name}
                                         {colon($pointer<boolean>("../cart.multi_coupon_ui_enabled"))}
                                     </strong>
                                 </div>
-                                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
+                                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
                                     <span>{tax.cost.formatted}</span>
                                 </div>
                             </li>
@@ -321,12 +321,12 @@ export default (_props: PartialProps) => {
                             test={cart.discount}
                             $then={() => (
                                 <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                                    <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                                    <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                                         <strong>
                                             <$Lang keyName={$string("cart.discount")} />:
                                         </strong>
                                     </div>
-                                    <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">{cart.discount.formatted}</div>
+                                    <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">{cart.discount.formatted}</div>
                                 </li>
                             )}
                         />
@@ -337,7 +337,7 @@ export default (_props: PartialProps) => {
                                     list={cart.coupons}
                                     $then={(coupon) => (
                                         <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                                                 <strong>
                                                     <$Lang keyName={$string("cart.coupons.code_label")} code={coupon.code} />
                                                 </strong>
@@ -347,7 +347,7 @@ export default (_props: PartialProps) => {
                                                     </a>
                                                 </div>
                                             </div>
-                                            <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
+                                            <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
                                                 <span>{coupon.discount.formatted}</span>
                                             </div>
                                         </li>
@@ -356,7 +356,7 @@ export default (_props: PartialProps) => {
                             )}
                             $else={() => (
                                 <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                                    <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                                    <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                                         <strong>
                                             <$Lang keyName={$string("cart.coupon_code")} />:
                                         </strong>
@@ -379,7 +379,7 @@ export default (_props: PartialProps) => {
                                     list={cart.gift_certificates}
                                     $then={(certificate) => (
                                         <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase) [[data-enhanced]_&]:flex [[data-enhanced]_&]:flex-wrap [[data-enhanced]_&]:gap-(--sass-spacing-third)">
+                                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase) [[data-enhanced]_&]:flex [[data-enhanced]_&]:flex-wrap [[data-enhanced]_&]:gap-(--sass-spacing-third)">
                                                 <strong>
                                                     <$Lang keyName={$string("cart.gift_certificates.code_label")} code={certificate.code} />
                                                 </strong>
@@ -390,14 +390,14 @@ export default (_props: PartialProps) => {
                                                     </a>
                                                 </span>
                                             </div>
-                                            <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">{certificate.used.formatted}</div>
+                                            <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">{certificate.used.formatted}</div>
                                         </li>
                                     )}
                                 />
                             )}
                         />
                         <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                                 <strong>
                                     <$Lang keyName={$string("cart.gift_certificates.gift_certificate")} />
                                     {colon(multi)}
@@ -440,7 +440,7 @@ export default (_props: PartialProps) => {
                     test={multi}
                     $then={() => (
                         <>
-                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase) text-(length:--config-fontSize-larger)">
+                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase) text-(length:--config-fontSize-larger)">
                                 <strong>
                                     <$Lang keyName={$string("cart.checkout.total")} />
                                 </strong>
@@ -461,12 +461,12 @@ export default (_props: PartialProps) => {
                     )}
                     $else={() => (
                         <>
-                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                            <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                                 <strong>
                                     <$Lang keyName={$string("cart.checkout.grand_total")} />:
                                 </strong>
                             </div>
-                            <div className="cart-total-value cart-total-grandTotal relative float-left py-(--sass-spacing-eighth) pr-0 pl-(--sass-spacing-single) text-left font-(family-name:--sass-fontFamily-headings) text-(length:--config-fontSize-small) small:text-right medium:-top-(--sass-spacing-sixth) medium:w-6/12 medium:py-(--sass-spacing-base)">
+                            <div className="cart-total-value cart-total-grandTotal relative float-left py-(--sass-spacing-eighth) pr-0 pl-(--sass-spacing-single) text-left font-(family-name:--sass-fontFamily-headings) text-(length:--config-fontSize-small) small:text-right medium:-top-(--sass-spacing-sixth) medium:w-6/12 medium:py-[1rem]">
                                 <$Or values={[$pointer("customer"), $unlessExpression($pointer("settings.hide_price_from_guests"))]} $then={() => (<><span>{cart.grand_total.formatted}</span></>)} $else={() => (<><LoginForPricing /></>)} />
                             </div>
                         </>
@@ -480,13 +480,13 @@ export default (_props: PartialProps) => {
                         test={tax.included}
                         $then={() => (
                             <li className="cart-total flow-root border-b-0 medium:[ul:not([data-enhanced])>.cart-total+&]:border-t medium:[ul:not([data-enhanced])>.cart-total+&]:border-(--config-container-border-global-color-base)">
-                                <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
+                                <div className="cart-total-label float-left w-4/12 py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-(--config-color-textSecondary) small:w-6/12 medium:py-[1rem] medium:pl-0 medium:text-left medium:[display:block] [[data-enhanced]_&]:w-6/12 [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:text-left [[data-enhanced]_&]:text-(--config-color-textBase)">
                                     <strong>
                                         {$concat(tax.name, $lang($string("cart.included_in_total")))}
                                         {colon($pointer<boolean>("../cart.multi_coupon_ui_enabled"))}
                                     </strong>
                                 </div>
-                                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-(--sass-spacing-base) medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
+                                <div className="cart-total-value float-left py-(--sass-spacing-third) pr-0 pl-(--sass-spacing-single) text-left small:text-right medium:w-6/12 medium:py-[1rem] medium:pl-0 [[data-enhanced]_&]:float-right [[data-enhanced]_&]:py-(--sass-spacing-third) [[data-enhanced]_&]:pl-0 [[data-enhanced]_&]:font-semibold">
                                     <span>{tax.cost.formatted}</span>
                                 </div>
                             </li>

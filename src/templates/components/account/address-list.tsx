@@ -31,7 +31,7 @@ export default (_props: PartialProps) => (
                 list={$pointer<Address[]>("customer.addresses")}
                 $then={(address) => (
                     <li className="inline-block w-full px-(--sass-spacing-half) align-top small:w-1/2 large:w-1/3">
-                        <Panel className="panel--address relative text-(length:--sass-fontSize-base)">
+                        <Panel className="panel--address relative text-[length:16px]">
                             <PanelBody className="min-h-[250px] p-(--sass-spacing-single) small:pb-(--sass-spacing-single-double)">
                                 <h5 className="m-0 mb-(--sass-spacing-half) [text-transform:none]">
                                     {address.first_name} {address.last_name}
@@ -59,10 +59,10 @@ export default (_props: PartialProps) => (
                                     test={address.phone}
                                     $then={() => (
                                         <dl className="m-0 mb-(--sass-spacing-half) list-none">
-                                            <dt className="m-0 inline-block text-(length:--sass-fontSize-base) font-normal text-(--config-color-textSecondary)">
+                                            <dt className="m-0 inline-block text-[length:16px] font-normal text-(--config-color-textSecondary)">
                                                 <$Lang keyName={$string("account.addresses.phone")} />
                                             </dt>
-                                            <dd className="m-0 inline-block text-(length:--sass-fontSize-base)">{address.phone}</dd>
+                                            <dd className="m-0 inline-block text-[length:16px]">{address.phone}</dd>
                                         </dl>
                                     )}
                                 />
@@ -82,10 +82,10 @@ export default (_props: PartialProps) => (
                 )}
             />
             <li className="inline-block w-full px-(--sass-spacing-half) align-top small:w-1/2 large:w-1/3">
-                <a className="group panel panel--address panel--newAddress relative [display:block] text-center text-(length:--sass-fontSize-base) no-underline" href={$pointer("urls.account.add_address")}>
+                <a className="group panel panel--address panel--newAddress relative [display:block] text-center text-[length:16px] no-underline" href={$pointer("urls.account.add_address")}>
                     <PanelBody className="min-h-[250px] border border-(--config-container-border-global-color-base) bg-transparent p-(--sass-spacing-single) [display:block] small:pb-(--sass-spacing-single-double)" tag="span">
                         <span className="absolute top-1/2 left-1/2 [transform:translateX(-50%)_translateY(-55%)]">
-                            <span className="text-(length:--sass-fontSize-hero) leading-none">{$raw("&plus;")}</span>
+                            <span className="text-[length:50px] leading-none">{$raw("&plus;")}</span>
                             <h5 className="m-0 [text-transform:none] [transition:all_0.15s_ease] group-hover:text-(--config-color-textLink--hover)">
                                 <$Lang keyName={$string("account.addresses.new_address")} />
                             </h5>

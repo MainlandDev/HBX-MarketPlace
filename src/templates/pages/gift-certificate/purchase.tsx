@@ -105,7 +105,7 @@ export default () => (
                                 </FormField>
                             </div>
                             <div className="form-row [:where(&)]:-mx-[0.75rem] [:where(&)]:max-w-none [:where(&)]:w-auto [:where(&)]:[display:flow-root] [:where(&_.form-field)]:float-left [:where(&_.form-field)]:w-full [:where(&_.form-field)]:max-w-none [:where(&_.form-field)]:px-[0.75rem]">
-                                <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                                <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                     <$If
                                         test={$pointer("forms.gift_certificate.can_use_custom_amount")}
                                         $then={() => (
@@ -174,7 +174,7 @@ export default () => (
                                         </FormLabel>
                                     </FormField>
                                 </fieldset>
-                                <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+                                <fieldset className="form-fieldset form-column float-left w-full px-[0.75rem] small:w-6/12 [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                                     <FormField>
                                         <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="message">
                                             <$Lang keyName={$string("forms.gift_certificate.purchase.message")} />

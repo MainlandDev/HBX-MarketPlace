@@ -68,16 +68,16 @@ export default (_props: PartialProps) => (
     <table className="cart mb-(--sass-spacing-single) w-full overflow-hidden rounded-(--sass-radius-card) border-[0.8px] border-[#DDDDDD] bg-(--config-color-white) p-(--sass-spacing-half) text-(--config-color-textBase) shadow-[0_3px_5px_#DDDDDD] [display:block] medium:[display:table]" data-cart-quantity={$pointer("cart.quantity")}>
         <thead className="cart-header [display:none] medium:text-left medium:[display:table-header-group]">
             <tr>
-                <th className="cart-header-item pb-(--sass-spacing-base) medium:p-(--sass-spacing-single) last:text-right" colSpan={2}>
+                <th className="cart-header-item pb-[1rem] medium:p-(--sass-spacing-single) last:text-right" colSpan={2}>
                     <$Lang keyName={$string("cart.checkout.item")} />
                 </th>
-                <th className="cart-header-item pb-(--sass-spacing-base) medium:p-(--sass-spacing-single) last:text-right">
+                <th className="cart-header-item pb-[1rem] medium:p-(--sass-spacing-single) last:text-right">
                     <$Lang keyName={$string("cart.checkout.price")} />
                 </th>
-                <th className="cart-header-item cart-header-quantity pb-(--sass-spacing-base) medium:w-4/12 medium:p-(--sass-spacing-single) medium:text-left">
+                <th className="cart-header-item cart-header-quantity pb-[1rem] medium:w-4/12 medium:p-(--sass-spacing-single) medium:text-left">
                     <$Lang keyName={$string("cart.checkout.quantity")} />
                 </th>
-                <th className="cart-header-item pb-(--sass-spacing-base) medium:p-(--sass-spacing-single) last:text-right">
+                <th className="cart-header-item pb-[1rem] medium:p-(--sass-spacing-single) last:text-right">
                     <$Lang keyName={$string("cart.checkout.total")} />
                 </th>
             </tr>
@@ -358,7 +358,7 @@ export default (_props: PartialProps) => (
                             <$Or values={[$pointer("../customer"), $unlessExpression($pointer("../settings.hide_price_from_guests")), $ifExpression($pointer("type"), $string("=="), $string("GiftCertificate"))]} $then={() => (<><$If test={item.total_discounted} $then={() => <strong className="cart-item-value pl-(--sass-spacing-single) medium:pl-0 price--discounted line-through text-(--config-color-greyLight)">{item.total.formatted}</strong>} $else={() => <strong className="cart-item-value pl-(--sass-spacing-single) medium:pl-0">{item.total.formatted}</strong>} />
                             <$If test={item.total_discounted} $then={() => <strong className="cart-item-value pl-(--sass-spacing-single) medium:pl-0">{item.total_discounted.formatted}</strong>} /></>)} $else={() => (<>--</>)} />
                             <$Or values={[$pointer("can_modify"), $ifExpression($pointer("type"), $string("=="), $string("GiftCertificate"))]} $then={() => (<><Icon
-                                tag="button" className="cart-remove float-right mt-[2px] size-[18px] cursor-pointer rounded-[50%] bg-(--config-container-fill-dark) p-(--sass-spacing-eighth) transition-[background-color] duration-150 ease-[ease] small:ml-(--sass-spacing-base) [&>svg]:fill-(--config-icon-color)"
+                                tag="button" className="cart-remove float-right mt-[2px] size-[18px] cursor-pointer rounded-[50%] bg-(--config-container-fill-dark) p-(--sass-spacing-eighth) transition-[background-color] duration-150 ease-[ease] small:ml-[1rem] [&>svg]:fill-(--config-icon-color)"
                                 data-cart-itemid={item.id}
                                 data-confirm-delete={$lang($string("cart.confirm_delete"))}
                                 aria-label={$lang($string("cart.remove_item"), {name: item.name})}

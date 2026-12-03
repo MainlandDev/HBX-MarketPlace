@@ -8,7 +8,7 @@ import {Container} from "../../../../server/componentParts.tsx";
 export default (_props: PartialProps) => (
     <Container>
         <form className="form [:where(&)]:[margin:var(--sass-form-margin)]" action={$pointer("urls.search")} method="get" data-url={$pointer("urls.search")} data-quick-search-form={""}>
-            <fieldset className="form-fieldset medium:flex medium:items-stretch medium:[&>.form-field]:flex-1 [:where(&)]:[border-width:var(--sass-fieldset-border-width)] [:where(&)]:[margin:var(--sass-fieldset-margin)]">
+            <fieldset className="form-fieldset medium:flex medium:items-stretch medium:[&>.form-field]:flex-1 [:where(&)]:[border-width:0] [:where(&)]:[margin:0]">
                 <input type="hidden" name="section" value="product" />
                 <FormField>
                     <$If test={$pointer<$hb<boolean>>("semantic_search_enabled")} $then={()=>{

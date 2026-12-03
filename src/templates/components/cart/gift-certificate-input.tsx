@@ -10,7 +10,7 @@ export default (_props: PartialProps) => (
         aria-hidden="true"
         style={{display: "none"}}
     >
-        <form className="form form--hiddenLabels [&_.form-label]:absolute [&_.form-label]:size-px [&_.form-label]:overflow-hidden [&_.form-label]:border-0 [&_.form-label]:p-0 [&_.form-label]:[clip:rect(1px,1px,1px,1px)] cart-gift-certificate-form flow-root text-[0px] mb-(--sass-spacing-base) [:where(&)]:[margin:var(--sass-form-margin)]" method="post" action={$pointer("urls.cart")}>
+        <form className="form form--hiddenLabels [&_.form-label]:absolute [&_.form-label]:size-px [&_.form-label]:overflow-hidden [&_.form-label]:border-0 [&_.form-label]:p-0 [&_.form-label]:[clip:rect(1px,1px,1px,1px)] cart-gift-certificate-form flow-root text-[0px] mb-[1rem] [:where(&)]:[margin:var(--sass-form-margin)]" method="post" action={$pointer("urls.cart")}>
             <FormLabel className="[&_small]:float-right [&_small]:mt-(--sass-spacing-quarter)" htmlFor="certcode">
                 <$Lang keyName={$string("cart.gift_certificates.cert_code")} />
             </FormLabel>
