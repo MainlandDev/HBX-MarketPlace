@@ -4,7 +4,7 @@ import {$dashcase, $If, $Lang, $lang, $pointer, $string} from "@mainlanddev/hbx-
 import {Icon} from "../../../server/formParts.tsx";
 
 export default (_props: PartialProps) => (
-    <h2 className="accordion-heading accordion-nav-clear-holder relative m-0 text-(length:--sass-fontSize-base) leading-(--sass-lineHeight-smaller)">
+    <h2 className="accordion-heading accordion-nav-clear-holder relative m-0 text-(length:--sass-fontSize-base) leading-[19px]">
         <$If
             test={$pointer("start_collapsed")}
             $then={() => (
