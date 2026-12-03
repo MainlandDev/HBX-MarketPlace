@@ -1,4 +1,5 @@
-import _ from 'lodash';
+import lodashCamelCase from 'lodash/camelCase';
+import lodashCapitalize from 'lodash/capitalize';
 import nod from '../nod';
 import forms from '../models/forms';
 
@@ -42,10 +43,10 @@ function classifyInput(input, formFieldClass) {
 
         if (['radio', 'checkbox', 'submit'].includes(inputType)) {
             // ie: .form-field--checkbox, .form-field--radio
-            className = `${formFieldClass}--${_.camelCase(inputType)}`;
+            className = `${formFieldClass}--${lodashCamelCase(inputType)}`;
         } else {
             // ie: .form-field--input .form-field--inputText
-            specificClassName = `${className}${_.capitalize(inputType)}`;
+            specificClassName = `${className}${lodashCapitalize(inputType)}`;
         }
     }
 

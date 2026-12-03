@@ -1,5 +1,7 @@
 import { hooks, api } from '@bigcommerce/stencil-utils';
-import _ from 'lodash';
+import lodashExtend from 'lodash/extend';
+import lodashUnion from 'lodash/union';
+import lodashWithout from 'lodash/without';
 import Url from 'url';
 import urlUtils from './utils/url-utils';
 import modalFactory from '../global/modal';
@@ -52,7 +54,7 @@ class FacetedSearch {
         // Private properties
         this.requestOptions = requestOptions;
         this.callback = callback;
-        this.options = _.extend({}, defaultOptions, options);
+        this.options = lodashExtend({}, defaultOptions, options);
         this.collapsedFacets = [];
         this.collapsedFacetItems = [];
 
@@ -147,7 +149,7 @@ class FacetedSearch {
         const id = $navList.attr('id');
 
         // Remove
-        this.collapsedFacetItems = _.without(this.collapsedFacetItems, id);
+        this.collapsedFacetItems = lodashWithout(this.collapsedFacetItems, id);
     }
 
     collapseFacetItems($navList) {
@@ -155,9 +157,9 @@ class FacetedSearch {
         const hasMoreResults = $navList.data('hasMoreResults');
 
         if (hasMoreResults) {
-            this.collapsedFacetItems = _.union(this.collapsedFacetItems, [id]);
+            this.collapsedFacetItems = lodashUnion(this.collapsedFacetItems, [id]);
         } else {
-            this.collapsedFacetItems = _.without(this.collapsedFacetItems, id);
+            this.collapsedFacetItems = lodashWithout(this.collapsedFacetItems, id);
         }
     }
 
@@ -437,9 +439,9 @@ class FacetedSearch {
         const id = collapsible.targetId;
 
         if (collapsible.isCollapsed) {
-            this.collapsedFacets = _.union(this.collapsedFacets, [id]);
+            this.collapsedFacets = lodashUnion(this.collapsedFacets, [id]);
         } else {
-            this.collapsedFacets = _.without(this.collapsedFacets, id);
+            this.collapsedFacets = lodashWithout(this.collapsedFacets, id);
         }
     }
 

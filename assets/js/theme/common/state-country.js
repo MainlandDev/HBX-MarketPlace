@@ -1,5 +1,6 @@
 import utils from '@bigcommerce/stencil-utils';
-import _ from 'lodash';
+import lodashIsEmpty from 'lodash/isEmpty';
+import lodashTransform from 'lodash/transform';
 import { insertStateHiddenField } from './utils/form-utils';
 import { showAlertModal } from '../global/modal';
 import { FORM_INPUT_CLASS, FORM_SELECT_CLASS } from './form-classes';
@@ -10,7 +11,7 @@ import { FORM_INPUT_CLASS, FORM_SELECT_CLASS } from './form-classes';
  * @returns {Object} Plain object with attribute name-value pairs
  */
 function getElementAttributes(element) {
-    return _.transform(element.prop('attributes'), (result, item) => {
+    return lodashTransform(element.prop('attributes'), (result, item) => {
         const ret = result;
         ret[item.name] = item.value;
         return ret;
@@ -117,7 +118,7 @@ function addOptions(statesArray, $selectElement, options) {
 
     container.push(`<option value="">${statesArray.prefix}</option>`);
 
-    if (!_.isEmpty($selectElement)) {
+    if (!lodashIsEmpty($selectElement)) {
         statesArray.states.forEach((stateObj) => {
             if (options.useIdForStates) {
                 container.push(`<option value="${stateObj.id}">${stateObj.name}</option>`);
@@ -215,7 +216,7 @@ export default function (stateElement, context = {}, options, callback) {
             const $currentInput = $('[data-field-type="State"]');
             const $zipInput = $('[data-field-type="Zip"]');
 
-            const hasStates = !_.isEmpty(response.data.states);
+            const hasStates = !lodashIsEmpty(response.data.states);
             const requiresState = response.data.requiresSubdivision !== undefined
                 ? response.data.requiresSubdivision
                 : hasStates;

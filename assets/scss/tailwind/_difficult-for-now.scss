@@ -93,7 +93,7 @@
 
     .tabs::before,
     .tabs::after {
-        @apply content-['_'] [display:table];
+        @apply content-["_"] [display:table];
     }
 
     .tabs::after {
@@ -125,7 +125,7 @@
 
     .tabs-contents::before,
     .tabs-contents::after {
-        @apply content-['_'] [display:table];
+        @apply content-["_"] [display:table];
     }
 
     .tabs-contents::after {

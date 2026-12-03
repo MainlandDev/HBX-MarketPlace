@@ -1,6 +1,6 @@
 import utils from '@bigcommerce/stencil-utils';
 import ProductDetailsBase, { optionChangeDecorator } from './product-details-base';
-import { isEmpty } from 'lodash';
+import isEmpty from 'lodash/isEmpty';
 import { isBrowserIE, convertIntoArray } from './utils/ie-helpers';
 import { HIDE_CONTENT_CLASS } from './runtime-classes';
 
